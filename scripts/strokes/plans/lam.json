@@ -1,0 +1,7 @@
+{
+  "_note": "Joined lam (medial/final): Mastering Arabic Script — up, then retrace down. Isolated/initial: top down.",
+  "lam:isolated": { "source": "general-rule", "strokes": [{ "kind": "body", "via": [[474,274],[500,880],[250,1000],[142,698]] }] },
+  "lam:initial": { "source": "general-rule", "strokes": [{ "kind": "body", "via": [[46,306],[96,860],[14,950]] }] },
+  "lam:medial": { "source": "mastering-arabic-script", "strokes": [{ "kind": "body", "via": [[182,950],[94,846],[90,314],[94,846],[18,950]] }] },
+  "lam:final": { "source": "mastering-arabic-script", "strokes": [{ "kind": "body", "via": [[622,946],[530,886],[486,378],[520,1000],[300,1300],[162,966]] }] }
+}

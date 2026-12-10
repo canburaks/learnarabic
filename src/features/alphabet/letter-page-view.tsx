@@ -18,6 +18,7 @@ import { LetterCompareView } from "@/features/lesson-blocks/parts/letter-compare
 import { GlyphTraceView } from "@/features/lesson-blocks/parts/glyph-trace-view";
 import { PositionBadge } from "@/features/lesson-blocks/parts/position-badge";
 import { LetterPager } from "@/features/alphabet/letter-pager";
+import { hasStrokes, PenHoldGuide, StrokePlayer, StrokePlayerVariant } from "@/features/strokes";
 
 function Section({ title, hint, children }: { title: string; hint?: string; children: ReactNode }) {
   return (
@@ -48,7 +49,7 @@ export function LetterPageView({ letter }: { letter: Letter }) {
         </Link>
         <div className="grid gap-8 md:grid-cols-[auto_1fr] md:items-start">
           <div className="flex flex-col items-center gap-3">
-            <LetterGlyphPanel letter={letter} position={position} />
+            <LetterGlyphPanel letter={letter} position={position} isNoteHidden />
             <ToggleGroup
               type="single"
               variant="outline"
@@ -71,6 +72,24 @@ export function LetterPageView({ letter }: { letter: Letter }) {
         <FormLegend />
         <LetterFormCards letter={letter} selected={position} onSelect={setPosition} />
       </Section>
+
+      {hasStrokes(letter, position) && (
+        <Section title={t("letter.writeTitle")} hint={t("letter.writeHint")}>
+          <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] lg:items-start">
+            <div className="bg-card rounded-3xl border p-5">
+              <StrokePlayer
+                key={`${letter.id}-${position}`}
+                letter={letter}
+                position={position}
+                variant={StrokePlayerVariant.Full}
+                size="30rem"
+                className="items-center [&>*:not(:first-child)]:w-full"
+              />
+            </div>
+            <PenHoldGuide />
+          </div>
+        </Section>
+      )}
 
       <Section title={t("letter.joiningTitle")}>
         <div className="bg-card flex flex-col gap-3 rounded-3xl border p-5">

@@ -11,6 +11,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import { LetterForm } from "@/components/arabic/letter-form";
 import { FORM_BORDER_CLASS, FORM_SOFT_BG_CLASS, FORM_TEXT_CLASS } from "@/components/arabic/form-color";
 import { GlyphStroke } from "@/features/glyph";
+import { hasStrokes, StrokePlayer } from "@/features/strokes";
 import { useLetterName } from "@/features/lesson-blocks/text/use-content-text";
 import { PositionBadge } from "@/features/lesson-blocks/parts/position-badge";
 
@@ -99,7 +100,11 @@ export function FormsTableView({ letters }: { letters: Letter[] }) {
       <aside aria-live="polite" className="bg-card flex min-h-48 flex-col items-center justify-center gap-2 rounded-3xl border p-4 lg:w-60">
         {active && hasActiveForm ? (
           <>
-            <GlyphStroke letter={active.letter} position={active.position} size={PREVIEW_SIZE} isReplayable={false} />
+            {hasStrokes(active.letter, active.position) ? (
+              <StrokePlayer key={`${active.letter.id}-${active.position}`} letter={active.letter} position={active.position} size={PREVIEW_SIZE} />
+            ) : (
+              <GlyphStroke letter={active.letter} position={active.position} size={PREVIEW_SIZE} isReplayable={false} />
+            )}
             <span className={cn("text-lg font-bold", FORM_TEXT_CLASS[active.position])}>{nameOf(active.letter)}</span>
             <PositionBadge position={active.position} />
           </>

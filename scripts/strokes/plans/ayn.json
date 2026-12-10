@@ -1,0 +1,11 @@
+{
+  "_note": "Direction of the ع head is not covered by any source: authored. Fluent right-handed Naskh movement: start at the top right of the head, curve left and down round the small bowl, meet the junction, flick out along the short jaw and back, then sweep the tail down, left and round to the right. Medial/final start at the right join on the baseline, climb into the head, work the head tips and drop into the tail (final) or the left join (medial). The short jaw is a retrace.",
+  "ayn:isolated": { "source": "authored", "strokes": [{ "kind": "body", "via": [[338,602],[230,590],[100,680],[120,770],[234,806],[340,750],[454,686],[340,750],[234,806],[120,950],[90,1200],[200,1400],[450,1415],[710,1362]] }] },
+  "ayn:initial": { "source": "authored", "strokes": [{ "kind": "body", "extend": "start", "via": [[318,682],[200,650],[110,740],[120,820],[122,870],[260,850],[406,742],[260,850],[122,870],[10,950]] }] },
+  "ayn:medial": { "source": "authored", "strokes": [{ "kind": "body", "via": [[342,950],[260,890],[182,834],[182,802],[226,798],[182,802],[130,800],[70,806],[130,800],[182,802],[182,834],[100,900],[14,950]] }] },
+  "ayn:final": { "source": "authored", "strokes": [{ "kind": "body", "extend": "start", "via": [[478,950],[400,900],[322,842],[326,802],[366,802],[326,802],[260,806],[190,814],[260,806],[326,802],[322,842],[200,980],[100,1200],[250,1470],[500,1500],[726,1462]] }] },
+  "ghayn:isolated": { "like": "ayn:isolated" },
+  "ghayn:initial": { "like": "ayn:initial" },
+  "ghayn:medial": { "like": "ayn:medial" },
+  "ghayn:final": { "like": "ayn:final" }
+}

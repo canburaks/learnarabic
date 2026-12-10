@@ -1,0 +1,22 @@
+{
+  "alif:isolated": {
+    "reviewStatus": "unreviewed",
+    "source": "general-rule",
+    "strokes": [
+      {
+        "kind": "body",
+        "d": "M109 309C106 329 90 339 94 426C97 514 127 739 132 834C136 929 122 969 120 996"
+      }
+    ]
+  },
+  "alif:final": {
+    "reviewStatus": "unreviewed",
+    "source": "general-rule",
+    "strokes": [
+      {
+        "kind": "body",
+        "d": "M237 964C223 958 169 938 150 927C132 916 131 908 125 898C119 888 122 955 113 866C104 777 77 464 72 366C68 269 83 295 85 281"
+      }
+    ]
+  }
+}

@@ -156,6 +156,111 @@
     "familyAlone": "Bu harfin iskeletini paylaşan başka harf yok.",
     "traceTitle": "Yaz",
     "traceHint": "Önce şeklin çizilişini izle, sonra soluk kılavuzun üzerinden kendin geç.",
-    "metaDescription": "{{name}} harfi: dört biçimi, örnek kelimeler ve yazma alıştırması."
+    "metaDescription": "{{name}} harfi: dört biçimi, örnek kelimeler ve yazma alıştırması.",
+    "writeTitle": "Nasıl yazılır",
+    "writeHint": "Kalemin her çizgiyi nasıl çizdiğini, çizgiler arasında nasıl kalktığını ve bir sonraki numaralı noktaya nasıl indiğini izle. Bir çizgiyi tek başına yeniden izlemek için onu seç."
+  },
+  "strokes": {
+    "label": "{{letter}} harfini {{position}} biçimde yazan animasyonlu kalem",
+    "play": "Oynat",
+    "pause": "Duraklat",
+    "restart": "Baştan başlat",
+    "prevStroke": "Önceki çizgi",
+    "nextStroke": "Sonraki çizgi",
+    "speed": "Hız",
+    "speedValue": "{{value}}×",
+    "scrub": "Animasyon konumu",
+    "hand": "Yazan el",
+    "handRight": "Sağ el",
+    "handLeft": "Sol el",
+    "guide": "Örnek harfi göster",
+    "summary": "Çizgi: {{count}} · kalem kaldırma: {{lifts}}",
+    "kind": {
+      "body": "Gövde",
+      "dot": "Nokta",
+      "mark": "Ayrı işaret"
+    },
+    "start": "{{vertical}}, {{horizontal}} başla.",
+    "vertical": {
+      "high": "Yukarıdan",
+      "middle": "Satırın biraz üstünden",
+      "line": "Satırın üzerinden",
+      "below": "Satırın altından"
+    },
+    "horizontal": {
+      "right": "sağdan",
+      "centre": "ortadan",
+      "left": "soldan"
+    },
+    "moves": "Sonra {{list}}.",
+    "movesJoin": ", sonra ",
+    "move": {
+      "back": "aynı çizgiden geri in",
+      "right": "sağa git",
+      "downRight": "sağa doğru aşağı in",
+      "down": "aşağı in",
+      "downLeft": "sola doğru aşağı in",
+      "left": "sola git",
+      "upLeft": "sola doğru yukarı çık",
+      "up": "yukarı çık",
+      "upRight": "sağa doğru yukarı çık"
+    },
+    "loop": "{{turn}} dönerek küçük bir halka çiz.",
+    "turn": {
+      "clockwise": "Saat yönünde",
+      "anticlockwise": "Saat yönünün tersine"
+    },
+    "lift": "Kalemi kaldır.",
+    "dot": "{{where}} kısa bir nokta koy.",
+    "dotWhere": {
+      "below": "Satırın altına",
+      "above": "Harfin üstüne"
+    },
+    "dotCount": "({{total}} noktadan {{n}}.)",
+    "mark": "Ayrı işareti çiz.",
+    "delayed": "Akıcı yazanlar bunu kelimenin tamamını bitirdikten sonra ekler.",
+    "phase": {
+      "approach": "Kalem başlangıç noktasına iniyor",
+      "draw": "Kalem kâğıtta: mürekkep akıyor",
+      "lift": "Kalemi kâğıttan kaldır",
+      "travel": "Havada ilerle: mürekkep yok",
+      "land": "Kalemi bir sonraki başlangıç noktasına koy",
+      "leave": "Bitti. Yeniden izlemek için oynat"
+    },
+    "reducedMotion": "Animasyon kapalı (azaltılmış hareket). Tek başına görmek için bir çizgi seç.",
+    "honesty": "Günlük el yazısı için tipik çizgi sırası; henüz bir öğretmen tarafından kontrol edilmedi.",
+    "source": {
+      "general-rule": "Genel kurallara dayanır: sağdan sola, önce gövde, noktalar sonra.",
+      "mastering-arabic-script": "Sıra, Mastering Arabic Script (Wightwick ve Gaafar) kitabındaki tarife göre.",
+      "authored": "Bu kurs için hazırlandı."
+    },
+    "stepAnnounce": "{{total}} çizgiden {{n}}.: {{text}}"
+  },
+  "penHold": {
+    "title": "Kalem nasıl tutulur ve hareket ettirilir",
+    "finger": {
+      "index": "işaret parmağı",
+      "thumb": "başparmak",
+      "middle": "orta parmak"
+    },
+    "distance": "2–3 cm",
+    "tips": {
+      "grip": "Kalemi başparmak ile işaret parmağı arasında hafifçe tut, orta parmağa yasla. Rahat olan her tutuş uygundur; el yazısı araştırmaları tek bir tutuşun hız ya da düzgünlük üstünlüğü olmadığını gösteriyor.",
+      "height": "Kalemi her zamankinden biraz yukarıdan, ucundan yaklaşık 2–3 cm geride tut; böylece yazdığın satırı görürsün.",
+      "pressure": "Hafif ve eşit bastır. Tükenmez kalem ya da kurşun kalem kalın-ince çizgi yapmaz; sert bastırmak yalnızca elini yorar.",
+      "lift": "Numaralı her çizgi tek bir kalem hareketidir. Çizgiler arasında ve öne hiç bağlanmayan şu harflerden sonra kalemi kaldır:",
+      "dots": "Nokta küçük bir daire değil, hızlı bir dokunuştur. Hızlı yazıda iki nokta çoğu zaman kısa bir çizgiye, üç nokta küçük bir ^ işaretine dönüşür."
+    },
+    "hand": {
+      "right": "Sağ el: Arapça sağdan sola yazıldığı için elin yeni yazdığın mürekkebin üzerinden geçer. Elinin yanını satırın altına daya ya da hafifçe kaldır; kurşun kalem veya çabuk kuruyan mürekkep kullan.",
+      "left": "Sol el: bileğini satırın altında tut, üstüne doğru kıvırma; böylece her harfin oluşumunu görürsün. Kâğıdı, satır elinin altından rahatça geçecek kadar eğ."
+    },
+    "evidence": "Tutuş önerileri Latin alfabesiyle yapılan el yazısı araştırmalarından gelir; Arapça için bir tutuş araştırması yok. Hat kalemleri (kalem, geniş uç) farklı bir teknik ister ve burada anlatılmıyor.",
+    "sideLabel": "Yandan görünüş: kalem kâğıda geriye yaslanır; parmaklar ucun 2–3 cm yukarısından tutar; hafif bastırılır",
+    "tripodLabel": "Kalemin ucundan bakış: başparmak, işaret ve orta parmak kalemi üç noktadan tutar",
+    "sideCaption": "Yandan görünüş",
+    "tripodCaption": "Üç temas noktası",
+    "fingersHere": "parmaklar burada",
+    "light": "hafif baskı"
   }
 }

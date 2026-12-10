@@ -5,6 +5,8 @@ import { Namespace } from "@/config/i18n";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { getAvailablePositions } from "@/lib/content/letters";
 import { GlyphStroke, TracePad } from "@/features/glyph";
+import { hasStrokes, PenHoldGuide, StrokePlayer, StrokePlayerVariant } from "@/features/strokes";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { LetterForm } from "@/components/arabic/letter-form";
 import { PositionBadge } from "@/features/lesson-blocks/parts/position-badge";
 
@@ -35,13 +37,29 @@ export function GlyphTraceView({ letter, positions }: GlyphTraceViewProps) {
       </TabsList>
       {tabs.map((p) => (
         <TabsContent key={p} value={p} className="grid gap-4 md:grid-cols-[auto_1fr] md:items-start">
-          <div className="flex flex-col items-center gap-2">
-            <div className="bg-card rounded-3xl border p-3">
-              <GlyphStroke letter={letter} position={p} size={DEMO_SIZE} />
+          {hasStrokes(letter, p) ? (
+            <div className="bg-card w-full rounded-3xl border p-4 md:w-80">
+              <StrokePlayer letter={letter} position={p} variant={StrokePlayerVariant.Full} size={DEMO_SIZE} className="items-center [&>*:not(:first-child)]:w-full" />
             </div>
-            <p className="text-muted-foreground max-w-52 text-center text-xs text-balance">{t("glyph.note")}</p>
+          ) : (
+            <div className="flex flex-col items-center gap-2">
+              <div className="bg-card rounded-3xl border p-3">
+                <GlyphStroke letter={letter} position={p} size={DEMO_SIZE} />
+              </div>
+              <p className="text-muted-foreground max-w-52 text-center text-xs text-balance">{t("glyph.note")}</p>
+            </div>
+          )}
+          <div className="flex flex-col gap-4">
+            <TracePad letter={letter} position={p} className="max-w-2xl" />
+            <Accordion type="single" collapsible className="max-w-2xl">
+              <AccordionItem value="pen-hold">
+                <AccordionTrigger>{t("penHold.title")}</AccordionTrigger>
+                <AccordionContent>
+                  <PenHoldGuide />
+                </AccordionContent>
+              </AccordionItem>
+            </Accordion>
           </div>
-          <TracePad letter={letter} position={p} className="max-w-2xl" />
         </TabsContent>
       ))}
     </Tabs>

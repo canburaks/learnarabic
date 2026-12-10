@@ -1,0 +1,7 @@
+{
+  "_note": "Mastering Arabic Script: start in the middle, tight clockwise circle, then left and down into the tail.",
+  "mim:isolated": { "source": "mastering-arabic-script", "strokes": [{ "kind": "body", "extend": "end", "via": [[150,874],[125,800],[190,748],[272,800],[240,866],[150,874],[90,1000],[170,1490]] }] },
+  "mim:initial": { "source": "mastering-arabic-script", "strokes": [{ "kind": "body", "extend": "end", "via": [[154,838],[148,785],[220,734],[278,800],[240,866],[154,838],[18,946]] }] },
+  "mim:medial": { "source": "mastering-arabic-script", "strokes": [{ "kind": "body", "via": [[438,950],[306,914],[270,950],[200,945],[146,902],[150,850],[220,800],[300,880],[306,914],[230,950],[146,902],[14,950]] }] },
+  "mim:final": { "source": "mastering-arabic-script", "strokes": [{ "kind": "body", "via": [[494,950],[310,930],[328,1000,1],[300,1075,1],[262,1010,1],[252,920,1],[230,880],[90,1000],[134,1550]] }] }
+}

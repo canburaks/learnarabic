@@ -69,7 +69,7 @@ src/
   lib/
     arabic/      unicode.ts (ZWJ, marks, stripDiacritics), shaping.ts (joining engine)
     content/     letters.ts words.ts glossary.ts curriculum.ts (typed loaders)
-    glyph/       glyph-path.ts (opentype.js font loading + SVG outlines)
+    glyph/       glyph-path.ts (opentype.js font loading + SVG outlines), stroke-path.ts (centreline sampling)
     i18n/        translations.ts (loadTranslations for getStaticProps)
     progress/    item-keys.ts
     icons.ts accents.ts utils.ts
@@ -86,7 +86,8 @@ src/
     home/  curriculum/  lesson/  progress/
     lesson-blocks/   types.ts, registry.ts, use-block-text.ts, block-frame.tsx, blocks/*
     activities/      types.ts, registry.ts, shell/*, generators/*, <activity>/{generate.ts,*-activity.tsx}
-    glyph/           GlyphStroke (animated outline), TracePad (draw over guide)
+    glyph/           GlyphStroke (animated outline, fallback), TracePad (draw over guide)
+    strokes/         StrokePlayer (pen animation of each stroke), PenHoldGuide, timeline, narration
     alphabet/        letter explorer (grid + detail)
     review/          Today page: review queue (due first) + next lesson
     practice/        practice hub
@@ -164,7 +165,7 @@ src/
 - `next-i18next.config.js` must stay CommonJS.
 - opentype.js cannot parse WOFF2 and does not shape Arabic in GSUB-heavy fonts — always pass a
   presentation-form character (`presentationChar`) to `getGlyphOutline`.
-- Outline animations are not real stroke order; label them accordingly.
+- Stroke order lives in `src/content/strokes/` (typical everyday order, `reviewStatus: unreviewed`); the player must keep its honesty note and per-form source. Never hand-edit those JSON files: edit `scripts/strokes/plans/` and run `scripts/strokes/plan.mjs` (see scripts/strokes/README.md). `GlyphStroke` (outline) is only a fallback for forms without stroke data and is not stroke order.
 - Speech synthesis Arabic voices are often missing — `SpeakButton` hides itself; never depend
   on audio for an activity to be completable (`listen-pick` must fall back to transliteration).
 

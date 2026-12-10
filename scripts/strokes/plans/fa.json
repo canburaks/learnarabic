@@ -1,0 +1,11 @@
+{
+  "_note": "Direction of the ف/ق loop is not covered by any source: authored. Counter-clockwise loop (up the right side, over the top to the left, down the left side and back to the join), then the pen drops out of the bottom of the loop into the tail. Medial/final start at the right join on the baseline and enter the loop from below. ق initial/medial share the ف body; isolated/final have a deeper bowl so they get their own waypoints.",
+  "fa:isolated": { "source": "authored", "strokes": [{ "kind": "body", "extend": "end", "via": [[854,642],[820,590],[770,565],[700,630],[730,690],[800,690],[854,642],[900,760],[800,900],[500,955],[200,900],[118,686]] }] },
+  "fa:initial": { "source": "authored", "strokes": [{ "kind": "body", "extend": "end", "via": [[170,746],[160,690],[110,660],[50,720],[80,780],[140,785],[170,746],[190,850],[100,930],[30,954]] }] },
+  "fa:medial": { "source": "authored", "strokes": [{ "kind": "body", "via": [[342,950],[260,920],[226,898],[300,800],[300,720],[240,690],[190,750],[180,850],[150,898],[80,930],[14,954]] }] },
+  "fa:final": { "source": "authored", "strokes": [{ "kind": "body", "extend": "start", "via": [[970,954],[900,935],[850,926],[860,820],[800,720],[740,800],[760,890],[798,926],[600,1010],[300,1030],[130,778]] }] },
+  "qaf:isolated": { "source": "authored", "strokes": [{ "kind": "body", "extend": "end", "via": [[558,786],[520,700],[470,675],[415,740],[440,800],[510,800],[558,786],[570,900],[400,1100],[230,1110],[100,950],[162,742]] }] },
+  "qaf:initial": { "like": "fa:initial" },
+  "qaf:medial": { "like": "fa:medial" },
+  "qaf:final": { "source": "authored", "strokes": [{ "kind": "body", "extend": "start", "via": [[574,954],[534,950],[520,880],[480,840],[420,890],[450,940],[534,950],[540,1050],[400,1200],[200,1130],[146,890]] }] }
+}

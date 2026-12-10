@@ -3,22 +3,34 @@ import type { Letter, LetterPosition } from "@/types/content";
 import { Namespace } from "@/config/i18n";
 import { cn } from "@/lib/utils";
 import { GlyphStroke } from "@/features/glyph";
+import { hasStrokes, StrokePlayer } from "@/features/strokes";
 
 interface LetterGlyphPanelProps {
   letter: Letter;
   position: LetterPosition;
   className?: string;
+  /** Hide the caption (the page shows the stroke-order note elsewhere). */
+  isNoteHidden?: boolean;
 }
 
 const GLYPH_PANEL_SIZE = "15rem";
 
-/** Large animated glyph with the honest "shape, not stroke order" note. */
-export function LetterGlyphPanel({ letter, position, className }: LetterGlyphPanelProps) {
+/** Large animated glyph: the pen-stroke animation when stroke data exists, else the shape outline. */
+export function LetterGlyphPanel({ letter, position, className, isNoteHidden = false }: LetterGlyphPanelProps) {
   const { t } = useTranslation(Namespace.Alphabet);
+  const isStroked = hasStrokes(letter, position);
   return (
     <figure className={cn("bg-pattern-mashrabiya bg-card flex flex-col items-center gap-2 rounded-3xl border p-4", className)}>
-      <GlyphStroke letter={letter} position={position} size={GLYPH_PANEL_SIZE} />
-      <figcaption className="text-muted-foreground max-w-60 text-center text-xs text-balance">{t("glyph.note")}</figcaption>
+      {isStroked ? (
+        <StrokePlayer key={`${letter.id}-${position}`} letter={letter} position={position} size={GLYPH_PANEL_SIZE} />
+      ) : (
+        <GlyphStroke letter={letter} position={position} size={GLYPH_PANEL_SIZE} />
+      )}
+      {!(isNoteHidden && isStroked) && (
+        <figcaption className="text-muted-foreground max-w-60 text-center text-xs text-balance">
+          {t(isStroked ? "strokes.honesty" : "glyph.note")}
+        </figcaption>
+      )}
     </figure>
   );
 }

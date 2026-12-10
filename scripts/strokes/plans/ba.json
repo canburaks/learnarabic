@@ -1,0 +1,130 @@
+{
+  "ba:isolated": {
+    "strokes": [
+      {
+        "kind": "body",
+        "via": [
+          [
+            810,
+            654
+          ],
+          [
+            836,
+            850
+          ],
+          [
+            470,
+            950
+          ],
+          [
+            130,
+            702
+          ]
+        ]
+      }
+    ]
+  },
+  "ba:initial": {
+    "strokes": [
+      {
+        "kind": "body",
+        "via": [
+          [
+            98,
+            734
+          ],
+          [
+            22,
+            950
+          ]
+        ]
+      }
+    ]
+  },
+  "ba:medial": {
+    "strokes": [
+      {
+        "kind": "body",
+        "via": [
+          [
+            218,
+            946
+          ],
+          [
+            154,
+            906
+          ],
+          [
+            158,
+            854
+          ],
+          [
+            154,
+            906
+          ],
+          [
+            22,
+            958
+          ]
+        ]
+      }
+    ]
+  },
+  "ba:final": {
+    "strokes": [
+      {
+        "kind": "body",
+        "via": [
+          [
+            866,
+            950
+          ],
+          [
+            798,
+            922
+          ],
+          [
+            798,
+            862
+          ],
+          [
+            798,
+            922
+          ],
+          [
+            470,
+            1010
+          ],
+          [
+            122,
+            758
+          ]
+        ]
+      }
+    ]
+  },
+  "ta:isolated": {
+    "like": "ba:isolated"
+  },
+  "ta:initial": {
+    "like": "ba:initial"
+  },
+  "ta:medial": {
+    "like": "ba:medial"
+  },
+  "ta:final": {
+    "like": "ba:final"
+  },
+  "tha:isolated": {
+    "like": "ba:isolated"
+  },
+  "tha:initial": {
+    "like": "ba:initial"
+  },
+  "tha:medial": {
+    "like": "ba:medial"
+  },
+  "tha:final": {
+    "like": "ba:final"
+  }
+}

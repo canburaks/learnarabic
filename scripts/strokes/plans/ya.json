@@ -1,0 +1,149 @@
+{
+ "_note": "ya initial/medial: as ba (dots below auto). ya isolated/final AUTHORED: one continuous stroke following the ink. Isolated starts at the top-right curl, sweeps down-left, turns back right into the bowl, then runs left along the bottom and up the left tip. Final arrives from the right-hand join on the baseline, same bowl movement.",
+ "ya:initial": {
+  "source": "general-rule",
+  "strokes": [
+   {
+    "kind": "body",
+    "via": [
+     [
+      98,
+      734
+     ],
+     [
+      22,
+      950
+     ]
+    ]
+   }
+  ]
+ },
+ "ya:medial": {
+  "source": "general-rule",
+  "strokes": [
+   {
+    "kind": "body",
+    "via": [
+     [
+      218,
+      946
+     ],
+     [
+      154,
+      906
+     ],
+     [
+      158,
+      854
+     ],
+     [
+      154,
+      906
+     ],
+     [
+      22,
+      958
+     ]
+    ]
+   }
+  ]
+ },
+ "ya:isolated": {
+  "source": "authored",
+  "strokes": [
+   {
+    "kind": "body",
+    "extend": "both",
+    "via": [
+     [
+      646,
+      658
+     ],
+     [
+      500,
+      780
+     ],
+     [
+      330,
+      900
+     ],
+     [
+      300,
+      960
+     ],
+     [
+      420,
+      985
+     ],
+     [
+      445,
+      1020
+     ],
+     [
+      400,
+      1110
+     ],
+     [
+      200,
+      1150
+     ],
+     [
+      90,
+      1050
+     ],
+     [
+      166,
+      766
+     ]
+    ]
+   }
+  ]
+ },
+ "ya:final": {
+  "source": "authored",
+  "strokes": [
+   {
+    "kind": "body",
+    "extend": "both",
+    "via": [
+     [
+      586,
+      938
+     ],
+     [
+      500,
+      990
+     ],
+     [
+      440,
+      1020
+     ],
+     [
+      520,
+      1050
+     ],
+     [
+      620,
+      1090
+     ],
+     [
+      400,
+      1285
+     ],
+     [
+      200,
+      1250
+     ],
+     [
+      120,
+      1100
+     ],
+     [
+      138,
+      926
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "_note": "Mastering Arabic Script: bottom loop first, clockwise; the vertical stroke (and the dot of ظ) after the word. Medial/final follow the joining flow (authored).",
+  "tta:isolated": { "source": "mastering-arabic-script", "strokes": [
+    { "kind": "body", "extend": "end", "via": [[314,962],[354,830],[540,745],[640,800],[600,880],[314,962],[78,934]] },
+    { "kind": "body", "isDelayed": true, "extend": "start", "via": [[318,294],[354,830]] }] },
+  "tta:initial": { "source": "mastering-arabic-script", "strokes": [
+    { "kind": "body", "extend": "end", "via": [[102,942],[146,838],[490,742],[560,830],[300,930],[102,942],[34,954]] },
+    { "kind": "body", "isDelayed": true, "extend": "start", "via": [[130,310],[146,838]] }] },
+  "tta:medial": { "source": "authored", "strokes": [
+    { "kind": "body", "via": [[514,954],[358,922],[430,790],[330,735],[118,838],[70,954],[38,954]] },
+    { "kind": "body", "isDelayed": true, "extend": "start", "via": [[90,282],[118,838]] }] },
+  "tta:final": { "source": "authored", "strokes": [
+    { "kind": "body", "via": [[714,954],[578,922],[650,820],[560,740],[354,830],[306,950],[74,910]] },
+    { "kind": "body", "isDelayed": true, "extend": "start", "via": [[330,254],[354,830]] }] },
+  "zza:isolated": { "like": "tta:isolated" },
+  "zza:initial": { "like": "tta:initial" },
+  "zza:medial": { "like": "tta:medial" },
+  "zza:final": { "like": "tta:final" }
+}

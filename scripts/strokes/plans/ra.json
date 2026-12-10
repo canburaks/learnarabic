@@ -1,0 +1,7 @@
+{
+  "_note": "Ra/zay: one downward-left sweep from the top tip into the tail; final starts at the right join on the baseline. Zay adds its dot (automatic).",
+  "ra:isolated": { "source": "general-rule", "strokes": [{ "kind": "body", "via": [[254,742],[310,900],[300,1050],[200,1180],[-74,1162]] }] },
+  "ra:final": { "source": "general-rule", "strokes": [{ "kind": "body", "via": [[350,975,1],[300,960],[290,1060],[220,1200],[-74,1226]] }] },
+  "zay:isolated": { "like": "ra:isolated" },
+  "zay:final": { "like": "ra:final" }
+}

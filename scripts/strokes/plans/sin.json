@@ -1,0 +1,15 @@
+{
+  "_note": "Three teeth are one continuous zigzag right to left (each tooth: up, retrace down), then the bowl (isolated/final) or the exit tail (initial/medial). General rules only.",
+  "sin:isolated": { "source": "general-rule", "strokes": [
+    { "kind": "body", "via": [[906,650],[794,782],[786,678],[794,782],[618,842],[582,754],[618,842],[600,1000],[300,1170],[90,1040],[142,822]] }] },
+  "sin:initial": { "source": "general-rule", "strokes": [
+    { "kind": "body", "via": [[490,738],[350,850],[358,754],[350,850],[134,898],[158,814],[134,898],[22,942]] }] },
+  "sin:medial": { "source": "general-rule", "strokes": [
+    { "kind": "body", "via": [[542,946],[462,878],[458,822],[462,878],[294,918],[326,818],[294,918],[118,926],[146,838],[118,926],[22,946]] }] },
+  "sin:final": { "source": "general-rule", "strokes": [
+    { "kind": "body", "via": [[1058,946],[958,858],[958,826],[958,858],[798,934],[814,830],[798,934],[622,970],[574,846],[622,970],[600,1100],[300,1290],[100,1150],[142,942]] }] },
+  "shin:isolated": { "like": "sin:isolated" },
+  "shin:initial": { "like": "sin:initial" },
+  "shin:medial": { "like": "sin:medial" },
+  "shin:final": { "like": "sin:final" }
+}

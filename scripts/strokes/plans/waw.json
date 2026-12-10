@@ -1,0 +1,110 @@
+{
+ "_note": "AUTHORED head loop direction: counter-clockwise (up the right side, over the top, down the left, back along the bottom), then the tail sweeps down and left. Joined waw arrives from the join on the baseline and enters the loop at its right side (free waypoint for the entry stub).",
+ "waw:isolated": {
+  "source": "authored",
+  "strokes": [
+   {
+    "kind": "body",
+    "via": [
+     [
+      294,
+      886
+     ],
+     [
+      270,
+      800
+     ],
+     [
+      220,
+      780
+     ],
+     [
+      170,
+      830
+     ],
+     [
+      200,
+      890
+     ],
+     [
+      294,
+      886
+     ],
+     [
+      300,
+      950
+     ],
+     [
+      200,
+      1130
+     ],
+     [
+      100,
+      1190
+     ],
+     [
+      -66,
+      1178
+     ]
+    ],
+    "extend": "end"
+   }
+  ]
+ },
+ "waw:final": {
+  "source": "authored",
+  "strokes": [
+   {
+    "kind": "body",
+    "via": [
+     [
+      350,
+      955,
+      1
+     ],
+     [
+      302,
+      950
+     ],
+     [
+      270,
+      830
+     ],
+     [
+      220,
+      825
+     ],
+     [
+      170,
+      880
+     ],
+     [
+      200,
+      945
+     ],
+     [
+      302,
+      950
+     ],
+     [
+      300,
+      1050
+     ],
+     [
+      200,
+      1200
+     ],
+     [
+      100,
+      1240
+     ],
+     [
+      -62,
+      1210
+     ]
+    ],
+    "extend": "end"
+   }
+  ]
+ }
+}

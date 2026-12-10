@@ -1,0 +1,120 @@
+{
+ "_note": "Initial/medial as ba; isolated/final bowl written right-to-left from the top-right stem. Final entry serif skipped.",
+ "nun:isolated": {
+  "source": "general-rule",
+  "strokes": [
+   {
+    "kind": "body",
+    "via": [
+     [
+      430,
+      550
+     ],
+     [
+      480,
+      800
+     ],
+     [
+      400,
+      950
+     ],
+     [
+      250,
+      1010
+     ],
+     [
+      110,
+      900
+     ],
+     [
+      134,
+      718
+     ]
+    ]
+   }
+  ]
+ },
+ "nun:final": {
+  "source": "general-rule",
+  "strokes": [
+   {
+    "kind": "body",
+    "via": [
+     [
+      582,
+      954
+     ],
+     [
+      562,
+      954
+     ],
+     [
+      550,
+      1100
+     ],
+     [
+      350,
+      1275
+     ],
+     [
+      150,
+      1100
+     ],
+     [
+      150,
+      954
+     ]
+    ],
+    "extend": "end"
+   }
+  ]
+ },
+ "nun:initial": {
+  "source": "general-rule",
+  "strokes": [
+   {
+    "kind": "body",
+    "via": [
+     [
+      98,
+      734
+     ],
+     [
+      22,
+      950
+     ]
+    ]
+   }
+  ]
+ },
+ "nun:medial": {
+  "source": "general-rule",
+  "strokes": [
+   {
+    "kind": "body",
+    "via": [
+     [
+      218,
+      946
+     ],
+     [
+      154,
+      906
+     ],
+     [
+      158,
+      854
+     ],
+     [
+      154,
+      906
+     ],
+     [
+      22,
+      958
+     ]
+    ]
+   }
+  ]
+ }
+}

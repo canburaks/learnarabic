@@ -493,3 +493,55 @@ export interface CurriculumFile {
 export interface Section extends SectionMeta {
   lessons: Lesson[];
 }
+
+/* ── Handwriting strokes (src/content/strokes/<family>.json) ── */
+
+/** What a pen stroke draws. */
+export const StrokeKind = {
+  /** The letter body (one continuous pen-down movement). */
+  Body: "body",
+  /** A dot (nuqta), added after the body. */
+  Dot: "dot",
+  /** Any other separate mark: the kāf bar, hamza, madda. */
+  Mark: "mark",
+} as const;
+export type StrokeKind = (typeof StrokeKind)[keyof typeof StrokeKind];
+
+/** Where a form's stroke order comes from (see reports/Arabic handwriting letter distinctions.md). */
+export const StrokeSource = {
+  /** General rules only: right to left, body first, dots after. */
+  GeneralRule: "general-rule",
+  /** Wightwick & Gaafar, Mastering Arabic Script (single source, ruq'a-style hand). */
+  MasteringArabicScript: "mastering-arabic-script",
+  /** Authored for this course without a specific source. */
+  Authored: "authored",
+} as const;
+export type StrokeSource = (typeof StrokeSource)[keyof typeof StrokeSource];
+
+export const StrokeReview = {
+  Unreviewed: "unreviewed",
+  TeacherReviewed: "teacher-reviewed",
+} as const;
+export type StrokeReview = (typeof StrokeReview)[keyof typeof StrokeReview];
+
+export interface LetterStroke {
+  kind: StrokeKind;
+  /**
+   * Monoline centreline as SVG path data, in the glyph frame used by
+   * `getGlyphOutline`: font units, y down, baseline at y = 1000. Drawn from
+   * the first point to the last (the stroke direction).
+   */
+  d: string;
+  /** Written after the whole word is finished (e.g. the kāf bar, the ṭāʾ stem). */
+  isDelayed?: boolean;
+}
+
+/** The typical stroke sequence of one letter form. */
+export interface LetterStrokes {
+  reviewStatus: StrokeReview;
+  source: StrokeSource;
+  strokes: LetterStroke[];
+}
+
+/** One family file: "letterId:position" → strokes. */
+export type StrokesFile = Record<string, LetterStrokes>;

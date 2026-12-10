@@ -171,6 +171,20 @@ Ownership for this phase (Phase 1 table still applies otherwise):
 - [ ] Recorded native audio (Emirati + MSA) or vendor TTS decision (cost, licence)
 - [ ] Emirati (Abu Dhabi) review of every Gulf row; Holes / Leung et al. checks
 - [ ] Field photo audit of Abu Dhabi signs, menus, price tags
+- [ ] Teacher review (or recording) of the stroke data: order and direction of every form, especially the `authored` ones (ع head, ص/ض, ف/ق, و, ي loops; joined ه); then set `reviewStatus: "teacher-reviewed"`
+
+## Phase 5 — Handwriting strokes (see reports/Arabic handwriting letter distinctions.md)
+
+- [x] Stroke data contract (`LetterStroke`, `LetterStrokes`, `StrokeKind/Source/Review`) + loader `lib/content/strokes.ts`; validator checks dot counts, path inside the glyph, coverage of every core form
+- [x] Authoring tools `scripts/strokes/` (skeleton + waypoint plans → centrelines, check sheets, narration dump; README)
+- [x] Centrelines for all 100 core letter forms (`src/content/strokes/<family>.json`)
+- [x] Stroke player: pen draws each stroke, visible pen lifts (rise, shadow, air travel, landing), numbered starts, step controls, 0.5×/1×, scrub, right/left hand, generated tr/en "how to move" text, reduced-motion step mode
+- [x] Pen-hold guide (side view, tripod contact points, pressure, smudging, hand-specific advice, evidence note)
+- [x] Wired into the letter page ("How to write it"), letter panels, lesson glyph-trace blocks (full player + pen-hold accordion), forms-table preview
+- [ ] Non-core forms (hamza carriers, ة, ى, لا) — still the outline animation
+- [ ] Word-level joining animation (letters linked in one word, dots after the word)
+- [ ] Narration: describe loops entered from a join (medial/final ف ق ع) and teeth "up and back down"
+- [ ] Qalam / broad-nib mode (angle-driven thick-thin) — only after a teacher review
 
 ## Later / ideas (not scheduled)
 
@@ -182,6 +196,5 @@ Ownership for this phase (Phase 1 table still applies otherwise):
 - [ ] Glossary tooltips for remaining jargon
 
 - [ ] Recorded native audio (Gulf + MSA) instead of speech synthesis
-- [ ] Hand-authored centreline stroke paths for real stroke-order animation
 - [x] Spaced-repetition daily review queue across all sections (Phase 4 → `/today`)
 - [ ] Gulf dialect mini-course

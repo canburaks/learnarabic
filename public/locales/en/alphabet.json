@@ -156,6 +156,111 @@
     "familyAlone": "No other letter shares this letter's skeleton.",
     "traceTitle": "Write it",
     "traceHint": "First watch the shape being drawn, then trace the faint guide yourself.",
-    "metaDescription": "The letter {{name}}: its four forms, example words and a tracing exercise."
+    "metaDescription": "The letter {{name}}: its four forms, example words and a tracing exercise.",
+    "writeTitle": "How to write it",
+    "writeHint": "Watch the pen draw each stroke, lift between strokes and land on the next numbered start point. Pick a stroke to replay it on its own."
+  },
+  "strokes": {
+    "label": "Animated pen writing {{letter}} in its {{position}} form",
+    "play": "Play",
+    "pause": "Pause",
+    "restart": "Start again",
+    "prevStroke": "Previous stroke",
+    "nextStroke": "Next stroke",
+    "speed": "Speed",
+    "speedValue": "{{value}}×",
+    "scrub": "Animation position",
+    "hand": "Writing hand",
+    "handRight": "Right hand",
+    "handLeft": "Left hand",
+    "guide": "Show model letter",
+    "summary": "Strokes: {{count}} · pen lifts: {{lifts}}",
+    "kind": {
+      "body": "Body",
+      "dot": "Dot",
+      "mark": "Separate mark"
+    },
+    "start": "Start {{vertical}}, {{horizontal}}.",
+    "vertical": {
+      "high": "high up",
+      "middle": "a little above the line",
+      "line": "on the line",
+      "below": "below the line"
+    },
+    "horizontal": {
+      "right": "on the right",
+      "centre": "in the middle",
+      "left": "on the left"
+    },
+    "moves": "Then {{list}}.",
+    "movesJoin": ", then ",
+    "move": {
+      "back": "come back down the same line",
+      "right": "go right",
+      "downRight": "go down to the right",
+      "down": "go down",
+      "downLeft": "go down to the left",
+      "left": "go left",
+      "upLeft": "rise to the left",
+      "up": "go up",
+      "upRight": "rise to the right"
+    },
+    "loop": "Draw a small loop, turning {{turn}}.",
+    "turn": {
+      "clockwise": "clockwise",
+      "anticlockwise": "anticlockwise"
+    },
+    "lift": "Lift the pen.",
+    "dot": "Tap a short dot {{where}}.",
+    "dotWhere": {
+      "below": "below the line",
+      "above": "above the letter"
+    },
+    "dotCount": "(dot {{n}} of {{total}})",
+    "mark": "Draw the separate mark.",
+    "delayed": "Fluent writers add this after finishing the whole word.",
+    "phase": {
+      "approach": "The pen comes down to the start point",
+      "draw": "Pen on the paper: ink flows",
+      "lift": "Lift the pen off the paper",
+      "travel": "Move in the air: no ink",
+      "land": "Put the pen down on the next start point",
+      "leave": "Done. Press play to watch again"
+    },
+    "reducedMotion": "Animation is off (reduced motion). Pick a stroke to see it on its own.",
+    "honesty": "Typical stroke order for everyday handwriting, not yet checked by a teacher.",
+    "source": {
+      "general-rule": "Based on the general rules: right to left, the body first, dots after.",
+      "mastering-arabic-script": "Order as described in Mastering Arabic Script (Wightwick & Gaafar).",
+      "authored": "Authored for this course."
+    },
+    "stepAnnounce": "Stroke {{n}} of {{total}}: {{text}}"
+  },
+  "penHold": {
+    "title": "How to hold and move the pen",
+    "finger": {
+      "index": "index finger",
+      "thumb": "thumb",
+      "middle": "middle finger"
+    },
+    "distance": "2–3 cm",
+    "tips": {
+      "grip": "Hold the pen lightly between thumb and index finger and let it rest on the middle finger. Any comfortable grip is fine; studies of handwriting find no speed or neatness advantage for one grip.",
+      "height": "Hold it a little higher than usual, about 2–3 cm from the tip, so you can see the line you are writing.",
+      "pressure": "Press lightly and evenly. A ballpoint or pencil makes no thick and thin lines; pressing harder only tires your hand.",
+      "lift": "Each numbered stroke is one pen-down movement. Lift the pen between strokes, and after the letters that never join forwards:",
+      "dots": "Dots are a quick tap, not a little circle. In fast handwriting two dots often become a short dash and three dots a small ^ shape."
+    },
+    "hand": {
+      "right": "Right hand: Arabic runs right to left, so your hand moves over ink you have just written. Rest the side of your hand below the line or lift it slightly, and use a pencil or quick-drying ink.",
+      "left": "Left hand: keep your wrist below the line, not hooked over it, so you can watch each letter form. Tilt the paper until the line runs comfortably under your hand."
+    },
+    "evidence": "Grip advice comes from studies of Latin-script handwriting; there is no grip study for Arabic. Calligraphy pens (qalam, broad nib) need a different technique and are not covered here.",
+    "sideLabel": "Side view: the pen leans back on the paper; the fingers hold it 2 to 3 cm above the tip; press lightly",
+    "tripodLabel": "Looking down the pen: thumb, index finger and middle finger hold it at three points",
+    "sideCaption": "Side view",
+    "tripodCaption": "Three contact points",
+    "fingersHere": "fingers here",
+    "light": "light pressure"
   }
 }

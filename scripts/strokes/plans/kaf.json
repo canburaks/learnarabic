@@ -1,0 +1,15 @@
+{
+  "_note": "Joined forms: Mastering Arabic Script (lower body first, slanted top added later like crossing a t). Isolated/final: Naskh stem + base, then the small inner mark.",
+  "kaf:isolated": { "source": "general-rule", "notDots": [1], "strokes": [
+    { "kind": "body", "via": [[482,230],[420,880],[106,942]] },
+    { "kind": "mark", "via": [[282,442],[230,580],[260,640],[102,670]] }] },
+  "kaf:initial": { "source": "mastering-arabic-script", "strokes": [
+    { "kind": "body", "extend": "end", "via": [[45,585],[255,835],[26,958]] },
+    { "kind": "body", "isDelayed": true, "extend": "start", "via": [[586,262],[45,585]] }] },
+  "kaf:medial": { "source": "mastering-arabic-script", "strokes": [
+    { "kind": "body", "via": [[566,950],[262,750],[262,880],[34,954]] },
+    { "kind": "body", "isDelayed": true, "extend": "start", "via": [[542,210],[40,565],[262,750]] }] },
+  "kaf:final": { "source": "general-rule", "notDots": [1], "strokes": [
+    { "kind": "body", "via": [[806,950],[710,798],[698,298],[710,798],[470,975],[130,722]] },
+    { "kind": "mark", "via": [[434,434],[380,580],[410,640],[250,666]] }] }
+}

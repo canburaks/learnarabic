@@ -11,6 +11,13 @@ export const ArabicFont = {
 } as const;
 export type ArabicFont = (typeof ArabicFont)[keyof typeof ArabicFont];
 
+/** Writing hand, used by the stroke player (pen tilt) and the pen-hold guide. */
+export const Handedness = {
+  Right: "right",
+  Left: "left",
+} as const;
+export type Handedness = (typeof Handedness)[keyof typeof Handedness];
+
 export interface SettingsState {
   shouldShowTransliteration: boolean;
   shouldShowHarakat: boolean;
@@ -20,6 +27,7 @@ export interface SettingsState {
   arabicFontScale: number;
   speechRate: number;
   difficulty: Difficulty;
+  handedness: Handedness;
 }
 
 interface SettingsActions {
@@ -41,6 +49,7 @@ export const DEFAULT_SETTINGS: SettingsState = {
   arabicFontScale: ArabicFontScale.default,
   speechRate: 0.8,
   difficulty: DifficultyEnum.Normal,
+  handedness: Handedness.Right,
 };
 
 export const useSettingsStore = create<SettingsState & SettingsActions>()(

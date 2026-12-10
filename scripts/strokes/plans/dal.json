@@ -1,0 +1,7 @@
+{
+  "_note": "Dal/dhal: isolated starts at the top tip and sweeps down round the corner to the foot. Final: the pen arrives at the right join on the baseline, goes up the stem, retraces down (as joined lam) and then sweeps left along the base. Dhal adds its dot (automatic).",
+  "dal:isolated": { "source": "general-rule", "strokes": [{ "kind": "body", "via": [[206,674],[330,760],[365,870],[300,930],[138,950]] }] },
+  "dal:final": { "source": "general-rule", "strokes": [{ "kind": "body", "via": [[458,954],[386,826],[362,506],[386,826],[300,880],[200,930],[94,850]] }] },
+  "dhal:isolated": { "like": "dal:isolated" },
+  "dhal:final": { "like": "dal:final" }
+}

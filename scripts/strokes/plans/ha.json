@@ -1,0 +1,7 @@
+{
+  "_note": "Isolated: Mastering Arabic Script (clockwise). Joined forms authored (clockwise loops).",
+  "ha:isolated": { "source": "mastering-arabic-script", "strokes": [{ "kind": "body", "extend": "start", "via": [[186,730],[194,754],[280,820],[230,955],[130,920],[150,790],[194,754]] }] },
+  "ha:initial": { "source": "authored", "strokes": [{ "kind": "body", "via": [[126,662],[182,694],[222,714],[330,830],[290,905],[162,874],[106,874],[95,770],[182,694],[222,714],[205,800],[162,874],[106,874],[22,942]] }] },
+  "ha:medial": { "source": "authored", "strokes": [{ "kind": "body", "via": [[370,954],[246,990],[310,1120],[225,1180],[160,1080],[154,958],[160,850],[266,730],[230,850],[166,922],[154,958],[18,954]] }] },
+  "ha:final": { "source": "authored", "strokes": [{ "kind": "body", "via": [[354,950],[274,834],[200,862],[150,830],[200,750],[258,706],[266,566]] }] }
+}

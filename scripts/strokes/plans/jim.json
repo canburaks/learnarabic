@@ -1,0 +1,259 @@
+{
+  "_note": "Mastering Arabic Script: start slightly above the line, head first (loop clockwise), then the tail. Amiri's head is the top arm, so the pen goes left along it to the tip, retraces to the junction, and sweeps down into the tail. hha/kha share the body of jim (kha has its dot above). Medial/final start at the right-hand join on the baseline and rise into the head. Source changed to authored: Mastering Arabic Script describes a clockwise loop for the head, but Amiri draws the head as an open arm, so the path goes left along the arm, retraces to the junction, then the tail — not the book's movement.",
+  "jim:isolated": {
+    "source": "authored",
+    "strokes": [
+      {
+        "kind": "body",
+        "via": [
+          [
+            614,
+            774
+          ],
+          [
+            500,
+            812
+          ],
+          [
+            366,
+            818
+          ],
+          [
+            200,
+            800
+          ],
+          [
+            110,
+            834
+          ],
+          [
+            200,
+            800
+          ],
+          [
+            366,
+            818
+          ],
+          [
+            250,
+            900
+          ],
+          [
+            90,
+            1150
+          ],
+          [
+            200,
+            1400
+          ],
+          [
+            450,
+            1460
+          ],
+          [
+            738,
+            1422
+          ]
+        ]
+      }
+    ]
+  },
+  "jim:initial": {
+    "source": "authored",
+    "strokes": [
+      {
+        "kind": "body",
+        "via": [
+          [
+            542,
+            818
+          ],
+          [
+            420,
+            822
+          ],
+          [
+            314,
+            822
+          ],
+          [
+            150,
+            740
+          ],
+          [
+            18,
+            782
+          ],
+          [
+            150,
+            740
+          ],
+          [
+            314,
+            822
+          ],
+          [
+            200,
+            890
+          ],
+          [
+            30,
+            950
+          ]
+        ]
+      }
+    ]
+  },
+  "jim:medial": {
+    "source": "authored",
+    "strokes": [
+      {
+        "kind": "body",
+        "via": [
+          [
+            574,
+            954
+          ],
+          [
+            470,
+            950
+          ],
+          [
+            466,
+            822
+          ],
+          [
+            590,
+            790
+          ],
+          [
+            466,
+            822
+          ],
+          [
+            294,
+            818
+          ],
+          [
+            150,
+            740
+          ],
+          [
+            22,
+            790
+          ],
+          [
+            150,
+            740
+          ],
+          [
+            294,
+            818
+          ],
+          [
+            200,
+            890
+          ],
+          [
+            22,
+            950
+          ]
+        ]
+      }
+    ]
+  },
+  "jim:final": {
+    "source": "authored",
+    "strokes": [
+      {
+        "kind": "body",
+        "via": [
+          [
+            610,
+            950
+          ],
+          [
+            500,
+            930
+          ],
+          [
+            422,
+            814
+          ],
+          [
+            606,
+            770
+          ],
+          [
+            422,
+            814
+          ],
+          [
+            362,
+            814
+          ],
+          [
+            200,
+            790
+          ],
+          [
+            94,
+            838
+          ],
+          [
+            200,
+            790
+          ],
+          [
+            362,
+            814
+          ],
+          [
+            180,
+            1000
+          ],
+          [
+            90,
+            1250
+          ],
+          [
+            300,
+            1450
+          ],
+          [
+            500,
+            1460
+          ],
+          [
+            738,
+            1414
+          ]
+        ]
+      }
+    ]
+  },
+  "hha:isolated": {
+    "like": "jim:isolated"
+  },
+  "hha:initial": {
+    "like": "jim:initial"
+  },
+  "hha:medial": {
+    "like": "jim:medial"
+  },
+  "hha:final": {
+    "like": "jim:final"
+  },
+  "kha:isolated": {
+    "like": "jim:isolated"
+  },
+  "kha:initial": {
+    "like": "jim:initial"
+  },
+  "kha:medial": {
+    "like": "jim:medial"
+  },
+  "kha:final": {
+    "like": "jim:final"
+  }
+}

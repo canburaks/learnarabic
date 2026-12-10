@@ -15,7 +15,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { LOCALES, Namespace, sectionNamespace } from "@/config/i18n";
-import { ActivityType, BlockType, ContrastKind, DotPosition, JoiningType, type LessonBlock, LETTER_POSITIONS } from "@/types/content";
+import { ActivityType, BlockType, ContrastKind, StrokeKind, StrokeReview, StrokeSource, type LetterPosition, DotPosition, JoiningType, type LessonBlock, LETTER_POSITIONS } from "@/types/content";
 import { getAllLetters, getLetter } from "@/lib/content/letters";
 import { getAllWords, getWord, wordNamespace, WORD_COLLECTIONS } from "@/lib/content/words";
 import {
@@ -36,7 +36,9 @@ import {
   getMinimalPair,
   getSoundGroups,
 } from "@/lib/content/bridges";
-import { findLetterPositions } from "@/lib/arabic/shaping";
+import { findLetterPositions, presentationChar } from "@/lib/arabic/shaping";
+import { getAllLetterStrokes } from "@/lib/content/strokes";
+import { getAvailablePositions } from "@/lib/content/letters";
 import { stripDiacritics } from "@/lib/arabic/unicode";
 
 const STRICT = process.argv.includes("--strict");
@@ -200,6 +202,86 @@ for (const lng of LOCALES) {
     const other = seen.get(meaning);
     if (other) warn(`phrases: ${lng} meaning of "${id}" duplicates "${other}" (ambiguous answer choice)`);
     else seen.set(meaning, id);
+  }
+}
+
+/* ── 4c. Handwriting strokes ── */
+{
+  // Glyph outlines (same frame as getGlyphOutline: font units, baseline y = 1000).
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  const opentype = require("opentype.js") as typeof import("opentype.js");
+  const font = opentype.parse(fs.readFileSync(path.resolve("public/fonts/amiri-arabic-400.woff")).buffer as ArrayBuffer);
+  type Pt = [number, number];
+  const flattenGlyph = (char: string): Pt[][] => {
+    const polys: Pt[][] = [];
+    let cur: Pt[] = [];
+    let x = 0, y = 0;
+    for (const c of font.getPath(char, 0, 1000, 1000).commands) {
+      if (c.type === "M") { if (cur.length) polys.push(cur); cur = [[c.x, c.y]]; x = c.x; y = c.y; }
+      else if (c.type === "L") { cur.push([c.x, c.y]); x = c.x; y = c.y; }
+      else if (c.type === "Q") { for (let i = 1; i <= 8; i++) { const t = i / 8, u = 1 - t; cur.push([u * u * x + 2 * u * t * c.x1 + t * t * c.x, u * u * y + 2 * u * t * c.y1 + t * t * c.y]); } x = c.x; y = c.y; }
+      else if (c.type === "C") { for (let i = 1; i <= 8; i++) { const t = i / 8, u = 1 - t; cur.push([u ** 3 * x + 3 * u * u * t * c.x1 + 3 * u * t * t * c.x2 + t ** 3 * c.x, u ** 3 * y + 3 * u * u * t * c.y1 + 3 * u * t * t * c.y2 + t ** 3 * c.y]); } x = c.x; y = c.y; }
+      else if (c.type === "Z") { if (cur.length) polys.push(cur); cur = []; }
+    }
+    if (cur.length) polys.push(cur);
+    return polys;
+  };
+  const isInside = (polys: Pt[][], px: number, py: number): boolean => {
+    let w = 0;
+    for (const poly of polys) for (let i = 0; i < poly.length; i++) {
+      const [x1, y1] = poly[i], [x2, y2] = poly[(i + 1) % poly.length];
+      const cross = (x2 - x1) * (py - y1) - (px - x1) * (y2 - y1);
+      if (y1 <= py) { if (y2 > py && cross > 0) w++; } else if (y2 <= py && cross < 0) w--;
+    }
+    return w !== 0;
+  };
+  /** Sample points of an M/L/C path. */
+  const samplePath = (d: string): Pt[] => {
+    const tokens = d.match(/[MLC]|-?\d+(?:\.\d+)?/g) ?? [];
+    const pts: Pt[] = [];
+    let i = 0, cmd = "", x = 0, y = 0;
+    const num = () => Number(tokens[i++]);
+    while (i < tokens.length) {
+      if (/[MLC]/.test(tokens[i])) cmd = tokens[i++];
+      if (cmd === "M" || cmd === "L") { x = num(); y = num(); pts.push([x, y]); }
+      else if (cmd === "C") {
+        const [x1, y1, x2, y2, x3, y3] = [num(), num(), num(), num(), num(), num()];
+        for (let k = 1; k <= 6; k++) { const t = k / 6, u = 1 - t; pts.push([u ** 3 * x + 3 * u * u * t * x1 + 3 * u * t * t * x2 + t ** 3 * x3, u ** 3 * y + 3 * u * u * t * y1 + 3 * u * t * t * y2 + t ** 3 * y3]); }
+        x = x3; y = y3;
+      } else break;
+    }
+    return pts;
+  };
+  const NEAR = 16; // font units of tolerance around the outline
+  const isNearInk = (polys: Pt[][], [px, py]: Pt) =>
+    isInside(polys, px, py) || [0, 1, 2, 3, 4, 5, 6, 7].some((k) => isInside(polys, px + NEAR * Math.cos((k * Math.PI) / 4), py + NEAR * Math.sin((k * Math.PI) / 4)));
+  const KINDS = new Set<string>(Object.values(StrokeKind));
+  const SOURCES = new Set<string>(Object.values(StrokeSource));
+  const REVIEWS = new Set<string>(Object.values(StrokeReview));
+  const all = getAllLetterStrokes();
+  for (const [key, entry] of Object.entries(all)) {
+    const where = `strokes/${key}`;
+    const [letterId, position] = key.split(":") as [string, LetterPosition];
+    const letter = getLetter(letterId);
+    if (!letter || !letter.forms[position]) { err(`${where}: no such letter form`); continue; }
+    if (!SOURCES.has(entry.source)) err(`${where}: unknown source "${entry.source}"`);
+    if (!REVIEWS.has(entry.reviewStatus)) err(`${where}: unknown reviewStatus "${entry.reviewStatus}"`);
+    if (!entry.strokes.length || entry.strokes[0].kind === StrokeKind.Dot) err(`${where}: must start with a body stroke`);
+    const dots = entry.strokes.filter((st) => st.kind === StrokeKind.Dot).length;
+    if (dots !== letter.dots.count) err(`${where}: ${dots} dot strokes, letter has ${letter.dots.count} dots`);
+    const polys = flattenGlyph(presentationChar(letter, position)!);
+    entry.strokes.forEach((st, n) => {
+      if (!KINDS.has(st.kind)) err(`${where}#${n + 1}: unknown kind "${st.kind}"`);
+      const pts = samplePath(st.d);
+      if (pts.length < 2) { err(`${where}#${n + 1}: path has fewer than 2 points`); return; }
+      const off = pts.filter((p) => !isNearInk(polys, p)).length;
+      if (off / pts.length > 0.1) err(`${where}#${n + 1}: ${off}/${pts.length} sampled points fall outside the glyph`);
+    });
+  }
+  for (const letter of getAllLetters().filter((l) => l.isCore)) {
+    for (const position of getAvailablePositions(letter)) {
+      if (!all[`${letter.id}:${position}`]) warn(`strokes: no stroke data for ${letter.id}:${position}`);
+    }
   }
 }
 

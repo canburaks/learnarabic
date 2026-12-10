@@ -1,0 +1,15 @@
+{
+  "_note": "Loop direction not covered by any source (authored): the loop is written counter-clockwise (along its bottom to the right, up round the right end, back left along its top), the same hand movement as a fluent right-handed writer uses for the loop of waw/fa. Isolated/initial start by the loop. Medial/final arrive at the right join, go up and round the loop, then run left along the base, rise into the small tooth (isolated/final) and come back down into the bowl/tail.",
+  "sad:isolated": { "source": "authored", "strokes": [
+    { "kind": "body", "extend": "none", "via": [[750,870],[950,850],[1100,760],[1000,672],[820,780],[750,870],[610,862],[570,754],[610,862],[600,1000],[300,1175],[90,1040],[158,798]] }] },
+  "sad:initial": { "source": "authored", "strokes": [
+    { "kind": "body", "extend": "end", "via": [[222,954],[400,960],[560,900],[580,800],[480,730],[300,880],[222,954],[110,882],[18,946]] }] },
+  "sad:medial": { "source": "authored", "strokes": [
+    { "kind": "body", "extend": "end", "via": [[686,950],[574,906],[560,800],[480,722],[350,800],[238,946],[400,942],[574,906],[400,942],[238,946],[14,950]] }] },
+  "sad:final": { "source": "authored", "strokes": [
+    { "kind": "body", "via": [[1142,950],[1026,894],[1070,800],[950,718],[800,830],[722,918],[900,908],[1026,894],[900,908],[722,918],[614,910],[566,794],[614,910],[600,1050],[300,1225],[100,1100],[154,874]] }] },
+  "dad:isolated": { "like": "sad:isolated" },
+  "dad:initial": { "like": "sad:initial" },
+  "dad:medial": { "like": "sad:medial" },
+  "dad:final": { "like": "sad:final" }
+}

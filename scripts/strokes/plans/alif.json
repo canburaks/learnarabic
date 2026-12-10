@@ -1,0 +1,47 @@
+{
+ "_note": "Joined alif is written upward from the right-hand join; isolated top to bottom.",
+ "alif:isolated": {
+  "source": "general-rule",
+  "strokes": [
+   {
+    "kind": "body",
+    "via": [
+     [
+      106,
+      322
+     ],
+     [
+      115,
+      600
+     ],
+     [
+      122,
+      986
+     ]
+    ]
+   }
+  ]
+ },
+ "alif:final": {
+  "source": "general-rule",
+  "strokes": [
+   {
+    "kind": "body",
+    "via": [
+     [
+      202,
+      950
+     ],
+     [
+      100,
+      700
+     ],
+     [
+      82,
+      294
+     ]
+    ]
+   }
+  ]
+ }
+}
