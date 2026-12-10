@@ -290,7 +290,7 @@
       "id": "naam",
       "ar": "نعم",
       "voweled": "نَعَمْ",
-      "register": "both",
+      "register": "msa",
       "category": "courtesy"
     },
     {
@@ -339,7 +339,7 @@
       "id": "ayna-maktab-mudir",
       "ar": "أين مكتب المدير",
       "voweled": "أَيْنَ مَكْتَبُ الْمُدِير",
-      "register": "both",
+      "register": "msa",
       "category": "work"
     },
     {
@@ -402,14 +402,14 @@
       "id": "ayna-al-matar",
       "ar": "أين المطار",
       "voweled": "أَيْنَ الْمَطَار",
-      "register": "both",
+      "register": "msa",
       "category": "directions"
     },
     {
       "id": "ayna-al-hammam",
       "ar": "أين الحمام",
       "voweled": "أَيْنَ الْحَمَّام",
-      "register": "both",
+      "register": "msa",
       "category": "directions"
     },
     {
@@ -472,7 +472,7 @@
       "id": "uridu-hadha",
       "ar": "أريد هذا",
       "voweled": "أُرِيدُ هَذَا",
-      "register": "both",
+      "register": "msa",
       "category": "shopping"
     },
     {
@@ -507,7 +507,7 @@
       "id": "uridu-qahwa",
       "ar": "أريد قهوة",
       "voweled": "أُرِيدُ قَهْوَة",
-      "register": "both",
+      "register": "msa",
       "category": "food"
     },
     {
@@ -598,7 +598,7 @@
       "id": "ayna-mustashfa",
       "ar": "أين المستشفى",
       "voweled": "أَيْنَ الْمُسْتَشْفَى",
-      "register": "both",
+      "register": "msa",
       "category": "emergency"
     },
     {

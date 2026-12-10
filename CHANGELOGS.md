@@ -5,6 +5,11 @@ See [PLAN.md](PLAN.md) for task status and [AGENTS.md](AGENTS.md) for convention
 
 ## 2026-12-10
 
+### Coordinator — Research: Arabic learning and teaching methods
+- **reports/Arabic learning and teaching methods.md** (new): evidence review of how to learn/teach the Arabic script and survival Arabic to adult Turkish speakers in Abu Dhabi, synthesised from 8 research tracks (script acquisition, diglossia & Abu Dhabi, Turkish learners, learning science + gaps, pronunciation & audio tech, apps & benchmarks, Gulf/Emirati verification). Includes design-vs-evidence conflicts (70% gate vs item-level mastery, §2.6 Turkish-sound anchoring, optional single-voice audio, `phrases.json` register labels, no vowel-fading stage), prioritised recommendations and an open-questions list. Source notes in `research_notes/Arabic learning and teaching methods/`.
+- **phrases.json register fix** (from the research's Gulf verification): `naam`, `uridu-hadha`, `uridu-qahwa` and the four `ayna-*` phrases re-tagged `both` → `msa` (أريد / أين / نعم are Standard; verified Gulf forms are أبا / وين). Emergency-lesson intro (tr + en) no longer claims every phrase is "both". Gulf alternatives not added yet — they need native-speaker review.
+- `.claude/agents/arabic-researcher.md` (new): Sonnet-pinned research agent definition for future research sessions.
+
 ### Coordinator — Repository
 - Initialised git (`main`) and published to GitHub; replaced the create-next-app README with a project README; `.gitignore` now also ignores `.claude/settings.local.json`.
 
