@@ -2,26 +2,29 @@
   "hero": {
     "eyebrow": "Abu Dabi'ye hazırlık",
     "title": "Arapça harfleri dört biçimiyle, adım adım öğren.",
-    "subtitle": "Her harf kelimedeki yerine göre şekil değiştirir. Burada her biçimi renkli olarak görür, kelimenin içinde bulur ve kendin yazarsın. Türkçedeki ortak kelimeler de işini kolaylaştırır.",
+    "subtitle": "Her harf kelimedeki yerine göre şekil değiştirir. Burada her biçimi renkli görür, kelimenin içinde bulur, sesini ayırt eder ve kendin yazarsın. Öğrendiğin her şey, unutmaya başlayacağın sırada tekrar karşına çıkar.",
     "ctaSecondary": "Alfabeyi keşfet",
     "ctaStart": "İlk derse başla",
     "ctaContinue": "Kaldığın yerden devam et",
-    "continueHint": "Sıradaki: {{section}}, {{number}}. ders"
+    "continueHint": "Sıradaki: {{section}}, {{number}}. ders",
+    "ctaToday": "Bugünkü çalışmana geç",
+    "todayHint_one": "{{count}} öğenin tekrar zamanı geldi",
+    "todayHint_other": "{{count}} öğenin tekrar zamanı geldi"
   },
   "how": {
     "title": "Nasıl çalışır?",
     "steps": {
       "see": {
-        "title": "Gör",
-        "body": "Her harfin yalın, baş, orta ve son biçimleri renk koduyla ve canlı yazım animasyonuyla gösterilir."
+        "title": "Öğren",
+        "body": "Her ders birkaç yeni harf ya da kural getirir: dört biçim renk koduyla, benzer harfler yan yana, Türkçede zaten bildiğin kelimelerle."
       },
       "compare": {
-        "title": "Karşılaştır",
-        "body": "Benzer harfleri yan yana koy, noktaların farkını gör, harfi gerçek kelimelerin içinde yakala."
+        "title": "Ayırt et ve yaz",
+        "body": "Önce tanırsın, sonra hafızandan yazarsın. Türkçede tek sese dönüşen harfleri (س/ص, ت/ط, ه/ح/خ) dinleyerek ayırt edersin; yanlışta neyin farklı olduğu gösterilir."
       },
       "practice": {
-        "title": "Uygula",
-        "body": "Uyarlanabilir alıştırmalar zorlandığın harfleri daha sık sorar; ilerlemen tarayıcında saklanır."
+        "title": "Tekrar et",
+        "body": "Bugün sayfası her gün önce zamanı gelen tekrarları, sonra yeni dersi verir. Doğru bildikçe aralar uzar (1, 3, 7, 16… gün); ilerlemen yalnızca tarayıcında saklanır."
       }
     }
   },

@@ -1,0 +1,82 @@
+{
+  "sin-sad": {
+    "title": "س mi ص mi?",
+    "a": "س ince s: dil ucu dişlerin arkasında, ağız rahat.",
+    "b": "ص kalın s: dilin arkası yükselir, sonraki ünlü koyulaşır (a, o'ya doğru kayar)."
+  },
+  "ta-tta": {
+    "title": "ت mi ط mi?",
+    "a": "ت ince t: hafif, nefesli; ünlü açık kalır.",
+    "b": "ط kalın t: dil sıkıca bastırır, arkası kalkar, ünlü koyulaşır."
+  },
+  "dal-dad": {
+    "title": "د mi ض mi?",
+    "a": "د ince d: dil ucu dişlerin arkasında, ünlü açık.",
+    "b": "ض kalın d: aynı kapanış, ama dilin arkası kalkar, ünlü koyulaşır. Z gibi sürtme!"
+  },
+  "zay-zza": {
+    "title": "ز mi ظ mi?",
+    "a": "ز ince z: arı vızıltısı gibi, dil ucu dişlerin arkasında.",
+    "b": "ظ kalın z (th): dil dişlerde, arkası kalkık, ünlü koyu."
+  },
+  "dhal-zza": {
+    "title": "ذ mi ظ mi?",
+    "a": "ذ ince th (\"this\"): dil dişlerin arasında, ünlü açık.",
+    "b": "ظ kalın th: aynı yer ama dilin arkası kalkık, ünlü koyulaşır."
+  },
+  "zay-dhal": {
+    "title": "ز mi ذ mi?",
+    "a": "ز z: dil dişlerin arkasında, hava sürtünür.",
+    "b": "ذ th (\"this\"): dil ucu dişlerin arasında görünür."
+  },
+  "ha-hha": {
+    "title": "ه mi ح mi?",
+    "a": "ه yumuşak h: boğaz açık, hafif nefes (\"hava\").",
+    "b": "ح derin h: boğaz daralır, nefes sürtünerek çıkar."
+  },
+  "hha-kha": {
+    "title": "ح mi خ mi?",
+    "a": "ح boğazın ortasından, sessiz ve nefesli; sert değil.",
+    "b": "خ ağzın gerisinden, hırıltılı (Almanca \"Bach\")."
+  },
+  "hamza-ayn": {
+    "title": "ء/أ mi ع mi?",
+    "a": "ء/أ hemze: boğaz bir an kapanıp açılır, kısa bir durak.",
+    "b": "ع ayın: boğaz daralır ve ünlü sürekli, boğuk bir tınıyla çıkar. Çiftler: أمل (umut) / عمل (iş); ألم (acı) / علم (bayrak)."
+  },
+  "ayn-ghayn": {
+    "title": "ع mi غ mi?",
+    "a": "ع boğazı sıkar: ses boğuk ve sürekli.",
+    "b": "غ boğazın gerisinde sürtünür, Fransızca r gibi. Çift: عرب (Araplar) / غرب (batı)."
+  },
+  "ghayn-kha": {
+    "title": "غ mi خ mi?",
+    "a": "غ sesli: boğazın gerisinde titreşen sürtünme.",
+    "b": "خ sessiz: aynı yer, titreşim yok (Almanca \"Bach\"). Çift: غالي (pahalı) / خالي (boş)."
+  },
+  "kaf-qaf": {
+    "title": "ك mi ق mi?",
+    "a": "ك ince k: dilin ortası damağa değer, önde.",
+    "b": "ق derin k: dilin en arkası damağın gerisine değer, ünlü koyu. Çift: كلب (köpek) / قلب (kalp)."
+  },
+  "length-a": {
+    "title": "Kısa mı uzun mu?",
+    "a": "Kısa a (üstün): bir an sürer.",
+    "b": "Uzun â (üstün + elif): iki kat uzar. Türkçede bu fark yok, kulağını alıştır."
+  },
+  "length-i": {
+    "title": "Kısa i mi uzun i mi?",
+    "a": "Kısa i (esre): bir an.",
+    "b": "Uzun î (esre + ya): iki kat uzun."
+  },
+  "length-u": {
+    "title": "Kısa u mu uzun u mu?",
+    "a": "Kısa u (ötre): bir an.",
+    "b": "Uzun û (ötre + vav): iki kat uzun."
+  },
+  "gemination": {
+    "title": "Tek mi, şeddeli mi?",
+    "a": "Tek ünsüz: hemen geçilir.",
+    "b": "Şeddeli ünsüz: ünsüz bir an tutulur, iki kez söylenmiş gibi (Türkçe \"elli\", \"anne\" gibi)."
+  }
+}

@@ -3,16 +3,16 @@
     "digits": {
       "title": "Eastern Arabic digits",
       "summary": "٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩: meet the ten digits.",
-      "goals": "You will recognise the digits ٠–٩.\nYou will say that numbers are read left to right.\nYou will tell ٥ from ٠ and ٧ from ٨.",
+      "goals": "You will recognise the digits ٠–٩ and match each with its 0–9 twin.\nYou will say that numbers are read left to right.\nYou will tell ٥ from ٠ and ٧ from ٨.",
       "recap": "Eastern Arabic digits replace 0–9; numbers are read left to right.\nTrap: ٥ is round (five), ٠ is a dot (zero).\nHook: ٧ is a V, ٨ an upside-down V.",
       "blocks": {
         "intro": {
           "title": "Digits run left to right",
-          "body": "The 0–9 digits we use are called \"Arabic numerals\", but much of the Arabic-speaking world also uses the Eastern Arabic-Indic digits: ٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩.\n\nText runs right to left but numbers are read left to right: ١٢٣ = one hundred twenty-three, with the hundreds still on the left."
+          "body": "The 0–9 digits we use are called \"Arabic numerals\", but much of the Arabic-speaking world also uses the Eastern Arabic-Indic digits: ٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩.\n\nText runs right to left but numbers are read left to right: ١٢٣ = one hundred twenty-three, with the hundreds still on the left.\n\nThis lesson teaches both systems: ٣ = 3. You will meet both on signs and price tags."
         },
         "grid": {
           "title": "Zero to nine",
-          "body": "Each card shows the digit, its value and the Arabic word."
+          "body": "Each card shows the Eastern digit (٣) next to the Western digit (3); flip the card to see the Arabic word."
         },
         "lookalike": {
           "body": "Don't mix them up: ٥ (five) is a round circle, while ٠ (zero) is just a dot. ٧ (seven) looks like a V and ٨ (eight) like an upside-down V."

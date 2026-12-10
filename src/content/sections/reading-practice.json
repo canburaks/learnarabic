@@ -140,6 +140,90 @@
       ]
     },
     {
+      "id": "false-friends",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "habit",
+          "type": "tip",
+          "params": {
+            "variant": "warning"
+          }
+        },
+        {
+          "id": "ff1",
+          "type": "activity",
+          "params": {
+            "activity": "false-friend",
+            "params": {
+              "friendIds": [
+                "musafir",
+                "maktab",
+                "sharab",
+                "jasad",
+                "hayran",
+                "hirs",
+                "masum"
+              ],
+              "rounds": 7
+            }
+          }
+        },
+        {
+          "id": "plurals",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "ff2",
+          "type": "activity",
+          "params": {
+            "activity": "false-friend",
+            "params": {
+              "friendIds": [
+                "falak",
+                "takdim",
+                "ikhbar",
+                "farz",
+                "farah",
+                "muwazzaf",
+                "ashya",
+                "talaba"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "false-friend",
+              "itemIds": [
+                "musafir",
+                "maktab",
+                "sharab",
+                "jasad",
+                "hayran",
+                "hirs",
+                "masum",
+                "falak"
+              ],
+              "rounds": 8
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "abu-dhabi-signs",
       "blocks": [
         {
@@ -281,6 +365,26 @@
               "rounds": 6
             }
           }
+        },
+        {
+          "id": "read-signs",
+          "type": "activity",
+          "params": {
+            "activity": "sign-read",
+            "params": {
+              "wordIds": [
+                "r-matar",
+                "r-mustashfa",
+                "r-saydaliyya",
+                "r-makhraj",
+                "r-dukhul",
+                "r-mawqif",
+                "r-mamnu",
+                "r-mughlaq"
+              ],
+              "rounds": 6
+            }
+          }
         }
       ]
     },
@@ -418,6 +522,28 @@
                 "r-bank",
                 "r-shurta",
                 "r-taksi"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "read-signs",
+          "type": "activity",
+          "params": {
+            "activity": "sign-read",
+            "params": {
+              "wordIds": [
+                "r-abu-dhabi",
+                "r-dubay",
+                "r-funduq",
+                "r-kurnish",
+                "r-bank",
+                "r-shurta",
+                "r-mahatta",
+                "r-markaz",
+                "r-mathaf",
+                "r-shati"
               ],
               "rounds": 6
             }
@@ -566,6 +692,119 @@
                 "r-tadkhin"
               ],
               "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "read-menu",
+          "type": "activity",
+          "params": {
+            "activity": "sign-read",
+            "params": {
+              "wordIds": [
+                "r-matam",
+                "r-maqha",
+                "r-qaima",
+                "r-qahwa",
+                "r-shay",
+                "r-maa",
+                "r-asir",
+                "r-khubz",
+                "r-dajaj",
+                "r-samak",
+                "r-tamr"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "signs-without-vowels",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "fade",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "sr1",
+          "type": "activity",
+          "params": {
+            "activity": "sign-read",
+            "params": {
+              "wordIds": [
+                "r-matar",
+                "r-mustashfa",
+                "r-saydaliyya",
+                "r-shari",
+                "r-mawqif",
+                "r-makhraj",
+                "r-bank",
+                "r-shurta",
+                "r-funduq"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "english-line",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "sr2",
+          "type": "activity",
+          "params": {
+            "activity": "sign-read",
+            "params": {
+              "wordIds": [
+                "r-mamnu",
+                "r-mughlaq",
+                "r-maftuh",
+                "r-sahb",
+                "r-daf",
+                "r-tadkhin",
+                "r-tawari",
+                "r-misad",
+                "r-hammam",
+                "r-rijal",
+                "r-nisa"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "sr3",
+          "type": "activity",
+          "params": {
+            "activity": "sign-read",
+            "params": {
+              "wordIds": [
+                "r-matam",
+                "r-maqha",
+                "r-qaima",
+                "r-istiqbal",
+                "r-mahatta",
+                "r-mathaf",
+                "r-shati",
+                "r-bawwaba",
+                "r-dukhul",
+                "r-khasm"
+              ],
+              "rounds": 8
             }
           }
         }

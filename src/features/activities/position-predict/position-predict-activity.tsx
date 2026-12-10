@@ -15,6 +15,9 @@ import { EmptyActivity } from "@/features/activities/shared/empty-activity";
 import { WordCaption } from "@/features/activities/shared/word-caption";
 import { columnsFor } from "@/features/activities/shared/difficulty";
 import type { ActivityComponentProps } from "@/features/activities/types";
+import { PositionRule } from "@/features/activities/shared/explain/position-rule";
+import { analyzeText, toRenderClusters } from "@/lib/arabic/shaping";
+import type { LetterPosition } from "@/types/content";
 import { generatePositionPredict } from "@/features/activities/position-predict/generate";
 
 /** Dashed, pulsing placeholder that stands where the hidden letter would be. */
@@ -28,6 +31,13 @@ function MaskSlot() {
     />
   );
 }
+
+/** The letter written right before the masked slot (undefined at the start of the word). */
+const previousLetterOf = (text: string, slotIndex: number) => {
+  const clusters = toRenderClusters(analyzeText(text));
+  const at = clusters.findIndex((c) => c[0].index === slotIndex);
+  return at > 0 ? clusters[at - 1][0].letter : undefined;
+};
 
 export function PositionPredictActivity({ params, activityKey, onComplete }: ActivityComponentProps<"position-predict">) {
   const { t } = useTranslation(Namespace.Activities);
@@ -46,9 +56,17 @@ export function PositionPredictActivity({ params, activityKey, onComplete }: Act
       type={ActivityType.PositionPredict}
       session={session}
       feedback={
-        <span className="text-muted-foreground text-sm">
-          {t("positionPredict.reveal", { letter: t(`letters:${q.letter.id}.name`), position: t(`common:positions.${q.position}`) })}
-        </span>
+        <div className="flex flex-col gap-2">
+          <span className="text-muted-foreground text-sm">
+            {t("positionPredict.reveal", { letter: t(`letters:${q.letter.id}.name`), position: t(`common:positions.${q.position}`) })}
+          </span>
+          <PositionRule
+            letter={q.letter}
+            position={q.position}
+            previous={previousLetterOf(q.word.ar, q.slotIndex)}
+            chosen={(session.selectedAnswer as LetterPosition | null) ?? undefined}
+          />
+        </div>
       }
     >
       <div className="flex flex-col items-center gap-6">

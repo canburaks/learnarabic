@@ -27,6 +27,14 @@ export const Namespace = {
   Phrases: "phrases",
   WordsAlphabet: "words-alphabet",
   WordsReading: "words-reading",
+  /** Elaborated feedback strings for activities. */
+  Feedback: "feedback",
+  /** Minimal-pair contrast texts (id → title, a, b). */
+  Contrasts: "contrasts",
+  /** Turkish–Arabic false friends (id → arabicMeaning, turkishMeaning, note?). */
+  FalseFriends: "false-friends",
+  /** Today page (daily review). */
+  Review: "review",
 } as const;
 export type Namespace = (typeof Namespace)[keyof typeof Namespace];
 
@@ -43,6 +51,8 @@ export const CONTENT_NAMESPACES: readonly string[] = [
   Namespace.Phrases,
   Namespace.WordsAlphabet,
   Namespace.WordsReading,
+  Namespace.Contrasts,
+  Namespace.FalseFriends,
 ];
 
 /** BCP-47 language tags used for Arabic text and speech synthesis. */
@@ -53,6 +63,7 @@ export const SPEECH_LANG_PREFERENCES = ["ar-AE", "ar-SA", "ar-EG", "ar"] as cons
 export const LEARNING_NAMESPACES: readonly string[] = [
   Namespace.Lesson,
   Namespace.Activities,
+  Namespace.Feedback,
   Namespace.Alphabet,
   Namespace.Curriculum,
   ...CONTENT_NAMESPACES,

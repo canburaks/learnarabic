@@ -140,6 +140,76 @@
       "title": "Harfi çiz",
       "instruction": "Harfin üzerinden kendi elinle geç.",
       "description": "Rehber çizginin üzerinden harfi çiz; kapladığın alan puanlanır."
+    },
+    "minimal-pair": {
+      "title": "Sesi ayır",
+      "instruction": "Dinle ve duyduğun heceyi seç.",
+      "description": "س/ص, kısa/uzun ünlü, şeddeli/şeddesiz: Türkçede olmayan ses farklarını kulağına öğret."
+    },
+    "write-recall": {
+      "title": "Hafızadan yaz",
+      "instruction": "Harfi boş alana, kılavuz olmadan çiz.",
+      "description": "Harfi hatırlayarak çiz, sonra modelle karşılaştır ve kendini değerlendir."
+    },
+    "reverse-loan": {
+      "title": "Hangi harf?",
+      "instruction": "Türkçe sözcükteki işaretli sesin ardındaki Arapça harfi bul.",
+      "description": "Türkçedeki Arapça kökenli sözcüklerde hangi harf hangi sese dönüşmüş?"
+    },
+    "false-friend": {
+      "title": "Yalancı dost",
+      "instruction": "Bu Arapça sözcük gerçekte ne demek?",
+      "description": "Türkçeye benzeyen ama başka anlama gelen Arapça sözcüklere tuzağa düşme."
+    },
+    "sign-read": {
+      "title": "Tabelayı oku",
+      "instruction": "Harekesiz yazılmış tabelayı oku, anlamını seç.",
+      "description": "Abu Dhabi'de gerçekten göreceğin gibi harekesiz sözcükleri oku."
     }
+  },
+  "minimalPair": {
+    "askAudio": "Hangisini duydun?",
+    "askCue": "Bu tarife uyan hece hangisi?",
+    "play": "Sesi çal",
+    "noAudioNote": "Bu cihazda Arapça ses yok. Bu bir dinleme alıştırması değil, ses bilgisi kontrolü: tarife bakıp hecenin hangisi olduğunu seçiyorsun.",
+    "targetSide": "Doğru olan buydu",
+    "yourChoice": "Senin seçimin"
+  },
+  "writeRecall": {
+    "ask": "{{letter}} harfinin \"{{position}}\" biçimini yaz",
+    "hint": "Hafızandan çiz. Bitirince Kontrol et'e bas; model harfin üzerinde belirir.",
+    "selfRate": "Çizimini modelle karşılaştır. Nasıl gitti?",
+    "gotIt": "Başardım",
+    "notYet": "Henüz değil",
+    "model": "{{letter}}, {{position}} biçimi",
+    "coverage": "Çizimin modeli %{{percent}} kapladı.",
+    "lowCoverageNote": "Kapsama düşük göründü; bir kez daha modele bakıp biçimi karşılaştır.",
+    "notYetNote": "Sorun değil: modele bakıp şekli aklına yaz, bu harf tekrar karşına çıkacak."
+  },
+  "reverseLoan": {
+    "ask": "Türkçe \"{{sound}}\" sesinin ardında hangi Arapça harf var?",
+    "source": "Türkçe \"{{turkish}}\" Arapça sözcükten geldi; işaretli ses {{letter}} harfi.",
+    "merged": "Türkçe {{chosen}} ve {{correct}} harflerini tek bir \"{{sound}}\" sesine çevirdi; Arapçada bunlar ayrı sesler.",
+    "sounds": {
+      "z": "z",
+      "s": "s",
+      "h": "h",
+      "t": "t",
+      "k": "k",
+      "d": "d",
+      "glottal": "a / e (gırtlak sesi)"
+    }
+  },
+  "falseFriend": {
+    "ask": "Bu sözcük Arapçada ne demek?",
+    "lookalike": "Türkçede \"{{turkish}}\" = {{turkishMeaning}}",
+    "compare": "Türkçede \"{{turkish}}\" {{turkishMeaning}} demek; Arapçada bu sözcük {{arabicMeaning}} demek.",
+    "trapPicked": "Türkçedeki anlamı seçtin; tuzak tam da bu."
+  },
+  "signRead": {
+    "ask": "Tabelada ne yazıyor?",
+    "onSign": "Tabelada İngilizce satır: {{text}}",
+    "youPicked": "Seçtiğin anlam: {{meaning}}.",
+    "voweledNote": "Tabelalarda harekeler yazılmaz; yukarıdaki harekeli biçim sadece okunuşu gösterir."
   }
 }

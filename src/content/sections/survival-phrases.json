@@ -2,6 +2,120 @@
   "id": "survival-phrases",
   "lessons": [
     {
+      "id": "gulf-sounds",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "target",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "english",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "sound-card",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "qaf-words",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-qahwa",
+              "r-qalb",
+              "r-waqt",
+              "r-qalam"
+            ]
+          }
+        },
+        {
+          "id": "pairs",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "uridu-hadha",
+              "aba-hadha",
+              "ayna-al-hammam",
+              "wayn-al-hammam",
+              "kayf-halak",
+              "shlonak",
+              "shalomak",
+              "ghali-jiddan",
+              "wayed-ghali",
+              "shu-hadha",
+              "alhin"
+            ]
+          }
+        },
+        {
+          "id": "verify",
+          "type": "tip",
+          "params": {
+            "variant": "warning"
+          }
+        },
+        {
+          "id": "pidgin",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "phrase-match",
+            "params": {
+              "phraseIds": [
+                "aba-hadha",
+                "shu-hadha",
+                "alhin",
+                "wayed-ghali",
+                "shalomak",
+                "wayn-al-hammam",
+                "ana-zayn"
+              ],
+              "rounds": 7
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "phrase",
+              "itemIds": [
+                "aba-hadha",
+                "wayn-al-hammam",
+                "shu-hadha",
+                "alhin",
+                "wayed-ghali",
+                "shalomak"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "greetings",
       "blocks": [
         {
@@ -48,9 +162,11 @@
           "params": {
             "phraseIds": [
               "kayf-halak",
-              "alhamdulillah",
               "shlonak",
+              "shalomak",
               "shakhbarak",
+              "alhamdulillah",
+              "ana-zayn",
               "zayn-alhamdulillah"
             ]
           }
@@ -355,7 +471,9 @@
               "khudhni-al-matar",
               "shaghghil-addad",
               "ayna-al-hammam",
+              "wayn-al-hammam",
               "ayna-al-matar",
+              "wayn-al-matar",
               "hal-huwa-qarib"
             ]
           }
@@ -392,11 +510,14 @@
           "type": "phrase-list",
           "params": {
             "phraseIds": [
+              "shu-hadha",
               "bikam-hatha",
               "kam-as-sir",
               "ghali-jiddan",
+              "wayed-ghali",
               "mumkin-khasm",
               "uridu-hadha",
+              "aba-hadha",
               "abghi-hadha",
               "bas-ashuf",
               "taqbal-bitaqa",
@@ -489,6 +610,7 @@
             "phraseIds": [
               "ana-bihaja-tabib",
               "ayna-mustashfa",
+              "wayn-al-mustashfa",
               "ittasil-isaaf",
               "ittasil-shurta",
               "ana-maridh",
@@ -575,6 +697,7 @@
           "params": {
             "phraseIds": [
               "uridu-qahwa",
+              "aba-qahwa",
               "ma-min-fadlak",
               "al-qaima",
               "bidun-sukkar",

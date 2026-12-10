@@ -10,6 +10,8 @@ import { PromptCard } from "@/features/activities/shared/prompt-card";
 import { EmptyActivity } from "@/features/activities/shared/empty-activity";
 import { columnsFor } from "@/features/activities/shared/difficulty";
 import type { ActivityComponentProps } from "@/features/activities/types";
+import { LetterContrast, LetterReinforce } from "@/features/activities/shared/explain/letter-contrast";
+import { getLetter } from "@/lib/content/letters";
 import { generateLetterRecognize } from "@/features/activities/letter-recognize/generate";
 
 export function LetterRecognizeActivity({ params, activityKey, onComplete }: ActivityComponentProps<"letter-recognize">) {
@@ -23,15 +25,19 @@ export function LetterRecognizeActivity({ params, activityKey, onComplete }: Act
   if (!session.isReady) return <ActivitySkeleton />;
   if (!q) return <EmptyActivity />;
   const isAnswering = session.phase === SessionPhase.Answering;
+  const chosenId = session.selectedAnswer;
+  const chosenLetter = chosenId && chosenId !== q.letter.id ? getLetter(chosenId) : undefined;
 
   return (
     <ActivityShell
       type={ActivityType.LetterRecognize}
       session={session}
       feedback={
-        <span className="text-muted-foreground text-sm">
-          {t("letterRecognize.isLetter", { letter: t(`letters:${q.letter.id}.name`) })}
-        </span>
+        chosenLetter ? (
+          <LetterContrast correct={q.letter} chosen={chosenLetter} position={q.position} />
+        ) : (
+          <LetterReinforce letter={q.letter} />
+        )
       }
     >
       <div className="flex flex-col items-center gap-8">

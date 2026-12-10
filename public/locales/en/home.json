@@ -2,26 +2,29 @@
   "hero": {
     "eyebrow": "Getting ready for Abu Dhabi",
     "title": "Learn the Arabic letters in all four forms, step by step.",
-    "subtitle": "Every letter changes shape depending on where it sits in a word. Here you see each form colour-coded, spot it inside real words and write it yourself, with help from words Turkish already shares with Arabic.",
+    "subtitle": "Every letter changes shape depending on where it sits in a word. Here you see each form colour-coded, spot it inside real words, learn to hear it apart and write it yourself. Everything you learn comes back just as you would start to forget it.",
     "ctaSecondary": "Explore the alphabet",
     "ctaStart": "Start the first lesson",
     "ctaContinue": "Continue where you left off",
-    "continueHint": "Up next: {{section}}, lesson {{number}}"
+    "continueHint": "Up next: {{section}}, lesson {{number}}",
+    "ctaToday": "Go to today's practice",
+    "todayHint_one": "{{count}} item is due for review",
+    "todayHint_other": "{{count}} items are due for review"
   },
   "how": {
     "title": "How it works",
     "steps": {
       "see": {
-        "title": "See",
-        "body": "Each letter's isolated, initial, medial and final forms are shown with a colour code and a live drawing animation."
+        "title": "Learn",
+        "body": "Each lesson brings a few new letters or one rule: the four forms colour-coded, look-alikes side by side, and words you already know from Turkish."
       },
       "compare": {
-        "title": "Compare",
-        "body": "Put look-alike letters side by side, notice the dots, and catch each letter inside real words."
+        "title": "Tell apart and write",
+        "body": "First recognise, then write from memory. Hear the letters Turkish merged into one sound (س/ص, ت/ط, ه/ح/خ); when you miss, you see exactly what was different."
       },
       "practice": {
-        "title": "Practise",
-        "body": "Adaptive exercises bring back the letters you struggle with; your progress is saved in your browser."
+        "title": "Review",
+        "body": "The Today page gives you due reviews first, then a new lesson. Each correct answer pushes the next review further out (1, 3, 7, 16… days); your progress stays in your browser."
       }
     }
   },

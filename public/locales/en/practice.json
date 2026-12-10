@@ -41,7 +41,10 @@
         "word": "Words",
         "phrase": "Phrases",
         "number": "Numbers",
-        "diacritic": "Vowel-mark syllables"
+        "diacritic": "Vowel-mark syllables",
+        "loan": "Arabic words in Turkish",
+        "false-friend": "False friends",
+        "contrast": "Sound contrasts"
       }
     },
     "rounds": {

@@ -1,0 +1,77 @@
+{
+  "musafir": {
+    "arabicMeaning": "traveller",
+    "turkishMeaning": "guest",
+    "note": "In Arabic a guest is ضَيْف (dayf). Turkish \"misafir\" means \"traveller\" in Arabic."
+  },
+  "maktab": {
+    "arabicMeaning": "office, desk",
+    "turkishMeaning": "school (dated word)",
+    "note": "In Arabic school is مَدْرَسَة and library is مَكْتَبَة. A door sign with مكتب means \"office\"."
+  },
+  "sharab": {
+    "arabicMeaning": "drink (any kind)",
+    "turkishMeaning": "wine",
+    "note": "In Arabic wine is خَمْر. شراب on a menu or label simply means a drink or syrup."
+  },
+  "jasad": {
+    "arabicMeaning": "body (living or not)",
+    "turkishMeaning": "corpse",
+    "note": "Turkish \"ceset\" is only a dead body; Arabic جَسَد is simply the body."
+  },
+  "hayran": {
+    "arabicMeaning": "perplexed, at a loss",
+    "turkishMeaning": "admiring",
+    "note": "Arabic حَيْرَان means \"not knowing what to do\"; it has no sense of admiration."
+  },
+  "hirs": {
+    "arabicMeaning": "care, keenness",
+    "turkishMeaning": "greed, fierce ambition, rage",
+    "note": "In Arabic حِرْص can be a positive care or diligence."
+  },
+  "masum": {
+    "arabicMeaning": "protected (from sin or error)",
+    "turkishMeaning": "innocent",
+    "note": "In Arabic the core idea is \"protected\"; Turkish \"masum\" means \"innocent, blameless\"."
+  },
+  "falak": {
+    "arabicMeaning": "orbit, celestial sphere",
+    "turkishMeaning": "fate, fortune",
+    "note": "Arabic فَلَك belongs to astronomy; the \"fate\" sense is a Turkish drift."
+  },
+  "takdim": {
+    "arabicMeaning": "presenting, submitting, offering",
+    "turkishMeaning": "introducing (someone), presenting a gift",
+    "note": "Arabic تَقْدِيم is broader: submitting an application, giving a presentation, offering something."
+  },
+  "ikhbar": {
+    "arabicMeaning": "informing, notifying",
+    "turkishMeaning": "reporting someone to the authorities",
+    "note": "Arabic إِخْبَار is neutral: \"giving news\". It lacks the heavy tone of Turkish \"ihbar\"."
+  },
+  "farz": {
+    "arabicMeaning": "imposing, obligation; assumption",
+    "turkishMeaning": "religious duty (farz)",
+    "note": "Arabic فَرْض is broader: it can also mean \"imposing\" or \"assumption\"."
+  },
+  "farah": {
+    "arabicMeaning": "joy, gladness",
+    "turkishMeaning": "airy, spacious, relieved",
+    "note": "Turkish \"ferah\" describes space or relief; Arabic فَرَح is the feeling of joy."
+  },
+  "muwazzaf": {
+    "arabicMeaning": "employee, staff member",
+    "turkishMeaning": "regular (career) soldier or officer",
+    "note": "Arabic مُوَظَّف is any employee; Turkish \"muvazzaf\" usually means a career soldier."
+  },
+  "ashya": {
+    "arabicMeaning": "things (plural)",
+    "turkishMeaning": "\"eşya\", belongings (a singular in Turkish)",
+    "note": "In Arabic أَشْيَاء is the plural of شَيْء. Turkish treats it as a singular word."
+  },
+  "talaba": {
+    "arabicMeaning": "students (plural)",
+    "turkishMeaning": "\"talebe\", old word for a student",
+    "note": "In Arabic طَلَبَة is the plural of طَالِب (student). Turkish used it as a singular."
+  }
+}

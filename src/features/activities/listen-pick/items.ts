@@ -3,6 +3,7 @@ import { ItemKind as Kind } from "@/types/content";
 import { getAllLetters, getLetter } from "@/lib/content/letters";
 import { getAllWords, getWord, wordNamespace } from "@/lib/content/words";
 import { getAllDiacritics, getAllNumbers, getAllPhrases, getDiacritic, getNumber, getPhrase } from "@/lib/content/glossary";
+import { getAllFalseFriends, getAllLoans, getFalseFriend, getLoan } from "@/lib/content/bridges";
 import { Namespace } from "@/config/i18n";
 
 /** Anything the learner can listen to and pick, normalised across item kinds. */
@@ -40,6 +41,16 @@ const resolvers: Record<ItemKind, (id: string) => ListenItem | undefined> = {
     const d = getDiacritic(id);
     return d && { id, kind: Kind.Diacritic, arabic: d.sample, speakText: d.sample, hintKey: `${Namespace.Diacritics}:${id}.name` };
   },
+  // Minimal pairs are drilled by the minimal-pair activity, not listen-pick.
+  [Kind.Contrast]: () => undefined,
+  [Kind.Loan]: (id) => {
+    const loan = getLoan(id);
+    return loan && { id, kind: Kind.Loan, arabic: loan.voweled, speakText: loan.voweled, hintText: loan.turkish };
+  },
+  [Kind.FalseFriend]: (id) => {
+    const friend = getFalseFriend(id);
+    return friend && { id, kind: Kind.FalseFriend, arabic: friend.voweled, speakText: friend.voweled, hintKey: `${Namespace.FalseFriends}:${id}.arabicMeaning` };
+  },
 };
 
 export const resolveListenItem = (kind: ItemKind, id: string): ListenItem | undefined => resolvers[kind](id);
@@ -52,6 +63,9 @@ export const listenPoolFor = (kind: ItemKind): ListenItem[] => {
     [Kind.Phrase]: () => getAllPhrases().map((p) => p.id),
     [Kind.Number]: () => getAllNumbers().map((n) => n.id),
     [Kind.Diacritic]: () => getAllDiacritics().map((d) => d.id),
+    [Kind.Contrast]: () => [],
+    [Kind.Loan]: () => getAllLoans().map((l) => l.id),
+    [Kind.FalseFriend]: () => getAllFalseFriends().map((f) => f.id),
   };
   return ids[kind]()
     .map((id) => resolveListenItem(kind, id))

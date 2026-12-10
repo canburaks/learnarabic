@@ -24,7 +24,11 @@
     "tip": "İpucu",
     "mnemonic": "Aklında tutmak için",
     "noExample": "Bu biçim için örnek kelime henüz yok.",
-    "sunLetter": "Güneş harfi"
+    "sunLetter": "Güneş harfi",
+    "soundPanel": "Sesi kulağına yerleştir",
+    "articulation": "Nasıl çıkar",
+    "hiddenIn": "Türkçede saklandığı sözcükler",
+    "dots": "Noktalar"
   },
   "compare": {
     "modeLabel": "Karşılaştırma görünümü",

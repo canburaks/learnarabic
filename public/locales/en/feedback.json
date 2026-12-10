@@ -1,0 +1,88 @@
+{
+  "vs": {
+    "chosen": "Your pick",
+    "correct": "Correct",
+    "heard": "You heard"
+  },
+  "dots": {
+    "none": "no dots",
+    "above_one": "{{count}} dot above",
+    "above_other": "{{count}} dots above",
+    "below_one": "{{count}} dot below",
+    "below_other": "{{count}} dots below"
+  },
+  "contrast": {
+    "sameSkeleton": "Same skeleton; only the dots tell these letters apart.",
+    "differentSkeleton": "Different skeletons: look at the shape of the body, not just the dots.",
+    "dotCount": "The difference is the number of dots ({{correctDots}} ↔ {{chosenDots}}).",
+    "dotPosition": "The difference is where the dots sit ({{correctDots}} ↔ {{chosenDots}}).",
+    "joining": "{{joiner}} connects to the next letter on its left; {{loner}} does not, so a new connection starts after it.",
+    "reinforce": "{{letter}}: {{dots}}."
+  },
+  "position": {
+    "rule": {
+      "isolated": "Isolated form: the letter stands alone and connects to nothing on either side.",
+      "initial": "Initial form: at the start of a word; it connects only to the next letter on its left.",
+      "medial": "Medial form: between two letters; it connects both to the previous and the next one.",
+      "final": "Final form: it connects to the previous letter and closes the word."
+    },
+    "mismatch": "Here the letter {{letter}} takes the {{correct}} form; the {{chosen}} form is used in a different position.",
+    "nonConnector": "{{letter}} does not connect to the letter on its left, so the next letter starts a new connection.",
+    "afterNonConnector": "The previous letter ({{previous}}) does not connect to its left, so this letter starts afresh."
+  },
+  "findLetter": {
+    "forms": "In this word {{letter}} appears in these forms: {{positions}}. The form changes, the skeleton stays the same.",
+    "wrongTap": "The letter you tapped is {{other}}, not {{letter}}.",
+    "missed": "You missed some {{letter}} letters; look at the green marks."
+  },
+  "wordBuilder": {
+    "yours": "Yours",
+    "wrongLetter": "Letter {{n}} from the right should be {{correct}}; you picked {{chosen}}.",
+    "tooShort": "The word has {{total}} letters; you picked {{count}}.",
+    "tooLong": "The word has {{total}} letters; you picked {{count}}, which is too many.",
+    "joinsNote": "Tiles are always isolated; inside the word the letters join and change shape."
+  },
+  "sunMoon": {
+    "youSaid": "For {{letter}} the answer is {{correct}}; you chose {{chosen}}.",
+    "ruleSun": "{{letter}} is a sun letter: the lam is swallowed and {{letter}} is doubled with a shadda.",
+    "ruleMoon": "{{letter}} is a moon letter: the lam is pronounced as is and the letter is not doubled.",
+    "sunLetters": "Sun letters"
+  },
+  "diacritic": {
+    "sameMark": "Same mark, different letter.",
+    "sameLetter": "Same letter, different mark.",
+    "bothDiffer": "Both the letter and the mark differ.",
+    "shortLong": "A short vowel takes one beat, a long vowel (ā, ī, ū) takes two.",
+    "rule": {
+      "fatha": "Fatha (üstün): short \"a\" sound.",
+      "kasra": "Kasra (esre): short \"i\" sound.",
+      "damma": "Damma (ötre): short \"u\" sound.",
+      "sukun": "Sukun (cezm): no vowel, the letter ends silently.",
+      "shadda": "Shadda (şedde): the letter is doubled.",
+      "tanwin-fath": "Fathatan (üstün tenvini): \"-an\" at the end of a word.",
+      "tanwin-kasr": "Kasratan (esre tenvini): \"-in\" at the end of a word.",
+      "tanwin-damm": "Dammatan (ötre tenvini): \"-un\" at the end of a word.",
+      "madda": "Madda: hamza plus a long ā together.",
+      "dagger-alif": "Dagger alif: an unwritten long ā.",
+      "long-a": "Alif lengthening: long ā, two beats.",
+      "long-i": "Ya lengthening: long ī, two beats.",
+      "long-u": "Waw lengthening: long ū, two beats."
+    }
+  },
+  "number": {
+    "digitRule": "Arabic text runs right to left, but the digits of a multi-digit number are still read left to right.",
+    "system": "These are Eastern Arabic digits; on signs you may see them next to the 0–9 you know.",
+    "mixup": "The two numbers you mixed up: {{chosen}} and {{correct}}."
+  },
+  "phrase": {
+    "register": {
+      "msa": "Modern Standard Arabic: used in writing and formal situations, understood everywhere.",
+      "gulf": "Gulf Arabic: what you hear in everyday speech in the UAE.",
+      "both": "Said the same way in Standard and Gulf Arabic."
+    },
+    "differentRegister": "Careful: the phrase you picked is from a different register."
+  },
+  "trace": {
+    "reminder": "{{letter}} ({{position}}): {{dots}}. Follow the shape of the body first; dots are separate marks."
+  }
+}

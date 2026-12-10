@@ -107,6 +107,19 @@
               "rounds": 4
             }
           }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "hamza",
+                "alif-hamza-above"
+              ]
+            }
+          }
         }
       ]
     },
@@ -334,6 +347,18 @@
                 "salah"
               ],
               "rounds": 5
+            }
+          }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "ta-marbuta"
+              ]
             }
           }
         }

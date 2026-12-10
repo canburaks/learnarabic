@@ -16,11 +16,13 @@ import { useIsActivityActive } from "@/features/activities/shell/activity-active
 
 const KEY_CHECK = "Enter";
 const KEY_UNDO = "Backspace";
+export const PICKED_SEPARATOR = ",";
 
 interface Props {
   question: WordBuilderQuestion;
   isAnswering: boolean;
-  onSubmit: (isCorrect: boolean) => void;
+  /** `pickedLetterIds`: the picked letters in order, joined by `PICKED_SEPARATOR`. */
+  onSubmit: (isCorrect: boolean, pickedLetterIds: string) => void;
 }
 
 /** Tap isolated letters in order; the word joins live above the tiles. */
@@ -35,7 +37,7 @@ export function WordBuilderQuestionView({ question, isAnswering, onSubmit }: Pro
   const pick = (id: string) => isAnswering && setPickedIds((ids) => (ids.includes(id) ? ids : [...ids, id]));
   const undo = () => isAnswering && setPickedIds((ids) => ids.slice(0, -1));
   const clear = () => isAnswering && setPickedIds([]);
-  const check = () => isAnswering && picked.length > 0 && onSubmit(isCorrectNow);
+  const check = () => isAnswering && picked.length > 0 && onSubmit(isCorrectNow, picked.map((tile) => tile.letterId).join(PICKED_SEPARATOR));
 
   const isActive = useIsActivityActive();
   useEffect(() => {

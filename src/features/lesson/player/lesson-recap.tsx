@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRightIcon, CheckIcon, NotebookPenIcon, RotateCcwIcon } from "lucide-react";
+import { ArrowRightIcon, CalendarClockIcon, CheckIcon, NotebookPenIcon, RotateCcwIcon } from "lucide-react";
 import { useTranslation } from "next-i18next/pages";
 import { Namespace } from "@/config/i18n";
 import { Routes } from "@/config/routes";
@@ -60,6 +60,15 @@ export function LessonRecap({ recap, goals, isDone, canComplete, hasPassed, perc
               ? t(hasPassed ? "footer.ready" : "footer.retry", { percent })
               : t("player.pendingMessage")}
         </p>
+        {canComplete && (
+          <p className="bg-card flex flex-wrap items-center gap-2 rounded-2xl border p-3 text-sm">
+            <CalendarClockIcon className="text-primary size-4 shrink-0" />
+            <span className="flex-1">{t("player.reviewNote")}</span>
+            <Link href={Routes.today()} className="text-primary font-medium underline-offset-4 hover:underline">
+              {t("player.reviewAction")}
+            </Link>
+          </p>
+        )}
         {!canComplete && pending.length > 0 && (
           <ul className="flex flex-wrap gap-2">
             {pending.map((p) => (

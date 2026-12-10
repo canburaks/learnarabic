@@ -12,6 +12,7 @@ import { RegisterBadge } from "@/features/activities/shared/register-badge";
 import { PromptCard } from "@/features/activities/shared/prompt-card";
 import { EmptyActivity } from "@/features/activities/shared/empty-activity";
 import type { ActivityComponentProps } from "@/features/activities/types";
+import { PhraseRule } from "@/features/activities/shared/explain/phrase-rule";
 import { PhraseMatchMode, generatePhraseMatch } from "@/features/activities/phrase-match/generate";
 
 export function PhraseMatchActivity({ params, activityKey, onComplete }: ActivityComponentProps<"phrase-match">) {
@@ -32,13 +33,7 @@ export function PhraseMatchActivity({ params, activityKey, onComplete }: Activit
       type={ActivityType.PhraseMatch}
       session={session}
       feedback={
-        <div className="text-muted-foreground flex flex-col gap-1 text-sm">
-          <span className="flex flex-wrap items-center gap-2">
-            <ArabicText text={q.answer.voweled} size="sm" respectHarakatSetting />
-            <RegisterBadge register={q.answer.register} />
-          </span>
-          <span>{t(`phrases:${q.answer.id}.meaning`)}</span>
-        </div>
+        <PhraseRule answer={q.answer} chosen={q.choices.find((c) => c.id === session.selectedAnswer)} />
       }
     >
       <div className="flex flex-col items-center gap-8">

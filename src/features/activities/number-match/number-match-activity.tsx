@@ -12,6 +12,7 @@ import { EmptyActivity } from "@/features/activities/shared/empty-activity";
 import { columnsFor } from "@/features/activities/shared/difficulty";
 import type { ActivityComponentProps } from "@/features/activities/types";
 import type { NumberItem } from "@/types/content";
+import { NumberRule } from "@/features/activities/shared/explain/number-rule";
 import { NumberMatchMode, generateNumberMatch } from "@/features/activities/number-match/generate";
 
 type Face = "digits" | "value" | "word";
@@ -56,17 +57,7 @@ export function NumberMatchActivity({ params, activityKey, onComplete }: Activit
       type={ActivityType.NumberMatch}
       session={session}
       feedback={
-        <span className="text-muted-foreground flex flex-wrap items-center gap-x-2 text-sm">
-          <ArabicText text={q.target.digits} size="base" />
-          <span>=</span>
-          <span className="text-foreground font-semibold tabular-nums">{q.target.value}</span>
-          {q.target.word && (
-            <>
-              <span>=</span>
-              <ArabicText text={q.target.word} size="base" respectHarakatSetting />
-            </>
-          )}
-        </span>
+        <NumberRule target={q.target} chosen={q.choices.find((c) => c.id === session.selectedAnswer)} />
       }
     >
       <div className="flex flex-col items-center gap-8">

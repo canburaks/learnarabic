@@ -11,196 +11,236 @@
     "sound": "Türkçedeki b gibi.",
     "turkishHint": "Türkçe b ile aynı: kitâb, bâb (kapı). \"Babıâli\" (Bâb-ı Âlî) adındaki bâb de budur.",
     "tip": "Altında tek nokta var. Başta ve ortada yatay bir gövde üzerinde küçük bir diş çıkar; ta ve se ile aynı iskeleti paylaşır, tek fark noktalar.",
-    "mnemonic": "Be'nin noktası altta, \"bodrum\" katında: b = bodrum = alt."
+    "mnemonic": "Be'nin noktası altta, \"bodrum\" katında: b = bodrum = alt.",
+    "hiddenIn": "kitap, kabul, bedel"
   },
   "ta": {
     "name": "Te",
     "sound": "Türkçe t gibi, ama dil dişlerin hemen arkasına değer ve nefessizdir.",
     "turkishHint": "Türkçedeki t ile aynı: tâcir, tarih, tamam, mektep. İnce ünlülerin yanındaki t gibi düşün.",
     "tip": "Üstünde iki nokta var. Be ve se ile aynı iskeleti paylaşır; noktaları sayarak ayırt et: üstte iki = te.",
-    "mnemonic": "Te: tepede iki nokta, \"tepe\" ile \"te\" aynı sesle başlar."
+    "mnemonic": "Te: tepede iki nokta, \"tepe\" ile \"te\" aynı sesle başlar.",
+    "hiddenIn": "tarih, tamam, mektep"
   },
   "tha": {
     "name": "Se",
     "sound": "İngilizce \"think\" sözcüğündeki th: dil ucu iki diş arasında, sessiz bir \"s\" gibi.",
     "turkishHint": "Türkçede th sesi yoktur; sözcüklere s olarak girmiştir: servet (ثروة), sevap (ثواب), sâbit (ثابت), miras (ميراث).",
     "tip": "Üstünde üç nokta (üçgen düzende) var. Dilini dişlerinin arasına koy ve hafifçe üfle: s gibi ama daha yumuşak.",
-    "mnemonic": "Se'nin üç noktası: \"sülüs\" (üçte bir) ve \"se\" = üç. (Farsçada \"se\" gerçekten üç demektir.)"
+    "mnemonic": "Se'nin üç noktası: \"sülüs\" (üçte bir) ve \"se\" = üç. (Farsçada \"se\" gerçekten üç demektir.)",
+    "hiddenIn": "servet, sevap, sabit",
+    "articulation": "Dil ucu iki diş arasında, sessiz bir th (İngilizce \"think\"): hafifçe üfle, ses titreşmez."
   },
   "jim": {
     "name": "Cim",
-    "sound": "Türkçe c gibi (cam, cevap). Körfez'de çoğu kişi bunu y gibi söyler: \"jamal\" yerine \"yemal\".",
+    "sound": "Türkçe c gibi (cam, cevap). Körfez'de bazı konuşmacılar, bazı sözcüklerde y gibi söyleyebilir (\"jamal\" → \"yamal\"); bu isteğe bağlı bir söyleyiştir, varsayılan c'dir.",
     "turkishHint": "Türkçe c ile aynı: cevap, cami, cemaat, cevher, cümle.",
     "tip": "Gövdesinin içinde, kancanın karnında tek nokta var. Ha ve hı ile aynı iskelet; nokta konumuna dikkat et: içte = cim.",
-    "mnemonic": "Cim'in noktası \"cep\"te (içte): cim = cep."
+    "mnemonic": "Cim'in noktası \"cep\"te (içte): cim = cep.",
+    "hiddenIn": "cami, cevap, cümle"
   },
   "hha": {
     "name": "Ha",
     "sound": "Boğazın derinlerinden çıkan, nefesli, sert bir h. Soğuk camı buğulandırırken verdiğin \"hhh\" sesine benzer.",
-    "turkishHint": "Türkçede düz h olarak yaşar: hayat, hesap, hâl, hak, hükûmet, hâkim. Türkçe h'den daha derin ve sürtünmeli söyle.",
+    "turkishHint": "Türkçe konuşanlar ح'yi sıradan h söyler ve ه ile karıştırır. Ayırmak için boğazını daralt, nefesi sürtünerek ver. Türkçede şu sözcüklerde saklıdır: hayat, hesap, hak, hâl.",
     "tip": "Noktası yok. Cim'in noktasız, hı'nın noktasız hâli. Kafa kısmı başta ve ortada küçük bir halka ya da iki çizgi gibidir.",
-    "mnemonic": "Ha: soğuk bir günde eline \"hhh\" diye nefes ver; nokta yok, sadece nefes."
+    "mnemonic": "Ha: soğuk bir günde eline \"hhh\" diye nefes ver; nokta yok, sadece nefes.",
+    "hiddenIn": "hayat, hesap, hak",
+    "articulation": "Boğazın ortasından, sürtünmeyle çıkan sessiz, nefesli bir h. Cama \"hhh\" diye buğu verir gibi, ama boğaz daralır. ه'den daha derin ve sürtünmeli, خ'den daha önde ve daha az hırıltılıdır."
   },
   "kha": {
     "name": "Hı",
     "sound": "Almanca \"Bach\" sözcüğündeki ch gibi: küçük dilin yakınında hırıltılı, sürtünmeli bir h.",
-    "turkishHint": "Türkçede h ile yazılır: haber, hayır, hatır, dahil, hâin, şeyh. Aslında daha sert: boğaz arkasından hışırtılı çıkar.",
+    "turkishHint": "Türkçe konuşanlar خ'yi h söyler ve ح ile karıştırır. Ayırmak için dilin arkasını küçük dile yaklaştır, hırıltıyla ver. Türkçede şu sözcüklerde saklıdır: haber, hayır, hatır, dahil.",
     "tip": "Ha'nın üstüne tek nokta. Cim ve ha ile aynı iskelet. Nokta tepede = hı.",
-    "mnemonic": "Hı'nın tepesinde bir nokta: bir hırıltının (hıı...) ucundaki küçük damla."
+    "mnemonic": "Hı'nın tepesinde bir nokta: bir hırıltının (hıı...) ucundaki küçük damla.",
+    "hiddenIn": "haber, hayır, hatır",
+    "articulation": "Dilin arkası küçük dile yaklaşır, hava sürtünerek geçer: Almanca \"Bach\" sözcüğündeki ch gibi. Sessizdir; ح'den ağzın daha gerisinde ve daha hışırtılıdır."
   },
   "dal": {
     "name": "Dal",
     "sound": "Türkçe d gibi.",
     "turkishHint": "Türkçe d ile aynı: dâr, din, dünya, devlet, dîvân, mevlid.",
     "tip": "Sağa doğru açık küçük bir köşe ya da yarım daire; noktası yok. Sonraki harfe bağlanmaz.",
-    "mnemonic": "Dal bir ağacın dalı gibi: sağa doğru bir kolu uzatır, ama sola kimseye tutunmaz."
+    "mnemonic": "Dal bir ağacın dalı gibi: sağa doğru bir kolu uzatır, ama sola kimseye tutunmaz.",
+    "hiddenIn": "dua, dünya, devlet"
   },
   "dhal": {
     "name": "Zel",
     "sound": "İngilizce \"this\" sözcüğündeki th: dil ucu dişlerin arasında, sesli bir \"z\" gibi.",
     "turkishHint": "Türkçede th yoktur; z olarak girmiştir: zikir (ذكر), zevk (ذوق), zekâ (ذكاء), zât (ذات), zimmet.",
     "tip": "Dal'in üstüne tek nokta. Dal gibi sağdaki harfe bağlanır, sola bağlanmaz.",
-    "mnemonic": "Zel = dal + nokta. Hangi ses? Dilini dişlerin arasına koy ve \"zzz\" de."
+    "mnemonic": "Zel = dal + nokta. Hangi ses? Dilini dişlerin arasına koy ve \"zzz\" de.",
+    "hiddenIn": "zikir, zevk, zekâ",
+    "articulation": "Dil ucu iki diş arasında, sesli bir th (İngilizce \"this\"): dil dişlerin arasında, boğaz titreşir."
   },
   "ra": {
     "name": "Ra",
     "sound": "Dilin ucuyla hafifçe titreşen, Türkçe r'ye çok benzeyen ses (İspanyolca \"pero\" gibi, hızlı).",
     "turkishHint": "Türkçe r gibi: rahmet, ruh, rüya, rıza, resim, rakam, rahat.",
     "tip": "Satırın altına doğru kıvrılan küçük bir virgül; noktasız. Sağdaki harfe bağlanır, sola bağlanmaz. Ze'den farkı: nokta.",
-    "mnemonic": "Ra, satırın altına sarkan bir virgül: \"rahat\" bir kuyruk."
+    "mnemonic": "Ra, satırın altına sarkan bir virgül: \"rahat\" bir kuyruk.",
+    "hiddenIn": "rahat, resim, ramazan"
   },
   "zay": {
     "name": "Ze",
     "sound": "Türkçe z gibi.",
     "turkishHint": "Türkçe z ile aynı: zaman, zeytin, zekât, zevce, zemin.",
     "tip": "Ra'nın üstüne tek nokta. Ra ile aynı iskelet. Sağa bağlanır, sola bağlanmaz.",
-    "mnemonic": "Ze = ra + nokta: arı vızıldar (zzz), noktası kafasında."
+    "mnemonic": "Ze = ra + nokta: arı vızıldar (zzz), noktası kafasında.",
+    "hiddenIn": "zaman, zeytin, zekât"
   },
   "sin": {
     "name": "Sin",
     "sound": "Türkçe s gibi.",
     "turkishHint": "Türkçe s ile aynı: selâm, sebep, sır, sultan, sebil.",
     "tip": "Üç diş (tırtık) ve altında uzun bir gövde; noktası yok. Başta ve ortada üç tırtıklı küçük bir testereye benzer. Şin'den farkı: üç nokta.",
-    "mnemonic": "Sin'in üç dişi küçük bir tarağa benzer; nokta yok."
+    "mnemonic": "Sin'in üç dişi küçük bir tarağa benzer; nokta yok.",
+    "hiddenIn": "selam, sebep, sultan"
   },
   "shin": {
     "name": "Şın",
     "sound": "Türkçe ş gibi.",
     "turkishHint": "Türkçe ş ile aynı: şems, şeyh, şükür, şerbet, şecere, şart.",
     "tip": "Sin'in üstüne üç nokta. Üç dişli iskelet aynı; noktalar tepede üçgen düzende.",
-    "mnemonic": "Şın = sin + üç nokta: \"şaşkın\" üç noktalı sin."
+    "mnemonic": "Şın = sin + üç nokta: \"şaşkın\" üç noktalı sin.",
+    "hiddenIn": "şükür, şeref, şahit"
   },
   "sad": {
     "name": "Sad",
     "sound": "Kalın, dolgun bir s: dil geride, dudaklar yuvarlak; \"sabah\" sözcüğündeki kalın s gibi.",
-    "turkishHint": "Türkçede düz s olarak yaşar: sabah, sabır, sahip, sabun, sıfır, sınıf, sadık. Türkçe s'den kalın ve \"ağzı dolu\".",
+    "turkishHint": "Türkçe konuşanlar ص'yi çoğu kez sıradan s söyler ve س ile karıştırır. Ayırmak için dilinin arkasını kaldır, ünlüyü koyulaştır. Türkçede şu sözcüklerde saklıdır: sabır, sahip, sıhhat, sabah.",
     "tip": "Başında yumurta biçiminde kapalı bir halka, sonra uzun kuyruk; noktasız. Dad'dan farkı: tepesinde nokta yok.",
-    "mnemonic": "Sad: kapalı gözlü, yumurta gibi dolgun bir kafa; sesi de dolgun."
+    "mnemonic": "Sad: kapalı gözlü, yumurta gibi dolgun bir kafa; sesi de dolgun.",
+    "hiddenIn": "sabır, sahip, sıhhat",
+    "articulation": "Önce s'yi söyle, sonra dilinin arka kısmını yumuşak damağa doğru kaldır. Dil ucu dişlerin arkasında kalır, ağız \"dolu\" ve dudaklar hafif yuvarlaktır. Sonraki ünlü koyulaşır: صَا, \"sa\" ile \"so\" arası bir sese kayar."
   },
   "dad": {
     "name": "Dad",
     "sound": "Kalın bir d: dil damağa yaslı, ağız dolgun; Türkçedeki d'nin \"ağzı dolu\" hâli. Arapçaya özgüdür; Arapça \"Dad dili\" diye anılır.",
-    "turkishHint": "Türkçede d ya da z olarak yaşar: hazır, ramazan, arz, fazilet, ziyafet, mazbut gibi.",
+    "turkishHint": "Türkçe konuşanlar ض'yi çoğu kez z ya da düz d söyler. Ayırmak için dilini d gibi kapat ama arkasını kaldır, ünlüyü koyulaştır. Türkçede şu sözcüklerde saklıdır: ramazan, hazır, fazilet, ziyafet.",
     "tip": "Sad'ın üstüne tek nokta. Dad ile sad aynı iskeleti taşır. Nokta tepede = dad.",
-    "mnemonic": "Dad: sad'ın tepesine bir nokta konmuş hâli."
+    "mnemonic": "Dad: sad'ın tepesine bir nokta konmuş hâli.",
+    "hiddenIn": "ramazan, hazır, fazilet",
+    "articulation": "ص ile aynı kalın duruş, ama ses bir d'dir: dil ucu üst dişlerin arkasına tam yaslanıp kapanır, dilin arkası damağa doğru kalkar. Z gibi sürtünme olmaz, dil kapanır. Sonraki ünlü koyulaşır."
   },
   "tta": {
     "name": "Tı",
     "sound": "Kalın, vurgulu bir t: dil damağa tam yaslı, ağız dolgun; Türkçe t'den \"kalın\".",
-    "turkishHint": "Türkçede düz t olarak yaşar: tabip, tabiat, tayyare, tarîk, tâlib, tayyip, hatt.",
+    "turkishHint": "Türkçe konuşanlar ط'yi ت ile aynı, düz t söyler. Ayırmak için dil ucunu sıkıca bastır, arkasını kaldır, ünlüyü koyulaştır. Türkçede şu sözcüklerde saklıdır: tabip, tabiat, tayyare.",
     "tip": "Sad gibi kapalı bir halka ve ortasından yukarı dik bir çubuk (elif gibi) çıkar. Noktasız. Zı'dan farkı: nokta.",
-    "mnemonic": "Tı: kafasında direk olan top. Direk = \"T\" gibi."
+    "mnemonic": "Tı: kafasında direk olan top. Direk = \"T\" gibi.",
+    "hiddenIn": "tabip, tabiat, tayyare",
+    "articulation": "ت gibi bir t, ama dil ucu dişlerin arkasına sıkıca değer ve dilin arkası damağa kalkar. Ağız dolu, ses vurgulu ve nefessiz; sonraki ünlü koyulaşır (طَا \"ta\" ile \"to\" arası)."
   },
   "zza": {
     "name": "Zı",
     "sound": "Kalın z: dil dişlerin arasında ya da damağa yakın; Körfez'de kalın z gibi söylenir.",
-    "turkishHint": "Türkçede z olarak yaşar: nazar, zâlim, zarf, zuhur, zâhir, hıfz, lâfz.",
+    "turkishHint": "Türkçe konuşanlar ظ'yi düz z söyler ve ز, ذ ile karıştırır. Ayırmak için dil ucunu dişlerin arasına koy, arkasını kaldır, ünlüyü koyulaştır. Türkçede şu sözcüklerde saklıdır: zarf, nazar, zulüm, zahir.",
     "tip": "Tı'nın üstüne tek nokta. Aynı iskelet. Nokta tepede = zı.",
-    "mnemonic": "Zı: tı'nın noktalı hâli; kalın z'yi hatırla."
+    "mnemonic": "Zı: tı'nın noktalı hâli; kalın z'yi hatırla.",
+    "hiddenIn": "zarf, nazar, zulüm",
+    "articulation": "ذ ile aynı yerde, dil ucu iki diş arasında ya da hemen arkasında, sesli bir th (İngilizce \"this\"); ama ص gibi dilin arkası yukarı kalkar. Ağız dolu, ünlü koyu. Körfez'de çoğu kez kalın bir z gibi duyulur."
   },
   "ayn": {
     "name": "Ayın",
     "sound": "Boğazı sıkarak çıkarılan, yutkunur gibi sesli bir ses. Türkçede ve çoğu Avrupa dilinde yoktur; kulak ilk başta ünlü gibi duyar.",
-    "turkishHint": "Türkçede çoğu kez bir ünlüye ya da boğaz duraklamasına dönüşmüştür: ilim, aşk, adalet, saat, mana, cemaat, mevzu. \"Saat\" demek, iki a arasında hafifçe boğazı sıkmak demektir.",
+    "turkishHint": "Türkçe konuşanlar ع'yi çoğu kez düz bir a/ı ünlüsü ya da hemze gibi söyler. Ayırmak için ünlüden önce boğazını daralt. Türkçede şu sözcüklerde saklıdır: ilim, adalet, saat, cemaat. (Yaklaşık: \"saat\"teki a-a arası.)",
     "tip": "Başta ve ortada küçük bir üçgen (kapalı göz) ve sonda sola kıvrılan gövde. Gayın'dan farkı: nokta yok. Ayın = gözün kendisi.",
-    "mnemonic": "Arapçada ayın (عين) \"göz\" demektir: harfin kendisi bir göze benzer."
+    "mnemonic": "Arapçada ayın (عين) \"göz\" demektir: harfin kendisi bir göze benzer.",
+    "hiddenIn": "ilim, adalet, saat",
+    "articulation": "Boğazın ortasını (gırtlağı) sıkarak çıkan, sesli bir ses; yutkunurken boğazın daralması gibi. Ünlü değildir ama ünlüyü boğuklaştırır. Önce \"aaa\" de, sonra boğazını daraltarak aynı sesi bastır."
   },
   "ghayn": {
     "name": "Gayın",
     "sound": "Boğazın gerisinden sürtünmeli, titreşen bir ses. Fransızca Paris'teki r ya da Türkçe \"ğ\" (dağ, yağmur) gibi.",
-    "turkishHint": "Türkçede g ya da ğ olarak yaşar: garp, garip, gurbet, gazel, gaflet, gayret, dimağ, tebliğ.",
+    "turkishHint": "Türkçe konuşanlar غ'yi çoğu kez g ya da ع gibi söyler. Ayırmak için boğazın gerisinde sürtün; g gibi kapatma. Türkçede şu sözcüklerde saklıdır: garip, gurbet, gayret, dimağ. (Yaklaşık: yumuşak ğ'ye en yakın.)",
     "tip": "Ayın'ın üstüne tek nokta. Aynı iskelet; nokta tepede = gayın.",
-    "mnemonic": "Gayın = ayın + nokta; \"gurbet\" (غربة) sözcüğündeki ilk harf."
+    "mnemonic": "Gayın = ayın + nokta; \"gurbet\" (غربة) sözcüğündeki ilk harf.",
+    "hiddenIn": "garip, gurbet, gayret",
+    "articulation": "خ ile aynı yerde, ama sesli (titreşimli): boğazın gerisinde sürtünme, Fransızca r ya da Türkçe \"ğ\"nin biraz daha geride hâli. ع'den farkı: غ sürtünür, ع boğazı sıkar."
   },
   "fa": {
     "name": "Fe",
     "sound": "Türkçe f gibi.",
     "turkishHint": "Türkçe f ile aynı: fikir, fakir, fark, fırsat, fetih, fayda, fen.",
     "tip": "Başta yuvarlak halka ve üstünde tek nokta. Kaf ile aynı iskelet; fe'nin noktası bir, kaf'ın iki. Sonda ve yalın hâlde kuyruğu sola uzanır.",
-    "mnemonic": "Fe'nin tek noktası: \"fındık\" gibi küçük bir tane."
+    "mnemonic": "Fe'nin tek noktası: \"fındık\" gibi küçük bir tane.",
+    "hiddenIn": "fikir, fayda, fakir"
   },
   "qaf": {
     "name": "Kaf",
     "sound": "Gırtlağa yakın, derin bir k: dilin gerisi damağın en arkasına değer. Türkçedeki kalın k'ye benzer ama daha derin; Körfez'de çoğu kez g gibi söylenir (kahve → \"gahwa\").",
-    "turkishHint": "Türkçede k olarak yaşar: kalem, kalp, kadim, kanun, kıymet, kabul, kasır, kıssa, kitâb'daki k ise başka bir harftir (ك).",
+    "turkishHint": "Türkçe konuşanlar ق'yi k söyler ve ك ile karıştırır. Ayırmak için sesi boğaza yakın, dilin en arkasından çıkar. Türkçede şu sözcüklerde saklıdır: kalem, kalp, kader, kabul. (Yaklaşık: kalın k.)",
     "tip": "Fe'nin iki noktalı hâli: başta yuvarlak halka, üstünde iki nokta, yalın ve sonda derin bir kuyruk kıvrılır.",
-    "mnemonic": "Kaf'ın iki noktası kafanın iki gözü: kaf = kafa."
+    "mnemonic": "Kaf'ın iki noktası kafanın iki gözü: kaf = kafa.",
+    "hiddenIn": "kalem, kalp, kader",
+    "articulation": "Dilin en arka kısmı yumuşak damağın en gerisine değip bırakır; k'den çok daha geride, boğaza yakın. Ağız dolu, sonraki ünlü koyu. Dilin ucu hiç çalışmaz."
   },
   "kaf": {
     "name": "Kef",
     "sound": "Türkçe k gibi (ince k).",
     "turkishHint": "Türkçe k ile aynı: kitâb, kâtip, kerim, kâfir, kebir, melik, mülk.",
     "tip": "Gövdesinin içinde küçük bir zikzak (hemze benzeri çentik) vardır; noktası yoktur. Başta ve ortada eğik bir çubuk. Lam'a benzer ama çentik ve yatık gövde farkı.",
-    "mnemonic": "Kef'in içindeki çentik, \"kes\" dercesine bir hamle: k = kes."
+    "mnemonic": "Kef'in içindeki çentik, \"kes\" dercesine bir hamle: k = kes.",
+    "hiddenIn": "kitap, kâtip, mektep"
   },
   "lam": {
     "name": "Lam",
     "sound": "Türkçe l gibi (ince ve kalın ünlülerin yanında değişebilir).",
     "turkishHint": "Türkçe l ile aynı: lâzım, lisan, leyl, lütuf, kelâm, dalâl.",
     "tip": "Dikey bir direk ve altta sola kıvrılan kuyruk. Elif'ten farkı: sonda tabana kıvrılır; ayrıca kendisinden sonraki harfe bağlanır. Lam + elif tek bir özel şekle (لا) dönüşür.",
-    "mnemonic": "Lam bir baston gibi: kancası alta, sapı yukarıda."
+    "mnemonic": "Lam bir baston gibi: kancası alta, sapı yukarıda.",
+    "hiddenIn": "lazım, lütuf, lisan"
   },
   "mim": {
     "name": "Mim",
     "sound": "Türkçe m gibi.",
     "turkishHint": "Türkçe m ile aynı: mektep, mevzu, merhaba, medrese, mübarek, müdür, meşhur.",
     "tip": "Başta ve ortada küçük bir daire (kafa), sonda ve yalın hâlde aşağı sarkan kuyruk. Noktası yoktur.",
-    "mnemonic": "Mim, \"m\" derken dudakların kapandığı şekli andırır: küçük bir daire."
+    "mnemonic": "Mim, \"m\" derken dudakların kapandığı şekli andırır: küçük bir daire.",
+    "hiddenIn": "mektep, merhaba, memleket"
   },
   "nun": {
     "name": "Nun",
     "sound": "Türkçe n gibi.",
     "turkishHint": "Türkçe n ile aynı: nur, nehir, nazar, nâme, nüsha, nakkaş, nefes.",
     "tip": "Üstünde tek nokta; yalın ve sonda kocaman bir kâse biçimi. Başta ve ortada be ile aynı diş gibi, ama nokta üstte ve tek.",
-    "mnemonic": "Nun balık demektir (Yunus'un balığı): kâse biçimli bir gövde, tepede nokta."
+    "mnemonic": "Nun balık demektir (Yunus'un balığı): kâse biçimli bir gövde, tepede nokta.",
+    "hiddenIn": "nur, nasihat, nazar"
   },
   "ha": {
     "name": "He",
     "sound": "Türkçe h gibi, yumuşak ve nefesli.",
     "turkishHint": "Türkçe h gibi: hilâl, hava, hediye, heyet, mehtap, şâh.",
     "tip": "En kolay karışan harf: dört biçimi birbirine hiç benzemez. Yalın ve sonda küçük bir halka ya da kalp, başta bir yarım halka, ortada iki halkalı küçük bir \"göz\" (ـهـ).",
-    "mnemonic": "He'nin ortadaki biçimi iki gözlü bir yüze benzer: ـهـ"
+    "mnemonic": "He'nin ortadaki biçimi iki gözlü bir yüze benzer: ـهـ",
+    "hiddenIn": "hediye, hilâl, hava"
   },
   "waw": {
     "name": "Vav",
     "sound": "Çoğunlukla Türkçe v ya da İngilizce w gibi; uzun ünlü olarak û (uzun u) sesini de verir: nûr, mevlûd.",
     "turkishHint": "Türkçede v: vakit, vatan, vezir, vücut, vahdet, vilâyet; uzun ünlü olarak û: nûr, mevlûd, hûri.",
     "tip": "Küçük bir halka ve altında sola kıvrılan kuyruk. Noktasız. Sağdaki harfe bağlanır ama sola bağlanmaz, dolayısıyla elif, dal, zel, re ve ze ile aynı \"bağ koparan\" gruptadır.",
-    "mnemonic": "Vav, 9 rakamına benziyor: 9 = vav."
+    "mnemonic": "Vav, 9 rakamına benziyor: 9 = vav.",
+    "hiddenIn": "vakit, vatan, vazife"
   },
   "ya": {
     "name": "Ye",
     "sound": "Türkçe y gibi; uzun î (uzun i) olarak da kullanılır: kebîr, sadîk, kesîr.",
     "turkishHint": "Türkçede y: yevm, Yemen, yakîn; uzun î olarak: kebîr, sadîk, tabîb. Kısa ünlülerle (e, i) okunduğu da olur.",
     "tip": "Altında iki nokta. Başta ve ortada be ile aynı diş; yalın ve sonda uzun, sola kıvrılan bir kuyruk bulunur. Nokta sayısına bak: altta iki = ye.",
-    "mnemonic": "Ye'nin iki noktası altta, iki ayak gibi: iki ayak = yürüyen ye."
+    "mnemonic": "Ye'nin iki noktası altta, iki ayak gibi: iki ayak = yürüyen ye.",
+    "hiddenIn": "yetim, yemin, yevmiye"
   },
   "hamza": {
     "name": "Hemze",
     "sound": "Boğazı kısa süre kapatıp açan ses; \"saat\"te a-a arasındaki durak ya da \"mü'min\"deki apostrof. Ünlü başı olarak da duyulur.",
     "turkishHint": "Türkçede çoğunlukla apostrofla yazılır: Kur'an, mü'min, te'sir, sü'âl, ma'rifet, mes'ul.",
     "tip": "Küçük bir ء. Tek başına durabilir ya da elif, vav ve ye üzerinde \"oturur\". Kendisi hiçbir harfe bağlanmaz.",
-    "mnemonic": "Hemze bir apostrof gibi: Kur'an'daki işaret."
+    "mnemonic": "Hemze bir apostrof gibi: Kur'an'daki işaret.",
+    "hiddenIn": "Kur'an, mü'min, te'sir",
+    "articulation": "Boğazı bir an kapatıp açma: \"saat\"te a-a arasındaki ya da \"mü'min\"deki apostrof duraklaması. Nefes kesilir, sonra ünlü gelir."
   },
   "alif-hamza-above": {
     "name": "Üstte hemzeli elif",

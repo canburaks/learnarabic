@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 import { Badge } from "@/components/ui/badge";
 import { SpeakButton } from "@/components/arabic/speak-button";
 import { useLetterText } from "@/features/lesson-blocks/text/use-content-text";
+import { LetterSoundPanel } from "@/features/lesson-blocks/parts/letter-sound-panel";
 
 interface LetterInfoProps {
   letter: Letter;
@@ -40,6 +41,7 @@ export function LetterInfo({ letter, headingAs: Heading = "h3", className }: Let
           ) : null,
         )}
       </dl>
+      <LetterSoundPanel letter={letter} />
     </div>
   );
 }

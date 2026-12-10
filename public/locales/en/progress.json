@@ -1,18 +1,18 @@
 {
   "page": {
     "title": "Your progress",
-    "description": "Lessons you have completed and your letter mastery. Data is stored only in this browser."
+    "description": "What you have learned, what is due, and what you can do. Data is stored only in this browser."
   },
   "stats": {
     "lessons": "Lessons completed",
-    "mastered": "Items mastered",
+    "mastered": "Items learned",
     "accuracy": "Accuracy",
     "days": "Study days"
   },
   "mastery": {
     "title": "Letter mastery",
-    "description": "The darker the tile, the better you know that letter. Tap a letter to open it.",
-    "level": "{{percent}}% mastery"
+    "description": "The darker the tile, the better you know that letter: correct answers on different days darken it. Tap a letter to open it.",
+    "level": "{{percent}}% strength"
   },
   "reset": {
     "trigger": "Reset progress",
@@ -20,5 +20,46 @@
     "description": "Completed lessons and mastery records will be permanently removed from this browser. This cannot be undone.",
     "cancel": "Cancel",
     "confirm": "Yes, reset"
-  }
+  },
+  "streak": {
+    "title": "Streak",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "week": "This week {{done}}/{{goal}} days",
+    "grace": "Missing a single day never breaks your streak."
+  },
+  "milestones": {
+    "title": "What you can do",
+    "description": "Only learned items count — not one-off correct answers.",
+    "count": "{{learned}}/{{total}}",
+    "note": "These targets are our proposal, not an official proficiency level.",
+    "items": {
+      "letters": "I recognise every letter in all its positions",
+      "vowels": "I can sound out a voweled word",
+      "numbers": "I read numbers, prices and phone numbers in both digit systems",
+      "signs": "I read common signs without vowel marks",
+      "phrases": "I greet, thank and ask “where / how much” in Gulf Arabic"
+    }
+  },
+  "stages": {
+    "title": "Item status",
+    "description": "Each item goes new → learning → learned and comes back when it is due.",
+    "kind": {
+      "letter": "Letters",
+      "word": "Words",
+      "phrase": "Phrases",
+      "number": "Numbers",
+      "diacritic": "Vowel marks",
+      "contrast": "Sound contrasts",
+      "loan": "Turkish bridges",
+      "false-friend": "False friends"
+    },
+    "empty": "No items yet — they appear here after your first lesson.",
+    "learned": "Learned",
+    "learning": "Learning",
+    "due": "Due"
+  },
+  "dueBanner_one": "{{count}} item is due for review.",
+  "dueBanner_other": "{{count}} items are due for review.",
+  "dueAction": "Go to Today"
 }

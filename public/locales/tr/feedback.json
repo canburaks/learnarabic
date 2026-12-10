@@ -1,0 +1,88 @@
+{
+  "vs": {
+    "chosen": "Seçtiğin",
+    "correct": "Doğrusu",
+    "heard": "Duyduğun"
+  },
+  "dots": {
+    "none": "noktasız",
+    "above_one": "{{count}} nokta üstte",
+    "above_other": "{{count}} nokta üstte",
+    "below_one": "{{count}} nokta altta",
+    "below_other": "{{count}} nokta altta"
+  },
+  "contrast": {
+    "sameSkeleton": "İskeletleri aynı; harfleri yalnızca noktalar ayırır.",
+    "differentSkeleton": "İskeletleri farklı: noktaya değil, gövdenin şekline bak.",
+    "dotCount": "Ayırt eden özellik: nokta sayısı ({{correctDots}} ↔ {{chosenDots}}).",
+    "dotPosition": "Ayırt eden özellik: noktanın yeri ({{correctDots}} ↔ {{chosenDots}}).",
+    "joining": "{{joiner}} soldaki harfe bağlanır; {{loner}} bağlanmaz, ondan sonra yeni bir bağ başlar.",
+    "reinforce": "{{letter}}: {{dots}}."
+  },
+  "position": {
+    "rule": {
+      "isolated": "Yalın biçim: harf tek başına durur, iki yandaki harfe de bağlanmaz.",
+      "initial": "Baş biçim: kelimenin başındadır; yalnızca soldaki (sonraki) harfe bağlanır.",
+      "medial": "Orta biçim: iki harfin arasındadır; hem öncekine hem sonrakine bağlanır.",
+      "final": "Son biçim: öncekine bağlanır ve kelimeyi kapatır."
+    },
+    "mismatch": "Burada {{letter}} harfi {{correct}} biçimini alır; {{chosen}} biçimi başka bir konumda kullanılır.",
+    "nonConnector": "{{letter}} soldaki harfe bağlanmaz; ondan sonra gelen harf yeni bir bağ başlatır.",
+    "afterNonConnector": "Önceki harf ({{previous}}) soldaki harfe bağlanmadığı için bu harf yeniden başlıyor."
+  },
+  "findLetter": {
+    "forms": "Bu kelimede {{letter}} şu biçimde geçiyor: {{positions}}. Biçim değişse de iskelet aynı kalır.",
+    "wrongTap": "Dokunduğun harf {{other}}; aranan {{letter}} değildi.",
+    "missed": "Bazı {{letter}} harflerini bulamadın; yeşil işaretli yerlere bak."
+  },
+  "wordBuilder": {
+    "yours": "Kurduğun",
+    "wrongLetter": "Sağdan {{n}}. harf {{correct}} olmalıydı; sen {{chosen}} seçtin.",
+    "tooShort": "Kelime {{total}} harfli; sen {{count}} harf seçtin.",
+    "tooLong": "Kelime {{total}} harfli; sen {{count}} harf seçtin, fazlası var.",
+    "joinsNote": "Karolar hep yalın biçimdedir; kelimede harfler bağlanıp biçim değiştirir."
+  },
+  "sunMoon": {
+    "youSaid": "{{letter}} harfi için doğru cevap: {{correct}}; sen {{chosen}} seçtin.",
+    "ruleSun": "{{letter}} bir güneş harfi: lâm yutulur ve {{letter}} şeddeyle ikilenir.",
+    "ruleMoon": "{{letter}} bir ay harfi: lâm olduğu gibi okunur, harf ikilenmez.",
+    "sunLetters": "Güneş harfleri"
+  },
+  "diacritic": {
+    "sameMark": "Hareke aynı, harf farklı.",
+    "sameLetter": "Harf aynı, hareke farklı.",
+    "bothDiffer": "Hem harf hem hareke farklı.",
+    "shortLong": "Kısa ünlü tek vuruş, uzun ünlü (â, î, û) iki vuruş sürer.",
+    "rule": {
+      "fatha": "Üstün (fetha): kısa \"a\" sesi.",
+      "kasra": "Esre (kesre): kısa \"i\" sesi.",
+      "damma": "Ötre (damme): kısa \"u\" sesi.",
+      "sukun": "Cezm (sükûn): ünlü yok, harf sessiz biter.",
+      "shadda": "Şedde: harf iki kez okunur (ikilenir).",
+      "tanwin-fath": "Üstün tenvini: kelime sonunda \"-an\".",
+      "tanwin-kasr": "Esre tenvini: kelime sonunda \"-in\".",
+      "tanwin-damm": "Ötre tenvini: kelime sonunda \"-un\".",
+      "madda": "Medde: hemze ve uzun â birlikte.",
+      "dagger-alif": "Hançer elif: yazılmayan uzun â.",
+      "long-a": "Elif uzatması: uzun â, iki vuruş.",
+      "long-i": "Ye uzatması: uzun î, iki vuruş.",
+      "long-u": "Vav uzatması: uzun û, iki vuruş."
+    }
+  },
+  "number": {
+    "digitRule": "Arapça yazı sağdan sola akar ama çok basamaklı sayıların rakamları yine soldan sağa okunur.",
+    "system": "Bunlar Doğu Arap rakamları; tabelalarda bildiğin 0–9 ile yan yana görebilirsin.",
+    "mixup": "Karıştırdığın iki sayı: {{chosen}} ve {{correct}}."
+  },
+  "phrase": {
+    "register": {
+      "msa": "Standart Arapça: yazıda ve resmî durumlarda kullanılır, her yerde anlaşılır.",
+      "gulf": "Körfez Arapçası: BAE'de günlük konuşmada duyarsın.",
+      "both": "Hem standart hem Körfez Arapçasında aynı söylenir."
+    },
+    "differentRegister": "Dikkat: seçtiğin ifade başka bir kayıttan."
+  },
+  "trace": {
+    "reminder": "{{letter}} ({{position}}): {{dots}}. Önce gövdenin şeklini izle; noktalar ayrı işaretlerdir."
+  }
+}

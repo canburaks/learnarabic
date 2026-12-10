@@ -1,5 +1,5 @@
 import { useTranslation } from "next-i18next/pages";
-import { ActivityType } from "@/types/content";
+import { ActivityType, type LetterPosition } from "@/types/content";
 import { Namespace } from "@/config/i18n";
 import { LetterForm } from "@/components/arabic/letter-form";
 import { FORM_TEXT_CLASS } from "@/components/arabic/form-color";
@@ -8,6 +8,7 @@ import { ChoiceGrid } from "@/features/activities/shell/choice-grid";
 import { ActivitySkeleton } from "@/features/activities/shell/activity-skeleton";
 import { SessionPhase, useActivitySession } from "@/features/activities/shell/use-activity-session";
 import type { ActivityComponentProps } from "@/features/activities/types";
+import { PositionRule } from "@/features/activities/shared/explain/position-rule";
 import { generateFormIdentify } from "@/features/activities/form-identify/generate";
 
 /**
@@ -32,9 +33,12 @@ export function FormIdentifyActivity({ params, activityKey, onComplete }: Activi
       type={ActivityType.FormIdentify}
       session={session}
       feedback={
-        <span className="text-muted-foreground text-sm">
-          {t("forms.isPosition", { letter: t(`letters:${q.letter.id}.name`), position: t(`positions.${q.position}`) })}
-        </span>
+        <div className="flex flex-col gap-2">
+          <span className="text-muted-foreground text-sm">
+            {t("forms.isPosition", { letter: t(`letters:${q.letter.id}.name`), position: t(`positions.${q.position}`) })}
+          </span>
+          <PositionRule letter={q.letter} position={q.position} chosen={(session.selectedAnswer as LetterPosition | null) ?? undefined} />
+        </div>
       }
     >
       <div className="flex flex-col items-center gap-8">

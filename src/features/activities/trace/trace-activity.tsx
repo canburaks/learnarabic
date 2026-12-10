@@ -13,6 +13,7 @@ import { PromptCard } from "@/features/activities/shared/prompt-card";
 import { EmptyActivity } from "@/features/activities/shared/empty-activity";
 import { ActivityConfig } from "@/features/activities/shared/constants";
 import type { ActivityComponentProps } from "@/features/activities/types";
+import { TraceReminder } from "@/features/activities/shared/explain/trace-reminder";
 import { generateTrace } from "@/features/activities/trace/generate";
 
 export function TraceActivity({ params, activityKey, onComplete }: ActivityComponentProps<"trace">) {
@@ -40,9 +41,12 @@ export function TraceActivity({ params, activityKey, onComplete }: ActivityCompo
       session={session}
       feedback={
         coverage !== null && (
-          <span className="text-muted-foreground text-sm">
-            {t("trace.coverage", { percent: Math.round(coverage * ActivityConfig.percentBase) })}
-          </span>
+          <div className="flex flex-col gap-2">
+            <span className="text-muted-foreground text-sm">
+              {t("trace.coverage", { percent: Math.round(coverage * ActivityConfig.percentBase) })}
+            </span>
+            <TraceReminder letter={q.letter} position={q.position} isCorrect={session.lastAnswerCorrect === true} />
+          </div>
         )
       }
     >

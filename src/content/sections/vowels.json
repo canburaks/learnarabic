@@ -194,6 +194,52 @@
           }
         },
         {
+          "id": "no-length",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "length-a",
+          "type": "activity",
+          "params": {
+            "activity": "minimal-pair",
+            "params": {
+              "pairIds": [
+                "length-a"
+              ],
+              "rounds": 4
+            }
+          }
+        },
+        {
+          "id": "length-i",
+          "type": "activity",
+          "params": {
+            "activity": "minimal-pair",
+            "params": {
+              "pairIds": [
+                "length-i"
+              ],
+              "rounds": 4
+            }
+          }
+        },
+        {
+          "id": "length-u",
+          "type": "activity",
+          "params": {
+            "activity": "minimal-pair",
+            "params": {
+              "pairIds": [
+                "length-u"
+              ],
+              "rounds": 4
+            }
+          }
+        },
+        {
           "id": "match",
           "type": "activity",
           "params": {
@@ -306,6 +352,19 @@
           "type": "tip",
           "params": {
             "variant": "turkish"
+          }
+        },
+        {
+          "id": "gemination",
+          "type": "activity",
+          "params": {
+            "activity": "minimal-pair",
+            "params": {
+              "pairIds": [
+                "gemination"
+              ],
+              "rounds": 4
+            }
           }
         },
         {

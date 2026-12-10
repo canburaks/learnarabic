@@ -1,9 +1,11 @@
 import { type ItemKind, ItemKind as Kind } from "@/types/content";
 import { LearningConfig } from "@/config/learning";
 import type { MasteryRecord } from "@/stores/progress-store";
+import { isDue, isLearned, strengthOf } from "@/lib/progress/scheduler";
 import { getLetter } from "@/lib/content/letters";
 import { getDiacritic, getNumber, getPhrase } from "@/lib/content/glossary";
 import { getWord } from "@/lib/content/words";
+import { getFalseFriend, getLoan, getMinimalPair } from "@/lib/content/bridges";
 import { PracticeConfig } from "@/features/practice/constants";
 
 export interface WeakItem {
@@ -21,13 +23,16 @@ const EXISTS: Record<ItemKind, (id: string) => boolean> = {
   [Kind.Phrase]: (id) => Boolean(getPhrase(id)),
   [Kind.Number]: (id) => Boolean(getNumber(id)),
   [Kind.Diacritic]: (id) => Boolean(getDiacritic(id)),
+  [Kind.Contrast]: (id) => Boolean(getMinimalPair(id)),
+  [Kind.Loan]: (id) => Boolean(getLoan(id)),
+  [Kind.FalseFriend]: (id) => Boolean(getFalseFriend(id)),
 };
 
 const isKind = (value: string): value is ItemKind => value in EXISTS;
 
 const weaknessOf = (r: MasteryRecord): number => {
   const missRatio = r.attempts > 0 ? 1 - r.correct / r.attempts : 0;
-  return LearningConfig.maxMasteryBox - r.box + missRatio * LearningConfig.weakItemWeight;
+  return 1 - strengthOf(r) + missRatio * LearningConfig.weakItemWeight + (isDue(r) ? 1 : 0);
 };
 
 /** The learner's weakest items from the mastery store, strongest need first, per kind capped. */
@@ -36,7 +41,7 @@ export const collectWeakItems = (mastery: Record<string, MasteryRecord>): WeakIt
   for (const [key, record] of Object.entries(mastery)) {
     const [kind, id, variant] = key.split(":");
     if (!isKind(kind) || !id || !EXISTS[kind](id)) continue;
-    if (record.attempts === 0 || record.box >= LearningConfig.masteredBox) continue;
+    if (record.attempts === 0 || (isLearned(record) && !isDue(record))) continue;
     const identity = `${kind}:${id}`;
     const weakness = weaknessOf(record);
     const known = byItem.get(identity);

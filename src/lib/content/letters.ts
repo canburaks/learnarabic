@@ -34,3 +34,27 @@ export const getAvailablePositions = (letter: Letter): LetterPosition[] =>
 
 export const isNonConnector = (letter: Letter): boolean =>
   letter.joining !== JoiningType.Dual;
+
+/** Letters a learner is likely to confuse with this one: same skeleton family + listed look-alikes. */
+export const getConfusableLetters = (letter: Letter): Letter[] => {
+  const ids = new Set([...getFamilyMembers(letter.family).map((l) => l.id), ...letter.lookalikes]);
+  ids.delete(letter.id);
+  return [...ids].map((id) => BY_ID.get(id)).filter((l): l is Letter => Boolean(l));
+};
+
+/** Structured "what is the difference?" between two letters, for elaborated feedback. */
+export interface LetterDifference {
+  /** Same skeleton family (differ only by dots/marks). */
+  isSameSkeleton: boolean;
+  isDotCountDifferent: boolean;
+  isDotPositionDifferent: boolean;
+  /** One connects forward and the other does not. */
+  isJoiningDifferent: boolean;
+}
+
+export const describeLetterDifference = (correct: Letter, chosen: Letter): LetterDifference => ({
+  isSameSkeleton: correct.family === chosen.family || correct.lookalikes.includes(chosen.id),
+  isDotCountDifferent: correct.dots.count !== chosen.dots.count,
+  isDotPositionDifferent: correct.dots.position !== chosen.dots.position,
+  isJoiningDifferent: isNonConnector(correct) !== isNonConnector(chosen),
+});

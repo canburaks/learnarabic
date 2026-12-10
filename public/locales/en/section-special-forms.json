@@ -33,6 +33,9 @@
         },
         "quiz-find": {
           "title": "Find the hamzated alif"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     },
@@ -112,6 +115,9 @@
         },
         "quiz-predict": {
           "title": "Which form?"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     },

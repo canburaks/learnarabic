@@ -8,7 +8,8 @@ import { SessionPhase, useActivitySession } from "@/features/activities/shell/us
 import { EmptyActivity } from "@/features/activities/shared/empty-activity";
 import type { ActivityComponentProps } from "@/features/activities/types";
 import { generateWordBuilder } from "@/features/activities/word-builder/generate";
-import { WordBuilderQuestionView } from "@/features/activities/word-builder/word-builder-question";
+import { BuilderFeedback } from "@/features/activities/word-builder/builder-feedback";
+import { PICKED_SEPARATOR, WordBuilderQuestionView } from "@/features/activities/word-builder/word-builder-question";
 
 export function WordBuilderActivity({ params, activityKey, onComplete }: ActivityComponentProps<"word-builder">) {
   const { t } = useTranslation(Namespace.Activities);
@@ -26,17 +27,22 @@ export function WordBuilderActivity({ params, activityKey, onComplete }: Activit
       type={ActivityType.WordBuilder}
       session={session}
       feedback={
-        <span className="text-muted-foreground flex items-center gap-2 text-sm">
-          {t("wordBuilder.answerIs")}
-          <ShapedWord text={q.word.voweled} size="base" respectHarakatSetting />
-        </span>
+        <div className="flex flex-col gap-2">
+          <span className="text-muted-foreground flex items-center gap-2 text-sm">
+            {t("wordBuilder.answerIs")}
+            <ShapedWord text={q.word.voweled} size="base" respectHarakatSetting />
+          </span>
+          {session.lastAnswerCorrect === false && session.selectedAnswer && (
+            <BuilderFeedback target={q.target} pickedLetterIds={session.selectedAnswer.split(PICKED_SEPARATOR)} />
+          )}
+        </div>
       }
     >
       <WordBuilderQuestionView
         key={q.id}
         question={q}
         isAnswering={session.phase === SessionPhase.Answering}
-        onSubmit={(isCorrect) => session.submit(isCorrect)}
+        onSubmit={(isCorrect, picked) => session.submit(isCorrect, picked)}
       />
     </ActivityShell>
   );

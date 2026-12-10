@@ -1,7 +1,7 @@
 import type { Difficulty, Letter, LetterPosition } from "@/types/content";
 import { ItemKind, LetterPosition as Pos } from "@/types/content";
 import { LearningConfig } from "@/config/learning";
-import { getAvailablePositions, getCoreLetters, getLetter } from "@/lib/content/letters";
+import { getAvailablePositions, getConfusableLetters, getCoreLetters, getLetter } from "@/lib/content/letters";
 import { itemKey } from "@/lib/progress/item-keys";
 import { pickDistractors, pickOne, shuffle } from "@/features/activities/generators/random";
 import { pickSequence } from "@/features/activities/generators/sequence";
@@ -17,7 +17,9 @@ export interface LetterRecognizeQuestion extends QuestionBase {
 }
 
 const sameLetter = (a: Letter, b: Letter) => a.id === b.id;
-const sameFamily = (a: Letter, b: Letter) => a.family === b.family;
+/** Look-alike lure: same skeleton family or a listed look-alike (ن / ي for ب, ر for د …), in either direction. */
+const isConfusable = (a: Letter, b: Letter) =>
+  getConfusableLetters(b).some((l) => l.id === a.id) || getConfusableLetters(a).some((l) => l.id === b.id);
 const noneSimilar = () => false;
 
 export const generateLetterRecognize = (
@@ -29,8 +31,8 @@ export const generateLetterRecognize = (
   if (letters.length === 0) return [];
   const level = resolveDifficulty(difficulty);
   const pool = [...new Map([...letters, ...getCoreLetters()].map((l) => [l.id, l])).values()];
-  // Normal / hard: look-alike letters (same skeleton family) are the decoys that teach.
-  const isSimilar = isEasy(level) ? noneSimilar : sameFamily;
+  // Normal / hard: look-alike letters (family + listed look-alikes) are the decoys that teach.
+  const isSimilar = isEasy(level) ? noneSimilar : isConfusable;
   const wanted = Math.min(choiceCountFor(level), pool.length);
 
   return pickSequence(
@@ -38,6 +40,8 @@ export const generateLetterRecognize = (
     rounds,
     (l) => l.id,
     (l) => itemKey(ItemKind.Letter, l.id),
+    // Interleave: confusable letters are asked close together rather than in blocks.
+    isEasy(level) ? undefined : isConfusable,
   ).map((letter, i) => {
     const position = isEasy(level) ? Pos.Isolated : pickOne(getAvailablePositions(letter));
     const decoys = pickDistractors(letter, pool, wanted - 1, isSimilar, sameLetter);

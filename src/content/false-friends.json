@@ -1,0 +1,94 @@
+{
+  "friends": [
+    {
+      "id": "musafir",
+      "ar": "مسافر",
+      "voweled": "مُسَافِر",
+      "turkish": "misafir"
+    },
+    {
+      "id": "maktab",
+      "ar": "مكتب",
+      "voweled": "مَكْتَب",
+      "turkish": "mektep"
+    },
+    {
+      "id": "sharab",
+      "ar": "شراب",
+      "voweled": "شَرَاب",
+      "turkish": "şarap"
+    },
+    {
+      "id": "jasad",
+      "ar": "جسد",
+      "voweled": "جَسَد",
+      "turkish": "ceset"
+    },
+    {
+      "id": "hayran",
+      "ar": "حيران",
+      "voweled": "حَيْرَان",
+      "turkish": "hayran"
+    },
+    {
+      "id": "hirs",
+      "ar": "حرص",
+      "voweled": "حِرْص",
+      "turkish": "hırs"
+    },
+    {
+      "id": "masum",
+      "ar": "معصوم",
+      "voweled": "مَعْصُوم",
+      "turkish": "masum"
+    },
+    {
+      "id": "falak",
+      "ar": "فلك",
+      "voweled": "فَلَك",
+      "turkish": "felek"
+    },
+    {
+      "id": "takdim",
+      "ar": "تقديم",
+      "voweled": "تَقْدِيم",
+      "turkish": "takdim"
+    },
+    {
+      "id": "ikhbar",
+      "ar": "إخبار",
+      "voweled": "إِخْبَار",
+      "turkish": "ihbar"
+    },
+    {
+      "id": "farz",
+      "ar": "فرض",
+      "voweled": "فَرْض",
+      "turkish": "farz"
+    },
+    {
+      "id": "farah",
+      "ar": "فرح",
+      "voweled": "فَرَح",
+      "turkish": "ferah"
+    },
+    {
+      "id": "muwazzaf",
+      "ar": "موظف",
+      "voweled": "مُوَظَّف",
+      "turkish": "muvazzaf"
+    },
+    {
+      "id": "ashya",
+      "ar": "أشياء",
+      "voweled": "أَشْيَاء",
+      "turkish": "eşya"
+    },
+    {
+      "id": "talaba",
+      "ar": "طلبة",
+      "voweled": "طَلَبَة",
+      "turkish": "talebe"
+    }
+  ]
+}

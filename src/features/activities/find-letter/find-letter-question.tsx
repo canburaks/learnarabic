@@ -16,11 +16,13 @@ import type { FindLetterQuestion } from "@/features/activities/find-letter/gener
 import { useIsActivityActive } from "@/features/activities/shell/activity-active-context";
 
 const KEY_CHECK = "Enter";
+export const WRONG_TAP_SEPARATOR = ",";
 
 interface FindLetterQuestionViewProps {
   question: FindLetterQuestion;
   isAnswering: boolean;
-  onSubmit: (isCorrect: boolean) => void;
+  /** `wrongIndexes`: cluster ids of non-target taps, joined by `WRONG_TAP_SEPARATOR` (null when none). */
+  onSubmit: (isCorrect: boolean, wrongIndexes: string | null) => void;
 }
 
 /** One word: the learner taps every occurrence of the target letter. */
@@ -32,14 +34,15 @@ export function FindLetterQuestionView({ question, isAnswering, onSubmit }: Find
   const targets = new Set(question.targetIndexes);
   const isComplete = found.size === targets.size;
 
-  const check = () => onSubmit(wrong.size === 0 && isComplete);
+  const wrongIds = wrong.size > 0 ? [...wrong].join(WRONG_TAP_SEPARATOR) : null;
+  const check = () => onSubmit(wrong.size === 0 && isComplete, wrongIds);
 
   const tap = (index: number) => {
     if (!isAnswering || found.has(index)) return;
     if (targets.has(index)) {
       const nextFound = new Set(found).add(index);
       setFound(nextFound);
-      if (nextFound.size === targets.size) onSubmit(wrong.size === 0);
+      if (nextFound.size === targets.size) onSubmit(wrong.size === 0, wrongIds);
       return;
     }
     setWrong(new Set(wrong).add(index));

@@ -140,6 +140,76 @@
       "title": "Trace the letter",
       "instruction": "Draw over the letter with your finger.",
       "description": "Trace along the guide; the area you cover is scored."
+    },
+    "minimal-pair": {
+      "title": "Tell sounds apart",
+      "instruction": "Listen and pick the syllable you heard.",
+      "description": "س/ص, short vs long vowels, single vs doubled consonants: train your ear for contrasts Turkish does not have."
+    },
+    "write-recall": {
+      "title": "Write from memory",
+      "instruction": "Draw the letter on the blank pad, no guide.",
+      "description": "Draw the letter from memory, compare with the model and rate yourself."
+    },
+    "reverse-loan": {
+      "title": "Which letter?",
+      "instruction": "Find the Arabic letter behind the highlighted sound in the Turkish word.",
+      "description": "In Turkish words of Arabic origin, which letter turned into which sound?"
+    },
+    "false-friend": {
+      "title": "False friends",
+      "instruction": "What does this Arabic word really mean?",
+      "description": "Do not fall for Arabic words that look like Turkish ones but mean something else."
+    },
+    "sign-read": {
+      "title": "Read the sign",
+      "instruction": "Read the unvoweled sign and pick its meaning.",
+      "description": "Read words without vowel marks, the way you will see them in Abu Dhabi."
     }
+  },
+  "minimalPair": {
+    "askAudio": "Which one did you hear?",
+    "askCue": "Which syllable fits this description?",
+    "play": "Play sound",
+    "noAudioNote": "No Arabic voice on this device. This is a sound-knowledge check, not listening practice: you match the description to the syllable.",
+    "targetSide": "This was the target",
+    "yourChoice": "Your choice"
+  },
+  "writeRecall": {
+    "ask": "Write the \"{{position}}\" form of {{letter}}",
+    "hint": "Draw from memory. Press Check when done; the model appears over your drawing.",
+    "selfRate": "Compare your drawing with the model. How did it go?",
+    "gotIt": "I got it",
+    "notYet": "Not yet",
+    "model": "{{letter}}, {{position}} form",
+    "coverage": "Your drawing covered {{percent}}% of the model.",
+    "lowCoverageNote": "Coverage looked low; look at the model once more and compare the shape.",
+    "notYetNote": "No problem: study the model, this letter will come back soon."
+  },
+  "reverseLoan": {
+    "ask": "Which Arabic letter hides behind the Turkish \"{{sound}}\" sound?",
+    "source": "Turkish \"{{turkish}}\" comes from an Arabic word; the highlighted sound is the letter {{letter}}.",
+    "merged": "Turkish merged {{chosen}} and {{correct}} into one \"{{sound}}\" sound; in Arabic they are different sounds.",
+    "sounds": {
+      "z": "z",
+      "s": "s",
+      "h": "h",
+      "t": "t",
+      "k": "k",
+      "d": "d",
+      "glottal": "a / e (glottal sound)"
+    }
+  },
+  "falseFriend": {
+    "ask": "What does this word mean in Arabic?",
+    "lookalike": "In Turkish \"{{turkish}}\" = {{turkishMeaning}}",
+    "compare": "In Turkish \"{{turkish}}\" means {{turkishMeaning}}; in Arabic this word means {{arabicMeaning}}.",
+    "trapPicked": "You picked the Turkish meaning; that is exactly the trap."
+  },
+  "signRead": {
+    "ask": "What does the sign say?",
+    "onSign": "English line on the sign: {{text}}",
+    "youPicked": "You picked: {{meaning}}.",
+    "voweledNote": "Signs do not print vowel marks; the voweled form above only shows how it is read."
   }
 }

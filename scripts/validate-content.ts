@@ -9,11 +9,13 @@
  *  - words/phrases: vowelled text strips to the unvowelled text
  *  - numbers: Eastern digits match the numeric value
  *  - curriculum: every referenced id exists; every lesson/block has its text
+ *  - bridges: minimal pairs, Turkish loans and false friends are consistent
+ *  - letters: dots / look-alikes are valid; the hard letters explain articulation (strict)
  */
 import fs from "node:fs";
 import path from "node:path";
 import { LOCALES, Namespace, sectionNamespace } from "@/config/i18n";
-import { ActivityType, BlockType, JoiningType, type LessonBlock, LETTER_POSITIONS } from "@/types/content";
+import { ActivityType, BlockType, ContrastKind, DotPosition, JoiningType, type LessonBlock, LETTER_POSITIONS } from "@/types/content";
 import { getAllLetters, getLetter } from "@/lib/content/letters";
 import { getAllWords, getWord, wordNamespace, WORD_COLLECTIONS } from "@/lib/content/words";
 import {
@@ -25,6 +27,15 @@ import {
   getPhrase,
 } from "@/lib/content/glossary";
 import { getSections } from "@/lib/content/curriculum";
+import {
+  getAllFalseFriends,
+  getAllLoans,
+  getAllMinimalPairs,
+  getFalseFriend,
+  getLoan,
+  getMinimalPair,
+  getSoundGroups,
+} from "@/lib/content/bridges";
 import { findLetterPositions } from "@/lib/arabic/shaping";
 import { stripDiacritics } from "@/lib/arabic/unicode";
 
@@ -92,6 +103,9 @@ for (const ns of nsFiles) {
 /* ── 2. Letters ── */
 const LETTER_REQUIRED = ["name"];
 const LETTER_REQUIRED_STRICT = ["sound", "turkishHint", "tip"];
+/** CURRICULUM.md §2.6: the nine letters Turkish speakers substitute need an articulation note. */
+const ARTICULATION_REQUIRED = ["sad", "dad", "tta", "zza", "ayn", "hha", "kha", "ghayn", "qaf"];
+const DOT_POSITIONS = new Set<string>(Object.values(DotPosition));
 const letterIds = new Set<string>();
 for (const l of getAllLetters()) {
   if (letterIds.has(l.id)) err(`letters: duplicate id ${l.id}`);
@@ -116,6 +130,15 @@ for (const l of getAllLetters()) {
     if (!found.includes(pos as (typeof found)[number]))
       err(`letters/${l.id}: "${word.ar}" (${wordId}) has ${l.id} at [${found.join(", ") || "nowhere"}], not ${pos}`);
   }
+  if (!l.dots || ![0, 1, 2, 3].includes(l.dots.count) || !DOT_POSITIONS.has(l.dots.position))
+    err(`letters/${l.id}: invalid dots ${JSON.stringify(l.dots)}`);
+  else if ((l.dots.count === 0) !== (l.dots.position === DotPosition.None))
+    err(`letters/${l.id}: dots count ${l.dots.count} does not match position "${l.dots.position}"`);
+  for (const other of l.lookalikes ?? []) {
+    if (other === l.id) err(`letters/${l.id}: lists itself as a look-alike`);
+    else if (!getLetter(other)) err(`letters/${l.id}: unknown look-alike "${other}"`);
+  }
+  if (ARTICULATION_REQUIRED.includes(l.id)) requireKey(Namespace.Letters, `${l.id}.articulation`, `letters/${l.id}`, true);
   if (l.isCore) {
     for (const pos of LETTER_POSITIONS) {
       if (l.forms[pos] && !l.examples[pos]) warn(`letters/${l.id}: no example word for ${pos}`);
@@ -130,6 +153,7 @@ for (const w of getAllWords()) {
   wordIds.add(w.id);
   if (stripDiacritics(w.voweled).normalize("NFC") !== w.ar.normalize("NFC"))
     err(`words/${w.id}: voweled "${w.voweled}" does not strip to "${w.ar}"`);
+  if (w.signEn !== undefined && !w.signEn.trim()) err(`words/${w.id}: signEn is empty`);
   const ns = wordNamespace(w.collection);
   requireKey(ns, `${w.id}.meaning`, `words/${w.id}`);
   requireKey(ns, `${w.id}.translit`, `words/${w.id}`);
@@ -166,6 +190,64 @@ for (const p of getAllPhrases()) {
   if (p.replyId && !getPhrase(p.replyId)) err(`phrases/${p.id}: replyId "${p.replyId}" does not exist`);
   requireKey(Namespace.Phrases, `${p.id}.meaning`, `phrases/${p.id}`);
   requireKey(Namespace.Phrases, `${p.id}.translit`, `phrases/${p.id}`);
+}
+// Meanings are answer choices (phrase-match): two identical meanings = two "correct" options.
+for (const lng of LOCALES) {
+  const seen = new Map<string, string>();
+  for (const [id, entry] of Object.entries(loadNs(lng, Namespace.Phrases) ?? {})) {
+    const meaning = String((entry as Json).meaning ?? "").trim().toLowerCase();
+    if (!meaning) continue;
+    const other = seen.get(meaning);
+    if (other) warn(`phrases: ${lng} meaning of "${id}" duplicates "${other}" (ambiguous answer choice)`);
+    else seen.set(meaning, id);
+  }
+}
+
+/* ── 4b. Bridges & contrasts ── */
+const CONTRAST_KINDS = new Set<string>(Object.values(ContrastKind));
+const MIN_PAIR_ROWS = 3;
+uniq("minimal-pairs", getAllMinimalPairs().map((m) => m.id));
+for (const m of getAllMinimalPairs()) {
+  const where = `minimal-pairs/${m.id}`;
+  if (!CONTRAST_KINDS.has(m.kind)) err(`${where}: unknown kind "${m.kind}"`);
+  if (m.kind === ContrastKind.Letter) {
+    if (!m.letterIds || m.letterIds.length !== 2) err(`${where}: letter contrast needs exactly 2 letterIds`);
+    else m.letterIds.forEach((id) => !getLetter(id) && err(`${where}: unknown letter "${id}"`));
+  }
+  if (m.rows.length < MIN_PAIR_ROWS) warn(`${where}: has ${m.rows.length} rows (≥ ${MIN_PAIR_ROWS} recommended)`);
+  m.rows.forEach(([a, b], i) => {
+    if (!a?.trim() || !b?.trim()) err(`${where}: row ${i} has an empty side`);
+    else if (a.normalize("NFC") === b.normalize("NFC")) err(`${where}: row ${i} sides are identical`);
+  });
+  ["title", "a", "b"].forEach((f) => requireKey(Namespace.Contrasts, `${m.id}.${f}`, where));
+}
+
+const soundGroups = getSoundGroups();
+for (const [sound, ids] of Object.entries(soundGroups)) {
+  if (ids.length < 2) err(`loans: sound group "${sound}" needs ≥ 2 letters`);
+  ids.forEach((id) => !getLetter(id) && err(`loans: sound group "${sound}" has unknown letter "${id}"`));
+}
+uniq("loans", getAllLoans().map((l) => l.id));
+for (const loan of getAllLoans()) {
+  const where = `loans/${loan.id}`;
+  if (stripDiacritics(loan.voweled).normalize("NFC") !== loan.ar.normalize("NFC")) err(`${where}: voweled does not strip to ar`);
+  const letter = getLetter(loan.letterId);
+  if (!letter) err(`${where}: unknown letter "${loan.letterId}"`);
+  else if (!loan.ar.includes(letter.char)) err(`${where}: "${loan.ar}" does not contain ${letter.char}`);
+  const group = soundGroups[loan.sound];
+  if (!group) err(`${where}: unknown sound group "${loan.sound}"`);
+  else if (!group.includes(loan.letterId)) err(`${where}: ${loan.letterId} is not in sound group "${loan.sound}"`);
+  const [start, end] = loan.highlight;
+  if (!(start >= 0 && end > start && end <= loan.turkish.length)) err(`${where}: highlight [${start}, ${end}) is outside "${loan.turkish}"`);
+}
+
+uniq("false-friends", getAllFalseFriends().map((f) => f.id));
+for (const f of getAllFalseFriends()) {
+  const where = `false-friends/${f.id}`;
+  if (stripDiacritics(f.voweled).normalize("NFC") !== f.ar.normalize("NFC")) err(`${where}: voweled does not strip to ar`);
+  if (!f.turkish.trim()) err(`${where}: turkish look-alike is empty`);
+  requireKey(Namespace.FalseFriends, `${f.id}.arabicMeaning`, where);
+  requireKey(Namespace.FalseFriends, `${f.id}.turkishMeaning`, where);
 }
 
 /* ── 5. Curriculum ── */
@@ -259,6 +341,8 @@ const checkBlock = (where: string, block: LessonBlock, ns: string, lessonId: str
             phrase: (id) => Boolean(getPhrase(id)),
             number: (id) => Boolean(getNumber(id)),
             diacritic: (id) => Boolean(getDiacritic(id)),
+            loan: (id) => Boolean(getLoan(id)),
+            "false-friend": (id) => Boolean(getFalseFriend(id)),
           };
           if (!exists[kind]) err(`${where}: listen-pick unknown itemKind "${kind}"`);
           else checkIds(where, kind, list("itemIds"), exists[kind]);
@@ -266,6 +350,21 @@ const checkBlock = (where: string, block: LessonBlock, ns: string, lessonId: str
         }
         case ActivityType.Trace:
           checkIds(where, "letter", [ap.letterId as string], isLetter);
+          break;
+        case ActivityType.MinimalPair:
+          checkIds(where, "minimal pair", list("pairIds"), (id) => Boolean(getMinimalPair(id)));
+          break;
+        case ActivityType.WriteRecall:
+          checkIds(where, "letter", list("letterIds"), isLetter);
+          break;
+        case ActivityType.ReverseLoan:
+          checkIds(where, "loan", list("loanIds"), (id) => Boolean(getLoan(id)));
+          break;
+        case ActivityType.FalseFriend:
+          checkIds(where, "false friend", list("friendIds"), (id) => Boolean(getFalseFriend(id)));
+          break;
+        case ActivityType.SignRead:
+          checkIds(where, "word", list("wordIds"), isWord);
           break;
       }
       break;

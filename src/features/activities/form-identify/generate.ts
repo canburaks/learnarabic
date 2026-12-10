@@ -19,13 +19,18 @@ export const generateFormIdentify = (letterIds: string[], rounds: number = Learn
   if (pairs.length === 0) return [];
   const questions: FormIdentifyQuestion[] = [];
   let previous: string | undefined;
+  let previousLetterId: string | undefined;
   for (let i = 0; i < rounds; i++) {
     // Adaptive: weak letter/position pairs come up more; avoid immediate repeats.
-    const candidates = pairs.filter((p) => `${p.letter.id}:${p.position}` !== previous);
+    // Interleave letters: prefer a different letter than the last question (then a different pair).
+    const otherLetters = pairs.filter((p) => p.letter.id !== previousLetterId);
+    const otherPairs = pairs.filter((p) => `${p.letter.id}:${p.position}` !== previous);
+    const candidates = otherLetters.length ? otherLetters : otherPairs;
     const { letter, position } = weightedPick(candidates.length ? candidates : pairs, (p) =>
       masteryWeight(itemKey(ItemKind.Letter, p.letter.id, p.position)),
     );
     previous = `${letter.id}:${position}`;
+    previousLetterId = letter.id;
     questions.push({
       id: `${i}-${letter.id}-${position}`,
       itemKey: itemKey(ItemKind.Letter, letter.id, position),

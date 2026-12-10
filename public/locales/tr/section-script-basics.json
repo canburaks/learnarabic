@@ -144,8 +144,8 @@
     "first-vowels": {
       "title": "İlk ünlü işaretleri",
       "summary": "Üstün, esre ve ötre ile harfleri sesli oku: بَ بِ بُ.",
-      "goals": "Üstün, esre ve ötre işaretlerini tanıyacaksın.\nبَ بِ بُ gibi bir heceyi sesli okuyabileceksin.\nا و ي harflerinin ünlüyü uzattığını öğreneceksin.",
-      "recap": "Üç kısa ünlü işareti: üstün a, esre i, ötre u. Tuzak: esre harfin altına, üstün ve ötre üstüne gelir; karıştırma. Hatırlatma: ا و ي ünlüyü uzatır (â, î, û).",
+      "goals": "Üstün, esre ve ötre işaretlerini tanıyacaksın.\nبَ بِ بُ gibi bir heceyi sesli okuyabileceksin.\nا و ي harflerinin ünlüyü uzattığını ve بَ ile بَا'yı kulakla ayırabileceğini göreceksin.",
+      "recap": "Üç kısa ünlü işareti: üstün a, esre i, ötre u. Tuzak: esre harfin altına, üstün ve ötre üstüne gelir; karıştırma. Hatırlatma: ا و ي ünlüyü uzatır (â, î, û). Kulak: kısa ünlü bir an, uzun ünlü iki an sürer; Türkçede bu fark yok, Arapçada anlam değiştirir.",
       "blocks": {
         "intro": {
           "title": "Harfler ünsüzdür, işaretler ses katar",
@@ -178,6 +178,13 @@
         },
         "quiz-all": {
           "title": "Heceyi oku"
+        },
+        "tip-length": {
+          "title": "Kısa ile uzun ünlü",
+          "body": "Türkçede \"kapı\" ile \"kâfi\" arasında olduğu gibi bir uzunluk farkı yoktur; Arapçada vardır ve anlamı değiştirir: bir an sürerse kısa, iki kat sürerse uzundur. Aşağıdaki alıştırmada kulağını bu farka alıştır; seslendirme yoksa harekeye bakarak karar ver."
+        },
+        "quiz-length": {
+          "title": "Kısa mı uzun mu?"
         }
       }
     },

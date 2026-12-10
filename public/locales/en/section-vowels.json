@@ -78,6 +78,18 @@
         },
         "build": {
           "title": "Build the word"
+        },
+        "no-length": {
+          "body": "Turkish does not use vowel length to tell words apart; Arabic does. كَتَبَ (kataba, \"he wrote\") and كَاتَبَ (kātaba, \"he corresponded with\") differ only in length. You need to train your ear for long vowels; practise with the pairs below."
+        },
+        "length-a": {
+          "title": "Short a or long ā?"
+        },
+        "length-i": {
+          "title": "Short i or long ī?"
+        },
+        "length-u": {
+          "title": "Short u or long ū?"
         }
       }
     },
@@ -114,6 +126,9 @@
         },
         "listen": {
           "title": "Listen and pick"
+        },
+        "gemination": {
+          "title": "Single or doubled? (shadda)"
         }
       }
     },

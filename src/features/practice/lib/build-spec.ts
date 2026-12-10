@@ -1,5 +1,8 @@
 import { type ActivitySpec, ActivityType, type Difficulty, ItemKind } from "@/types/content";
 import { getAllDiacritics, getAllNumbers, getAllPhrases } from "@/lib/content/glossary";
+import { getAllFalseFriends, getAllLoans, getAllMinimalPairs } from "@/lib/content/bridges";
+import { getAllWords } from "@/lib/content/words";
+import { WordTag } from "@/types/content";
 import { sunMoonWords, wordsContainingLetter, wordsWithinLetters } from "@/features/practice/lib/content-sets";
 
 /** What the learner chose in the configuration panel. */
@@ -26,6 +29,12 @@ const listenIds = (s: PracticeSelection): string[] => {
       return ids(getAllNumbers());
     case ItemKind.Diacritic:
       return ids(getAllDiacritics());
+    case ItemKind.Loan:
+      return ids(getAllLoans());
+    case ItemKind.FalseFriend:
+      return ids(getAllFalseFriends());
+    case ItemKind.Contrast:
+      return [];
   }
 };
 
@@ -72,5 +81,23 @@ export const buildPracticeSpec = (type: ActivityType, s: PracticeSelection): Act
     }
     case ActivityType.Trace:
       return s.singleLetterId ? { activity: type, params: { letterId: s.singleLetterId } } : null;
+    case ActivityType.MinimalPair: {
+      const pairIds = ids(getAllMinimalPairs());
+      return pairIds.length > 0 ? { activity: type, params: { ...base, pairIds } } : null;
+    }
+    case ActivityType.WriteRecall:
+      return s.letterIds.length > 0 ? { activity: type, params: { ...base, letterIds: s.letterIds } } : null;
+    case ActivityType.ReverseLoan: {
+      const loanIds = ids(getAllLoans());
+      return loanIds.length > 0 ? { activity: type, params: { ...base, loanIds } } : null;
+    }
+    case ActivityType.FalseFriend: {
+      const friendIds = ids(getAllFalseFriends());
+      return friendIds.length > 0 ? { activity: type, params: { ...base, friendIds } } : null;
+    }
+    case ActivityType.SignRead: {
+      const wordIds = ids(getAllWords().filter((w) => w.tags.includes(WordTag.Sign)));
+      return wordIds.length > 1 ? { activity: type, params: { ...base, wordIds } } : null;
+    }
   }
 };

@@ -113,6 +113,36 @@
               "rounds": 5
             }
           }
+        },
+        {
+          "id": "quiz-loans",
+          "type": "activity",
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "tarih",
+                "tamam",
+                "sabit",
+                "servet"
+              ],
+              "rounds": 5
+            }
+          }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "alif",
+                "ta",
+                "tha"
+              ]
+            }
+          }
         }
       ]
     },
@@ -233,6 +263,19 @@
               "rounds": 5
             }
           }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "nun",
+                "ya"
+              ]
+            }
+          }
         }
       ]
     },
@@ -281,6 +324,19 @@
               "hha",
               "kha"
             ]
+          }
+        },
+        {
+          "id": "quiz-sounds",
+          "type": "activity",
+          "params": {
+            "activity": "minimal-pair",
+            "params": {
+              "pairIds": [
+                "hha-kha"
+              ],
+              "rounds": 5
+            }
           }
         },
         {
@@ -350,6 +406,36 @@
                 "shaykh"
               ],
               "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-loans",
+          "type": "activity",
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "hayat",
+                "hesap",
+                "haber",
+                "hayir"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "jim",
+                "hha",
+                "kha"
+              ]
             }
           }
         }
@@ -469,6 +555,35 @@
               "rounds": 5
             }
           }
+        },
+        {
+          "id": "quiz-loans",
+          "type": "activity",
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "dua",
+                "dunya",
+                "zikir",
+                "zeka"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "dal",
+                "dhal"
+              ]
+            }
+          }
         }
       ]
     },
@@ -535,6 +650,19 @@
           }
         },
         {
+          "id": "quiz-sounds",
+          "type": "activity",
+          "params": {
+            "activity": "minimal-pair",
+            "params": {
+              "pairIds": [
+                "zay-dhal"
+              ],
+              "rounds": 5
+            }
+          }
+        },
+        {
           "id": "anatomy",
           "type": "word-anatomy",
           "params": {
@@ -593,6 +721,20 @@
                 "zawj"
               ],
               "rounds": 5
+            }
+          }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "ra",
+                "zay",
+                "waw"
+              ]
             }
           }
         }
@@ -711,6 +853,19 @@
               "rounds": 5
             }
           }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "sin",
+                "shin"
+              ]
+            }
+          }
         }
       ]
     },
@@ -766,6 +921,20 @@
               "sad",
               "dad"
             ]
+          }
+        },
+        {
+          "id": "quiz-sounds",
+          "type": "activity",
+          "params": {
+            "activity": "minimal-pair",
+            "params": {
+              "pairIds": [
+                "sin-sad",
+                "dal-dad"
+              ],
+              "rounds": 8
+            }
           }
         },
         {
@@ -829,6 +998,39 @@
               "rounds": 5
             }
           }
+        },
+        {
+          "id": "quiz-loans",
+          "type": "activity",
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "sabir",
+                "sahip",
+                "sihhat",
+                "sabah",
+                "ramazan",
+                "zabita",
+                "ziyafet",
+                "darbe"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "sad",
+                "dad"
+              ]
+            }
+          }
         }
       ]
     },
@@ -884,6 +1086,21 @@
               "zza",
               "sad"
             ]
+          }
+        },
+        {
+          "id": "quiz-sounds",
+          "type": "activity",
+          "params": {
+            "activity": "minimal-pair",
+            "params": {
+              "pairIds": [
+                "ta-tta",
+                "dhal-zza",
+                "zay-zza"
+              ],
+              "rounds": 8
+            }
           }
         },
         {
@@ -947,6 +1164,38 @@
               "rounds": 5
             }
           }
+        },
+        {
+          "id": "quiz-loans",
+          "type": "activity",
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "tabip",
+                "tabiat",
+                "tayyare",
+                "zulum",
+                "nazar",
+                "zarf",
+                "zaman"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "tta",
+                "zza"
+              ]
+            }
+          }
         }
       ]
     },
@@ -1001,6 +1250,21 @@
               "ayn",
               "ghayn"
             ]
+          }
+        },
+        {
+          "id": "quiz-sounds",
+          "type": "activity",
+          "params": {
+            "activity": "minimal-pair",
+            "params": {
+              "pairIds": [
+                "hamza-ayn",
+                "ayn-ghayn",
+                "ghayn-kha"
+              ],
+              "rounds": 8
+            }
           }
         },
         {
@@ -1062,6 +1326,36 @@
                 "dimagh"
               ],
               "rounds": 5
+            }
+          }
+        },
+        {
+          "id": "quiz-loans",
+          "type": "activity",
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "ilim",
+                "adalet",
+                "saat",
+                "garip",
+                "gurbet"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "ayn",
+                "ghayn"
+              ]
             }
           }
         }
@@ -1181,6 +1475,34 @@
               "rounds": 5
             }
           }
+        },
+        {
+          "id": "quiz-loans",
+          "type": "activity",
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "kalem",
+                "kader",
+                "kalp"
+              ],
+              "rounds": 5
+            }
+          }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "fa",
+                "qaf"
+              ]
+            }
+          }
         }
       ]
     },
@@ -1236,6 +1558,19 @@
               "qaf",
               "lam"
             ]
+          }
+        },
+        {
+          "id": "quiz-sounds",
+          "type": "activity",
+          "params": {
+            "activity": "minimal-pair",
+            "params": {
+              "pairIds": [
+                "kaf-qaf"
+              ],
+              "rounds": 6
+            }
           }
         },
         {
@@ -1299,6 +1634,35 @@
               "rounds": 5
             }
           }
+        },
+        {
+          "id": "quiz-loans",
+          "type": "activity",
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "kitap",
+                "katip",
+                "kalem",
+                "kader"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "kaf",
+                "lam"
+              ]
+            }
+          }
         }
       ]
     },
@@ -1355,6 +1719,19 @@
               "fa",
               "qaf"
             ]
+          }
+        },
+        {
+          "id": "quiz-sounds",
+          "type": "activity",
+          "params": {
+            "activity": "minimal-pair",
+            "params": {
+              "pairIds": [
+                "ha-hha"
+              ],
+              "rounds": 6
+            }
           }
         },
         {
@@ -1416,6 +1793,35 @@
                 "samaa"
               ],
               "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-loans",
+          "type": "activity",
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "hediye",
+                "hilal",
+                "hayat",
+                "haber"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-recall",
+          "type": "activity",
+          "params": {
+            "activity": "write-recall",
+            "params": {
+              "letterIds": [
+                "mim",
+                "ha"
+              ]
             }
           }
         }

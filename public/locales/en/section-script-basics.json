@@ -144,8 +144,8 @@
     "first-vowels": {
       "title": "The first vowel marks",
       "summary": "Sound out letters with üstün, esre and ötre (fatha, kasra, damma): بَ بِ بُ.",
-      "goals": "You will recognise the üstün, esre and ötre marks (fatha, kasra, damma).\nYou will be able to sound out a syllable such as بَ بِ بُ.\nYou will learn that ا و ي lengthen a vowel.",
-      "recap": "Three short vowel marks: üstün a, esre i, ötre u. Trap: the esre sits below the letter, üstün and ötre above it; do not mix them up. Memory hook: ا و ي lengthen the vowel (â, î, û).",
+      "goals": "You will recognise the üstün, esre and ötre marks (fatha, kasra, damma).\nYou will be able to sound out a syllable such as بَ بِ بُ.\nYou will learn that ا و ي lengthen a vowel and hear بَ versus بَا.",
+      "recap": "Three short vowel marks: üstün a, esre i, ötre u. Trap: the esre sits below the letter, üstün and ötre above it; do not mix them up. Memory hook: ا و ي lengthen the vowel (â, î, û). Ear: a short vowel lasts one beat, a long one two; Turkish has no such contrast, Arabic uses it to change meaning.",
       "blocks": {
         "intro": {
           "title": "Letters are consonants, marks add sound",
@@ -178,6 +178,13 @@
         },
         "quiz-all": {
           "title": "Read the syllable"
+        },
+        "tip-length": {
+          "title": "Short vs long vowels",
+          "body": "Turkish has no length contrast like this; Arabic does, and it changes meaning: one beat is short, two beats is long. Use the exercise below to train your ear; if there is no audio, decide from the marks."
+        },
+        "quiz-length": {
+          "title": "Short or long?"
         }
       }
     },

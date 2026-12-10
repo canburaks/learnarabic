@@ -1,9 +1,11 @@
 import type { Difficulty, ItemKind } from "@/types/content";
+import { ItemKind as Kind } from "@/types/content";
 import { LearningConfig } from "@/config/learning";
+import { getConfusableLetters, getLetter } from "@/lib/content/letters";
 import { itemKey } from "@/lib/progress/item-keys";
 import { pickDistractors, shuffle } from "@/features/activities/generators/random";
 import { pickSequence } from "@/features/activities/generators/sequence";
-import { choiceCountFor, resolveDifficulty } from "@/features/activities/shared/difficulty";
+import { choiceCountFor, isEasy, resolveDifficulty } from "@/features/activities/shared/difficulty";
 import { type ListenItem, listenPoolFor, resolveListenItem } from "@/features/activities/listen-pick/items";
 import type { QuestionBase } from "@/features/activities/types";
 
@@ -22,7 +24,14 @@ export const generateListenPick = (
   // Choices are Arabic strings: ids and spellings must both be unique.
   const pool = [...new Map(listenPoolFor(kind).map((i) => [i.arabic, i])).values()];
   if (items.length === 0 || pool.length < 2) return [];
-  const wanted = Math.min(choiceCountFor(resolveDifficulty(difficulty)), pool.length);
+  const level = resolveDifficulty(difficulty);
+  const wanted = Math.min(choiceCountFor(level), pool.length);
+  // Letters (normal / hard): choices are glyphs, so look-alike letters are the lures that teach.
+  const isConfusableLetter = (a: ListenItem, b: ListenItem) => {
+    const letter = getLetter(b.id);
+    return Boolean(letter) && getConfusableLetters(letter!).some((l) => l.id === a.id);
+  };
+  const isSimilar = kind === Kind.Letter && !isEasy(level) ? isConfusableLetter : () => false;
 
   return pickSequence(
     items,
@@ -33,6 +42,6 @@ export const generateListenPick = (
     id: `${idx}-${target.id}`,
     itemKey: itemKey(kind, target.id),
     target,
-    choices: shuffle([target, ...pickDistractors(target, pool, wanted - 1, () => false, (a, b) => a.id === b.id || a.arabic === b.arabic)]),
+    choices: shuffle([target, ...pickDistractors(target, pool, wanted - 1, isSimilar, (a, b) => a.id === b.id || a.arabic === b.arabic)]),
   }));
 };

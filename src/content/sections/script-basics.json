@@ -409,6 +409,26 @@
           "params": {}
         },
         {
+          "id": "tip-length",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "quiz-length",
+          "type": "activity",
+          "params": {
+            "activity": "minimal-pair",
+            "params": {
+              "pairIds": [
+                "length-a"
+              ],
+              "rounds": 5
+            }
+          }
+        },
+        {
           "id": "tip-signs",
           "type": "tip",
           "params": {

@@ -11,8 +11,8 @@ import { SessionPhase, useActivitySession } from "@/features/activities/shell/us
 import { PromptCard } from "@/features/activities/shared/prompt-card";
 import { EmptyActivity } from "@/features/activities/shared/empty-activity";
 import { WordCaption } from "@/features/activities/shared/word-caption";
-import { SHADDA } from "@/features/activities/shared/constants";
 import type { ActivityComponentProps } from "@/features/activities/types";
+import { SunMoonRule } from "@/features/activities/shared/explain/sun-moon-rule";
 import { SunMoonBin, generateSunMoonSort } from "@/features/activities/sun-moon-sort/generate";
 
 const BIN_ICON = { [SunMoonBin.Sun]: SunIcon, [SunMoonBin.Moon]: MoonIcon } as const;
@@ -29,7 +29,6 @@ export function SunMoonSortActivity({ params, activityKey, onComplete }: Activit
   const q = session.current;
   if (!session.isReady) return <ActivitySkeleton />;
   if (!q) return <EmptyActivity />;
-  const letterName = t(`letters:${q.letter.id}.name`);
   const isAnswering = session.phase === SessionPhase.Answering;
 
   return (
@@ -37,20 +36,7 @@ export function SunMoonSortActivity({ params, activityKey, onComplete }: Activit
       type={ActivityType.SunMoonSort}
       session={session}
       feedback={
-        <div className="text-muted-foreground flex flex-col gap-1 text-sm">
-          <span className="flex flex-wrap items-center gap-2">
-            <ArabicText text={q.letter.char} size="base" />
-            <span>{t(q.answer === SunMoonBin.Sun ? "sunMoon.isSun" : "sunMoon.isMoon", { letter: letterName })}</span>
-          </span>
-          {q.answer === SunMoonBin.Sun ? (
-            <span className="flex flex-wrap items-center gap-2">
-              <ArabicText text={q.letter.char + SHADDA} size="base" />
-              <span>{t("sunMoon.explainSun", { letter: letterName })}</span>
-            </span>
-          ) : (
-            <span>{t("sunMoon.explainMoon")}</span>
-          )}
-        </div>
+        <SunMoonRule letter={q.letter} answer={q.answer} chosen={(session.selectedAnswer as SunMoonBin | null) ?? undefined} />
       }
     >
       <div className="flex flex-col items-center gap-8">

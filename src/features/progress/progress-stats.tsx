@@ -1,7 +1,7 @@
 import { BookCheckIcon, CalendarDaysIcon, SparklesIcon, TargetIcon, type LucideIcon } from "lucide-react";
 import { useTranslation } from "next-i18next/pages";
 import { Namespace } from "@/config/i18n";
-import { LearningConfig } from "@/config/learning";
+import { isLearned } from "@/lib/progress/scheduler";
 import { getLessonSequence } from "@/lib/content/curriculum";
 import { useProgressStore } from "@/stores/progress-store";
 
@@ -13,7 +13,7 @@ export function ProgressStats() {
   const correct = records.reduce((s, r) => s + r.correct, 0);
   const stats: Array<{ key: string; icon: LucideIcon; value: string }> = [
     { key: "lessons", icon: BookCheckIcon, value: `${Object.keys(lessons).length} / ${getLessonSequence().length}` },
-    { key: "mastered", icon: SparklesIcon, value: String(records.filter((r) => r.box >= LearningConfig.masteredBox).length) },
+    { key: "mastered", icon: SparklesIcon, value: String(records.filter(isLearned).length) },
     { key: "accuracy", icon: TargetIcon, value: attempts ? `${Math.round((correct / attempts) * 100)}%` : "—" },
     { key: "days", icon: CalendarDaysIcon, value: String(studyDays.length) },
   ];

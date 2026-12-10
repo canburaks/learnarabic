@@ -3,8 +3,8 @@
     "alif-ba-ta-tha": {
       "title": "Alif, bā', tā', thā'",
       "summary": "The first four letters: ا ب ت ث. Alif stands upright; the other three share one body.",
-      "goals": "You will recognise alif, bā', tā' and thā' inside words.\nYou will tell the same-body letters apart by their dots.\nYou will see in real words that alif does not join to the left.",
-      "recap": "Alif stands upright and joins only to the right; bā', tā' and thā' share a body, and the dots decide (1 below, 2 above, 3 above). Trap: the last ب in كتاب is isolated after the alif. Memory hook: say thā' with your tongue between your teeth, like the th of think.",
+      "goals": "You will recognise alif, bā', tā' and thā' inside words.\nYou will tell the same-body letters apart by their dots.\nYou will write alif, tā' and thā' from memory and know that thā' hides in Turkish as s (sabit, servet).",
+      "recap": "Alif stands upright and joins only to the right; bā', tā' and thā' share a body, and the dots decide (1 below, 2 above, 3 above). Trap: the last ب in كتاب is isolated after the alif. Memory hook: say thā' with your tongue between your teeth, like the th of think. Second hook: the s of sabit and servet is really thā'.",
       "blocks": {
         "intro": {
           "title": "The start of the alphabet",
@@ -33,13 +33,19 @@
         },
         "quiz-predict": {
           "title": "Which form?"
+        },
+        "quiz-loans": {
+          "title": "The hidden letter"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     },
     "nun-ya": {
       "title": "Nūn and yā'",
       "summary": "ن and ي: two dotted siblings of the same body, with a wide bowl and a long tail at the end.",
-      "goals": "You will recognise nūn (ن) and yā' (ي) in all four forms.\nYou will tell the nūn bowl from the yā' tail.\nYou will find nūn and yā' in words such as دين, نور, يوم.",
+      "goals": "You will recognise nūn (ن) and yā' (ي) in all four forms.\nYou will tell the nūn bowl from the yā' tail.\nYou will write both from memory.",
       "recap": "At the end nūn is a bowl and yā' a tail curling left; at the start and middle both look like a tooth and the dots decide. Trap: yā' has two dots below, nūn one dot above. Memory hook: nūn = bowl + one dot on top; yā' = tail + two dots below.",
       "blocks": {
         "intro": {
@@ -73,14 +79,17 @@
         },
         "quiz-predict": {
           "title": "Which form?"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     },
     "jim-ha-kha": {
       "title": "Jīm, ḥā', khā'",
       "summary": "ج ح خ: one body, three sounds depending on the dot: j, a deep h and a rasping kh.",
-      "goals": "You will tell jīm (ج), ḥā' (ح) and khā' (خ) apart by their dots.\nYou will recognise all three at the start, middle and end of words.\nYou will find their traces in Turkish (c, h).",
-      "recap": "The body is the same hook: a dot inside is jīm, no dot is ḥā', a dot above is khā'. Trap: Turkish writes both ḥā' and khā' as h; in Arabic they are two letters (hayat, haber). Memory hook: jīm's dot sits inside the hook.",
+      "goals": "You will tell jīm (ج), ḥā' (ح) and khā' (خ) apart by their dots.\nYou will start hearing the difference between ح and خ.\nYou will know which Turkish h is ح and which is خ (hayat, haber).",
+      "recap": "The body is the same hook: a dot inside is jīm, no dot is ḥā', a dot above is khā'. Trap: Turkish writes both ḥā' and khā' as h; in Arabic they are two letters (hayat, haber). Memory hook: jīm's dot sits inside the hook. Train your ear too: ح comes from the middle of the throat, خ from the back of the mouth.",
       "blocks": {
         "intro": {
           "title": "Three hooks, three sounds",
@@ -109,13 +118,22 @@
         },
         "quiz-predict": {
           "title": "Which form?"
+        },
+        "quiz-sounds": {
+          "title": "Which did you hear?"
+        },
+        "quiz-loans": {
+          "title": "The hidden letter"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     },
     "dal-dhal": {
       "title": "Dāl and dhāl",
       "summary": "د ذ: two angular letters that join on the right but not on the left. Dhāl is dāl plus a dot.",
-      "goals": "You will recognise dāl (د) and dhāl (ذ).\nYou will know they have only an isolated and a final form.\nYou will see the chain break after them in real words.",
+      "goals": "You will recognise dāl (د) and dhāl (ذ).\nYou will know they have only an isolated and a final form.\nYou will work out that the z of zikir and zekâ is really dhāl.",
       "recap": "Dāl and dhāl are angular letters that never join to the left; dhāl = dāl + one dot above. Trap: the letter after them starts a new chain in its isolated form. Memory hook: dhāl is the z you make with your tongue between your teeth (English this).",
       "blocks": {
         "intro": {
@@ -149,14 +167,20 @@
         },
         "quiz-predict": {
           "title": "Which form?"
+        },
+        "quiz-loans": {
+          "title": "The hidden letter"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     },
     "ra-zay-waw": {
       "title": "Rā', zāy and wāw",
       "summary": "ر ز و: three letters that never join to the left. One dot separates rā' from zāy; wāw is a small loop.",
-      "goals": "You will recognise rā' (ر), zāy (ز) and wāw (و).\nYou will tell rā' and zāy apart by the dot.\nYou will know that wāw reads both as v/w and as a long û.",
-      "recap": "Rā', zāy and wāw also join only to the right; zāy = rā' + one dot above. Trap: wāw can be a consonant (w/v) or a long vowel (û); recognise the word to decide. Memory hook: the chain breaks after these three too.",
+      "goals": "You will recognise rā' (ر), zāy (ز) and wāw (و).\nYou will tell rā' and zāy apart by the dot, and zāy from dhāl (ز / ذ) by ear.\nYou will know that wāw reads both as v/w and as a long û.",
+      "recap": "Rā', zāy and wāw also join only to the right; zāy = rā' + one dot above. Trap: wāw can be a consonant (w/v) or a long vowel (û); recognise the word to decide. Memory hook: the chain breaks after these three too. Ear: ز buzzes like a bee, ذ shows the tongue tip between the teeth.",
       "blocks": {
         "intro": {
           "title": "Three letters that cannot reach left",
@@ -189,13 +213,19 @@
         },
         "quiz-predict": {
           "title": "Which form?"
+        },
+        "quiz-sounds": {
+          "title": "Which did you hear?"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     },
     "sin-shin": {
       "title": "Sīn and shīn",
       "summary": "س ش: two three-toothed letters. Shīn is sīn with three dots on top.",
-      "goals": "You will recognise sīn (س) and shīn (ش) in all four forms.\nYou will tell them apart by the three dots.\nYou will find their forms in words such as سلام and شمس.",
+      "goals": "You will recognise sīn (س) and shīn (ش) in all four forms.\nYou will tell them apart by the three dots.\nYou will write both from memory.",
       "recap": "Sīn is a three-toothed body; shīn adds three dots above the same body. Trap: do not confuse the three teeth of the body with the three dots of shīn. Memory hook: Turkish has the same s / ş contrast: selâm, şems.",
       "blocks": {
         "intro": {
@@ -229,14 +259,17 @@
         },
         "quiz-predict": {
           "title": "Which form?"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     },
     "sad-dad": {
       "title": "Ṣād and ḍād",
       "summary": "ص ض: the 'heavy' letters. A closed loop and a long tail; ḍād has a dot on top.",
-      "goals": "You will recognise ṣād (ص) and ḍād (ض).\nYou will tell them apart by the dot, and from sīn by the filled loop.\nYou will see how heavy sounds softened in Turkish.",
-      "recap": "Ṣād is a closed loop with a tail; ḍād adds a dot on top. Trap: sīn has three teeth, ṣād a filled loop; do not mix them up. Memory hook: Arabic is called \"the language of ḍād\" because this sound barely exists elsewhere.",
+      "goals": "You will recognise ṣād (ص) and ḍād (ض), and tell them from sīn by the filled loop.\nYou will hear the difference between س/ص and د/ض.\nYou will find where ṣād and ḍād hide in Turkish words such as sabır and ramazan.",
+      "recap": "Ṣād is a closed loop with a tail; ḍād adds a dot on top. Trap: sīn has three teeth, ṣād a filled loop; do not mix them up. Memory hook: Arabic is called \"the language of ḍād\" because this sound barely exists elsewhere. Ear: س is light, ص heavy; د is light, ض heavy. Turkish swallowed this difference; you should not.",
       "blocks": {
         "intro": {
           "title": "Two heavy letters",
@@ -269,14 +302,23 @@
         },
         "quiz-predict": {
           "title": "Which form?"
+        },
+        "quiz-sounds": {
+          "title": "Which did you hear?"
+        },
+        "quiz-loans": {
+          "title": "The hidden letter"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     },
     "tta-zza": {
       "title": "Ṭā' and ẓā'",
       "summary": "ط ظ: a loop with an upright stick. Ẓā' is ṭā' with a dot on top.",
-      "goals": "You will recognise ṭā' (ط) and ẓā' (ظ).\nYou will tell them apart by the dot, and from ṣād by the stick.\nYou will find their traces in Turkish (t, z).",
-      "recap": "Ṭā' and ẓā' are recognised by the loop with an upright stick; ẓā' = ṭā' + one dot. Trap: the loops of ط and ص look alike; check the stick. Memory hook: stick means ṭā' or ẓā', no stick means ṣād.",
+      "goals": "You will recognise ṭā' (ط) and ẓā' (ظ), and tell them from ṣād by the stick.\nYou will hear the difference between ت/ط and ز/ذ/ظ.\nYou will find where ṭā' and ẓā' hide in Turkish words such as tabip and zulüm.",
+      "recap": "Ṭā' and ẓā' are recognised by the loop with an upright stick; ẓā' = ṭā' + one dot. Trap: the loops of ط and ص look alike; check the stick. Memory hook: stick means ṭā' or ẓā', no stick means ṣād. Ear: ط is a heavy t, ظ a heavy z/th; their light partners are ت, ز and ذ.",
       "blocks": {
         "intro": {
           "title": "A loop with a stick",
@@ -309,14 +351,23 @@
         },
         "quiz-predict": {
           "title": "Which form?"
+        },
+        "quiz-sounds": {
+          "title": "Which did you hear?"
+        },
+        "quiz-loans": {
+          "title": "The hidden letter"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     },
     "ayn-ghayn": {
       "title": "ʿAyn and ghayn",
       "summary": "ع غ: a small eye shape. ʿAyn is a throat sound, ghayn is close to Turkish ğ.",
-      "goals": "You will recognise ʿayn (ع) and ghayn (غ) in all four forms.\nYou will tell them apart by the dot.\nYou will find their traces in Turkish (ilim, garip).",
-      "recap": "ʿAyn is an eye (triangle) with a tail; ghayn adds a dot above the same eye. Trap: Turkish has no ʿayn; you hear it as a vowel or a pause. Memory hook: ghayn is like ğ (garip, gurbet), ʿayn comes from the throat.",
+      "goals": "You will recognise ʿayn (ع) and ghayn (غ) in all four forms.\nYou will hear the difference between ء/ع, ع/غ and غ/خ.\nYou will find where ʿayn and ghayn hide in Turkish words such as ilim, saat and garip.",
+      "recap": "ʿAyn is an eye (triangle) with a tail; ghayn adds a dot above the same eye. Trap: Turkish has no ʿayn; you hear it as a vowel or a pause. Memory hook: ghayn is like ğ (garip, gurbet), ʿayn comes from the throat. Ear: ع squeezes the throat, غ rasps with voice, خ rasps without; hamza (ء) is a short stop.",
       "blocks": {
         "intro": {
           "title": "The throat letters",
@@ -349,13 +400,22 @@
         },
         "quiz-predict": {
           "title": "Which form?"
+        },
+        "quiz-sounds": {
+          "title": "Which did you hear?"
+        },
+        "quiz-loans": {
+          "title": "The hidden letter"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     },
     "fa-qaf": {
       "title": "Fā' and qāf",
       "summary": "ف ق: the same loop, different dots. Fā' has one dot, qāf has two.",
-      "goals": "You will recognise fā' (ف) and qāf (ق) in all four forms.\nYou will tell them apart by their dots and tails.\nYou will link the thick k (kalem, kasır) with qāf.",
+      "goals": "You will recognise fā' (ف) and qāf (ق) in all four forms.\nYou will tell them apart by their dots and tails.\nYou will know that the k of kalem and kader is really qāf.",
       "recap": "Fā' and qāf share a loop: fā' has one dot above, qāf two. Trap: isolated and final, qāf's tail hangs like a deep bowl while fā''s stays short. Memory hook: qāf is the thick k close to the throat: kalem, kasır.",
       "blocks": {
         "intro": {
@@ -389,14 +449,20 @@
         },
         "quiz-predict": {
           "title": "Which form?"
+        },
+        "quiz-loans": {
+          "title": "The hidden letter"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     },
     "kaf-lam": {
       "title": "Kāf and lām",
       "summary": "ك ل: the light k and the tall l. Lām curls left at the end.",
-      "goals": "You will recognise kāf (ك) and lām (ل) in all four forms.\nYou will tell kāf (light k) from qāf (thick k).\nYou will spot lām's tall stroke in words.",
-      "recap": "Kāf is the light k with a small zigzag; lām is a tall stroke. Trap: kāf and qāf are different sounds: kitap ك, kalem ق. Memory hook: lām rises like a flagpole; the one with the zigzag is kāf.",
+      "goals": "You will recognise kāf (ك) and lām (ل) in all four forms.\nYou will tell kāf (light k) from qāf (heavy k) by eye and by ear.\nYou will know which letter the k of kitap and the k of kalem are.",
+      "recap": "Kāf is the light k with a small zigzag; lām is a tall stroke. Trap: kāf and qāf are different sounds: kitap ك, kalem ق. Memory hook: lām rises like a flagpole; the one with the zigzag is kāf. Ear: ك is at the front of the mouth, ق near the throat; كلب (dog) and قلب (heart) differ by one letter.",
       "blocks": {
         "intro": {
           "title": "The light k and the tall l",
@@ -429,14 +495,23 @@
         },
         "quiz-predict": {
           "title": "Which form?"
+        },
+        "quiz-sounds": {
+          "title": "Which did you hear?"
+        },
+        "quiz-loans": {
+          "title": "The hidden letter"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     },
     "mim-ha": {
       "title": "Mīm and hā'",
       "summary": "م ه: two rounded letters. Mīm is a small loop; hā' is a chameleon whose four forms look nothing alike.",
-      "goals": "You will recognise mīm (م) and hā' (ه) in all four forms.\nYou will see how hā' changes at the start, middle and end.\nYou will notice the difference between a final ه and ة.",
-      "recap": "Mīm is a small dotless loop; hā' is a letter whose four forms look nothing alike. Trap: the medial hā' is an \"eye\" shape and is easy to miss. Memory hook: ة with two dots is the \"tied tā'\", not hā'.",
+      "goals": "You will recognise mīm (م) and hā' (ه) in all four forms.\nYou will see how hā' changes at the start, middle and end.\nYou will hear the difference between ه, ح and خ (hediye, hayat, haber).",
+      "recap": "Mīm is a small dotless loop; hā' is a letter whose four forms look nothing alike. Trap: the medial hā' is an \"eye\" shape and is easy to miss. Memory hook: ة with two dots is the \"tied tā'\", not hā'. Ear: ه is light, ح rasps from the throat, خ rasps from the back of the mouth.",
       "blocks": {
         "intro": {
           "title": "Small round letters",
@@ -469,6 +544,15 @@
         },
         "quiz-predict": {
           "title": "Which form?"
+        },
+        "quiz-sounds": {
+          "title": "Which did you hear?"
+        },
+        "quiz-loans": {
+          "title": "The hidden letter"
+        },
+        "quiz-recall": {
+          "title": "Draw it from memory"
         }
       }
     }

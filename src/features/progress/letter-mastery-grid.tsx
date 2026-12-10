@@ -3,10 +3,10 @@ import { useTranslation } from "next-i18next/pages";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { Namespace } from "@/config/i18n";
 import { Routes } from "@/config/routes";
-import { LearningConfig } from "@/config/learning";
 import { ItemKind } from "@/types/content";
 import { getAvailablePositions, getCoreLetters } from "@/lib/content/letters";
 import { itemKey } from "@/lib/progress/item-keys";
+import { strengthOf } from "@/lib/progress/scheduler";
 import { useProgressStore } from "@/stores/progress-store";
 import { ArabicText } from "@/components/arabic/arabic-text";
 
@@ -17,11 +17,11 @@ export function LetterMasteryGrid() {
   return (
     <div className="grid grid-cols-4 gap-2 sm:grid-cols-7" dir="rtl">
       {getCoreLetters().map((letter) => {
-        const boxes = [
-          mastery[itemKey(ItemKind.Letter, letter.id)]?.box ?? 0,
-          ...getAvailablePositions(letter).map((p) => mastery[itemKey(ItemKind.Letter, letter.id, p)]?.box ?? 0),
+        const strengths = [
+          strengthOf(mastery[itemKey(ItemKind.Letter, letter.id)]),
+          ...getAvailablePositions(letter).map((p) => strengthOf(mastery[itemKey(ItemKind.Letter, letter.id, p)])),
         ];
-        const level = Math.max(...boxes) / LearningConfig.maxMasteryBox;
+        const level = Math.max(...strengths);
         return (
           <Tooltip key={letter.id}>
             <TooltipTrigger asChild>

@@ -1,0 +1,37 @@
+{
+  "page": {
+    "title": "Bugün",
+    "description": "Önce tekrar, sonra yeni ders. Öğrendiğin her şey, unutmaya başlayacağın sırada geri gelir."
+  },
+  "review": {
+    "title": "Tekrar",
+    "stepLabel": "1. adım",
+    "runningTitle_one": "{{count}} öğeyi tekrar ediyorsun",
+    "runningTitle_other": "{{count}} öğeyi tekrar ediyorsun",
+    "dueCount_one": "{{count}} öğenin tekrar zamanı geldi",
+    "dueCount_other": "{{count}} öğenin tekrar zamanı geldi",
+    "dueHint": "En çok geciken öğeler önce gelir; bir oturumda en fazla {{cap}} öğe.",
+    "start": "Tekrara başla",
+    "caughtUp": "Bugünlük tekrar yok — harika.",
+    "nextDue": "Sıradaki tekrar {{when}}.",
+    "empty": "Henüz tekrar edecek bir şey yok. İlk dersle başla: cevapladığın her harf, kelime ve ifade buraya gelir.",
+    "done_one": "{{count}} öğe tekrar edildi ve yeniden planlandı.",
+    "done_other": "{{count}} öğe tekrar edildi ve yeniden planlandı.",
+    "how": "Nasıl çalışır: her doğru cevap bir öğeyi daha ileri bir tarihe taşır (1, 3, 7, 16, 35… gün), yanlış cevap onu geri çağırır. Aynı gün tekrar tekrar doğru cevaplamak sayılmaz; bir öğe en az iki farklı günde üç doğru cevaptan sonra “öğrenildi” olur.",
+    "paused": "Tekrara ara verdin; istediğin zaman kaldığın yerden devam edebilirsin."
+  },
+  "newLesson": {
+    "title": "Yeni ders",
+    "stepLabel": "2. adım",
+    "hint": "Sıradaki: {{section}}, {{number}}. ders",
+    "afterReview": "Önce tekrarı bitirmeni öneririz; sonra yeni derse geç.",
+    "start": "İlk derse başla",
+    "continue": "Derse geç",
+    "allDone": "Tüm dersleri bitirdin. Artık her gün tekrar yeterli; istediğin dersi yeniden açabilirsin."
+  },
+  "stats": {
+    "learned": "Öğrenildi",
+    "learning": "Öğreniliyor",
+    "due": "Tekrar zamanı"
+  }
+}

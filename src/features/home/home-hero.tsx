@@ -10,12 +10,16 @@ import { FormsShowcase } from "@/features/home/forms-showcase";
 import { FormLegend } from "@/features/home/form-legend";
 import type { Section } from "@/types/content";
 import { useNextLesson } from "@/features/curriculum/use-next-lesson";
+import { useReviewQueue } from "@/features/review/use-review-queue";
 
 export function HomeHero({ sections }: { sections: Section[] }) {
   const { t } = useTranslation([Namespace.Home, Namespace.Curriculum]);
   const next = useNextLesson(sections);
-  const primaryHref = next ? Routes.lesson(next.sectionId, next.lessonId) : Routes.learn();
-  const primaryLabel = next?.hasStarted ? t("hero.ctaContinue") : t("hero.ctaStart");
+  const queue = useReviewQueue();
+  const hasStarted = queue.isReady && queue.stats.seen > 0;
+  const lessonHref = next ? Routes.lesson(next.sectionId, next.lessonId) : Routes.learn();
+  const primaryHref = hasStarted ? Routes.today() : lessonHref;
+  const primaryLabel = hasStarted ? t("hero.ctaToday") : next?.hasStarted ? t("hero.ctaContinue") : t("hero.ctaStart");
   return (
     <section className="relative overflow-hidden border-b">
       <div className="bg-pattern-mashrabiya absolute inset-0 opacity-40" />
@@ -43,10 +47,14 @@ export function HomeHero({ sections }: { sections: Section[] }) {
               </Link>
             </Button>
           </div>
-          {next?.hasStarted && (
-            <p className="text-muted-foreground -mt-3 text-sm">
-              {t("hero.continueHint", { section: t(`curriculum:sections.${next.sectionId}.title`), number: next.number })}
-            </p>
+          {hasStarted && queue.stats.due > 0 ? (
+            <p className="text-muted-foreground -mt-3 text-sm">{t("hero.todayHint", { count: queue.stats.due })}</p>
+          ) : (
+            next?.hasStarted && (
+              <p className="text-muted-foreground -mt-3 text-sm">
+                {t("hero.continueHint", { section: t(`curriculum:sections.${next.sectionId}.title`), number: next.number })}
+              </p>
+            )
           )}
           <FormLegend />
         </motion.div>

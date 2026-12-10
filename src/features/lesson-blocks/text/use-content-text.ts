@@ -13,7 +13,7 @@ const useOptionalFields = <K extends string>(ns: string, id: string, fields: rea
   return Object.fromEntries(entries) as Record<K, string | undefined>;
 };
 
-const LETTER_FIELDS = ["name", "sound", "turkishHint", "tip", "mnemonic"] as const;
+const LETTER_FIELDS = ["name", "sound", "turkishHint", "tip", "mnemonic", "articulation", "hiddenIn"] as const;
 export type LetterText = Record<(typeof LETTER_FIELDS)[number], string | undefined> & { displayName: string };
 
 /** Localised letter text; `displayName` falls back to the scholarly transliteration. */

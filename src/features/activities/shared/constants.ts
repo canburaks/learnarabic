@@ -5,6 +5,10 @@ export const ActivityConfig = {
   easyChoices: 3,
   normalChoices: 4,
   hardChoices: 6,
+  /** An item is not repeated within this many of the previous picks (when the pool allows). */
+  interleaveWindow: 2,
+  /** Weight multiplier for an item related (e.g. confusable) to the one just asked: similar items sit side by side. */
+  interleaveRelatedBoost: 1.8,
   /** An item may appear at most this many times in one session. */
   maxRepeatsPerItem: 3,
   /** Extra decoy tiles in the word builder on hard difficulty. */

@@ -24,7 +24,11 @@
     "tip": "Tip",
     "mnemonic": "To remember it",
     "noExample": "No example word for this form yet.",
-    "sunLetter": "Sun letter"
+    "sunLetter": "Sun letter",
+    "soundPanel": "Place the sound",
+    "articulation": "How it is made",
+    "hiddenIn": "Hidden in these Turkish words",
+    "dots": "Dots"
   },
   "compare": {
     "modeLabel": "Comparison view",

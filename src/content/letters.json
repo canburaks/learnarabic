@@ -17,7 +17,12 @@
       "examples": {
         "isolated": "ism",
         "final": "bab"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": []
     },
     {
       "id": "ba",
@@ -40,7 +45,15 @@
         "initial": "bab",
         "medial": "jabal",
         "final": "kalb"
-      }
+      },
+      "dots": {
+        "count": 1,
+        "position": "below"
+      },
+      "lookalikes": [
+        "nun",
+        "ya"
+      ]
     },
     {
       "id": "ta",
@@ -63,7 +76,15 @@
         "initial": "tamr",
         "medial": "kitab",
         "final": "bayt"
-      }
+      },
+      "dots": {
+        "count": 2,
+        "position": "above"
+      },
+      "lookalikes": [
+        "nun",
+        "ya"
+      ]
     },
     {
       "id": "tha",
@@ -86,7 +107,15 @@
         "initial": "thalj",
         "medial": "kathir",
         "final": "hadith"
-      }
+      },
+      "dots": {
+        "count": 3,
+        "position": "above"
+      },
+      "lookalikes": [
+        "nun",
+        "ya"
+      ]
     },
     {
       "id": "jim",
@@ -109,7 +138,12 @@
         "initial": "jabal",
         "medial": "shajara",
         "final": "thalj"
-      }
+      },
+      "dots": {
+        "count": 1,
+        "position": "below"
+      },
+      "lookalikes": []
     },
     {
       "id": "hha",
@@ -132,7 +166,12 @@
         "initial": "hayat",
         "medial": "bahr",
         "final": "fath"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": []
     },
     {
       "id": "kha",
@@ -155,7 +194,12 @@
         "initial": "khubz",
         "medial": "bakhur",
         "final": "shaykh"
-      }
+      },
+      "dots": {
+        "count": 1,
+        "position": "above"
+      },
+      "lookalikes": []
     },
     {
       "id": "dal",
@@ -174,7 +218,14 @@
       "examples": {
         "isolated": "dar",
         "final": "abd"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": [
+        "ra"
+      ]
     },
     {
       "id": "dhal",
@@ -193,7 +244,14 @@
       "examples": {
         "isolated": "dhahab",
         "final": "akhdh"
-      }
+      },
+      "dots": {
+        "count": 1,
+        "position": "above"
+      },
+      "lookalikes": [
+        "zay"
+      ]
     },
     {
       "id": "ra",
@@ -212,7 +270,15 @@
       "examples": {
         "isolated": "rajul",
         "final": "bahr"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": [
+        "dal",
+        "waw"
+      ]
     },
     {
       "id": "zay",
@@ -231,7 +297,14 @@
       "examples": {
         "isolated": "aruzz",
         "final": "khubz"
-      }
+      },
+      "dots": {
+        "count": 1,
+        "position": "above"
+      },
+      "lookalikes": [
+        "dhal"
+      ]
     },
     {
       "id": "sin",
@@ -254,7 +327,12 @@
         "initial": "salam",
         "medial": "insan",
         "final": "shams"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": []
     },
     {
       "id": "shin",
@@ -277,7 +355,12 @@
         "initial": "shams",
         "medial": "mashhur",
         "final": "naqsh"
-      }
+      },
+      "dots": {
+        "count": 3,
+        "position": "above"
+      },
+      "lookalikes": []
     },
     {
       "id": "sad",
@@ -300,7 +383,14 @@
         "initial": "sabah",
         "medial": "qasr",
         "final": "naqs"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": [
+        "tta"
+      ]
     },
     {
       "id": "dad",
@@ -323,7 +413,14 @@
         "initial": "dayf",
         "medial": "mazbut",
         "final": "abyad"
-      }
+      },
+      "dots": {
+        "count": 1,
+        "position": "above"
+      },
+      "lookalikes": [
+        "zza"
+      ]
     },
     {
       "id": "tta",
@@ -346,7 +443,14 @@
         "initial": "tayyib",
         "medial": "batal",
         "final": "khatt"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": [
+        "sad"
+      ]
     },
     {
       "id": "zza",
@@ -369,7 +473,14 @@
         "initial": "zuhr",
         "medial": "nazar",
         "final": "hifz"
-      }
+      },
+      "dots": {
+        "count": 1,
+        "position": "above"
+      },
+      "lookalikes": [
+        "dad"
+      ]
     },
     {
       "id": "ayn",
@@ -392,7 +503,12 @@
         "initial": "ilm",
         "medial": "baad",
         "final": "maa"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": []
     },
     {
       "id": "ghayn",
@@ -415,7 +531,12 @@
         "initial": "gharb",
         "medial": "maghrib",
         "final": "tabligh"
-      }
+      },
+      "dots": {
+        "count": 1,
+        "position": "above"
+      },
+      "lookalikes": []
     },
     {
       "id": "fa",
@@ -438,7 +559,12 @@
         "initial": "fikr",
         "medial": "sifr",
         "final": "saff"
-      }
+      },
+      "dots": {
+        "count": 1,
+        "position": "above"
+      },
+      "lookalikes": []
     },
     {
       "id": "qaf",
@@ -461,7 +587,12 @@
         "initial": "qalam",
         "medial": "aql",
         "final": "tariq"
-      }
+      },
+      "dots": {
+        "count": 2,
+        "position": "above"
+      },
+      "lookalikes": []
     },
     {
       "id": "kaf",
@@ -484,7 +615,12 @@
         "initial": "kitab",
         "medial": "maktab",
         "final": "malik"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": []
     },
     {
       "id": "lam",
@@ -507,7 +643,12 @@
         "initial": "layl",
         "medial": "qalam",
         "final": "jabal"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": []
     },
     {
       "id": "mim",
@@ -530,7 +671,12 @@
         "initial": "madina",
         "medial": "samaa",
         "final": "qalam"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": []
     },
     {
       "id": "nun",
@@ -553,7 +699,17 @@
         "initial": "nur",
         "medial": "unwan",
         "final": "din"
-      }
+      },
+      "dots": {
+        "count": 1,
+        "position": "above"
+      },
+      "lookalikes": [
+        "ba",
+        "ta",
+        "tha",
+        "ya"
+      ]
     },
     {
       "id": "ha",
@@ -576,7 +732,14 @@
         "initial": "hilal",
         "medial": "mashhur",
         "final": "wajh"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": [
+        "ta-marbuta"
+      ]
     },
     {
       "id": "waw",
@@ -595,7 +758,14 @@
       "examples": {
         "isolated": "waqt",
         "final": "nur"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": [
+        "ra"
+      ]
     },
     {
       "id": "ya",
@@ -618,7 +788,18 @@
         "initial": "yawm",
         "medial": "bayt",
         "final": "arabi"
-      }
+      },
+      "dots": {
+        "count": 2,
+        "position": "below"
+      },
+      "lookalikes": [
+        "ba",
+        "ta",
+        "tha",
+        "nun",
+        "alif-maqsura"
+      ]
     },
     {
       "id": "hamza",
@@ -635,7 +816,12 @@
       },
       "examples": {
         "isolated": "samaa"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": []
     },
     {
       "id": "alif-hamza-above",
@@ -654,7 +840,12 @@
       "examples": {
         "isolated": "akh",
         "final": "malja"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": []
     },
     {
       "id": "alif-hamza-below",
@@ -672,7 +863,12 @@
       },
       "examples": {
         "isolated": "insan"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": []
     },
     {
       "id": "alif-madda",
@@ -690,7 +886,12 @@
       },
       "examples": {
         "isolated": "akhir"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": []
     },
     {
       "id": "waw-hamza",
@@ -709,7 +910,12 @@
       "examples": {
         "isolated": "ruya",
         "final": "suaal"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": []
     },
     {
       "id": "ya-hamza",
@@ -731,7 +937,14 @@
         "initial": "aimma",
         "medial": "hayaa",
         "final": "shati"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": [
+        "ya"
+      ]
     },
     {
       "id": "ta-marbuta",
@@ -750,7 +963,14 @@
       "examples": {
         "isolated": "hayat",
         "final": "madina"
-      }
+      },
+      "dots": {
+        "count": 2,
+        "position": "above"
+      },
+      "lookalikes": [
+        "ha"
+      ]
     },
     {
       "id": "alif-maqsura",
@@ -768,7 +988,14 @@
       },
       "examples": {
         "final": "mana"
-      }
+      },
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": [
+        "ya"
+      ]
     },
     {
       "id": "lam-alif",
@@ -784,7 +1011,12 @@
         "isolated": "FEFB",
         "final": "FEFC"
       },
-      "examples": {}
+      "examples": {},
+      "dots": {
+        "count": 0,
+        "position": "none"
+      },
+      "lookalikes": []
     }
   ]
 }

@@ -4,15 +4,43 @@ import { BlockType } from "@/types/content";
 export const LearningConfig = {
   defaultRounds: 8,
   choicesPerQuestion: 4,
-  /** Leitner boxes: 0 = new … MAX_BOX = mastered. */
-  maxMasteryBox: 5,
-  masteredBox: 4,
   /** Weight multiplier for items the learner keeps missing. */
   weakItemWeight: 3,
-  /** Minimum accuracy (0..1) for a lesson to count as completed. */
+  /**
+   * Minimum accuracy (0..1) for a lesson to count as completed. This is a
+   * "move on" gate only — items become *learned* through ReviewConfig.
+   */
   lessonPassAccuracy: 0.7,
   traceCoverageGoal: 0.72,
   traceSampleGrid: 48,
+} as const;
+
+/**
+ * Spaced review (LEARNING-STRATEGY.md → P1). Intervals are in days; step 0 = new.
+ * A correct answer advances one step at most once per local day; a wrong answer
+ * drops one step and makes the item due again after `relearnMinutes`.
+ */
+export const ReviewConfig = {
+  intervalsDays: [0, 1, 3, 7, 16, 35, 75, 150],
+  relearnMinutes: 10,
+  /** Learned = at least this many correct answers … */
+  learnedMinCorrect: 3,
+  /** … on at least this many distinct local days … */
+  learnedMinDays: 2,
+  /** … and at least this spacing step. */
+  learnedMinStep: 2,
+  historyLimit: 20,
+  correctDaysLimit: 8,
+  /** Max distinct items in one Today review session. */
+  dailyReviewCap: 20,
+  /** Items per activity step in a review session. */
+  reviewRoundsPerStep: 8,
+  /** Migration from v1 Leitner boxes: spread due dates over this many days. */
+  migrationSpreadDays: 5,
+  /** Forgiving streak: a gap of up to this many missed days keeps the streak. */
+  streakGraceDays: 1,
+  /** Weekly goal: study days per 7-day week. */
+  weeklyGoalDays: 4,
 } as const;
 
 /**
@@ -34,6 +62,12 @@ export const BLOCK_MINUTES: Record<BlockType, number> = {
   [BlockType.WordList]: 1.5,
   [BlockType.Activity]: 2.5,
 };
+
+/** Audio layer tunables (hooks/use-audio.ts). */
+export const AudioConfig = {
+  /** ± fraction applied to the speech rate when varying speakers. */
+  rateJitter: 0.08,
+} as const;
 
 export const ArabicFontScale = {
   min: 0.8,

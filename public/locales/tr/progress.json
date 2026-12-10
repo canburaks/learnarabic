@@ -1,18 +1,18 @@
 {
   "page": {
     "title": "İlerlemen",
-    "description": "Tamamladığın dersler ve harf ustalığın. Veriler yalnızca bu tarayıcıda saklanır."
+    "description": "Ne öğrendin, neyi tekrar etmen gerekiyor ve neler yapabiliyorsun. Veriler yalnızca bu tarayıcıda saklanır."
   },
   "stats": {
     "lessons": "Tamamlanan ders",
-    "mastered": "Ustalaşılan öğe",
+    "mastered": "Öğrenilen öğeler",
     "accuracy": "Doğruluk",
     "days": "Çalışılan gün"
   },
   "mastery": {
     "title": "Harf ustalığı",
-    "description": "Renk ne kadar koyuysa o harfi o kadar iyi tanıyorsun. Bir harfe tıklayıp detayına git.",
-    "level": "%{{percent}} ustalık"
+    "description": "Renk ne kadar koyuysa o harfi o kadar iyi biliyorsun: farklı günlerde verilen doğru cevaplar rengi koyulaştırır. Bir harfe tıklayıp detayına git.",
+    "level": "%{{percent}} güç"
   },
   "reset": {
     "trigger": "İlerlemeyi sıfırla",
@@ -20,5 +20,46 @@
     "description": "Tamamlanan dersler ve ustalık kayıtları bu tarayıcıdan kalıcı olarak silinir. Bu işlem geri alınamaz.",
     "cancel": "Vazgeç",
     "confirm": "Evet, sıfırla"
-  }
+  },
+  "streak": {
+    "title": "Seri",
+    "days_one": "{{count}} gün",
+    "days_other": "{{count}} gün",
+    "week": "Bu hafta {{done}}/{{goal}} gün",
+    "grace": "Bir günü kaçırmak seriyi bozmaz."
+  },
+  "milestones": {
+    "title": "Neler yapabiliyorsun",
+    "description": "Yalnızca öğrenilmiş öğeler sayılır — tek seferlik doğru cevaplar değil.",
+    "count": "{{learned}}/{{total}}",
+    "note": "Bu hedefler bizim önerimizdir; resmî bir seviye belgesi değildir.",
+    "items": {
+      "letters": "Her harfi her konumdaki biçimiyle tanırım",
+      "vowels": "Harekeli bir kelimeyi seslendiririm",
+      "numbers": "Sayıları, fiyatları ve telefonları iki rakam sisteminde okurum",
+      "signs": "Yaygın tabelaları harekesiz okurum",
+      "phrases": "Körfez Arapçasıyla selamlaşır, teşekkür eder, “nerede / kaç para” diye sorarım"
+    }
+  },
+  "stages": {
+    "title": "Öğe durumu",
+    "description": "Her öğe yeni → öğreniliyor → öğrenildi yolunu izler; zamanı gelince tekrar edilir.",
+    "kind": {
+      "letter": "Harfler",
+      "word": "Kelimeler",
+      "phrase": "İfadeler",
+      "number": "Sayılar",
+      "diacritic": "Harekeler",
+      "contrast": "Ses ayrımları",
+      "loan": "Türkçe köprüler",
+      "false-friend": "Sahte dostlar"
+    },
+    "empty": "Henüz bir öğe yok — ilk dersten sonra burada görünecek.",
+    "learned": "Öğrenildi",
+    "learning": "Öğreniliyor",
+    "due": "Tekrar zamanı"
+  },
+  "dueBanner_one": "{{count}} öğenin tekrar zamanı geldi.",
+  "dueBanner_other": "{{count}} öğenin tekrar zamanı geldi.",
+  "dueAction": "Bugün'e git"
 }

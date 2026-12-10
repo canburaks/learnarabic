@@ -1,0 +1,522 @@
+{
+  "soundGroups": {
+    "z": [
+      "zay",
+      "dhal",
+      "dad",
+      "zza"
+    ],
+    "s": [
+      "sin",
+      "sad",
+      "tha"
+    ],
+    "h": [
+      "ha",
+      "hha",
+      "kha"
+    ],
+    "t": [
+      "ta",
+      "tta"
+    ],
+    "k": [
+      "kaf",
+      "qaf"
+    ],
+    "d": [
+      "dal",
+      "dad"
+    ],
+    "glottal": [
+      "hamza",
+      "ayn"
+    ],
+    "g": [
+      "ghayn",
+      "ayn"
+    ]
+  },
+  "loans": [
+    {
+      "id": "zabita",
+      "turkish": "zabıta",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "ضابطة",
+      "voweled": "ضَابِطَة",
+      "letterId": "dad",
+      "sound": "z"
+    },
+    {
+      "id": "ramazan",
+      "turkish": "ramazan",
+      "highlight": [
+        4,
+        5
+      ],
+      "ar": "رمضان",
+      "voweled": "رَمَضَان",
+      "letterId": "dad",
+      "sound": "z"
+    },
+    {
+      "id": "ziyafet",
+      "turkish": "ziyafet",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "ضيافة",
+      "voweled": "ضِيَافَة",
+      "letterId": "dad",
+      "sound": "z"
+    },
+    {
+      "id": "darbe",
+      "turkish": "darbe",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "ضربة",
+      "voweled": "ضَرْبَة",
+      "letterId": "dad",
+      "sound": "d"
+    },
+    {
+      "id": "zulum",
+      "turkish": "zulüm",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "ظلم",
+      "voweled": "ظُلْم",
+      "letterId": "zza",
+      "sound": "z"
+    },
+    {
+      "id": "nazar",
+      "turkish": "nazar",
+      "highlight": [
+        2,
+        3
+      ],
+      "ar": "نظر",
+      "voweled": "نَظَر",
+      "letterId": "zza",
+      "sound": "z"
+    },
+    {
+      "id": "zarf",
+      "turkish": "zarf",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "ظرف",
+      "voweled": "ظَرْف",
+      "letterId": "zza",
+      "sound": "z"
+    },
+    {
+      "id": "zikir",
+      "turkish": "zikir",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "ذكر",
+      "voweled": "ذِكْر",
+      "letterId": "dhal",
+      "sound": "z"
+    },
+    {
+      "id": "zeka",
+      "turkish": "zekâ",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "ذكاء",
+      "voweled": "ذَكَاء",
+      "letterId": "dhal",
+      "sound": "z"
+    },
+    {
+      "id": "zaman",
+      "turkish": "zaman",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "زمان",
+      "voweled": "زَمَان",
+      "letterId": "zay",
+      "sound": "z"
+    },
+    {
+      "id": "sabir",
+      "turkish": "sabır",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "صبر",
+      "voweled": "صَبْر",
+      "letterId": "sad",
+      "sound": "s"
+    },
+    {
+      "id": "sahip",
+      "turkish": "sahip",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "صاحب",
+      "voweled": "صَاحِب",
+      "letterId": "sad",
+      "sound": "s"
+    },
+    {
+      "id": "sihhat",
+      "turkish": "sıhhat",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "صحة",
+      "voweled": "صِحَّة",
+      "letterId": "sad",
+      "sound": "s"
+    },
+    {
+      "id": "sabah",
+      "turkish": "sabah",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "صباح",
+      "voweled": "صَبَاح",
+      "letterId": "sad",
+      "sound": "s"
+    },
+    {
+      "id": "sabit",
+      "turkish": "sabit",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "ثابت",
+      "voweled": "ثَابِت",
+      "letterId": "tha",
+      "sound": "s"
+    },
+    {
+      "id": "servet",
+      "turkish": "servet",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "ثروة",
+      "voweled": "ثَرْوَة",
+      "letterId": "tha",
+      "sound": "s"
+    },
+    {
+      "id": "sene",
+      "turkish": "sene",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "سنة",
+      "voweled": "سَنَة",
+      "letterId": "sin",
+      "sound": "s"
+    },
+    {
+      "id": "tabip",
+      "turkish": "tabip",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "طبيب",
+      "voweled": "طَبِيب",
+      "letterId": "tta",
+      "sound": "t"
+    },
+    {
+      "id": "tabiat",
+      "turkish": "tabiat",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "طبيعة",
+      "voweled": "طَبِيعَة",
+      "letterId": "tta",
+      "sound": "t"
+    },
+    {
+      "id": "tayyare",
+      "turkish": "tayyare",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "طيارة",
+      "voweled": "طَيَّارَة",
+      "letterId": "tta",
+      "sound": "t"
+    },
+    {
+      "id": "tarih",
+      "turkish": "tarih",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "تاريخ",
+      "voweled": "تَارِيخ",
+      "letterId": "ta",
+      "sound": "t"
+    },
+    {
+      "id": "tamam",
+      "turkish": "tamam",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "تمام",
+      "voweled": "تَمَام",
+      "letterId": "ta",
+      "sound": "t"
+    },
+    {
+      "id": "kalem",
+      "turkish": "kalem",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "قلم",
+      "voweled": "قَلَم",
+      "letterId": "qaf",
+      "sound": "k"
+    },
+    {
+      "id": "kader",
+      "turkish": "kader",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "قدر",
+      "voweled": "قَدَر",
+      "letterId": "qaf",
+      "sound": "k"
+    },
+    {
+      "id": "kalp",
+      "turkish": "kalp",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "قلب",
+      "voweled": "قَلْب",
+      "letterId": "qaf",
+      "sound": "k"
+    },
+    {
+      "id": "kitap",
+      "turkish": "kitap",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "كتاب",
+      "voweled": "كِتَاب",
+      "letterId": "kaf",
+      "sound": "k"
+    },
+    {
+      "id": "katip",
+      "turkish": "kâtip",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "كاتب",
+      "voweled": "كَاتِب",
+      "letterId": "kaf",
+      "sound": "k"
+    },
+    {
+      "id": "hayat",
+      "turkish": "hayat",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "حياة",
+      "voweled": "حَيَاة",
+      "letterId": "hha",
+      "sound": "h"
+    },
+    {
+      "id": "hesap",
+      "turkish": "hesap",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "حساب",
+      "voweled": "حِسَاب",
+      "letterId": "hha",
+      "sound": "h"
+    },
+    {
+      "id": "haber",
+      "turkish": "haber",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "خبر",
+      "voweled": "خَبَر",
+      "letterId": "kha",
+      "sound": "h"
+    },
+    {
+      "id": "hayir",
+      "turkish": "hayır",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "خير",
+      "voweled": "خَيْر",
+      "letterId": "kha",
+      "sound": "h"
+    },
+    {
+      "id": "hediye",
+      "turkish": "hediye",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "هدية",
+      "voweled": "هَدِيَّة",
+      "letterId": "ha",
+      "sound": "h"
+    },
+    {
+      "id": "hilal",
+      "turkish": "hilâl",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "هلال",
+      "voweled": "هِلَال",
+      "letterId": "ha",
+      "sound": "h"
+    },
+    {
+      "id": "dua",
+      "turkish": "dua",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "دعاء",
+      "voweled": "دُعَاء",
+      "letterId": "dal",
+      "sound": "d"
+    },
+    {
+      "id": "dunya",
+      "turkish": "dünya",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "دنيا",
+      "voweled": "دُنْيَا",
+      "letterId": "dal",
+      "sound": "d"
+    },
+    {
+      "id": "ilim",
+      "turkish": "ilim",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "علم",
+      "voweled": "عِلْم",
+      "letterId": "ayn",
+      "sound": "glottal"
+    },
+    {
+      "id": "adalet",
+      "turkish": "adalet",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "عدالة",
+      "voweled": "عَدَالَة",
+      "letterId": "ayn",
+      "sound": "glottal"
+    },
+    {
+      "id": "saat",
+      "turkish": "saat",
+      "highlight": [
+        2,
+        3
+      ],
+      "ar": "ساعة",
+      "voweled": "سَاعَة",
+      "letterId": "ayn",
+      "sound": "glottal"
+    },
+    {
+      "id": "garip",
+      "turkish": "garip",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "غريب",
+      "voweled": "غَرِيب",
+      "letterId": "ghayn",
+      "sound": "g"
+    },
+    {
+      "id": "gurbet",
+      "turkish": "gurbet",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "غربة",
+      "voweled": "غُرْبَة",
+      "letterId": "ghayn",
+      "sound": "g"
+    }
+  ]
+}

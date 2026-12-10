@@ -1,15 +1,17 @@
 import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
-import { LearningConfig } from "@/config/learning";
 import { StorageKey } from "@/stores/storage-keys";
+import { localDay } from "@/lib/progress/days";
+import {
+  applyAnswer,
+  isDue,
+  isLearned,
+  type LegacyMasteryRecord,
+  type MasteryRecord,
+  migrateLegacyRecord,
+} from "@/lib/progress/scheduler";
 
-export interface MasteryRecord {
-  /** Leitner box 0..maxMasteryBox */
-  box: number;
-  correct: number;
-  attempts: number;
-  lastSeenAt: number;
-}
+export type { MasteryRecord } from "@/lib/progress/scheduler";
 
 export interface ActivityRecord {
   runs: number;
@@ -29,49 +31,54 @@ export interface ActivityResult {
 }
 
 interface ProgressState {
+  /** Spaced-review record per item key (see lib/progress/item-keys, lib/progress/scheduler). */
   mastery: Record<string, MasteryRecord>;
   activities: Record<string, ActivityRecord>;
   lessons: Record<string, LessonRecord>;
-  /** ISO day strings (yyyy-mm-dd) on which the learner studied. */
+  /** Local days (yyyy-mm-dd) on which the learner studied. */
   studyDays: string[];
 }
 
 interface ProgressActions {
+  /** Records one answer and reschedules the item (signature unchanged since v1). */
   recordAnswer: (itemKey: string, isCorrect: boolean) => void;
   recordActivity: (activityKey: string, result: ActivityResult) => void;
   completeLesson: (lessonKey: string, accuracy: number) => void;
   resetProgress: () => void;
 }
 
-const today = () => new Date().toISOString().slice(0, 10);
-const withStudyDay = (days: string[]) => (days.includes(today()) ? days : [...days, today()]);
+const withStudyDay = (days: string[]) => {
+  const today = localDay();
+  return days.includes(today) ? days : [...days, today];
+};
 export const accuracyOf = ({ correct, total }: ActivityResult) => (total > 0 ? correct / total : 0);
 
 const INITIAL: ProgressState = { mastery: {}, activities: {}, lessons: {}, studyDays: [] };
+
+/** v1 stored Leitner boxes; v2 stores spaced-review records. */
+const STORE_VERSION = 2;
+
+const migrate = (persisted: unknown, version: number): ProgressState => {
+  const state = { ...INITIAL, ...(persisted as Partial<ProgressState>) };
+  if (version < 2) {
+    const now = Date.now();
+    const legacy = (state.mastery ?? {}) as unknown as Record<string, LegacyMasteryRecord>;
+    state.mastery = Object.fromEntries(
+      Object.entries(legacy).map(([key, record], i) => [key, migrateLegacyRecord(record, i, now)]),
+    );
+  }
+  return state;
+};
 
 export const useProgressStore = create<ProgressState & ProgressActions>()(
   persist(
     (set) => ({
       ...INITIAL,
       recordAnswer: (itemKey, isCorrect) =>
-        set((s) => {
-          const prev = s.mastery[itemKey] ?? { box: 0, correct: 0, attempts: 0, lastSeenAt: 0 };
-          const box = isCorrect
-            ? Math.min(prev.box + 1, LearningConfig.maxMasteryBox)
-            : Math.max(prev.box - 2, 0);
-          return {
-            mastery: {
-              ...s.mastery,
-              [itemKey]: {
-                box,
-                correct: prev.correct + (isCorrect ? 1 : 0),
-                attempts: prev.attempts + 1,
-                lastSeenAt: Date.now(),
-              },
-            },
-            studyDays: withStudyDay(s.studyDays),
-          };
-        }),
+        set((s) => ({
+          mastery: { ...s.mastery, [itemKey]: applyAnswer(s.mastery[itemKey], isCorrect) },
+          studyDays: withStudyDay(s.studyDays),
+        })),
       recordActivity: (activityKey, result) =>
         set((s) => {
           const accuracy = accuracyOf(result);
@@ -104,6 +111,8 @@ export const useProgressStore = create<ProgressState & ProgressActions>()(
     }),
     {
       name: StorageKey.Progress,
+      version: STORE_VERSION,
+      migrate,
       storage: createJSONStorage(() => localStorage),
       skipHydration: true,
     },
@@ -111,5 +120,7 @@ export const useProgressStore = create<ProgressState & ProgressActions>()(
 );
 
 /* ── Selectors ── */
-export const selectMasteryBox = (key: string) => (s: ProgressState) => s.mastery[key]?.box ?? 0;
+export const selectMasteryRecord = (key: string) => (s: ProgressState) => s.mastery[key];
+export const selectIsItemLearned = (key: string) => (s: ProgressState) => isLearned(s.mastery[key]);
+export const selectIsItemDue = (key: string, now: number) => (s: ProgressState) => isDue(s.mastery[key], now);
 export const selectIsLessonDone = (key: string) => (s: ProgressState) => Boolean(s.lessons[key]);

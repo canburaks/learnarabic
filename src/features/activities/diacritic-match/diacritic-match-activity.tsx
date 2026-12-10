@@ -11,6 +11,7 @@ import { PromptCard } from "@/features/activities/shared/prompt-card";
 import { EmptyActivity } from "@/features/activities/shared/empty-activity";
 import { columnsFor } from "@/features/activities/shared/difficulty";
 import type { ActivityComponentProps } from "@/features/activities/types";
+import { DiacriticRule } from "@/features/activities/shared/explain/diacritic-rule";
 import { DiacriticDirection, generateDiacriticMatch } from "@/features/activities/diacritic-match/generate";
 
 export function DiacriticMatchActivity({ params, activityKey, onComplete }: ActivityComponentProps<"diacritic-match">) {
@@ -30,12 +31,15 @@ export function DiacriticMatchActivity({ params, activityKey, onComplete }: Acti
       type={ActivityType.DiacriticMatch}
       session={session}
       feedback={
-        <span className="text-muted-foreground flex flex-wrap items-center gap-x-2 text-sm">
-          <ArabicText text={q.target.text} size="base" />
-          <span>=</span>
-          <span className="text-foreground font-semibold">{q.target.sound}</span>
-          <span>({t(`diacritics:${q.target.diacritic.id}.name`)})</span>
-        </span>
+        <div className="flex flex-col gap-2">
+          <span className="text-muted-foreground flex flex-wrap items-center gap-x-2 text-sm">
+            <ArabicText text={q.target.text} size="base" />
+            <span>=</span>
+            <span className="text-foreground font-semibold">{q.target.sound}</span>
+            <span>({t(`diacritics:${q.target.diacritic.id}.name`)})</span>
+          </span>
+          <DiacriticRule target={q.target} chosen={q.choices.find((c) => c.id === session.selectedAnswer)} />
+        </div>
       }
     >
       <div className="flex flex-col items-center gap-8">

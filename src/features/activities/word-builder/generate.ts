@@ -2,7 +2,7 @@ import type { Letter, WordEntry } from "@/types/content";
 import { ItemKind } from "@/types/content";
 import { LearningConfig } from "@/config/learning";
 import { analyzeLetters } from "@/lib/arabic/shaping";
-import { getCoreLetters } from "@/lib/content/letters";
+import { getConfusableLetters, getCoreLetters } from "@/lib/content/letters";
 import { getWords } from "@/lib/content/words";
 import { itemKey } from "@/lib/progress/item-keys";
 import { sample, shuffle } from "@/features/activities/generators/random";
@@ -31,10 +31,11 @@ const randomInt = (min: number, max: number) => min + Math.floor(Math.random() *
 
 const decoyLetters = (targetLetters: Letter[], count: number): Letter[] => {
   const used = new Set(targetLetters.map((l) => l.id));
-  const families = new Set(targetLetters.map((l) => l.family));
+  // Look-alike decoys: family members and listed look-alikes of the word's letters.
+  const confusable = new Set(targetLetters.flatMap((l) => getConfusableLetters(l).map((c) => c.id)));
   const pool = getCoreLetters().filter((l) => !used.has(l.id));
-  const similar = pool.filter((l) => families.has(l.family));
-  return [...sample(similar, count), ...sample(pool.filter((l) => !families.has(l.family)), count)].slice(0, count);
+  const similar = pool.filter((l) => confusable.has(l.id));
+  return [...sample(similar, count), ...sample(pool.filter((l) => !confusable.has(l.id)), count)].slice(0, count);
 };
 
 const shuffleAwayFromOrder = (tiles: BuilderTile[], target: string[]): BuilderTile[] => {

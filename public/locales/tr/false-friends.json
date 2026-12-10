@@ -1,0 +1,77 @@
+{
+  "musafir": {
+    "arabicMeaning": "yolcu, seyyah",
+    "turkishMeaning": "misafir (konuk)",
+    "note": "Arapçada konuk ضَيْف (dayf) demektir. Türkçedeki \"misafir\" Arapçada \"yolcu\" olur."
+  },
+  "maktab": {
+    "arabicMeaning": "ofis, çalışma masası",
+    "turkishMeaning": "okul (eskimiş söyleyiş)",
+    "note": "Arapçada okul مَدْرَسَة, kütüphane مَكْتَبَة'dır. Abu Dabi'de مكتب kapısı \"ofis\" demektir."
+  },
+  "sharab": {
+    "arabicMeaning": "içecek (her türlü)",
+    "turkishMeaning": "şarap",
+    "note": "Arapçada şarap خَمْر'dir. شراب menüde meyve şurubu ya da içecek demektir."
+  },
+  "jasad": {
+    "arabicMeaning": "(canlı) beden, vücut",
+    "turkishMeaning": "ölü beden, ceset",
+    "note": "Türkçede \"ceset\" ölüyü anlatır; Arapçada جَسَد yaşayan bedeni de anlatır."
+  },
+  "hayran": {
+    "arabicMeaning": "şaşkın, kararsız",
+    "turkishMeaning": "beğenen, hayran olan",
+    "note": "Arapça حَيْرَان \"ne yapacağını bilemeyen\" demektir; beğeni anlamı yoktur."
+  },
+  "hirs": {
+    "arabicMeaning": "özen, titizlik, dikkat",
+    "turkishMeaning": "tutku, aşırı istek, öfke",
+    "note": "Arapçada حِرْص olumlu bir özen de olabilir (\"dikkat et\" gibi)."
+  },
+  "masum": {
+    "arabicMeaning": "(günahtan, hatadan) korunmuş",
+    "turkishMeaning": "suçsuz, günahsız",
+    "note": "Arapçada \"korunmuş\" anlamı öndedir; Türkçedeki \"masum\" daha çok \"suçsuz\" demektir."
+  },
+  "falak": {
+    "arabicMeaning": "yörünge, gök küresi, uzay",
+    "turkishMeaning": "kader, talih",
+    "note": "Arapça فَلَك astronomiyle ilgilidir; \"kader\" anlamı ayrı bir Türkçe kayması."
+  },
+  "takdim": {
+    "arabicMeaning": "sunma, teslim etme, sunum",
+    "turkishMeaning": "tanıştırma, (hediye) sunma",
+    "note": "Arapçada تَقْدِيم başvuru teslim etmek, sunum yapmak, bir şey sunmak gibi çok daha geniştir."
+  },
+  "ikhbar": {
+    "arabicMeaning": "haber verme, bilgilendirme",
+    "turkishMeaning": "ihbar, şikâyet (yetkililere bildirme)",
+    "note": "Arapçada إِخْبَار tarafsızdır: \"haber vermek\". Türkçedeki ihbarın ağır anlamı yoktur."
+  },
+  "farz": {
+    "arabicMeaning": "zorunlu kılma, görev; varsayım",
+    "turkishMeaning": "dinî görev, farz",
+    "note": "Arapçada فَرْض daha geniştir (\"dayatma\", \"varsayım\" da olur)."
+  },
+  "farah": {
+    "arabicMeaning": "sevinç, neşe",
+    "turkishMeaning": "geniş, ferah, rahat",
+    "note": "Türkçede ferah mekânı anlatır; Arapçada فَرَح bir duygu, \"sevinç\"tir."
+  },
+  "muwazzaf": {
+    "arabicMeaning": "çalışan, memur, görevli",
+    "turkishMeaning": "muvazzaf (kadrolu asker)",
+    "note": "Arapça مُوَظَّف her çalışan demektir; Türkçede \"muvazzaf\" ağırlıkla subay/askerdir."
+  },
+  "ashya": {
+    "arabicMeaning": "şeyler (çoğul)",
+    "turkishMeaning": "eşya (Türkçede tekil sözcük)",
+    "note": "Arapçada أَشْيَاء \"şeyler\"in çoğuludur; tekili شَيْء. Türkçe onu tekil bir sözcük yapmıştır."
+  },
+  "talaba": {
+    "arabicMeaning": "öğrenciler (çoğul)",
+    "turkishMeaning": "talebe (eskimiş: öğrenci)",
+    "note": "Arapçada طَلَبَة, طَالِب (öğrenci) sözcüğünün çoğuludur. Türkçe tekil gibi kullanır."
+  }
+}

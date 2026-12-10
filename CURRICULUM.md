@@ -2,72 +2,87 @@
 
 The curriculum exists for one person: a Turkish speaker with no Arabic who is moving to Abu
 Dhabi and wants to **read signs, menus and names, and say the basic phrases**. Every lesson is
-judged against one question: *can a complete beginner follow it without help?*
+judged against two questions: *can a complete beginner follow it without help?* and *will they
+still know it next week?*
 
+**Version 3 (2026-12-10).** The why behind every rule is in
+[LEARNING-STRATEGY.md](LEARNING-STRATEGY.md) (evidence-labelled); PLAN.md tracks the work.
 Data lives in `src/content/curriculum.json` + `src/content/sections/*.json`, text in
-`public/locales/{tr,en}/section-*.json`. This file explains the **why**; PLAN.md tracks the work.
+`public/locales/{tr,en}/section-*.json`.
 
-## 1. What went wrong in v1 (audit, 2026-12-05)
+## 1. History
 
-| Problem | Where | Effect on a beginner |
-|---|---|---|
-| Vowel marks taught in section 4 | `vowels` | Every word in sections 1–3 is shown voweled, but the learner cannot pronounce it. `first-words` even says "harakat come later". |
-| Rule before example | `four-forms`, `direction-and-joining` | Lesson 1 asks the learner to *build words* before they know a single letter. |
-| Overload | letter-family lessons | 12–16 blocks and 4–5 new letters per lesson, labelled "8 min". |
-| Endless scroll | lesson page | No sense of progress, no goal at the start, no summary at the end. |
-| Hidden dependencies | section grid | Sections are "independent", but reading practice silently needs the vowel marks. |
-| Jargon | various | *rasm*, *harakât*, *tā' marbūṭa* appear before their Turkish equivalents. |
+- **v1 audit (2026-12-05):** vowels came too late, rules before examples, 12–16 blocks per lesson,
+  endless scroll, hidden dependencies, jargon. Fixed in v2 (step player, ≤ 3 letters, vowels in
+  section 1, goals + recap).
+- **v2 → v3 (2026-12-10):** the research review found v2 teaches well *inside* a session but does
+  little to make learning last, to train the ear, or to handle Turkish-specific traps. v3 adds
+  spaced review, item-level mastery, elaborated feedback, recall tasks, minimal-pair listening,
+  Turkish bridges (reverse loans, false friends), vowel fading and a Gulf/MSA variety policy.
 
 ## 2. Principles (apply to every new or edited lesson)
 
 1. **One goal per lesson.** If the title needs "and", it is two lessons.
-2. **At most 3 new letters per lesson** (a letter whose only difference is dots counts as new).
-   Deliberate exceptions — keep them: `script-basics/non-connectors` shows all six
-   non-connectors as one rule (recognition only; each is taught properly in letter families),
-   and `script-basics/dots-and-skeletons` introduces ت ث ن ي together because `first-words`
-   needs ن and ي.
+2. **At most 3 new letters per lesson** *[convention — no study sets the number]*. A letter whose
+   only difference is dots counts as new. Deliberate exceptions — keep them:
+   `script-basics/non-connectors` (recognition-only rule) and `script-basics/dots-and-skeletons`
+   (ت ث ن ي together because `first-words` needs ن and ي).
 3. **Example before rule.** Show a real word first; name the rule after the learner has seen it.
-4. **Learn → check → practise.** Each step shows one thing; after 2–3 explanation steps comes an
-   activity. A lesson never ends on explanation.
-5. **Readable from day one.** The three short vowels are taught in section 1, so every syllable
-   the learner meets afterwards can be sounded out.
-6. **Turkish first.** Use the terms Turkish speakers already know — *üstün, esre, ötre, cezm,
-   şedde, tenvin, elif-be* — and give the Arabic term in parentheses. Link every new sound to a
-   Turkish word (kitap, kalem, nur, muallim).
-7. **Say what you will learn, then what you learned.** Every lesson has 2–3 *goals* (shown on
-   the first step) and a short *recap* (shown on the last step).
-8. **Never block.** Sections stay freely selectable; the order is a recommendation
+4. **Learn → recognise → produce.** After 2–3 explanation steps comes an activity; recognition
+   (multiple choice with look-alike lures) comes before production (write-from-memory, word
+   builder). A lesson never ends on explanation.
+5. **Readable from day one, then fade.** The three short vowels are taught in section 1. Words
+   are voweled while new; reading practice moves to **unvoweled sign reading** (the English line
+   of a bilingual sign is the answer key).
+6. **Turkish first — but never a false anchor.** Use the Turkish terms (*üstün, esre, ötre, cezm,
+   şedde, tenvin, elif-be*) with the Arabic term in parentheses. Link each **letter** to Turkish
+   words it hides in (sabır → ص, hayat → ح, kalem → ق). For the nine hard letters
+   **ض ط ظ ص ع ح خ غ ق** do **not** say "sounds like Turkish X": describe where the sound is made
+   (articulation), play it, and contrast it with its Turkish look-alike sound in a minimal-pair
+   drill. Mark Turkish analogies as "approximate".
+7. **Say what you will learn, then what you learned.** 2–3 *goals* on the first step, a short
+   *recap* on the last.
+8. **Never block.** Sections stay freely selectable; order is a recommendation
    (`recommendedAfter`), shown as a hint, never a lock.
+9. **Everything taught is reviewed.** Every activity answer feeds the spaced-review queue; a
+   lesson is a first encounter, not the end. Same-day accuracy never marks an item *learned*.
+10. **Feedback teaches.** Every wrong answer names the distinguishing feature (dots, position,
+    joining, sound, register) and shows the chosen and correct answers side by side.
+11. **Hear the difference.** Each hard sound contrast gets a minimal-pair drill right after its
+    letters are introduced. Activities stay completable without audio; the no-audio fallback is
+    labelled a sound-knowledge check.
+12. **Speak the city's variety, read the standard.** Script and signs are MSA. Phrases show the
+    Gulf form as the spoken target with MSA beside it. Only research-verified Gulf forms are
+    added; everything else waits for native review.
 
-## 3. Lesson anatomy (the step player)
-
-A lesson is played **one step at a time** (`features/lesson/player`), never as one long page:
+## 3. Lesson anatomy (the step player) and the review loop
 
 ```
-[Goals]  →  [Explain]  →  [Explain + tip]  →  [Activity]  →  …  →  [Recap + finish]
- step 1      one block     a tip rides along    one per step        goals reviewed,
-            per step       with its block                           accuracy, next lesson
+[Goals] → [Explain] → [Explain + tip] → [Recognise] → … → [Produce] → [Recap + "N items queued"]
+                                                                              │
+             Today page: due reviews first (interleaved look-alikes) ◄────────┘  1 · 3 · 7 · 16 · 35 · 75 · 150 days
 ```
 
-- Progress bar + "Step 3 of 9" + Back / Continue. Activities can be skipped, but the lesson is
-  only *completed* when every activity is done with ≥ 70 % accuracy.
-- Visited steps stay mounted, so a half-finished activity survives going back.
-- Lesson duration is **computed from its blocks** (`estimateLessonMinutes`), never hand-written.
+- Progress bar + "Step 3 of 9" + Back / Continue. Activities can be skipped; the lesson is
+  *completed* (move-on gate) when every activity is done with ≥ 70 % accuracy.
+- An **item** (letter, word, phrase, number, mark, sound contrast, loan, false friend) is
+  *learned* after ≥ 3 correct answers on ≥ 2 different days; it then returns on the schedule.
+- Lesson duration is computed from its blocks (`estimateLessonMinutes`).
 
 ## 4. The learning path
 
-Recommended order (soft). ★ = changed in v2.
+Recommended order (soft). ★ = new or changed in v3.
 
 | # | Section | Recommended after | Lessons |
 |---|---|---|---|
-| 1 | Script basics | — | direction & joining · four forms · the six non-connectors · dots & skeletons · ★ **first vowel marks (üstün, esre, ötre)** · first words |
-| 2 | Letter families | Script basics | ا ب ت ث · ن ي · ج ح خ · ★ د ذ · ★ ر ز و · ★ س ش · ★ ص ض · ★ ط ظ · ★ ع غ · ★ ف ق · ★ ك ل · م ه |
-| 3 | Special forms | Letter families | ★ hamza ء أ إ · ★ hamza on و ي · ة · ى · لا & آ |
-| 4 | Vowel marks in depth | Script basics | short vowels in depth · long vowels · cezm & şedde · tenvin · reading syllables |
+| 1 | Script basics | — | direction & joining · four forms · the six non-connectors · dots & skeletons · first vowel marks (★ + short/long listening) · first words |
+| 2 | Letter families | Script basics | ا ب ت ث · ن ي · ج ح خ · د ذ · ر ز و · س ش · ص ض (★ س/ص, د/ض drills) · ط ظ (★ ت/ط, ز/ذ/ظ drills) · ع غ (★ ء/ع, غ/خ drills) · ف ق · ك ل (★ ك/ق drill) · م ه (★ ه/ح/خ drill) — ★ every lesson: write-from-memory + reverse-loan for its hard letters |
+| 3 | Special forms | Letter families | hamza ء أ إ · hamza on و ي · ة · ى · لا & آ |
+| 4 | Vowel marks in depth | Script basics | short vowels · long vowels (★ length drill) · cezm & şedde (★ gemination drill) · tenvin · reading syllables |
 | 5 | Sun & moon letters | Vowel marks | the article ال · sun letters · moon letters · practice |
-| 6 | Numbers | Script basics | digits · 1–10 · 11–100 · prices · ★ phones & plates |
-| 7 | Reading practice | Letter families, Vowel marks | cognates · Abu Dhabi signs · places · food |
-| 8 | Everyday phrases | — (transliterated, start any time) | greetings · courtesy · work · shopping & taxi · ★ restaurant · emergencies |
+| 6 | Numbers | Script basics | digits (both systems) · 1–10 · 11–100 · prices · phones & plates |
+| 7 | Reading practice | Letter families, Vowel marks | cognates · ★ false friends · Abu Dhabi signs · places · food · ★ signs without vowels |
+| 8 | Everyday phrases | — (transliterated, start any time) | ★ Gulf sounds & variety · greetings · courtesy · work · shopping & taxi · restaurant · emergencies |
 
 ## 5. Content rules for goals & recap
 
@@ -80,6 +95,6 @@ Locale keys per lesson (both languages, validator-enforced):
 
 ## 6. Later (not scheduled)
 
-- A **speaking track** usable from day one via transliteration (phrases + audio, no script).
+- Speaking track with record-and-compare (no automatic scoring for Gulf — no API supports ar-AE).
 - Glossary tooltips for remaining jargon.
-- Daily spaced-repetition queue across sections.
+- FSRS scheduler once enough review history exists.

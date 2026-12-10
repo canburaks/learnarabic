@@ -112,12 +112,76 @@ Every finished task also gets a line in [CHANGELOGS.md](CHANGELOGS.md). Conventi
 - [x] `pnpm validate:strict` + `pnpm build` green; browser QA of the player (desktop + 375px, tr + en)
 - [ ] Native-speaker review of the new Phase 3 text (goals/recaps, first-vowels tip, thick-letter vowel note, loanword examples)
 
+## Phase 4 — Learning strategy v3 (see LEARNING-STRATEGY.md, CURRICULUM.md v3)
+
+Ownership for this phase (Phase 1 table still applies otherwise):
+
+| Agent | Owns in Phase 4 |
+|---|---|
+| **Coordinator** | strategy docs, `src/types/**`, `src/config/**`, `src/stores/**`, `src/lib/**`, `src/hooks/**`, `src/components/arabic/**`, `src/content/{letters.json (dots, lookalikes), audio.json, curriculum.json}`, `scripts/validate-content.ts`, `src/features/{home,curriculum,lesson,progress,review}/**`, `src/pages/**` (new pages), locales `common, home, curriculum, lesson, progress, review` |
+| **A — Alphabet content** | `src/content/{minimal-pairs.json, loans.json}`, `src/content/sections/{script-basics,letter-families,special-forms}.json`, locales `letters, section-script-basics, section-letter-families, section-special-forms` |
+| **B — Reading content** | `src/content/{false-friends.json, phrases.json, words/reading.json}`, `src/content/sections/{vowels,sun-moon,numbers,reading-practice,survival-phrases}.json`, locales `false-friends, phrases, words-reading, section-vowels, section-sun-moon, section-numbers, section-reading-practice, section-survival-phrases` |
+| **C — New activities** | new folders `src/features/activities/{minimal-pair,write-recall,reverse-loan,false-friend,sign-read}/**`, `src/features/activities/registry.ts`, `src/features/glyph/**` (TracePad options), `src/features/practice/**`, locales `activities, practice` |
+| **F — Feedback & blocks** | existing activity folders (`form-identify … trace`, not registry), `src/features/activities/shared/**`, `src/features/activities/shell/**`, `src/features/lesson-blocks/**`, `src/features/alphabet/**`, locales `feedback, alphabet` |
+
+### Contracts (Coordinator)
+- [x] LEARNING-STRATEGY.md; CURRICULUM.md v3; this phase
+- [x] Scheduler + progress store v2 (persist migration from Leitner boxes, local days, per-item history, learned rule, same-day credit once)
+- [x] Letter `dots` + `lookalikes` data; `describeLetterDifference`
+- [x] Types + loaders + validator for `minimal-pair`, `write-recall`, `reverse-loan`, `false-friend`, `sign-read`; content files `minimal-pairs.json`, `loans.json`, `false-friends.json`; namespaces `feedback`, `false-friends`, `review`
+- [x] Audio layer: `content/audio.json` clip manifest → Web Speech with voice rotation → fallback; `SpeakButton` on it
+- [x] Forgiving streak + weekly goal; can-do milestones config
+
+### Product (Coordinator)
+- [x] `/today` page: due reviews first (interleaved, capped), then next lesson; becomes main nav entry + home CTA
+- [x] Progress page v3: learned / learning / due per kind, milestones, forgiving streak
+- [x] Lesson recap: "N items entered your review queue, next review tomorrow"
+- [x] Home "how it works" rewritten around the method (no efficacy claims)
+
+### Agent C — New activities
+- [x] `minimal-pair` (audio with voice rotation; labelled sound-knowledge fallback)
+- [x] `write-recall` (draw from memory on a blank pad → reveal model → self-check + coverage)
+- [x] `reverse-loan` (Turkish word → which Arabic letter hides behind the sound; lures = Turkish sound group)
+- [x] `false-friend` (Arabic word + Turkish look-alike → real Arabic meaning)
+- [x] `sign-read` (unvoweled word as on a sign → meaning; reveal voweled form + English line)
+- [x] Practice hub entries for the new activities; review uses them
+
+### Agent F — Feedback & blocks
+- [x] Elaborated feedback in all 11 existing activities (chosen vs correct, named difference)
+- [x] Lures from `lookalikes` + family; interleaving in letter-recognize
+- [x] Letter spotlight + letter page: articulation, "hidden in Turkish words", dots, audio via `useAudio`
+
+### Agent A — Alphabet content
+- [x] Letters locale: `articulation` + `hiddenIn` for all letters; hard nine without false anchors
+- [x] `minimal-pairs.json` (letter, length, gemination contrasts) + `loans.json`
+- [x] Letter-family lessons: minimal-pair drills, write-recall, reverse-loan; short/long drill in first-vowels
+
+### Agent B — Reading content
+- [x] `false-friends.json` + locale; reading-practice lessons "false friends" and "signs without vowels"
+- [x] Length + gemination drills in vowels; sign-read in reading lessons
+- [x] Survival phrases: "Gulf sounds & variety" lesson; verified Gulf rows (أبا, وين, شو, الحين, وايد, شعلومك) marked Dubai-sourced
+
+### Integration (Coordinator)
+- [x] `pnpm validate:strict` + `pnpm build` green; browser QA tr/en, 375px; review loop across a simulated second day
+
+### Blocked on owner (do not tick without the owner)
+- [ ] Check loans + `hiddenIn` against TDK etymology (written from memory; least certain: zeka, tayyare, zarf, kâtip, hilâl, darbe; hatır, cümle, lütuf, yevmiye)
+- [ ] Native review of the Turkish wording in `feedback.json` (new elaborated-feedback strings)
+- [ ] Review unsourced Gulf rows: `marhabtayn`, `mashkur`, `dughri`, `ala-tul`, `bas-ashuf`, `mumkin-tiid`, `mumkin-khasm`, `ma-fi-mushkila`, `shakhbarak`; doubtful false friends `takdim`, `farz`
+- [ ] Recorded native audio (Emirati + MSA) or vendor TTS decision (cost, licence)
+- [ ] Emirati (Abu Dhabi) review of every Gulf row; Holes / Leung et al. checks
+- [ ] Field photo audit of Abu Dhabi signs, menus, price tags
+
 ## Later / ideas (not scheduled)
+
+- [ ] Phrase-match: avoid offering an MSA phrase and its Gulf twin (same meaning + tag) as choices in one question
+- [ ] Keep write-recall self-ratings apart from recognition mastery (today both write `letter:id:position`)
+- [ ] Remove `activities.json` keys no longer used (sunMoon.isSun/isMoon/explain*, letterRecognize.isLetter)
 
 - [ ] Speaking track usable from day one (transliteration + audio, no script)
 - [ ] Glossary tooltips for remaining jargon
 
 - [ ] Recorded native audio (Gulf + MSA) instead of speech synthesis
 - [ ] Hand-authored centreline stroke paths for real stroke-order animation
-- [ ] Spaced-repetition daily review queue across all sections
+- [x] Spaced-repetition daily review queue across all sections (Phase 4 → `/today`)
 - [ ] Gulf dialect mini-course

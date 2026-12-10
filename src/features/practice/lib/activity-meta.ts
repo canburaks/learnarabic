@@ -11,6 +11,11 @@ import {
   SearchIcon,
   SunMoonIcon,
   TargetIcon,
+  EarIcon,
+  PencilIcon,
+  ArrowLeftRightIcon,
+  TriangleAlertIcon,
+  SignpostIcon,
 } from "lucide-react";
 import { ActivityType, SectionAccent } from "@/types/content";
 
@@ -49,4 +54,9 @@ export const ACTIVITY_META: Record<ActivityType, ActivityMeta> = {
   [ActivityType.PhraseMatch]: { icon: MessagesSquareIcon, accent: SectionAccent.Plum, need: PracticeNeed.None, hasDifficulty: true, hasRounds: true },
   [ActivityType.ListenPick]: { icon: HeadphonesIcon, accent: SectionAccent.Sky, need: PracticeNeed.ItemKind, hasDifficulty: true, hasRounds: true },
   [ActivityType.Trace]: { icon: PenLineIcon, accent: SectionAccent.Teal, need: PracticeNeed.SingleLetter, hasDifficulty: false, hasRounds: false },
+  [ActivityType.MinimalPair]: { icon: EarIcon, accent: SectionAccent.Sky, need: PracticeNeed.None, hasDifficulty: false, hasRounds: true },
+  [ActivityType.WriteRecall]: { icon: PencilIcon, accent: SectionAccent.Teal, need: PracticeNeed.Letters, hasDifficulty: false, hasRounds: true },
+  [ActivityType.ReverseLoan]: { icon: ArrowLeftRightIcon, accent: SectionAccent.Coral, need: PracticeNeed.None, hasDifficulty: false, hasRounds: true },
+  [ActivityType.FalseFriend]: { icon: TriangleAlertIcon, accent: SectionAccent.Gold, need: PracticeNeed.None, hasDifficulty: false, hasRounds: true },
+  [ActivityType.SignRead]: { icon: SignpostIcon, accent: SectionAccent.Indigo, need: PracticeNeed.None, hasDifficulty: false, hasRounds: true },
 };

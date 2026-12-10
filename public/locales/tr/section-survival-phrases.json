@@ -1,5 +1,46 @@
 {
   "lessons": {
+    "gulf-sounds": {
+      "title": "Körfez sesleri",
+      "summary": "Abu Dabi'de ne duyacaksın: yazı Fusha, konuşma Körfez; birkaç temel ses ve kalıp.",
+      "goals": "Tabela ve yazının Fusha (MSA), günlük konuşmanın Körfez Arapçası olduğunu söyleyeceksin.\nق sesinin Körfezde çoğunlukla g olduğunu tanıyacaksın (قهوة = gahve).\nأبا, وين, شو, الحين, وايد gibi doğrulanmış Körfez kalıplarını Fusha karşılıklarının yanında tanıyacaksın.",
+      "recap": "Yazı ve tabela Fusha, konuşulan hedef Körfez.\nTuzak: ك → çh ve ج → y koşullu seçenektir, kural değil; ق için g ise olağandır.\nAklında tut: أبا (istiyorum), وين (nerede), شو (ne), الحين (şimdi), وايد (çok).",
+      "blocks": {
+        "intro": {
+          "title": "Gördüğün ile duyduğun ayrı",
+          "body": "Abu Dabi'de tabela, menü ve resmî yazı Standart Arapçadadır (Fusha, MSA). Günlük konuşma ise Körfez (Emirati) lehçesindedir. Bu derste ikisini yan yana göreceksin: yazıda okuduğun kalıbın yanında konuşmada duyacağın söyleyiş.\n\nBu bir sınav değil, kulak aşinalığı. Önce tanı, sonra istersen kullan."
+        },
+        "target": {
+          "body": "Yazı: Fusha. Konuşma hedefi: Körfez. Bu bölümde her Körfez kalıbı kaydı (\"Gulf\" rozeti) ve yanında Fusha karşılığıyla görünür. Aynı anlama gelen iki söyleyişi karıştırmak sorun değildir; ama bir arada öğrenmek tabeladaki ve konuşmadaki Arapçayı bağlar."
+        },
+        "english": {
+          "body": "Abu Dabi'de çoğu hizmet İngilizceyle de yürür. Arapça konuşmak gerekli değil; nezaket ve dâhil olma duygusu verir. Selam ve teşekkür bile sıcak karşılanır."
+        },
+        "sound-card": {
+          "body": "Ses kartı (Körfez): ق çoğunlukla g gibi söylenir (قهوة = gahve). ك bazen çh'ye (özellikle ince ünlülerin yanında ve \"-ik\" eki), ج bazen y'ye kayar; bunlar isteğe bağlı ve duruma bağlıdır, kural değildir. ث, ذ ve ظ gibi dişlerarası sesler korunur. Kaynak: Dubai ve kuzey emirlikleri verileri."
+        },
+        "qaf-words": {
+          "title": "ق: yazıda q, konuşmada çoğunlukla g",
+          "body": "Yazıda bu kelimeler aynı kalır; Körfez konuşmasında ق çoğunlukla g gibi duyulur."
+        },
+        "pairs": {
+          "title": "Fusha ve Körfez yan yana",
+          "body": "Her çiftte önce Fusha, sonra Körfez karşılığı var."
+        },
+        "verify": {
+          "body": "Dikkat: bu Körfez kalıpları Dubai ve kuzey emirlikleri verilerinden; Abu Dabi'de yerel bir konuşurla kontrol edilmesi bekliyor. Örneğin olumsuzlukta kuzeyde مب, Abu Dabi'de ماش duyulabilir. Bir Emirlili farklı söylerse onu doğru kabul et."
+        },
+        "pidgin": {
+          "body": "İş yerlerinde ve sokakta ayrıca basitleşmiş bir \"Körfez Pidgin Arapçası\" duyabilirsin (cinsiyet ve zaman yok, ما في gibi kalıplar). Bunu sadece tanı; örnek alınacak bir model değildir."
+        },
+        "match": {
+          "title": "Körfez kalıplarını eşleştir"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
     "greetings": {
       "title": "Selamlaşma ve tanışma",
       "summary": "Selam, hal hatır, tanışma ve vedalaşma: ilk 20 saniyede güven ver.",
@@ -11,7 +52,7 @@
           "body": "Bu bölümü yazıyı bilmeden de başlatabilirsin: her ifadenin okunuşu Türkçe yazımıyla gösterilir. İstersen önce konuşmayı, sonra yazıyı öğren.\n\nArap kültüründe konuşma selamla başlar. Önce selam, sonra hal hatır, en son iş. Sadece \"Merhaba\" demek bile fark yaratır.\n\nBu derste hem Standart Arapça (Fusha) hem Körfez lehçesi ifadelerini göreceksin. Her ifadenin yanındaki rozet hangi kayıtta kullanıldığını gösterir."
         },
         "registers": {
-          "body": "MSA haber, tabela ve resmî metinlerde kullanılır; Körfez Arapçası (Khaleeji) ise günlük konuşmanın dili. \"Both\" rozetli ifadeler her ikisinde de anlaşılır. Abu Dabi'de nüfusun çoğu yabancıdır; iş yeri, mağaza ve restoranlarda İngilizce rahatça işe yarar. Arapça selam ve teşekkür ise saygı ve sıcaklık katar."
+          "body": "Yazı dili ve tabelalar MSA'dır (haber, resmî metin); konuşma hedefi Körfez Arapçası (Khaleeji). Doğrulanmış Körfez kalıpları Fusha karşılığının yanında gösterilir; \"Gulf\" rozetli kalıplar Dubai ve kuzey emirlikleri verilerine dayanır ve Abu Dabi kontrolünü bekler. \"Both\" rozetli ifadeler ikisinde de anlaşılır. Abu Dabi'de nüfusun çoğu yabancıdır; İngilizce çoğu yerde işe yarar, Arapça ise saygı ve sıcaklık katar."
         },
         "hello": {
           "title": "Selam ve hoş geldin"
@@ -21,7 +62,7 @@
         },
         "howare": {
           "title": "Nasılsın?",
-          "body": "Standart: kayf ḥāluk. Körfez: shlōnak. Cevap neredeyse hep \"el-hamdü lillâh\"."
+          "body": "Standart: kayf hâluk. Körfez: shlonak ya da shalomak (\"ne var ne yok\"). Cevap neredeyse hep \"el-hamdü lillâh\" ya da \"ene zeyn\"."
         },
         "etiquette": {
           "body": "Tokalaşma: kadın ve erkek arasında karşı taraf elini uzatmadıkça uzatma; elini kalbine götürüp hafifçe eğilmek her zaman nazik bir selamdır. Ayrılırken \"ma'a s-salâme\" de."
@@ -115,13 +156,15 @@
           "body": "Taksiye bindiğinde ya da çarşıda pazarlık yaparken işine yarayacak ifadeler burada. Önce yön ve taksi, sonra alışveriş var; restoran ifadeleri ayrı bir derste."
         },
         "directions": {
-          "title": "Yön ve taksi"
+          "title": "Yön ve taksi",
+          "body": "Fusha \"nerede\" أَيْنَ, Körfez وين: ikisi de yan yana."
         },
         "dughri": {
           "body": "Körfezde \"دُغْرِي\" (dughrī) Türkçedeki \"doğru\" sözcüğüyle aynıdır; Körfez Arapçasının Türkçeden aldığı bir ödünç sayılır. \"Dümdüz\" demektir. Şoföre \"dughrī\" dersen düz gitmesini istersin."
         },
         "shopping": {
-          "title": "Alışveriş"
+          "title": "Alışveriş",
+          "body": "Fusha ve Körfez kalıpları yan yana: أُرِيد / أبا, جدا / وايد."
         },
         "bargain": {
           "body": "Abu Dabi'de AVM'lerde fiyatlar sabittir. Çarşılarda (سُوق) küçük pazarlık beklenir; \"ممكن خصم؟\" demek yeterlidir. \"بِكَمْ\" ve \"كَمِ السِّعْر\" ikisi de doğru, ama günlük hayatta \"بكم\" daha doğal."

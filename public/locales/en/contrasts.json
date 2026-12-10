@@ -1,0 +1,82 @@
+{
+  "sin-sad": {
+    "title": "س or ص?",
+    "a": "س is a light s: tongue tip behind the teeth, mouth relaxed.",
+    "b": "ص is a heavy s: the back of the tongue rises and the next vowel darkens (a drifts toward o)."
+  },
+  "ta-tta": {
+    "title": "ت or ط?",
+    "a": "ت is a light t: soft, with a little breath; the vowel stays open.",
+    "b": "ط is a heavy t: the tongue presses firmly, the back rises, the vowel darkens."
+  },
+  "dal-dad": {
+    "title": "د or ض?",
+    "a": "د is a light d: tongue tip behind the teeth, open vowel.",
+    "b": "ض is a heavy d: the same closure, but the back of the tongue rises and the vowel darkens. Do not turn it into z!"
+  },
+  "zay-zza": {
+    "title": "ز or ظ?",
+    "a": "ز is a light z, like a buzzing bee, tongue behind the teeth.",
+    "b": "ظ is a heavy z/th: tongue at the teeth, the back raised, the vowel dark."
+  },
+  "dhal-zza": {
+    "title": "ذ or ظ?",
+    "a": "ذ is a light th (\"this\"): tongue between the teeth, open vowel.",
+    "b": "ظ is a heavy th: the same place, but the back of the tongue is raised and the vowel darkens."
+  },
+  "zay-dhal": {
+    "title": "ز or ذ?",
+    "a": "ز is z: tongue behind the teeth, air buzzes.",
+    "b": "ذ is th (\"this\"): the tongue tip shows between the teeth."
+  },
+  "ha-hha": {
+    "title": "ه or ح?",
+    "a": "ه is a soft h: open throat, light breath (\"hat\").",
+    "b": "ح is a deep h: the throat narrows and the breath rasps."
+  },
+  "hha-kha": {
+    "title": "ح or خ?",
+    "a": "ح comes from the middle of the throat, breathy and smooth.",
+    "b": "خ comes from the back of the mouth, gravelly (German \"Bach\")."
+  },
+  "hamza-ayn": {
+    "title": "ء/أ or ع?",
+    "a": "ء/أ hamza: the throat closes and opens, a short catch.",
+    "b": "ع ʿayn: the throat narrows and the vowel comes out with a continuous, hoarse colour. Pairs: أمل (hope) / عمل (work); ألم (pain) / علم (flag)."
+  },
+  "ayn-ghayn": {
+    "title": "ع or غ?",
+    "a": "ع squeezes the throat: a hoarse, steady sound.",
+    "b": "غ rasps at the back of the throat, like the French r. Pair: عرب (Arabs) / غرب (west)."
+  },
+  "ghayn-kha": {
+    "title": "غ or خ?",
+    "a": "غ is voiced: friction at the back of the throat with vibration.",
+    "b": "خ is voiceless: the same place with no vibration (German \"Bach\"). Pair: غالي (expensive) / خالي (empty)."
+  },
+  "kaf-qaf": {
+    "title": "ك or ق?",
+    "a": "ك is a light k: the middle of the tongue touches the front of the palate.",
+    "b": "ق is a deep k: the very back of the tongue touches the back of the palate, the vowel is dark. Pair: كلب (dog) / قلب (heart)."
+  },
+  "length-a": {
+    "title": "Short or long?",
+    "a": "Short a (fatha): one beat.",
+    "b": "Long a (fatha + alif): twice as long. Turkish has no such difference — train your ear."
+  },
+  "length-i": {
+    "title": "Short i or long i?",
+    "a": "Short i (kasra): one beat.",
+    "b": "Long ī (kasra + ya): twice as long."
+  },
+  "length-u": {
+    "title": "Short u or long u?",
+    "a": "Short u (damma): one beat.",
+    "b": "Long ū (damma + waw): twice as long."
+  },
+  "gemination": {
+    "title": "Single or doubled?",
+    "a": "Single consonant: pass straight through.",
+    "b": "Doubled consonant (shadda): hold it for a moment, as if said twice (like Italian \"pizza\")."
+  }
+}

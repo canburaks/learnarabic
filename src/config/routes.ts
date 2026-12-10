@@ -1,6 +1,7 @@
 /** Route builders. Never hard-code paths in components; use these. */
 export const Routes = {
   home: () => "/",
+  today: () => "/today",
   learn: () => "/learn",
   section: (sectionId: string) => `/learn/${sectionId}`,
   lesson: (sectionId: string, lessonId: string) => `/learn/${sectionId}/${lessonId}`,

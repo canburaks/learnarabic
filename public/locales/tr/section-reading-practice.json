@@ -36,6 +36,33 @@
         }
       }
     },
+    "false-friends": {
+      "title": "Tuzak kelimeler",
+      "summary": "Türkçede de Arapçada da var, ama anlamı kaymış: misafir, mektep, şarap…",
+      "goals": "Türkçedeki Arapça kökenli bir sözcüğün Arapçada başka bir şey demek olabileceğini bileceksin.\nEn sık tuzak sözcüklerin gerçek Arapça anlamını söyleyeceksin (misafir, mektep, şarap, ceset).\nÇoğul olarak gelip Türkçede tekil olan sözcükleri (eşya, talebe) tanıyacaksın.",
+      "recap": "Yazılışı tanımak yetmez: anlam kaymış olabilir.\nTuzak: مسافر \"yolcu\", مكتب \"ofis\", شراب \"içecek\", جسد \"beden\".\nAklında tut: emin değilsen Arapça anlamını bir sözlükten kontrol et.",
+      "blocks": {
+        "intro": {
+          "title": "Tanıdık yüz, farklı kişi",
+          "body": "Önceki derste Türkçeye geçen Arapça sözcükleri tanıdın. Ama bu sözcüklerin dörtte biri kadarı Türkçede anlam değiştirmiş. Aynı yazılış, başka anlam: buna \"yanıltıcı arkadaş\" (false friend) denir.\n\nBir Arapça konuşana \"misafir\" dersen \"yolcu\" demiş olursun. Ofisi \"mektep\" sanarsan yanlış kapıya girersin. Bu derste en sık karıştırılan sözcüklere bakıyoruz."
+        },
+        "habit": {
+          "body": "Alışkanlık: Türkçedeki anlamı hemen Arapçaya taşıma. Önce yazılışı tanı, sonra \"bu Arapçada gerçekten bunu mu diyor?\" diye sor. Sözlükle kontrol etmek tuzağı kapatır."
+        },
+        "ff1": {
+          "title": "Gerçek anlam hangisi?"
+        },
+        "plurals": {
+          "body": "Bazı Türkçe sözcükler aslında Arapça çoğuldur: eşya (أَشْيَاء, \"şeyler\"), talebe (طَلَبَة, \"öğrenciler\"), evrak (أَوْرَاق, \"kâğıtlar\"). Türkçe bunları tekil gibi kullanır; Arapçada tekilini ayrıca öğrenmek gerekir."
+        },
+        "ff2": {
+          "title": "Biraz daha tuzak"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
     "abu-dhabi-signs": {
       "title": "Abu Dabi tabelaları",
       "summary": "Havalimanı, hastane, çıkış, otopark: günlük hayatta karşılaşacağın tabelalar.",
@@ -72,6 +99,9 @@
         },
         "position": {
           "title": "Harf hangi biçimde?"
+        },
+        "read-signs": {
+          "title": "Tabelaları harekesiz oku"
         }
       }
     },
@@ -112,6 +142,9 @@
         },
         "position": {
           "title": "Harf hangi biçimde?"
+        },
+        "read-signs": {
+          "title": "Yer tabelalarını oku"
         }
       }
     },
@@ -151,6 +184,36 @@
         },
         "find-kha": {
           "title": "خ'yi bul"
+        },
+        "read-menu": {
+          "title": "Menü ve tabelaları oku"
+        }
+      }
+    },
+    "signs-without-vowels": {
+      "title": "Harekesiz tabelalar",
+      "summary": "Gerçek tabelalar gibi harekesiz oku, İngilizce satırla kontrol et.",
+      "goals": "Harekesiz bir tabelayı iskeletinden (harfler ve bağlamdan) okuyacaksın.\nCevabı tabeladaki İngilizce satırla kontrol edeceksin.\nGirişi, çıkışı, kapalı/açık ve it/çek gibi çift anlamlı sözcükleri ayıracaksın.",
+      "recap": "Tabelada harekeler yazılmaz; harfler ve bağlam yeter.\nTuzak: aynı iskelet farklı okunabilir; İngilizce satır doğrulama kaynağındır.\nAklında tut: önce harfleri, sonra bağlamı, en son İngilizce satırı kullan.",
+      "blocks": {
+        "intro": {
+          "title": "Harekeleri bırakma zamanı",
+          "body": "Şimdiye kadar çoğu sözcüğü harekeli gördün. Abu Dabi'deki tabelalarda ve menülerde harekeler yazılmaz. Burada kelimeleri tabelada göründüğü gibi, harekesiz okuyacaksın.\n\nİlk turlarda yardım görürsün; sonraki turlarda yardım azalır. Cevabı kontrol etmenin yolu da tabelaların kendisinde: çoğu iki dilli, Arapçanın yanında İngilizce satır var."
+        },
+        "fade": {
+          "body": "Üç adım: önce harfleri ve bitişme biçimlerini tanı (iskelet), sonra bağlama bak (havalimanında mısın, kapıda mı?), son olarak İngilizce satırla kontrol et. Yanıldıysan sorun değil; asıl öğrenme orada olur."
+        },
+        "sr1": {
+          "title": "Yol ve bina tabelaları"
+        },
+        "english-line": {
+          "body": "İngilizce satır her zaman Arapçanın kelimesi kelimesine çevirisi değildir. Örneğin مخرج ve خروج ikisi de \"Exit\" olarak görünebilir. Burada aradığın ana fikirdir, birebir karşılık değil."
+        },
+        "sr2": {
+          "title": "Uyarı ve kapı tabelaları"
+        },
+        "sr3": {
+          "title": "Hizmetler ve yerler"
         }
       }
     }

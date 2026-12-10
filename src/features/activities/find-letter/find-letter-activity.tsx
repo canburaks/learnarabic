@@ -7,6 +7,7 @@ import { SessionPhase, useActivitySession } from "@/features/activities/shell/us
 import { EmptyActivity } from "@/features/activities/shared/empty-activity";
 import type { ActivityComponentProps } from "@/features/activities/types";
 import { generateFindLetter } from "@/features/activities/find-letter/generate";
+import { FindLetterFeedback } from "@/features/activities/find-letter/find-letter-feedback";
 import { FindLetterQuestionView } from "@/features/activities/find-letter/find-letter-question";
 
 export function FindLetterActivity({ params, activityKey, onComplete }: ActivityComponentProps<"find-letter">) {
@@ -25,16 +26,19 @@ export function FindLetterActivity({ params, activityKey, onComplete }: Activity
       type={ActivityType.FindLetter}
       session={session}
       feedback={
-        <span className="text-muted-foreground text-sm">
-          {t("findLetter.reveal", { letter: t(`letters:${q.letter.id}.name`), count: q.targetIndexes.length })}
-        </span>
+        <div className="flex flex-col gap-2">
+          <span className="text-muted-foreground text-sm">
+            {t("findLetter.reveal", { letter: t(`letters:${q.letter.id}.name`), count: q.targetIndexes.length })}
+          </span>
+          <FindLetterFeedback question={q} wrongIndexes={session.selectedAnswer} isCorrect={session.lastAnswerCorrect === true} />
+        </div>
       }
     >
       <FindLetterQuestionView
         key={q.id}
         question={q}
         isAnswering={session.phase === SessionPhase.Answering}
-        onSubmit={(isCorrect) => session.submit(isCorrect)}
+        onSubmit={(isCorrect, wrongIndexes) => session.submit(isCorrect, wrongIndexes)}
       />
     </ActivityShell>
   );

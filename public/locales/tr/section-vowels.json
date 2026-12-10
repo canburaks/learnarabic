@@ -78,6 +78,18 @@
         },
         "build": {
           "title": "Kelimeyi kur"
+        },
+        "no-length": {
+          "body": "Türkçede ünlü uzunluğu (kar/kâr gibi birkaç ödünç sözcük dışında) anlam ayırmaz. Arapçada ise kısa ve uzun ünlü ayrı sestir: كَتَبَ (keteba, \"yazdı\") ile كَاتَبَ (kâteba, \"yazıştı\") yalnızca uzunlukla ayrılır. Uzun ünlüyü kulağınla seçmeyi öğrenmen gerekir; aşağıdaki çiftlerle çalış."
+        },
+        "length-a": {
+          "title": "Kısa a mı, uzun â mı?"
+        },
+        "length-i": {
+          "title": "Kısa i mi, uzun î mi?"
+        },
+        "length-u": {
+          "title": "Kısa u mu, uzun û mu?"
         }
       }
     },
@@ -114,6 +126,9 @@
         },
         "listen": {
           "title": "Dinle ve seç"
+        },
+        "gemination": {
+          "title": "Tek mi, çift mi? (şedde)"
         }
       }
     },

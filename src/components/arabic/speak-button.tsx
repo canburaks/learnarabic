@@ -2,7 +2,7 @@ import { Volume2Icon } from "lucide-react";
 import { useTranslation } from "next-i18next/pages";
 import { Button } from "@/components/ui/button";
 import { Namespace } from "@/config/i18n";
-import { useSpeech } from "@/hooks/use-speech";
+import { useAudio } from "@/hooks/use-audio";
 
 interface SpeakButtonProps {
   text: string;
@@ -10,11 +10,11 @@ interface SpeakButtonProps {
   className?: string;
 }
 
-/** Plays Arabic audio. Renders nothing when no Arabic voice is available. */
+/** Plays Arabic audio (bundled clip, else speech). Renders nothing when neither exists. */
 export function SpeakButton({ text, size = "icon", className }: SpeakButtonProps) {
   const { t } = useTranslation(Namespace.Common);
-  const { canSpeak, speak } = useSpeech();
-  if (!canSpeak) return null;
+  const { canPlay, play } = useAudio();
+  if (!canPlay(text)) return null;
   return (
     <Button
       type="button"
@@ -22,7 +22,7 @@ export function SpeakButton({ text, size = "icon", className }: SpeakButtonProps
       size={size}
       className={className}
       aria-label={t("actions.listen")}
-      onClick={() => speak(text)}
+      onClick={() => play(text)}
     >
       <Volume2Icon />
     </Button>

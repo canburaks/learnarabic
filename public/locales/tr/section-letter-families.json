@@ -3,8 +3,8 @@
     "alif-ba-ta-tha": {
       "title": "Elif, be, te, se",
       "summary": "İlk dört harf: ا ب ت ث. Elif ayakta durur, diğer üçü aynı gövdeyi paylaşır.",
-      "goals": "Elif, be, te ve se harflerini sözcük içinde tanıyacaksın.\nAynı gövdeli harfleri noktalarından ayıracaksın.\nElifin sola bağlanmadığını sözcüklerde göreceksin.",
-      "recap": "Elif ayakta durur ve yalnızca sağa bağlanır; be, te ve se aynı gövdeyi paylaşır, farkı noktadır (1 alt, 2 üst, 3 üst). Tuzak: كتاب'daki son ب elifin ardından yalın biçimde yazılır. Hatırlatma: se'yi dilini dişlerin arasına koyup söyle; İngilizce think'teki th.",
+      "goals": "Elif, be, te ve se harflerini sözcük içinde tanıyacaksın.\nAynı gövdeli harfleri noktalarından ayıracaksın.\nElif, te ve se'yi hafızandan çizeceksin; se'nin Türkçede s olduğunu (sabit, servet) bileceksin.",
+      "recap": "Elif ayakta durur ve yalnızca sağa bağlanır; be, te ve se aynı gövdeyi paylaşır, farkı noktadır (1 alt, 2 üst, 3 üst). Tuzak: كتاب'daki son ب elifin ardından yalın biçimde yazılır. Hatırlatma: se'yi dilini dişlerin arasına koyup söyle; İngilizce think'teki th. Hatırlatma 2: sabit, servet gibi sözcüklerin s'si aslında se'dir.",
       "blocks": {
         "intro": {
           "title": "Alfabenin başı",
@@ -33,13 +33,19 @@
         },
         "quiz-predict": {
           "title": "Hangi biçim?"
+        },
+        "quiz-loans": {
+          "title": "Türkçede saklı harf"
+        },
+        "quiz-recall": {
+          "title": "Hafızandan çiz"
         }
       }
     },
     "nun-ya": {
       "title": "Nun ve ye",
       "summary": "ن ve ي: aynı gövdenin iki noktalı kardeşleri; sonda geniş bir kâse ve uzun bir kuyruk.",
-      "goals": "Nun (ن) ve ye (ي) harflerini dört biçimde tanıyacaksın.\nNun'un kâsesini ve ye'nin kuyruğunu ayırt edeceksin.\nدين, نور, يوم gibi sözcüklerde nun ve ye'yi bulacaksın.",
+      "goals": "Nun (ن) ve ye (ي) harflerini dört biçimde tanıyacaksın.\nNun'un kâsesini ve ye'nin kuyruğunu ayırt edeceksin.\nİkisini hafızandan çizeceksin.",
       "recap": "Sonda nun bir kâse, ye sola kıvrılan bir kuyruktur; başta ve ortada ikisi de bir dişe benzer ve noktayla ayrılır. Tuzak: ye'nin iki noktası altta, nun'un tek noktası üstte. Hatırlatma: nun = kâse + üstte bir nokta; ye = kuyruk + altta iki nokta.",
       "blocks": {
         "intro": {
@@ -73,14 +79,17 @@
         },
         "quiz-predict": {
           "title": "Hangi biçim?"
+        },
+        "quiz-recall": {
+          "title": "Hafızandan çiz"
         }
       }
     },
     "jim-ha-kha": {
       "title": "Cim, ha, hı",
       "summary": "ج ح خ: aynı gövde, noktaya göre üç ayrı ses: c, derin h ve hırıltılı h.",
-      "goals": "Cim (ج), ha (ح) ve hı (خ) harflerini noktasına göre ayıracaksın.\nÜç harfi sözcüklerin başında, ortasında ve sonunda tanıyacaksın.\nBu harflerin Türkçedeki izlerini (c, h) bulacaksın.",
-      "recap": "Gövde aynı kancadır: içinde nokta cim, noktasız ha, üstte nokta hı. Tuzak: Türkçede ha ve hı ikisi de h'dir; Arapçada iki ayrı harf (hayat, haber). Hatırlatma: cim'in noktası kancanın içinde durur.",
+      "goals": "Cim (ج), ha (ح) ve hı (خ) harflerini noktasına göre ayıracaksın.\nح ile خ'yi kulakla ayırmaya başlayacaksın.\nTürkçedeki h'lerin hangisinin ح, hangisinin خ olduğunu (hayat, haber) bileceksin.",
+      "recap": "Gövde aynı kancadır: içinde nokta cim, noktasız ha, üstte nokta hı. Tuzak: Türkçede ha ve hı ikisi de h'dir; Arapçada iki ayrı harf (hayat, haber). Hatırlatma: cim'in noktası kancanın içinde durur. Kulağını da eğit: ح boğazın ortasından, خ ağzın gerisinden gelir.",
       "blocks": {
         "intro": {
           "title": "Üç kanca, üç ses",
@@ -109,13 +118,22 @@
         },
         "quiz-predict": {
           "title": "Hangi biçim?"
+        },
+        "quiz-sounds": {
+          "title": "Hangisini duydun?"
+        },
+        "quiz-loans": {
+          "title": "Türkçede saklı harf"
+        },
+        "quiz-recall": {
+          "title": "Hafızandan çiz"
         }
       }
     },
     "dal-dhal": {
       "title": "Dal ve zel",
       "summary": "د ذ: sağa bağlanıp solda duran iki köşeli harf. Zel, dal'in üstüne bir noktadır.",
-      "goals": "Dal (د) ve zel (ذ) harflerini tanıyacaksın.\nİkisinin yalnızca yalın ve son biçimi olduğunu bileceksin.\nSözcüklerde zincirin bu harflerden sonra koptuğunu göreceksin.",
+      "goals": "Dal (د) ve zel (ذ) harflerini tanıyacaksın.\nİkisinin yalnızca yalın ve son biçimi olduğunu bileceksin.\nTürkçedeki zikir, zekâ gibi z'lerin zel olduğunu çözeceksin.",
       "recap": "Dal ve zel köşeli, sola bağlanmayan harflerdir; zel = dal + üstte bir nokta. Tuzak: bu harflerden sonra gelen harf yeni zincir başlatır, yalın biçim alır. Hatırlatma: zel, dilini dişlerinin arasına koyup söylediğin z'dir (İngilizce this).",
       "blocks": {
         "intro": {
@@ -149,14 +167,20 @@
         },
         "quiz-predict": {
           "title": "Hangi biçim?"
+        },
+        "quiz-loans": {
+          "title": "Türkçede saklı harf"
+        },
+        "quiz-recall": {
+          "title": "Hafızandan çiz"
         }
       }
     },
     "ra-zay-waw": {
       "title": "Re, ze ve vav",
       "summary": "ر ز و: sola bağlanmayan üç harf. Re ile ze'yi bir nokta ayırır; vav küçük bir halkadır.",
-      "goals": "Re (ر), ze (ز) ve vav (و) harflerini tanıyacaksın.\nRe ile ze'yi noktasından ayıracaksın.\nVav'ın hem v hem uzun û olarak okunduğunu bileceksin.",
-      "recap": "Re, ze ve vav de yalnızca sağa bağlanır; ze = re + üstte bir nokta. Tuzak: vav hem ünsüz (v) hem uzun ünlü (û) olabilir; sözcüğü tanıyarak ayırt et. Hatırlatma: bu üç harften sonra da zincir kopar.",
+      "goals": "Re (ر), ze (ز) ve vav (و) harflerini tanıyacaksın.\nRe ile ze'yi noktasından, ze ile zel'i (ز / ذ) sesinden ayıracaksın.\nVav'ın hem v hem uzun û olarak okunduğunu bileceksin.",
+      "recap": "Re, ze ve vav de yalnızca sağa bağlanır; ze = re + üstte bir nokta. Tuzak: vav hem ünsüz (v) hem uzun ünlü (û) olabilir; sözcüğü tanıyarak ayırt et. Hatırlatma: bu üç harften sonra da zincir kopar. Kulak: ز arı vızıltısıdır, ذ dil ucu dişler arasında.",
       "blocks": {
         "intro": {
           "title": "Sola uzanamayan üç harf",
@@ -189,13 +213,19 @@
         },
         "quiz-predict": {
           "title": "Hangi biçim?"
+        },
+        "quiz-sounds": {
+          "title": "Hangisini duydun?"
+        },
+        "quiz-recall": {
+          "title": "Hafızandan çiz"
         }
       }
     },
     "sin-shin": {
       "title": "Sin ve şın",
       "summary": "س ش: üç dişli iki harf. Şın, sin'in üstüne üç nokta ekler.",
-      "goals": "Sin (س) ve şın (ش) harflerini dört biçimde tanıyacaksın.\nİkisini üç noktadan ayıracaksın.\nسلام ve شمس gibi sözcüklerde biçimlerini bulacaksın.",
+      "goals": "Sin (س) ve şın (ش) harflerini dört biçimde tanıyacaksın.\nİkisini üç noktadan ayıracaksın.\nİkisini hafızandan çizeceksin.",
       "recap": "Sin üç dişli bir gövdedir; şın aynı gövdenin üstüne üç nokta ekler. Tuzak: gövdedeki üç diş ile şın'ın üç noktasını karıştırma. Hatırlatma: s ile ş farkı Türkçede de var: selâm, şems.",
       "blocks": {
         "intro": {
@@ -229,14 +259,17 @@
         },
         "quiz-predict": {
           "title": "Hangi biçim?"
+        },
+        "quiz-recall": {
+          "title": "Hafızandan çiz"
         }
       }
     },
     "sad-dad": {
       "title": "Sad ve dad",
       "summary": "ص ض: dolgun harfler. Kapalı halka ve uzun kuyruk; dad'ın üstünde nokta var.",
-      "goals": "Sad (ص) ve dad (ض) harflerini tanıyacaksın.\nİkisini noktadan, sin'den de dolu halkadan ayıracaksın.\nDolgun (kalın) seslerin Türkçede nasıl yumuşadığını göreceksin.",
-      "recap": "Sad kapalı bir halka ve kuyruktur; dad aynı harfin üstüne bir nokta ekler. Tuzak: sin üç dişlidir, sad dolu halkadır; karıştırma. Hatırlatma: Arapçaya \"dad dili\" denir, çünkü bu ses başka dillerde neredeyse yoktur.",
+      "goals": "Sad (ص) ve dad (ض) harflerini tanıyacaksın; sin'den de dolu halkadan ayıracaksın.\nس/ص ve د/ض sesleri kulakla ayıracaksın.\nsabır, ramazan gibi Türkçe sözcüklerde sad ve dad'ın nerede saklandığını bulacaksın.",
+      "recap": "Sad kapalı bir halka ve kuyruktur; dad aynı harfin üstüne bir nokta ekler. Tuzak: sin üç dişlidir, sad dolu halkadır; karıştırma. Hatırlatma: Arapçaya \"dad dili\" denir, çünkü bu ses başka dillerde neredeyse yoktur. Kulak: س ince, ص kalın; د ince, ض kalın. Türkçe bu farkı yutmuştur, sen yutma.",
       "blocks": {
         "intro": {
           "title": "Dolgun iki harf",
@@ -269,14 +302,23 @@
         },
         "quiz-predict": {
           "title": "Hangi biçim?"
+        },
+        "quiz-sounds": {
+          "title": "Hangisini duydun?"
+        },
+        "quiz-loans": {
+          "title": "Türkçede saklı harf"
+        },
+        "quiz-recall": {
+          "title": "Hafızandan çiz"
         }
       }
     },
     "tta-zza": {
       "title": "Tı ve zı",
       "summary": "ط ظ: halkanın üstünde dik bir direk. Zı, tı'nın üstüne bir nokta ekler.",
-      "goals": "Tı (ط) ve zı (ظ) harflerini tanıyacaksın.\nİkisini noktadan, sad'dan da direkten ayıracaksın.\nBu harflerin Türkçedeki izlerini (t, z) bulacaksın.",
-      "recap": "Tı ve zı, halka ve üstündeki dik direkle tanınır; zı = tı + bir nokta. Tuzak: ط ile ص'ın halkaları benzer; direğe bak. Hatırlatma: direk varsa tı ya da zı, direk yoksa sad.",
+      "goals": "Tı (ط) ve zı (ظ) harflerini tanıyacaksın; sad'dan direkten ayıracaksın.\nت/ط ve ز/ذ/ظ seslerini kulakla ayıracaksın.\ntabip, zulüm gibi Türkçe sözcüklerde tı ve zı'nın saklandığı yeri bulacaksın.",
+      "recap": "Tı ve zı, halka ve üstündeki dik direkle tanınır; zı = tı + bir nokta. Tuzak: ط ile ص'ın halkaları benzer; direğe bak. Hatırlatma: direk varsa tı ya da zı, direk yoksa sad. Kulak: ط kalın t, ظ kalın z/th; ince eşleri ت, ز ve ذ.",
       "blocks": {
         "intro": {
           "title": "Direkli halka",
@@ -309,14 +351,23 @@
         },
         "quiz-predict": {
           "title": "Hangi biçim?"
+        },
+        "quiz-sounds": {
+          "title": "Hangisini duydun?"
+        },
+        "quiz-loans": {
+          "title": "Türkçede saklı harf"
+        },
+        "quiz-recall": {
+          "title": "Hafızandan çiz"
         }
       }
     },
     "ayn-ghayn": {
       "title": "Ayın ve gayın",
       "summary": "ع غ: küçük bir göz. Ayın bir boğaz sesi, gayın ğ'ye yakın.",
-      "goals": "Ayın (ع) ve gayın (غ) harflerini dört biçimde tanıyacaksın.\nİkisini noktadan ayıracaksın.\nİki harfin Türkçedeki izlerini (ilim, garip) bulacaksın.",
-      "recap": "Ayın bir göz (üçgen) ve kuyruktur; gayın aynı gözün üstüne bir nokta ekler. Tuzak: ayın Türkçede yok, sesi ünlü ya da duraklama olarak duyarsın. Hatırlatma: gayın ğ gibi (garip, gurbet), ayın boğazdan.",
+      "goals": "Ayın (ع) ve gayın (غ) harflerini dört biçimde tanıyacaksın.\nء/ع, ع/غ ve غ/خ seslerini kulakla ayıracaksın.\nilim, saat, garip gibi sözcüklerde ayın ve gayın'ın saklandığı yeri bulacaksın.",
+      "recap": "Ayın bir göz (üçgen) ve kuyruktur; gayın aynı gözün üstüne bir nokta ekler. Tuzak: ayın Türkçede yok, sesi ünlü ya da duraklama olarak duyarsın. Hatırlatma: gayın ğ gibi (garip, gurbet), ayın boğazdan. Kulak: ع boğazı sıkar, غ sürtünür, خ sessiz sürtünür; hemze (ء) ise kısa bir duraktır.",
       "blocks": {
         "intro": {
           "title": "Boğaz harfleri",
@@ -349,13 +400,22 @@
         },
         "quiz-predict": {
           "title": "Hangi biçim?"
+        },
+        "quiz-sounds": {
+          "title": "Hangisini duydun?"
+        },
+        "quiz-loans": {
+          "title": "Türkçede saklı harf"
+        },
+        "quiz-recall": {
+          "title": "Hafızandan çiz"
         }
       }
     },
     "fa-qaf": {
       "title": "Fe ve kaf",
       "summary": "ف ق: aynı halka, farklı noktalar. Fe'nin bir, kaf'ın iki noktası var.",
-      "goals": "Fe (ف) ve kaf (ق) harflerini dört biçimde tanıyacaksın.\nİkisini noktalarından ve kuyruklarından ayıracaksın.\nKalın k sesini (kalem, kasır) kaf harfiyle eşleştireceksin.",
+      "goals": "Fe (ف) ve kaf (ق) harflerini dört biçimde tanıyacaksın.\nİkisini noktalarından ve kuyruklarından ayıracaksın.\nkalem, kader gibi sözcüklerdeki k'nin kaf olduğunu bileceksin.",
       "recap": "Fe ve kaf aynı halkayı paylaşır: fe'nin üstte bir, kaf'ın üstte iki noktası var. Tuzak: yalın ve sonda kaf'ın kuyruğu derin bir kâse gibi sarkar, fe'ninki kısa kalır. Hatırlatma: kaf kalın k'dır ve gırtlağa yakındır: kalem, kasır.",
       "blocks": {
         "intro": {
@@ -389,14 +449,20 @@
         },
         "quiz-predict": {
           "title": "Hangi biçim?"
+        },
+        "quiz-loans": {
+          "title": "Türkçede saklı harf"
+        },
+        "quiz-recall": {
+          "title": "Hafızandan çiz"
         }
       }
     },
     "kaf-lam": {
       "title": "Kef ve lam",
       "summary": "ك ل: ince k ve uzun direkli l. Lam sonda sola kıvrılır.",
-      "goals": "Kef (ك) ve lam (ل) harflerini dört biçimde tanıyacaksın.\nKef (ince k) ile kaf'ı (kalın k) ayıracaksın.\nLam'ın uzun direğini sözcüklerde bulacaksın.",
-      "recap": "Kef küçük bir zikzak taşıyan ince k'dır; lam uzun bir direktir. Tuzak: kef ile kaf farklı seslerdir: kitap ك, kalem ق. Hatırlatma: lam bir bayrak direği gibi yükselir; zikzaklı olan kef.",
+      "goals": "Kef (ك) ve lam (ل) harflerini dört biçimde tanıyacaksın.\nKef (ince k) ile kaf'ı (kalın k) hem gözle hem kulakla ayıracaksın.\nkitap ve kalem'deki k'lerin hangi harf olduğunu bileceksin.",
+      "recap": "Kef küçük bir zikzak taşıyan ince k'dır; lam uzun bir direktir. Tuzak: kef ile kaf farklı seslerdir: kitap ك, kalem ق. Hatırlatma: lam bir bayrak direği gibi yükselir; zikzaklı olan kef. Kulak: ك ağzın önünde, ق boğaza yakın; كلب (köpek) ile قلب (kalp) tek harfle ayrılır.",
       "blocks": {
         "intro": {
           "title": "İnce k ve uzun l",
@@ -429,14 +495,23 @@
         },
         "quiz-predict": {
           "title": "Hangi biçim?"
+        },
+        "quiz-sounds": {
+          "title": "Hangisini duydun?"
+        },
+        "quiz-loans": {
+          "title": "Türkçede saklı harf"
+        },
+        "quiz-recall": {
+          "title": "Hafızandan çiz"
         }
       }
     },
     "mim-ha": {
       "title": "Mim ve he",
       "summary": "م ه: iki yuvarlak harf. Mim küçük bir halka; he ise dört biçimi birbirine hiç benzemeyen bir bukalemun.",
-      "goals": "Mim (م) ve he (ه) harflerini dört biçimde tanıyacaksın.\nHe'nin başta, ortada ve sonda nasıl değiştiğini göreceksin.\nSondaki ه ile ة arasındaki farkı fark edeceksin.",
-      "recap": "Mim noktasız küçük bir halkadır; he ise dört biçimi birbirine hiç benzemeyen bir harftir. Tuzak: ortadaki he bir \"göz\" gibidir ve kolay kaçar. Hatırlatma: iki noktalı ة \"bağlı te\"dir, he değil.",
+      "goals": "Mim (م) ve he (ه) harflerini dört biçimde tanıyacaksın.\nHe'nin başta, ortada ve sonda nasıl değiştiğini göreceksin.\nه, ح ve خ seslerini kulakla ayıracaksın (hediye, hayat, haber).",
+      "recap": "Mim noktasız küçük bir halkadır; he ise dört biçimi birbirine hiç benzemeyen bir harftir. Tuzak: ortadaki he bir \"göz\" gibidir ve kolay kaçar. Hatırlatma: iki noktalı ة \"bağlı te\"dir, he değil. Kulak: ه hafif, ح boğazdan sürtünerek, خ ağzın gerisinden hırıltıyla gelir.",
       "blocks": {
         "intro": {
           "title": "Küçük yuvarlaklar",
@@ -469,6 +544,15 @@
         },
         "quiz-predict": {
           "title": "Hangi biçim?"
+        },
+        "quiz-sounds": {
+          "title": "Hangisini duydun?"
+        },
+        "quiz-loans": {
+          "title": "Türkçede saklı harf"
+        },
+        "quiz-recall": {
+          "title": "Hafızandan çiz"
         }
       }
     }

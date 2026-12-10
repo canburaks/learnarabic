@@ -1,5 +1,46 @@
 {
   "lessons": {
+    "gulf-sounds": {
+      "title": "Gulf sounds",
+      "summary": "What you will hear in Abu Dhabi: writing is MSA, speech is Gulf; a few key sounds and phrases.",
+      "goals": "You will say that signs and writing are MSA and everyday speech is Gulf Arabic.\nYou will recognise that ق is usually g in the Gulf (قهوة = gahwa).\nYou will recognise verified Gulf phrases (أبا, وين, شو, الحين, وايد) beside their MSA counterparts.",
+      "recap": "Writing and signs are MSA, the spoken target is Gulf.\nTrap: ك → ch and ج → y are optional and conditioned, not rules (g for ق is the normal one).\nHook: أبا (I want), وين (where), شو (what), الحين (now), وايد (very).",
+      "blocks": {
+        "intro": {
+          "title": "What you see is not what you hear",
+          "body": "In Abu Dhabi signs, menus and official writing are in Modern Standard Arabic (MSA). Everyday speech is in the Gulf (Emirati) dialect. In this lesson you see both side by side: the phrase you read, next to the way you will hear it.\n\nThis is not a test, just ear-familiarity. Recognise first, use later if you like."
+        },
+        "target": {
+          "body": "Writing: MSA. Spoken target: Gulf. In this section every Gulf phrase carries a register badge (\"Gulf\") and its MSA counterpart beside it. Mixing the two is fine, but learning them together connects the Arabic on signs with the Arabic in speech."
+        },
+        "english": {
+          "body": "In Abu Dhabi most services work in English too. You do not have to speak Arabic; it is courtesy and a way to join in. Even a greeting or a thank-you is warmly received."
+        },
+        "sound-card": {
+          "body": "Sound card (Gulf): ق is usually said like g (قهوة = gahwa). ك sometimes shifts to ch (especially near front vowels and in the \"-ik\" ending) and ج sometimes to y; these are optional and conditioned, not rules. The interdentals ث, ذ and ظ are kept. Source: Dubai and northern-Emirates data."
+        },
+        "qaf-words": {
+          "title": "ق: q in writing, usually g in speech",
+          "body": "These words are spelled the same; in Gulf speech ق is usually heard as g."
+        },
+        "pairs": {
+          "title": "MSA and Gulf side by side",
+          "body": "In each pair the MSA phrase comes first, then the Gulf counterpart."
+        },
+        "verify": {
+          "body": "Note: these Gulf phrases come from Dubai and northern-Emirates data and await a check with an Abu Dhabi speaker. For example, the negation may be heard as مب in the north and ماش in Abu Dhabi. If an Emirati says it differently, take theirs as right."
+        },
+        "pidgin": {
+          "body": "At work and on the street you may also hear a simplified \"Gulf Pidgin Arabic\" (no gender or tense, phrases like ما في). Just recognise it; it is not a model to copy."
+        },
+        "match": {
+          "title": "Match the Gulf phrases"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        }
+      }
+    },
     "greetings": {
       "title": "Greetings and introductions",
       "summary": "Hello, how are you, meeting people and saying goodbye: make the first 20 seconds count.",
@@ -11,7 +52,7 @@
           "body": "You can start this section without knowing the script: every phrase comes with a transliteration. Learn to speak first and read later if you like.\n\nIn Arab culture conversation starts with a greeting: first salaam, then small talk, then business. Even a simple \"hello\" changes the mood.\n\nHere you see both Modern Standard Arabic (Fusha) and Gulf dialect. The badge on each phrase tells you which register it belongs to."
         },
         "registers": {
-          "body": "MSA is used in news, signs and official text; Gulf Arabic (Khaleeji) is the everyday spoken language. Phrases marked \"both\" work in both. Most residents of Abu Dhabi are expats, and English works at offices, shops and restaurants. Arabic greetings and thanks add respect and warmth."
+          "body": "Writing and signs are MSA (news, official text); the spoken target is Gulf Arabic (Khaleeji). Verified Gulf phrases appear beside their MSA counterpart; phrases badged \"Gulf\" rest on Dubai and northern-Emirates data and await an Abu Dhabi check. Phrases marked \"both\" work in both. Most residents of Abu Dhabi are expats, English works almost everywhere, and Arabic adds respect and warmth."
         },
         "hello": {
           "title": "Hello and welcome"
@@ -21,7 +62,7 @@
         },
         "howare": {
           "title": "How are you?",
-          "body": "Standard: kayfa ḥāluk. Gulf: shlōnak. The answer is almost always al-ḥamdu lillāh."
+          "body": "Standard: kayfa ḥāluk. Gulf: shlōnak or shʿlōmak (\"what's up\"). The answer is almost always al-ḥamdu lillāh or ana zayn."
         },
         "etiquette": {
           "body": "Handshakes: between men and women, wait for the other person to offer their hand; placing your hand on your heart with a slight nod is always polite. When leaving, say \"maʿa s-salāma\"."
@@ -115,13 +156,15 @@
           "body": "These phrases help when you step into a taxi or haggle in a souq. First directions and taxi, then shopping; restaurant phrases have their own lesson."
         },
         "directions": {
-          "title": "Directions and taxi"
+          "title": "Directions and taxi",
+          "body": "MSA \"where\" is أَيْنَ, Gulf is وين: both are shown side by side."
         },
         "dughri": {
           "body": "In the Gulf \"دُغْرِي\" (dughrī) matches the Turkish word \"doğru\" and is generally considered a Turkish loan, meaning \"straight\". Tell a driver \"dughrī\" to go straight."
         },
         "shopping": {
-          "title": "Shopping"
+          "title": "Shopping",
+          "body": "MSA and Gulf phrases side by side: أُرِيد / أبا, جدا / وايد."
         },
         "bargain": {
           "body": "In Abu Dhabi malls prices are fixed. In souks a little bargaining is expected; \"ممكن خصم؟\" is enough. Both \"bikam\" and \"kam as-siʿr\" are correct, but \"bikam\" is more natural in daily life."

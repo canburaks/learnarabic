@@ -36,6 +36,33 @@
         }
       }
     },
+    "false-friends": {
+      "title": "False friends",
+      "summary": "Same word in Turkish and Arabic, different meaning: misafir, mektep, şarap…",
+      "goals": "You will know that an Arabic-origin Turkish word can mean something else in Arabic.\nYou will give the real Arabic meaning of the most common traps (misafir, mektep, şarap, ceset).\nYou will recognise Arabic plurals that Turkish uses as singulars (eşya, talebe).",
+      "recap": "Recognising the spelling is not enough: the meaning may have drifted.\nTrap: مسافر is \"traveller\", مكتب \"office\", شراب \"drink\", جسد \"body\".\nHook: when in doubt, check the Arabic meaning in a dictionary.",
+      "blocks": {
+        "intro": {
+          "title": "A familiar face, a different person",
+          "body": "In the previous lesson you recognised Arabic words that entered Turkish. But roughly a quarter of them changed meaning in Turkish. Same spelling, different meaning: these are called false friends.\n\nSay \"misafir\" to an Arabic speaker and you have said \"traveller\". Mistake \"mektep\" for an office and you walk through the wrong door. This lesson covers the most common traps."
+        },
+        "habit": {
+          "body": "Habit: do not carry the Turkish meaning over to Arabic at once. Recognise the spelling first, then ask \"does this really mean that in Arabic?\" A quick dictionary check closes the trap."
+        },
+        "ff1": {
+          "title": "Which is the real meaning?"
+        },
+        "plurals": {
+          "body": "Some Turkish words are really Arabic plurals: eşya (أَشْيَاء, \"things\"), talebe (طَلَبَة, \"students\"), evrak (أَوْرَاق, \"papers\"). Turkish uses them as singulars; in Arabic you need to learn the singular separately."
+        },
+        "ff2": {
+          "title": "A few more traps"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        }
+      }
+    },
     "abu-dhabi-signs": {
       "title": "Abu Dhabi signs",
       "summary": "Airport, hospital, exit, parking: the signs you will meet daily.",
@@ -72,6 +99,9 @@
         },
         "position": {
           "title": "Which form?"
+        },
+        "read-signs": {
+          "title": "Read the signs without vowels"
         }
       }
     },
@@ -112,6 +142,9 @@
         },
         "position": {
           "title": "Which form?"
+        },
+        "read-signs": {
+          "title": "Read the place signs"
         }
       }
     },
@@ -151,6 +184,36 @@
         },
         "find-kha": {
           "title": "Find the kha"
+        },
+        "read-menu": {
+          "title": "Read the menu and signs"
+        }
+      }
+    },
+    "signs-without-vowels": {
+      "title": "Signs without vowels",
+      "summary": "Read like on real signs, with no vowel marks, and check against the English line.",
+      "goals": "You will read an unvowelled sign from its skeleton (letters and context).\nYou will check your answer against the English line on the sign.\nYou will tell entrance, exit, open/closed and push/pull apart.",
+      "recap": "Signs carry no vowel marks; letters and context are enough.\nTrap: one skeleton can be read in several ways; the English line is your check.\nHook: letters first, then context, then the English line.",
+      "blocks": {
+        "intro": {
+          "title": "Time to let go of the vowel marks",
+          "body": "So far most words had vowel marks. On signs and menus in Abu Dhabi they are not written. Here you read words as they appear on a sign, without marks.\n\nIn the first rounds you get some help; later rounds give less. The check is built into the signs themselves: most are bilingual, with an English line under the Arabic."
+        },
+        "fade": {
+          "body": "Three steps: recognise the letters and their joining shapes (the skeleton), look at the context (airport? door?), and finally check against the English line. A wrong guess is fine; that is where the learning happens."
+        },
+        "sr1": {
+          "title": "Road and building signs"
+        },
+        "english-line": {
+          "body": "The English line is not always a word-for-word translation. For example مخرج and خروج can both show \"Exit\". Look for the gist, not an exact match."
+        },
+        "sr2": {
+          "title": "Warnings and door signs"
+        },
+        "sr3": {
+          "title": "Services and places"
         }
       }
     }

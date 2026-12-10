@@ -1,8 +1,10 @@
 # AGENTS.md — Harf Harf (Arabic script course)
 
-Read this file first. Then read **[PLAN.md](PLAN.md)** (what is done / what is left, with
-checkboxes), **[CURRICULUM.md](CURRICULUM.md)** (how lessons teach — principles every lesson must
-follow) and **[DESIGN.md](DESIGN.md)** (visual system). Record every change in
+Read this file first. Then read **[LEARNING-STRATEGY.md](LEARNING-STRATEGY.md)** (the
+evidence-based method: spaced review, feedback, listening, Turkish bridges, variety policy),
+**[PLAN.md](PLAN.md)** (what is done / what is left, with checkboxes),
+**[CURRICULUM.md](CURRICULUM.md)** (how lessons teach — principles every lesson must follow) and
+**[DESIGN.md](DESIGN.md)** (visual system). Record every change in
 **[CHANGELOGS.md](CHANGELOGS.md)**.
 
 ## 1. What this app is
@@ -86,6 +88,7 @@ src/
     activities/      types.ts, registry.ts, shell/*, generators/*, <activity>/{generate.ts,*-activity.tsx}
     glyph/           GlyphStroke (animated outline), TracePad (draw over guide)
     alphabet/        letter explorer (grid + detail)
+    review/          Today page: review queue (due first) + next lesson
     practice/        practice hub
   pages/         _app, _document, index, 404, learn/…, alphabet/…, practice/…, progress
 ```

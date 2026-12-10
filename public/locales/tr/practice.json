@@ -41,7 +41,10 @@
         "word": "Kelimeler",
         "phrase": "İfadeler",
         "number": "Sayılar",
-        "diacritic": "Hareke heceleri"
+        "diacritic": "Hareke heceleri",
+        "loan": "Türkçedeki Arapça sözcükler",
+        "false-friend": "Yalancı dostlar",
+        "contrast": "Ses karşıtlıkları"
       }
     },
     "rounds": {

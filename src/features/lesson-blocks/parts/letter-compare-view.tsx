@@ -2,7 +2,7 @@ import { type ReactNode, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { useTranslation } from "next-i18next/pages";
 import type { Letter } from "@/types/content";
-import { LetterPosition } from "@/types/content";
+import { DotPosition, LetterPosition } from "@/types/content";
 import { Namespace } from "@/config/i18n";
 import { Duration, Spring, Stagger } from "@/config/motion";
 import { cn } from "@/lib/utils";
@@ -11,7 +11,7 @@ import { Badge } from "@/components/ui/badge";
 import { LetterForm } from "@/components/arabic/letter-form";
 import { FORM_TEXT_CLASS } from "@/components/arabic/form-color";
 import { getAvailablePositions } from "@/lib/content/letters";
-import { splitOutline, summariseDots } from "@/lib/glyph/outline-geometry";
+import { splitOutline } from "@/lib/glyph/outline-geometry";
 import { useSettingsStore } from "@/stores/settings-store";
 import { useGlyphOutlines } from "@/features/glyph";
 import { useLetterName } from "@/features/lesson-blocks/text/use-content-text";
@@ -118,7 +118,7 @@ export function LetterCompareView({ letters, className }: { letters: Letter[]; c
                 >
                   <CompareGlyph aligned={aligned} viewBox={frame?.viewBox} isDots={mode === CompareMode.Dots} baseClass={baseClass} fallback={<LetterForm letter={letter} position={LetterPosition.Isolated} size="display" />} />
                   <span className="font-semibold">{nameOf(letter)}</span>
-                  <DotChip d={aligned?.d} />
+                  <DotChip letter={letter} />
                   <ul dir="rtl" className="flex flex-wrap justify-center gap-x-3 border-t pt-2">
                     {getAvailablePositions(letter).map((p) => (
                       <li key={p}>
@@ -165,9 +165,10 @@ function CompareGlyph({ aligned, viewBox, isDots, baseClass, fallback }: Compare
   );
 }
 
-function DotChip({ d }: { d?: string }) {
+/** Dot count/position from letter data (exact), not guessed from the glyph outline. */
+function DotChip({ letter }: { letter: Letter }) {
   const { t } = useTranslation(Namespace.Alphabet);
-  const summary = d ? summariseDots(d) : null;
-  if (!summary) return <Badge variant="outline">{t("compare.noDots")}</Badge>;
-  return <Badge variant="secondary">{t(`compare.dots.${summary.side}`, { count: summary.count })}</Badge>;
+  const { count, position } = letter.dots;
+  if (count === 0 || position === DotPosition.None) return <Badge variant="outline">{t("compare.noDots")}</Badge>;
+  return <Badge variant="secondary">{t(`compare.dots.${position}`, { count })}</Badge>;
 }

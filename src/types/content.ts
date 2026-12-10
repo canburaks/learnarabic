@@ -39,6 +39,19 @@ export const JoiningType = {
 } as const;
 export type JoiningType = (typeof JoiningType)[keyof typeof JoiningType];
 
+/** Where a letter's dots sit (drives "what is the difference?" feedback). */
+export const DotPosition = {
+  None: "none",
+  Above: "above",
+  Below: "below",
+} as const;
+export type DotPosition = (typeof DotPosition)[keyof typeof DotPosition];
+
+export interface LetterDots {
+  count: 0 | 1 | 2 | 3;
+  position: DotPosition;
+}
+
 /** Hex codepoints (e.g. "FE91") of Arabic Presentation Forms-B, per position. */
 export type PresentationForms = Partial<Record<LetterPosition, string>>;
 
@@ -65,11 +78,17 @@ export interface Letter {
   forms: PresentationForms;
   /** Example word ids per position. Validator checks the letter really appears there. */
   examples: Partial<Record<LetterPosition, string>>;
+  /** Dot count and placement (hamza and madda marks are not dots). */
+  dots: LetterDots;
+  /** Visually confusable letters outside the skeleton family (e.g. ن for ب in medial form). */
+  lookalikes: string[];
 }
 
 /**
  * `letters` namespace shape (per letter id):
- * { name, nameArabic?, sound, turkishHint, tip, mnemonic? }
+ * { name, sound, turkishHint, tip, mnemonic?, articulation?, hiddenIn? }
+ * - articulation: where/how the sound is made (required for the hard letters ض ط ظ ص ع ح خ غ ق).
+ * - hiddenIn: Turkish words of Arabic origin that contain this letter (comma-separated), e.g. "sabır, sahip".
  */
 export interface LetterLocale {
   name: string;
@@ -77,6 +96,8 @@ export interface LetterLocale {
   turkishHint: string;
   tip: string;
   mnemonic?: string;
+  articulation?: string;
+  hiddenIn?: string;
 }
 
 /* ───────────────────────────────── Words ───────────────────────────────────── */
@@ -108,6 +129,12 @@ export interface Word {
   /** Fully vowelled spelling (with harakat). Must strip to `ar`. */
   voweled: string;
   tags: WordTag[];
+  /**
+   * For sign words: the English line printed on a bilingual Abu Dhabi sign
+   * (e.g. "Hospital"). Language-neutral: it is the literal sign text, the
+   * built-in answer key for unvoweled sign reading.
+   */
+  signEn?: string;
 }
 
 /** File shape of src/content/words/<collection>.json */
@@ -196,6 +223,73 @@ export interface Phrase {
 }
 /** `phrases` namespace: { meaning, translit, usage? } per id. */
 
+/* ──────────────────────────── Sound contrasts ─────────────────────────────── */
+
+/** What a minimal pair contrasts. */
+export const ContrastKind = {
+  /** Two consonants Turkish speakers merge (س/ص, ت/ط …). */
+  Letter: "letter",
+  /** Short vs long vowel (بَ / بَا). */
+  Length: "length",
+  /** Single vs doubled consonant (shadda). */
+  Gemination: "gemination",
+} as const;
+export type ContrastKind = (typeof ContrastKind)[keyof typeof ContrastKind];
+
+/**
+ * A minimal-pair set in src/content/minimal-pairs.json. Every row is a pair of
+ * voweled strings that differ only in the contrast: [variantA, variantB].
+ * Text: `contrasts` namespace → <id>: { title, a, b } (title of the contrast; how to hear / say side A and B).
+ */
+export interface MinimalPair {
+  id: string;
+  kind: ContrastKind;
+  /** The two letters contrasted (kind = letter), in [A, B] order. */
+  letterIds?: [string, string];
+  /** Voweled syllables or words, each [A, B]. ≥ 3 rows. */
+  rows: [string, string][];
+}
+
+/* ───────────────────────────── Turkish bridges ────────────────────────────── */
+
+/**
+ * A Turkish word of Arabic origin (src/content/loans.json). The `sound` group
+ * says which Turkish sound the Arabic letter collapsed into; lures come from the
+ * same group (soundGroups in loans.json).
+ */
+export interface Loan {
+  id: string;
+  /** The Turkish word as written in Turkish, e.g. "zabıta". */
+  turkish: string;
+  /** Character range [start, end) in `turkish` of the sound to explain. */
+  highlight: [number, number];
+  /** Arabic source word, unvoweled and voweled (voweled must strip to ar). */
+  ar: string;
+  voweled: string;
+  /** The Arabic letter behind the highlighted sound. */
+  letterId: string;
+  /** Key of soundGroups in loans.json (z, s, h, t, k, d, glottal …). */
+  sound: string;
+}
+
+export interface LoansFile {
+  /** Turkish sound → Arabic letter ids that Turkish merged into it. */
+  soundGroups: Record<string, string[]>;
+  loans: Loan[];
+}
+
+/**
+ * A Turkish–Arabic false friend (src/content/false-friends.json).
+ * Text: `false-friends` namespace → <id>: { arabicMeaning, turkishMeaning, note? }.
+ */
+export interface FalseFriend {
+  id: string;
+  ar: string;
+  voweled: string;
+  /** The Turkish look-alike, e.g. "misafir". */
+  turkish: string;
+}
+
 /* ──────────────────────────── Lesson blocks ───────────────────────────────── */
 
 export const BlockType = {
@@ -251,6 +345,16 @@ export const ActivityType = {
   ListenPick: "listen-pick",
   /** Trace a letter form over a guide; scored by coverage. */
   Trace: "trace",
+  /** Hear one side of a minimal pair (س/ص, short/long …) → pick which. Falls back to a labelled sound-knowledge check. */
+  MinimalPair: "minimal-pair",
+  /** Draw a letter form from memory on a blank pad → reveal the model → self-check. */
+  WriteRecall: "write-recall",
+  /** Turkish loanword → which Arabic letter hides behind the highlighted sound. */
+  ReverseLoan: "reverse-loan",
+  /** Arabic word with a Turkish look-alike → pick its real Arabic meaning. */
+  FalseFriend: "false-friend",
+  /** Unvoweled word as on a sign → pick its meaning; reveal voweled form and English line. */
+  SignRead: "sign-read",
 } as const;
 export type ActivityType = (typeof ActivityType)[keyof typeof ActivityType];
 
@@ -260,6 +364,12 @@ export const ItemKind = {
   Phrase: "phrase",
   Number: "number",
   Diacritic: "diacritic",
+  /** A minimal-pair set (id from minimal-pairs.json). */
+  Contrast: "contrast",
+  /** A Turkish loan (id from loans.json). */
+  Loan: "loan",
+  /** A false friend (id from false-friends.json). */
+  FalseFriend: "false-friend",
 } as const;
 export type ItemKind = (typeof ItemKind)[keyof typeof ItemKind];
 
@@ -287,6 +397,11 @@ export interface ActivityParamsMap {
   [ActivityType.PhraseMatch]: ActivityParamsBase & { phraseIds: string[] };
   [ActivityType.ListenPick]: ActivityParamsBase & { itemKind: ItemKind; itemIds: string[] };
   [ActivityType.Trace]: ActivityParamsBase & { letterId: string; positions?: LetterPosition[] };
+  [ActivityType.MinimalPair]: ActivityParamsBase & { pairIds: string[] };
+  [ActivityType.WriteRecall]: ActivityParamsBase & { letterIds: string[]; positions?: LetterPosition[] };
+  [ActivityType.ReverseLoan]: ActivityParamsBase & { loanIds: string[] };
+  [ActivityType.FalseFriend]: ActivityParamsBase & { friendIds: string[] };
+  [ActivityType.SignRead]: ActivityParamsBase & { wordIds: string[] };
 }
 
 export type ActivitySpec = {

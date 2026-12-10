@@ -7,7 +7,7 @@ import { Namespace } from "@/config/i18n";
 import { Spring } from "@/config/motion";
 import { Button } from "@/components/ui/button";
 import { ArabicText, type ArabicSize } from "@/components/arabic/arabic-text";
-import { useSpeech } from "@/hooks/use-speech";
+import { useAudio } from "@/hooks/use-audio";
 import { ActivityShell } from "@/features/activities/shell/activity-shell";
 import { ChoiceGrid } from "@/features/activities/shell/choice-grid";
 import { ActivitySkeleton } from "@/features/activities/shell/activity-skeleton";
@@ -17,6 +17,7 @@ import { EmptyActivity } from "@/features/activities/shared/empty-activity";
 import { columnsFor } from "@/features/activities/shared/difficulty";
 import type { ActivityComponentProps } from "@/features/activities/types";
 import { type ListenItem } from "@/features/activities/listen-pick/items";
+import { ListenFeedback } from "@/features/activities/shared/explain/listen-feedback";
 import { generateListenPick } from "@/features/activities/listen-pick/generate";
 
 const CHOICE_SIZE: Record<ItemKind, ArabicSize> = {
@@ -25,6 +26,9 @@ const CHOICE_SIZE: Record<ItemKind, ArabicSize> = {
   [ItemKind.Phrase]: "base",
   [ItemKind.Number]: "lg",
   [ItemKind.Diacritic]: "xl",
+  [ItemKind.Contrast]: "xl",
+  [ItemKind.Loan]: "lg",
+  [ItemKind.FalseFriend]: "lg",
 };
 
 function ItemHint({ item }: { item: ListenItem }) {
@@ -34,7 +38,7 @@ function ItemHint({ item }: { item: ListenItem }) {
 
 export function ListenPickActivity({ params, activityKey, onComplete }: ActivityComponentProps<"listen-pick">) {
   const { t } = useTranslation(Namespace.Activities);
-  const { canSpeak, speak } = useSpeech();
+  const { canPlay, play } = useAudio();
   /** Id of the question whose transliteration hint the learner revealed. */
   const [hintQuestionId, setHintQuestionId] = useState<string | null>(null);
   const session = useActivitySession({
@@ -48,14 +52,15 @@ export function ListenPickActivity({ params, activityKey, onComplete }: Activity
   // Autoplay each new question (best effort: browsers may block until the first tap).
   const questionId = q?.id;
   const speakText = q?.target.speakText;
+  const isAudioAvailable = Boolean(speakText) && canPlay(speakText ?? "");
   useEffect(() => {
-    if (canSpeak && speakText) speak(speakText);
+    if (isAudioAvailable && speakText) play(speakText, { shouldVary: true });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [questionId, canSpeak]);
+  }, [questionId, isAudioAvailable]);
 
   if (!session.isReady) return <ActivitySkeleton />;
   if (!q) return <EmptyActivity />;
-  const isAudioMode = canSpeak;
+  const isAudioMode = isAudioAvailable;
   const isHintVisible = !isAudioMode || hintQuestionId === q.id || !isAnswering;
   const choiceSize = CHOICE_SIZE[q.target.kind];
 
@@ -64,10 +69,13 @@ export function ListenPickActivity({ params, activityKey, onComplete }: Activity
       type={ActivityType.ListenPick}
       session={session}
       feedback={
-        <span className="text-muted-foreground flex flex-wrap items-center gap-x-2 text-sm">
-          <ArabicText text={q.target.arabic} size="sm" respectHarakatSetting />
-          <span className="text-foreground font-semibold">{q.target.hintKey ? t(q.target.hintKey) : q.target.hintText}</span>
-        </span>
+        <div className="flex flex-col gap-2">
+          <span className="text-muted-foreground flex flex-wrap items-center gap-x-2 text-sm">
+            <ArabicText text={q.target.arabic} size="sm" respectHarakatSetting />
+            <span className="text-foreground font-semibold">{q.target.hintKey ? t(q.target.hintKey) : q.target.hintText}</span>
+          </span>
+          <ListenFeedback target={q.target} chosen={q.choices.find((c) => c.id === session.selectedAnswer)} />
+        </div>
       }
     >
       <div className="flex flex-col items-center gap-8">
@@ -75,7 +83,7 @@ export function ListenPickActivity({ params, activityKey, onComplete }: Activity
           <div className="flex flex-col items-center gap-4">
             {isAudioMode && (
               <motion.div whileTap={{ scale: 0.94 }} transition={Spring.snappy}>
-                <Button size="lg" className="h-16 rounded-full px-8 text-base" onClick={() => speak(q.target.speakText)}>
+                <Button size="lg" className="h-16 rounded-full px-8 text-base" onClick={() => play(q.target.speakText, { shouldVary: true })}>
                   <Volume2Icon className="size-6" />
                   {t("listenPick.play")}
                 </Button>

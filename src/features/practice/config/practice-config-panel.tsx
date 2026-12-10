@@ -18,7 +18,8 @@ import { ConfigSection } from "@/features/practice/config/config-section";
 import { LetterSetPicker } from "@/features/practice/config/letter-set-picker";
 import { SingleLetterPicker } from "@/features/practice/config/single-letter-picker";
 
-const LISTEN_KINDS = Object.values(ItemKind);
+/** Sound contrasts have their own activity (minimal-pair); listen-pick does not offer them. */
+const LISTEN_KINDS = Object.values(ItemKind).filter((kind) => kind !== ItemKind.Contrast);
 
 interface PracticeConfigPanelProps {
   type: ActivityType;

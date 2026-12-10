@@ -5,6 +5,28 @@ See [PLAN.md](PLAN.md) for task status and [AGENTS.md](AGENTS.md) for convention
 
 ## 2026-12-10
 
+### Coordinator — Phase 4: learning strategy v3 (whole site rebuilt around the research)
+- **Strategy & plan**: new **LEARNING-STRATEGY.md** (re-evaluation of v2, 7 pillars, can-do milestones, variety policy, open owner decisions); **CURRICULUM.md v3** (12 principles; §2.6 no false Turkish anchors for ض ط ظ ص ع ح خ غ ق; review, feedback, listening and variety principles; updated path); PLAN.md Phase 4 with ownership per agent. AGENTS.md reading order starts with the strategy.
+- **Spaced retrieval** (`lib/progress/scheduler.ts`, `days.ts`, `streak.ts`, `review-queue.ts`): intervals 1-3-7-16-35-75-150 days, credit once per local day, wrong answer → one step back + due in 10 min, "learned" = 3 correct on ≥ 2 days; progress store v2 with a persist migration from Leitner boxes (due dates staggered). Adaptive picking and smart review use strength + due-ness.
+- **/today** (new main nav entry; home CTA for returning learners): due reviews first (most overdue, deduped, capped at 20, interleaved activities), then the next lesson; learned/learning/due counts, forgiving streak (1 grace day, weekly goal 4), can-do milestones. Lesson recap says what entered the review queue. **Progress v3**: due banner, streak, milestones, per-kind stage table; mastery tiles = strength.
+- **Audio layer** (`useAudio`, `content/audio.json` manifest): bundled clip → Web Speech with voice rotation/rate jitter → hidden; `SpeakButton` and listen-pick on it.
+- **Contracts**: letter `dots` + `lookalikes` for all 37 letters, `getConfusableLetters`, `describeLetterDifference`; types/loaders/validator for minimal pairs, Turkish loans (sound groups), false friends, `Word.signEn`; namespaces `feedback`, `contrasts`, `false-friends`, `review`. Validator: dots/lookalikes, articulation required for the hard nine (strict), bridges checks, duplicate phrase meanings (ambiguous answer choices).
+- **Integration fixes**: sign-read never offers a synonym with the same English sign line as a distractor (مخرج/خروج); `abghi-hadha` meaning made distinct from `aba-hadha`; letter-compare dot chips read `letter.dots` instead of guessing from the outline (ض showed "No dots"); jīm "Gulf y" note made optional, per the variety policy; Turkish orthography (Türkçede, not Türkçe'de).
+- Verified: `validate:strict`, typecheck, lint, `pnpm build` green; browser QA tr/en at 375 px (new activities, Gulf lesson, letter sound panel, review loop across a simulated second day).
+
+### Agent C — New activities
+- `minimal-pair` (voice-rotated audio; honest "sound-knowledge check" fallback without audio), `write-recall` (blank TracePad → reveal model + coverage → self-rating), `reverse-loan` (Turkish word → hidden Arabic letter, lures from the Turkish sound group), `false-friend`, `sign-read` (unvoweled sign → meaning, reveals voweled form + English sign line; separate `unvoweled` mastery). Practice hub entries; smart review covers contrasts, loans, false friends and unvoweled words.
+
+### Agent F — Feedback & blocks
+- Elaborated feedback in all 11 existing activities (chosen vs correct + the named difference: dots, skeleton, joining, position rule, sun/moon assimilation, vowel mark, digit system, register) via shared `activities/shared/explain/*`. Look-alike lures (`getConfusableLetters`) and interleaving in `pickSequence`. listen-pick on `useAudio`. Letter sound panel (articulation, hidden-in Turkish words, dots) on spotlights and letter pages.
+
+### Agent A — Alphabet content
+- `articulation` for the hard nine (+ ث ذ ء), `turkishHint` rewritten without false anchors, `hiddenIn` for 28 letters; 16 minimal-pair sets (12 letter contrasts, length a/i/u, gemination); 39 Turkish loans with sound groups; every letter-family lesson gains write-recall, reverse-loan where loans exist and minimal-pair drills; short/long drill in first-vowels; write-recall in special-forms.
+
+### Agent B — Reading content
+- 15 false friends (+ plurals used as singulars); new lessons `false-friends` and `signs-without-vowels`; sign-read steps in signs/places/food; `signEn` on 64 words; length + gemination drills in vowels; new first survival lesson `gulf-sounds`; 10 verified Gulf phrases (أبا, وين, شو, الحين, وايد, شعلومك…) marked Dubai-sourced pending Abu Dhabi review, placed beside their MSA counterparts; both digit systems explicit.
+- Flagged for the owner: existing Gulf rows without a research source (`marhabtayn`, `mashkur`, `dughri`, `ala-tul`, `bas-ashuf`, `mumkin-tiid`, `mumkin-khasm`, `ma-fi-mushkila`, `shakhbarak`).
+
 ### Coordinator — Research: Arabic learning and teaching methods
 - **reports/Arabic learning and teaching methods.md** (new): evidence review of how to learn/teach the Arabic script and survival Arabic to adult Turkish speakers in Abu Dhabi, synthesised from 8 research tracks (script acquisition, diglossia & Abu Dhabi, Turkish learners, learning science + gaps, pronunciation & audio tech, apps & benchmarks, Gulf/Emirati verification). Includes design-vs-evidence conflicts (70% gate vs item-level mastery, §2.6 Turkish-sound anchoring, optional single-voice audio, `phrases.json` register labels, no vowel-fading stage), prioritised recommendations and an open-questions list. Source notes in `research_notes/Arabic learning and teaching methods/`.
 - **phrases.json register fix** (from the research's Gulf verification): `naam`, `uridu-hadha`, `uridu-qahwa` and the four `ayna-*` phrases re-tagged `both` → `msa` (أريد / أين / نعم are Standard; verified Gulf forms are أبا / وين). Emergency-lesson intro (tr + en) no longer claims every phrase is "both". Gulf alternatives not added yet — they need native-speaker review.

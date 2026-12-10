@@ -656,6 +656,77 @@
       "voweled": "أَنَا تَائِه",
       "register": "both",
       "category": "emergency"
+    },
+    {
+      "id": "shalomak",
+      "ar": "شعلومك",
+      "voweled": "شَعْلُومَك",
+      "register": "gulf",
+      "category": "greeting",
+      "replyId": "zayn-alhamdulillah"
+    },
+    {
+      "id": "ana-zayn",
+      "ar": "أنا زين",
+      "voweled": "أَنَا زَيْن",
+      "register": "gulf",
+      "category": "greeting"
+    },
+    {
+      "id": "aba-hadha",
+      "ar": "أبا هذا",
+      "voweled": "أَبَا هَذَا",
+      "register": "gulf",
+      "category": "shopping"
+    },
+    {
+      "id": "aba-qahwa",
+      "ar": "أبا قهوة",
+      "voweled": "أَبَا قَهْوَة",
+      "register": "gulf",
+      "category": "food"
+    },
+    {
+      "id": "wayn-al-hammam",
+      "ar": "وين الحمام",
+      "voweled": "وَيْن الْحَمَّام",
+      "register": "gulf",
+      "category": "directions"
+    },
+    {
+      "id": "wayn-al-matar",
+      "ar": "وين المطار",
+      "voweled": "وَيْن الْمَطَار",
+      "register": "gulf",
+      "category": "directions"
+    },
+    {
+      "id": "wayn-al-mustashfa",
+      "ar": "وين المستشفى",
+      "voweled": "وَيْن الْمُسْتَشْفَى",
+      "register": "gulf",
+      "category": "emergency"
+    },
+    {
+      "id": "shu-hadha",
+      "ar": "شو هذا",
+      "voweled": "شُو هَذَا",
+      "register": "gulf",
+      "category": "shopping"
+    },
+    {
+      "id": "alhin",
+      "ar": "الحين",
+      "voweled": "اَلْحِين",
+      "register": "gulf",
+      "category": "smalltalk"
+    },
+    {
+      "id": "wayed-ghali",
+      "ar": "وايد غالي",
+      "voweled": "وَايِد غَالِي",
+      "register": "gulf",
+      "category": "shopping"
     }
   ]
 }

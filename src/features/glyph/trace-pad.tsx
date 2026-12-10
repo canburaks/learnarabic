@@ -25,6 +25,10 @@ export interface TracePadProps {
   position: LetterPosition;
   /** Called when the learner submits a trace; coverage is 0..1 (overshoot-penalised). */
   onScored?: (coverage: number) => void;
+  /** Recall mode: the guide stays hidden (and cannot be toggled) until the learner presses check. */
+  isGuideHiddenUntilChecked?: boolean;
+  /** Replaces the default "trace over the guide" hint under the pad. */
+  hint?: string;
   className?: string;
 }
 
@@ -36,11 +40,11 @@ interface Surface {
 const toPercent = (value: number) => Math.round(value * 100);
 
 /** Drawing surface over a faint guide glyph; scores how well the learner covered it. */
-export function TracePad({ letter, position, onScored, className }: TracePadProps) {
-  return <TracePadSurface key={`${letter.id}-${position}`} letter={letter} position={position} onScored={onScored} className={className} />;
+export function TracePad({ letter, position, ...rest }: TracePadProps) {
+  return <TracePadSurface key={`${letter.id}-${position}`} letter={letter} position={position} {...rest} />;
 }
 
-function TracePadSurface({ letter, position, onScored, className }: TracePadProps) {
+function TracePadSurface({ letter, position, onScored, isGuideHiddenUntilChecked = false, hint, className }: TracePadProps) {
   const { t } = useTranslation(Namespace.Alphabet);
   const { outline, isLoading } = useGlyphOutline(letter, position);
   const shouldColorForms = useSettingsStore((s) => s.shouldColorForms);
@@ -221,7 +225,7 @@ function TracePadSurface({ letter, position, onScored, className }: TracePadProp
               d={outline.d}
               fill="currentColor"
               className="transition-opacity"
-              style={{ opacity: !isGuideShown ? 0 : result ? TraceConfig.guideRevealedOpacity : TraceConfig.guideOpacity }}
+              style={{ opacity: result ? TraceConfig.guideRevealedOpacity : !isGuideShown || isGuideHiddenUntilChecked ? 0 : TraceConfig.guideOpacity }}
             />
             {result?.missed.map((p) => (
               <rect
@@ -260,10 +264,12 @@ function TracePadSurface({ letter, position, onScored, className }: TracePadProp
           <EraserIcon />
           {t("trace.clear")}
         </Button>
-        <Button type="button" variant="ghost" onClick={() => setIsGuideShown((v) => !v)} aria-pressed={isGuideShown}>
-          {isGuideShown ? <EyeOffIcon /> : <EyeIcon />}
-          {isGuideShown ? t("trace.hideGuide") : t("trace.showGuide")}
-        </Button>
+        {!isGuideHiddenUntilChecked && (
+          <Button type="button" variant="ghost" onClick={() => setIsGuideShown((v) => !v)} aria-pressed={isGuideShown}>
+            {isGuideShown ? <EyeOffIcon /> : <EyeIcon />}
+            {isGuideShown ? t("trace.hideGuide") : t("trace.showGuide")}
+          </Button>
+        )}
       </div>
 
       <div aria-live="polite" className="min-h-14">
@@ -291,7 +297,7 @@ function TracePadSurface({ letter, position, onScored, className }: TracePadProp
             </motion.div>
           ) : (
             <motion.p key="prompt" exit={{ opacity: 0 }} className="text-muted-foreground text-sm">
-              {t("trace.prompt")}
+              {hint ?? t("trace.prompt")}
             </motion.p>
           )}
         </AnimatePresence>
