@@ -1,0 +1,60 @@
+{
+  "page": {
+    "title": "Practice",
+    "description": "Reinforce what you have learnt. Pick an activity, or let smart review focus on what you struggle with."
+  },
+  "hub": {
+    "allTitle": "All activities",
+    "new": "New",
+    "best": "Best {{percent}}%",
+    "noContent": "Content coming soon"
+  },
+  "smartReview": {
+    "title": "Smart review",
+    "description": "A short round built from the {{count}} items you find hardest.",
+    "locked": "Do a few activities first; then I will bring back the items you struggle with here.",
+    "start": "Start",
+    "step": "Step {{current}} / {{total}}",
+    "next": "Next step",
+    "finish": "Finish",
+    "exit": "Exit"
+  },
+  "config": {
+    "start": "Start",
+    "change": "Change settings",
+    "empty": "No questions can be built from this selection yet. Choose more letters, or try again once content for this activity is added.",
+    "letters": {
+      "title": "Letters",
+      "description": "Look-alike letter families grouped together. Choose what to work on.",
+      "all": "All",
+      "none": "None",
+      "count": "{{count}} letters selected"
+    },
+    "letter": {
+      "title": "Letter",
+      "description": "Choose the letter to work on."
+    },
+    "kind": {
+      "title": "What will you listen to?",
+      "options": {
+        "letter": "Letters",
+        "word": "Words",
+        "phrase": "Phrases",
+        "number": "Numbers",
+        "diacritic": "Vowel-mark syllables"
+      }
+    },
+    "rounds": {
+      "title": "Number of questions"
+    },
+    "difficulty": {
+      "title": "Difficulty",
+      "description": "Defaults to the difficulty in settings.",
+      "options": {
+        "easy": "Easy",
+        "normal": "Normal",
+        "hard": "Hard"
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+import { useRouter } from "next/router";
+import { useTranslation } from "next-i18next/pages";
+import { LanguagesIcon } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuRadioGroup,
+  DropdownMenuRadioItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+import { LOCALES, Namespace } from "@/config/i18n";
+
+export function LocaleSwitcher() {
+  const router = useRouter();
+  const { t } = useTranslation(Namespace.Common);
+  const changeLocale = (locale: string) =>
+    router.push({ pathname: router.pathname, query: router.query }, router.asPath, { locale, scroll: false });
+
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <Button variant="ghost" size="sm" aria-label={t("locale.label")}>
+          <LanguagesIcon />
+          <span className="uppercase">{router.locale}</span>
+        </Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent align="end">
+        <DropdownMenuRadioGroup value={router.locale} onValueChange={changeLocale}>
+          {LOCALES.map((locale) => (
+            <DropdownMenuRadioItem key={locale} value={locale}>
+              {t(`locale.names.${locale}`)}
+            </DropdownMenuRadioItem>
+          ))}
+        </DropdownMenuRadioGroup>
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
+}

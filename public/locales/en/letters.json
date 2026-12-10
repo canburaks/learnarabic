@@ -1,0 +1,261 @@
+{
+  "alif": {
+    "name": "Alif",
+    "sound": "Gives the long vowel ā (like the second a in \"father\", held longer). It is not a consonant on its own, though it can carry a hamza.",
+    "turkishHint": "Think of the long â in Ottoman-origin words like \"kitâb, hâl, dâr\". Alif marks length rather than a separate sound.",
+    "tip": "A perfectly straight vertical stroke with no dots. It connects only to the letter on its right, never to the one on its left, so the next letter starts a new chain.",
+    "mnemonic": "Turkish says \"elif gibi\" for something bolt upright: alif is a standing pole."
+  },
+  "ba": {
+    "name": "Bā'",
+    "sound": "Like English b.",
+    "turkishHint": "Same as Turkish b: kitâb, bâb (door). The \"Bâb\" in \"Babıâli\" (the Sublime Porte) is this word.",
+    "tip": "One dot below. In the initial and medial forms the body is a flat line with one small tooth; it shares its skeleton with tā' and thā', so only the dots differ.",
+    "mnemonic": "Bā' keeps its dot in the basement: b = below."
+  },
+  "ta": {
+    "name": "Tā'",
+    "sound": "Like English t, but the tongue touches just behind the teeth and there is no puff of air.",
+    "turkishHint": "Same as Turkish t: tâcir (merchant), tarih, tamam, mektep.",
+    "tip": "Two dots above. It shares its skeleton with bā' and thā'; count the dots: two on top = tā'.",
+    "mnemonic": "Tā' wears two dots on top, like two eyes looking up."
+  },
+  "tha": {
+    "name": "Thā'",
+    "sound": "Like th in English \"think\": tongue tip between the teeth, a soft voiceless hiss.",
+    "turkishHint": "Turkish has no th sound, so it arrived as plain s: servet (ثروة), sevap (ثواب), sâbit (ثابت), miras (ميراث).",
+    "tip": "Three dots above, in a triangle. Put the tongue tip between your teeth and blow gently: an s that is softer than s.",
+    "mnemonic": "Thā' = three dots: th for three."
+  },
+  "jim": {
+    "name": "Jīm",
+    "sound": "Like English j (jam). In Gulf speech many people say it like y: \"jamal\" becomes \"yamal\".",
+    "turkishHint": "Same as Turkish c: cevap, cami, cemaat, cevher, cümle.",
+    "tip": "One dot inside the belly of the hook. It shares its skeleton with ḥā' and khā'; the dot position decides: inside = jīm.",
+    "mnemonic": "Jīm keeps its dot in its pocket (inside the belly)."
+  },
+  "hha": {
+    "name": "Ḥā'",
+    "sound": "A deep, breathy, scratchy h from the middle of the throat, like fogging a cold window with \"hhh\".",
+    "turkishHint": "Turkish keeps it as a plain h: hayat, hesap, hâl, hak, hükûmet, hâkim. Say it deeper and with more friction than Turkish h.",
+    "tip": "No dots. It is jīm without the dot, and khā' without the dot. Medial and initial forms are a small loop or two strokes.",
+    "mnemonic": "Ḥā': blow on your hands on a frosty day: \"hhh\", just breath, no dot."
+  },
+  "kha": {
+    "name": "Khā'",
+    "sound": "Like ch in Scottish \"loch\" or German \"Bach\": a rasping, scratchy h from the back of the throat.",
+    "turkishHint": "Turkish writes it as h: haber (news), hayır, hatır, dahil, hâin, şeyh (sheikh). The real sound is harsher.",
+    "tip": "ḥā' plus one dot above. Same skeleton as jīm and ḥā'. Dot on top = khā'.",
+    "mnemonic": "Khā' has a single dot on its head, like a drop of sweat from the effort of the rasp."
+  },
+  "dal": {
+    "name": "Dāl",
+    "sound": "Like English d.",
+    "turkishHint": "Same as Turkish d: dâr, din, dünya, devlet, dîvân, mevlid.",
+    "tip": "A small corner open to the right, with no dots. It never connects to the next letter.",
+    "mnemonic": "Dāl is a small angle, like the corner of a door (door starts with d)."
+  },
+  "dhal": {
+    "name": "Dhāl",
+    "sound": "Like th in English \"this\": tongue tip between the teeth, voiced (like a buzzing z).",
+    "turkishHint": "Turkish has no th sound, so it became z: zikir (ذكر), zevk (ذوق), zekâ (ذكاء), zât (ذات), zimmet.",
+    "tip": "Dāl plus one dot above. Like dāl, it joins to the right only.",
+    "mnemonic": "Dhāl = dāl + a dot. Tongue between teeth, buzz it: \"dhhh\"."
+  },
+  "ra": {
+    "name": "Rā'",
+    "sound": "A quick tap or trill of the tongue tip, like Spanish r in \"pero\".",
+    "turkishHint": "Same as Turkish r: rahmet, ruh, rüya, rıza, resim, rakam, rahat.",
+    "tip": "A small comma that dips below the line, with no dots. It joins to the right only. Difference from zāy: the dot.",
+    "mnemonic": "Rā' is a comma sliding below the line, like a tail wagging."
+  },
+  "zay": {
+    "name": "Zāy",
+    "sound": "Like English z.",
+    "turkishHint": "Same as Turkish z: zaman, zeytin, zekât, zevce, zemin.",
+    "tip": "Rā' plus one dot above. Same skeleton as rā'. Joins to the right only.",
+    "mnemonic": "Zāy = rā' + a dot: a bee buzzing zzz with a dot on its head."
+  },
+  "sin": {
+    "name": "Sīn",
+    "sound": "Like English s.",
+    "turkishHint": "Same as Turkish s: selâm, sebep, sır, sultan, sebil.",
+    "tip": "Three teeth with a long belly and no dots. In the initial and medial forms it looks like a tiny three-tooth saw. Difference from shīn: three dots.",
+    "mnemonic": "Sīn has three little teeth, like a comb or a saw. No dots."
+  },
+  "shin": {
+    "name": "Shīn",
+    "sound": "Like English sh (ship).",
+    "turkishHint": "Same as Turkish ş: şems, şeyh, şükür, şerbet, şecere, şart.",
+    "tip": "Sīn plus three dots above. Same three-tooth skeleton; the dots sit on top in a triangle.",
+    "mnemonic": "Shīn = sīn in a hat of three dots."
+  },
+  "sad": {
+    "name": "Ṣād",
+    "sound": "An emphatic, \"heavy\" s: tongue pulled back, mouth rounded, like the s in \"saw\" said with a full mouth.",
+    "turkishHint": "Turkish turned it into a plain s: sabah, sabır, sahip, sabun, sıfır, sınıf, sadık. Say it thicker than Turkish s.",
+    "tip": "A closed loop (an egg) at the head plus a long tail; no dots. It differs from ḍād only by the missing dot on top.",
+    "mnemonic": "Ṣād is a round head with a closed eye and a long scarf."
+  },
+  "dad": {
+    "name": "Ḍād",
+    "sound": "A heavy d: tongue pressed flat against the palate, mouth full. Unique to Arabic, which is why Arabic is called \"the language of ḍād\".",
+    "turkishHint": "Turkish shows it as d or z: hazır, ramazan, arz, fazilet, ziyafet. Say d with a fuller mouth.",
+    "tip": "ṣād plus one dot on top. Dot above = ḍād.",
+    "mnemonic": "Ḍād: ṣād wearing a dot hat; the sound that makes Arabic \"the language of ḍād\"."
+  },
+  "tta": {
+    "name": "Ṭā'",
+    "sound": "A heavy, emphatic t: tongue flat against the palate, mouth full. Think t in \"top\" said deep in the mouth.",
+    "turkishHint": "Turkish keeps it as plain t: tabip (doctor), tabiat, tayyare, tarîk, tâlib, tayyip.",
+    "tip": "A closed loop like ṣād with a vertical stick (like alif) rising from it. No dots. Difference from ẓā': the dot.",
+    "mnemonic": "Ṭā' is a ball with a pole on its head: a flag for ṭ."
+  },
+  "zza": {
+    "name": "Ẓā'",
+    "sound": "A heavy, buzzing z: in the Gulf it sounds like a thick z, with the mouth full.",
+    "turkishHint": "Turkish keeps it as z: nazar, zâlim, zarf, zuhur, zâhir, hıfz.",
+    "tip": "ṭā' plus one dot above. Same skeleton. Dot on top = ẓā'.",
+    "mnemonic": "Ẓā' = ṭā' + dot; imagine a z buzzing in a full mouth."
+  },
+  "ayn": {
+    "name": "ʿAyn",
+    "sound": "A squeezed, voiced sound made by tightening the throat, as if swallowing a vowel. English has no equivalent; beginners hear it as an a-like vowel.",
+    "turkishHint": "Turkish often turned it into a vowel or a throat stop: ilim, aşk, adalet, saat, mana, cemaat, mevzu. Saying \"sa-at\" with a tiny squeeze between the two a's is the right idea.",
+    "tip": "A small triangle (closed eye) initially and medially, and a tail curling left at the end. Difference from ghayn: no dot. ʿAyn is the eye itself.",
+    "mnemonic": "In Arabic, ʿayn (عين) means \"eye\": the letter looks like one."
+  },
+  "ghayn": {
+    "name": "Ghayn",
+    "sound": "A rasping, voiced sound from the back of the throat, like the French r in \"Paris\" or a gargle.",
+    "turkishHint": "Turkish shows it as g or ğ: garp, garip, gurbet, gazel, gaflet, gayret, dimağ, tebliğ.",
+    "tip": "ʿayn plus a dot above. Same skeleton; dot on top = ghayn.",
+    "mnemonic": "Ghayn = ʿayn + dot: the first letter of \"gurbet\" (غربة)."
+  },
+  "fa": {
+    "name": "Fā'",
+    "sound": "Like English f.",
+    "turkishHint": "Same as Turkish f: fikir, fakir, fark, fırsat, fetih, fayda, fen.",
+    "tip": "A round loop with one dot on top. Same skeleton as qāf, but fā' has one dot and qāf has two. Its tail curls left in the final and isolated forms.",
+    "mnemonic": "Fā' has one dot like a single hazelnut."
+  },
+  "qaf": {
+    "name": "Qāf",
+    "sound": "A deep k made at the very back of the mouth, further back than English k. In Gulf speech it is often pronounced g (qahwa → \"gahwa\").",
+    "turkishHint": "Turkish shows it as k: kalem, kalp, kadim, kanun, kıymet, kabul, kasır, kıssa. The k of kitāb is a different letter (ك).",
+    "tip": "A fā' with two dots; round loop on top, a deep curved tail in the final and isolated forms.",
+    "mnemonic": "Qāf has two dots like two eyes on its round head (qāf ~ face)."
+  },
+  "kaf": {
+    "name": "Kāf",
+    "sound": "Like English k.",
+    "turkishHint": "Same as Turkish k: kitāb, kātip, kerim, kâfir, kebir, melik, mülk.",
+    "tip": "It has a small zigzag mark (like a tiny hamza) inside its body and no dots. In initial and medial forms it is a slanted stick. Look for the zigzag to tell it from lām.",
+    "mnemonic": "Kāf has a little \"cut\" mark inside: k for cut."
+  },
+  "lam": {
+    "name": "Lām",
+    "sound": "Like English l.",
+    "turkishHint": "Same as Turkish l: lâzım, lisan, leyl, lütuf, kelâm, dalâl.",
+    "tip": "A tall vertical stroke with a hooked tail curling left at the bottom. Difference from alif: it hooks at the bottom and joins to the next letter. Lām followed by alif turns into a special ligature (لا).",
+    "mnemonic": "Lām is a walking stick: handle up, hook at the bottom."
+  },
+  "mim": {
+    "name": "Mīm",
+    "sound": "Like English m.",
+    "turkishHint": "Same as Turkish m: mektep, mevzu, merhaba, medrese, mübarek, müdür, meşhur.",
+    "tip": "A small round head initially and medially, and a tail dropping below the line in the isolated and final forms. No dots.",
+    "mnemonic": "Mīm is the shape your lips make when you say m: a small closed ring."
+  },
+  "nun": {
+    "name": "Nūn",
+    "sound": "Like English n.",
+    "turkishHint": "Same as Turkish n: nur, nehir, nazar, nâme, nüsha, nakkaş, nefes.",
+    "tip": "One dot above; a big bowl in the isolated and final forms. Initially and medially it is a tooth like bā' but with one dot on top.",
+    "mnemonic": "Nūn means \"fish\" in Arabic (the fish of Jonah): a bowl-shaped body with a dot above."
+  },
+  "ha": {
+    "name": "Hā'",
+    "sound": "Like English h (a soft breath).",
+    "turkishHint": "Same as Turkish h: hilāl, hava, hediye, heyet, mehtap, şâh.",
+    "tip": "The shape-shifter: its four forms look totally different. A small loop or heart isolated and final, a half-loop initially, and a two-lobed \"eyes\" shape medially (ـهـ).",
+    "mnemonic": "The medial form of hā' looks like a face with two eyes: ـهـ"
+  },
+  "waw": {
+    "name": "Wāw",
+    "sound": "Mostly like English w (water), and also the long vowel ū (as in \"food\") in words like nūr.",
+    "turkishHint": "Turkish keeps v: vakit, vatan, vezir, vücut, vahdet, vilâyet; and long û: nûr, mevlûd.",
+    "tip": "A small loop with a tail curling left below the line; no dots. It joins to the right only, so it belongs to the \"chain-breaker\" group with alif, dāl, dhāl, rā' and zāy.",
+    "mnemonic": "Wāw looks like the digit 9: nine = wāw."
+  },
+  "ya": {
+    "name": "Yā'",
+    "sound": "Like English y (yes); also the long vowel ī (as in \"machine\") in words like kebīr.",
+    "turkishHint": "Turkish keeps y: yevm, Yemen, yakîn; and long î: kebîr, sadîk, tabîb. Sometimes it is read as a short e or i.",
+    "tip": "Two dots below. Initially and medially it is the same tooth as bā'; isolated and final it has a long tail curling left. Count the dots: two below = yā'.",
+    "mnemonic": "Yā' has two dots below like two feet."
+  },
+  "hamza": {
+    "name": "Hamza",
+    "sound": "A glottal stop: closing the throat briefly, as in the break in \"uh-oh\". Also heard as a vowel start.",
+    "turkishHint": "In Turkish it appears as the apostrophe: Kur'an, mü'min, te'sir, sü'âl, ma'rifet, mes'ul.",
+    "tip": "A tiny ء. It can stand alone or sit on alif, wāw or yā'. It never connects to a letter itself.",
+    "mnemonic": "Hamza is the apostrophe in \"Qur'an\"."
+  },
+  "alif-hamza-above": {
+    "name": "Alif with hamza above",
+    "sound": "A hamza with a short a or u after it; at the start of a word it sounds like a quick throat stop plus a vowel: ahlan, ustādh, amīr.",
+    "turkishHint": "Turkish keeps it as a word-initial vowel: ehl (أهل), esas (أساس), emir (أمير), üstat (أستاذ), emniyet (أمن).",
+    "tip": "Alif with a small hamza above. It joins to the right only. The hamza sits above when the vowel is a fatḥa or ḍamma.",
+    "mnemonic": "The hamza sits on top of alif when the vowel is a or u."
+  },
+  "alif-hamza-below": {
+    "name": "Alif with hamza below",
+    "sound": "A hamza with a short i after it: insān, islām.",
+    "turkishHint": "Turkish words starting with i-: insan, islâm, imam, iman, imkân, idare.",
+    "tip": "Alif with a hamza below it; the hamza goes below when the vowel is a kasra. Joins to the right only.",
+    "mnemonic": "Hamza under alif = vowel i: the i of \"insān\"."
+  },
+  "alif-madda": {
+    "name": "Alif with madda",
+    "sound": "A long ā: hamza + alif fused together (ʾā). At the start of a word it reads \"â\": âlet, âhir, Qurʾān.",
+    "turkishHint": "Turkish words with â: âlet, âhir, âdem, âmin, Kur'ân.",
+    "tip": "An alif with a wavy mark (madda) on top: a shorthand for hamza + alif. Joins to the right only.",
+    "mnemonic": "Madda is a little hat meaning \"stretch this\"."
+  },
+  "waw-hamza": {
+    "name": "Wāw with hamza",
+    "sound": "A hamza with u or ū: suʾāl, muʾmin, masʾūl, ruʾya.",
+    "turkishHint": "In Turkish with an apostrophe or half-vowel: mü'min, müessese, rü'ya, sü'âl, mes'ul.",
+    "tip": "Wāw with a hamza above. Like wāw it joins to the right only. When the neighbouring vowel is ḍamma, wāw is the \"seat\" of the hamza.",
+    "mnemonic": "When the vowel is u, hamza sits on wāw: u → و."
+  },
+  "ya-hamza": {
+    "name": "Yā' with hamza",
+    "sound": "A hamza with i: shāṭiʾ (شاطئ), hayʾa (هيئة), aʾimma.",
+    "turkishHint": "Turkish writes it with an apostrophe: hey'et, meşiet, hatiat, şâtı.",
+    "tip": "A dotless yā' body topped with a hamza (the dots disappear). It joins like yā': connected initially and medially. When the neighbouring vowel is kasra, yā' is the seat of the hamza.",
+    "mnemonic": "Hamza on a yā' seat steals its two dots: only the hamza remains."
+  },
+  "ta-marbuta": {
+    "name": "Tā' marbūṭa",
+    "sound": "Word-final -a/-e sound (in pause) and -t when a word follows: madrasa, madīna, sharika.",
+    "turkishHint": "Turkish took it as -e, -a or -et, -at: medrese, hükûmet, hayat, saat, şirket, cemaat, kıssa.",
+    "tip": "The body of hā' with the two dots of tā' on it: \"tied tā'\" (marbūṭa = tied). It appears only at the end of a word and joins to the right.",
+    "mnemonic": "Marbūṭa means \"tied\": the dots of tā' are tied onto hā'."
+  },
+  "alif-maqsura": {
+    "name": "Alif maqṣūra",
+    "sound": "A long ā at the end of a word, written like a dotless yā': ʿalā (على), mustashfā (مستشفى), maʿnā (معنى).",
+    "turkishHint": "Turkish keeps it as â: mânâ, müstaşfâ, mevlâ, Mûsâ, Mustafa.",
+    "tip": "A yā' without dots that is read ā. It appears only at the end of a word and joins to the right only.",
+    "mnemonic": "Maqṣūra means \"shortened\": a yā'-shaped stand-in for alif."
+  },
+  "lam-alif": {
+    "name": "Lām-alif",
+    "sound": "The combination of lām + alif: \"lā\" (no, not) with a long ā.",
+    "turkishHint": "Turkish: lâ ilâhe, lâzım, lâyık, lâmekân. The \"lā\" in \"lā ilāha illā llāh\" is this.",
+    "tip": "Whenever lām meets alif they merge into one crossing shape (لا); the two letters are never written apart. It joins to the right only.",
+    "mnemonic": "Two letters hugging in an X."
+  }
+}

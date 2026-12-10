@@ -1,0 +1,873 @@
+{
+  "kitab": {
+    "meaning": "kitap",
+    "translit": "kitâb",
+    "note": "Türkçedeki \"kitap\" doğrudan buradan gelir."
+  },
+  "bab": {
+    "meaning": "kapı",
+    "translit": "bâb",
+    "note": "\"Babıâli\" (Bâb-ı Âlî) \"yüce kapı\" demektir."
+  },
+  "kalb": {
+    "meaning": "köpek",
+    "translit": "kelb",
+    "note": "Dikkat: Türkçe \"kalp\" başka bir sözcüktür: قلب (qalb), ق ile yazılır."
+  },
+  "jabal": {
+    "meaning": "dağ",
+    "translit": "cebel",
+    "note": "Cebelitarık, \"Tarık'ın dağı\" (جبل طارق) demektir."
+  },
+  "qalam": {
+    "meaning": "kalem",
+    "translit": "kalem",
+    "note": "Türkçedeki \"kalem\" buradan gelir."
+  },
+  "qalb": {
+    "meaning": "kalp, yürek",
+    "translit": "kalb",
+    "note": "Türkçedeki \"kalp\" buradan gelir."
+  },
+  "ilm": {
+    "meaning": "ilim, bilgi",
+    "translit": "ilm",
+    "note": "\"İlim, âlim, âlem, alâmet, malûm\" aynı kökten (ع ل م) türemiştir."
+  },
+  "sabah": {
+    "meaning": "sabah",
+    "translit": "sabâh",
+    "note": "\"Sabâhu'l-hayr\" (صباح الخير) \"günaydın\" demektir."
+  },
+  "hayat": {
+    "meaning": "hayat, yaşam",
+    "translit": "hayât",
+    "note": "Sondaki ة \"te merbûta\"dır; ileride özel biçimler bölümünde göreceğiz."
+  },
+  "dunya": {
+    "meaning": "dünya",
+    "translit": "dünyâ",
+    "note": "Türkçedeki \"dünya\" buradan gelir."
+  },
+  "hisab": {
+    "meaning": "hesap",
+    "translit": "hisâb",
+    "note": "Restoranda hesap isterken de kullanılır."
+  },
+  "jawab": {
+    "meaning": "cevap",
+    "translit": "cevâb",
+    "note": "Türkçedeki \"cevap\" buradan gelir."
+  },
+  "insan": {
+    "meaning": "insan",
+    "translit": "insân",
+    "note": "Türkçedeki \"insan\" buradan gelir."
+  },
+  "saa": {
+    "meaning": "saat",
+    "translit": "sâ'a",
+    "note": "\"Saat\" buradan gelir; ع, \"sa-at\" sözcüğündeki iki a arasındaki boğaz sesidir."
+  },
+  "maktub": {
+    "meaning": "yazılı; mektup",
+    "translit": "mektûb",
+    "note": "\"Kitap, kâtip, mektep, mektup\" aynı kökten (ك ت ب) gelir."
+  },
+  "waqt": {
+    "meaning": "vakit, zaman",
+    "translit": "vakt",
+    "note": "Türkçedeki \"vakit\" buradan gelir; namaz vakitleri için de kullanılır."
+  },
+  "fikr": {
+    "meaning": "fikir, düşünce",
+    "translit": "fikr",
+    "note": "Türkçedeki \"fikir\" buradan gelir."
+  },
+  "shahr": {
+    "meaning": "ay (takvim ayı)",
+    "translit": "şehr",
+    "note": "Osmanlıcadaki \"şehr-i Ramazan\" bu sözcüktür. Farsçada aynı yazılış \"şehir\" demektir."
+  },
+  "madina": {
+    "meaning": "şehir",
+    "translit": "medîne",
+    "note": "\"Medine\" aslında \"şehir\" demektir (al-madîna)."
+  },
+  "madrasa": {
+    "meaning": "okul (medrese)",
+    "translit": "medrese",
+    "note": "Arapçada \"medrese\" her türlü okul demektir."
+  },
+  "maktab": {
+    "meaning": "büro, ofis; masa",
+    "translit": "mekteb",
+    "note": "Türkçedeki \"mektep\" (okul) buradan gelir; Arapçada bugün \"büro, ofis\" demektir."
+  },
+  "bayt": {
+    "meaning": "ev",
+    "translit": "beyt",
+    "note": "Türkçedeki \"beyit\" (şiir dizesi) aynı sözcüktür."
+  },
+  "tamr": {
+    "meaning": "hurma",
+    "translit": "temr",
+    "note": "Körfez'de misafire ilk ikram edilen şeylerden biridir."
+  },
+  "thalj": {
+    "meaning": "kar",
+    "translit": "selc"
+  },
+  "thawb": {
+    "meaning": "elbise, uzun giysi",
+    "translit": "sevb",
+    "note": "Körfez'de erkeklerin beyaz uzun giysisi \"kandura\" adıyla bilinir."
+  },
+  "khabar": {
+    "meaning": "haber",
+    "translit": "haber",
+    "note": "Türkçedeki \"haber\" buradan gelir."
+  },
+  "khubz": {
+    "meaning": "ekmek",
+    "translit": "hubz"
+  },
+  "dukhul": {
+    "meaning": "giriş",
+    "translit": "duhûl",
+    "note": "Kapılarda \"دخول\" = \"Giriş\" yazar."
+  },
+  "khuruj": {
+    "meaning": "çıkış",
+    "translit": "hurûc",
+    "note": "Tabelalarda \"خروج\" = \"Çıkış\" yazar."
+  },
+  "kharij": {
+    "meaning": "dış, dışarı",
+    "translit": "hâric",
+    "note": "\"Hariç, hariciye\" sözcükleri buradan gelir."
+  },
+  "shaykh": {
+    "meaning": "şeyh",
+    "translit": "şeyh",
+    "note": "BAE'de emirliklerin yöneticileri \"Şeyh\" unvanını taşır."
+  },
+  "bakhur": {
+    "meaning": "buhur, tütsü",
+    "translit": "buhûr",
+    "note": "Körfez evlerinde misafir gelince buhur yakılır."
+  },
+  "akh": {
+    "meaning": "erkek kardeş",
+    "translit": "ah"
+  },
+  "ustadh": {
+    "meaning": "üstat, hoca, profesör",
+    "translit": "ustâz",
+    "note": "Türkçedeki \"üstat\" buradan gelir."
+  },
+  "ism": {
+    "meaning": "isim, ad",
+    "translit": "ism",
+    "note": "Başındaki elif okunuşta kısa bir \"i\" olur."
+  },
+  "dar": {
+    "meaning": "ev, yurt",
+    "translit": "dâr",
+    "note": "\"Darülfünun, Dârüşşafaka, Dârülaceze\" sözcüklerindeki \"dâr\" budur."
+  },
+  "dars": {
+    "meaning": "ders",
+    "translit": "ders",
+    "note": "\"Ders\" ve \"müderris\" aynı kökten gelir."
+  },
+  "abd": {
+    "meaning": "kul",
+    "translit": "abd",
+    "note": "\"Abdullah\" = \"Allah'ın kulu\"."
+  },
+  "dhahab": {
+    "meaning": "altın",
+    "translit": "zeheb",
+    "note": "Dubai'nin ünlü altın çarşısı bu sözcükle tanıtılır."
+  },
+  "dhikr": {
+    "meaning": "zikir, anma",
+    "translit": "zikr",
+    "note": "Türkçedeki \"zikir\" buradan gelir."
+  },
+  "akhdh": {
+    "meaning": "almak, alma",
+    "translit": "ahz",
+    "note": "\"Ahzetmek\" (almak) ve \"ahz u itâ\" (alış veriş) sözcüklerindeki \"ahz\" budur."
+  },
+  "dhawq": {
+    "meaning": "zevk, tat",
+    "translit": "zevk",
+    "note": "Türkçedeki \"zevk\" buradan gelir."
+  },
+  "hadhihi": {
+    "meaning": "bu (dişil)",
+    "translit": "hâzihî",
+    "note": "Yazıda yalnızca üç harf var; kısa ünlüler yazılmaz."
+  },
+  "hadha": {
+    "meaning": "bu (eril)",
+    "translit": "hâzâ"
+  },
+  "rajul": {
+    "meaning": "adam, erkek",
+    "translit": "racül",
+    "note": "\"Racül\" Osmanlıcada \"adam\" demektir."
+  },
+  "rasm": {
+    "meaning": "resim, çizim",
+    "translit": "resm",
+    "note": "\"Resim\" buradan gelir. Arap yazısında harflerin iskeletine de \"rasm\" denir."
+  },
+  "ruh": {
+    "meaning": "ruh",
+    "translit": "rûh",
+    "note": "Türkçedeki \"ruh\" buradan gelir."
+  },
+  "bahr": {
+    "meaning": "deniz",
+    "translit": "bahr",
+    "note": "\"Bahriye\" (donanma) ve \"Bahreyn\" (iki deniz) aynı sözcükten gelir."
+  },
+  "sirr": {
+    "meaning": "sır",
+    "translit": "sırr",
+    "note": "Türkçedeki \"sır\" buradan gelir."
+  },
+  "zaman": {
+    "meaning": "zaman",
+    "translit": "zemân",
+    "note": "Türkçedeki \"zaman\" buradan gelir."
+  },
+  "zawj": {
+    "meaning": "eş, koca",
+    "translit": "zevc",
+    "note": "\"Zevce\" (eş) ve \"zevc\" (koca) sözcükleri buradan gelir."
+  },
+  "zaytun": {
+    "meaning": "zeytin",
+    "translit": "zeytûn",
+    "note": "Türkçedeki \"zeytin\" buradan gelir."
+  },
+  "salam": {
+    "meaning": "selam; barış",
+    "translit": "selâm",
+    "note": "\"Es-selâmü aleyküm\" (السلام عليكم) = \"Selam üzerinize olsun\"."
+  },
+  "shams": {
+    "meaning": "güneş",
+    "translit": "şems",
+    "note": "\"Şemsiye\" (güneşlik) ve \"Şemseddin\" aynı sözcükten gelir."
+  },
+  "shukr": {
+    "meaning": "şükür, teşekkür",
+    "translit": "şükr",
+    "note": "Türkçedeki \"şükür\" buradan gelir."
+  },
+  "asr": {
+    "meaning": "asır, çağ; ikindi",
+    "translit": "asr",
+    "note": "Türkçedeki \"asır\" ve ikindi namazının adı (asr) buradandır."
+  },
+  "sadiq": {
+    "meaning": "dost, arkadaş",
+    "translit": "sadîk",
+    "note": "Dikkat: Türkçe \"sadık\" صادق (sādiq) sözcüğüdür; \"dost\" anlamındaki صديق ile karıştırma."
+  },
+  "qasr": {
+    "meaning": "saray, kasır",
+    "translit": "kasr",
+    "note": "Türkçedeki \"kasır\" buradan gelir."
+  },
+  "dayf": {
+    "meaning": "misafir",
+    "translit": "dayf",
+    "note": "\"Ziyafet\" (ضيافة) aynı kökten gelir."
+  },
+  "ard": {
+    "meaning": "sunum; genişlik",
+    "translit": "arz",
+    "note": "\"Arz etmek\" (sunmak) deyimindeki \"arz\" budur."
+  },
+  "mazbut": {
+    "meaning": "sağlam, düzgün, kesin",
+    "translit": "mazbût",
+    "note": "Türkçedeki \"mazbut\" (sağlam) buradan gelir."
+  },
+  "abyad": {
+    "meaning": "beyaz",
+    "translit": "ebyaz",
+    "note": "Akdeniz'in Arapça adında geçer: البحر الأبيض المتوسط."
+  },
+  "tayyib": {
+    "meaning": "iyi, güzel, hoş",
+    "translit": "tayyib",
+    "note": "\"Tayyip\" adı ve \"tayyibe\" sözcükleri buradan gelir."
+  },
+  "watan": {
+    "meaning": "vatan",
+    "translit": "vatan",
+    "note": "Türkçedeki \"vatan\" buradan gelir."
+  },
+  "batal": {
+    "meaning": "kahraman",
+    "translit": "batal"
+  },
+  "khatt": {
+    "meaning": "hat, çizgi, yazı",
+    "translit": "hatt",
+    "note": "\"Hat sanatı\" güzel yazı sanatıdır."
+  },
+  "shart": {
+    "meaning": "şart",
+    "translit": "şart",
+    "note": "Türkçedeki \"şart\" buradan gelir."
+  },
+  "wasat": {
+    "meaning": "orta",
+    "translit": "vasat",
+    "note": "Türkçedeki \"vasat\" buradan gelir."
+  },
+  "zuhr": {
+    "meaning": "öğle",
+    "translit": "zuhr",
+    "note": "Öğle namazının Arapça adı."
+  },
+  "nazar": {
+    "meaning": "bakış, nazar",
+    "translit": "nazar",
+    "note": "Türkçedeki \"nazar\" (bakış, göz değmesi) buradan gelir."
+  },
+  "hifz": {
+    "meaning": "ezber, koruma",
+    "translit": "hıfz",
+    "note": "\"Hafız\" (Kur'an'ı ezberleyen) ve \"hıfzıssıhha\" aynı kökten gelir."
+  },
+  "hifaz": {
+    "meaning": "koruma, muhafaza",
+    "translit": "hifâz",
+    "note": "\"Muhafaza\" ve \"muhafız\" aynı kökten gelir."
+  },
+  "azim": {
+    "meaning": "büyük, muazzam",
+    "translit": "azîm",
+    "note": "\"Azamet\" ve \"muazzam\" aynı kökten gelir. (Türkçe \"azim\" ise عزم'dir.)"
+  },
+  "mawdu": {
+    "meaning": "konu, mevzu",
+    "translit": "mevzû",
+    "note": "Türkçedeki \"mevzu\" buradan gelir."
+  },
+  "baad": {
+    "meaning": "sonra",
+    "translit": "ba'd"
+  },
+  "maa": {
+    "meaning": "ile, birlikte",
+    "translit": "me'a"
+  },
+  "gharb": {
+    "meaning": "batı",
+    "translit": "garb",
+    "note": "\"Garp\", \"garip\" ve \"gurbet\" aynı kökten (غ ر ب) gelir."
+  },
+  "maghrib": {
+    "meaning": "gün batımı; Fas, Mağrip",
+    "translit": "mağrib",
+    "note": "Akşam namazının adı ve \"Mağrip\" ülkeleri."
+  },
+  "dimagh": {
+    "meaning": "beyin",
+    "translit": "dimağ",
+    "note": "Türkçedeki \"dimağ\" buradan gelir."
+  },
+  "tabligh": {
+    "meaning": "tebliğ, duyuru",
+    "translit": "tebliğ",
+    "note": "Türkçedeki \"tebliğ\" buradan gelir."
+  },
+  "khawf": {
+    "meaning": "korku",
+    "translit": "havf",
+    "note": "Türkçedeki \"havf\" buradan gelir."
+  },
+  "sifr": {
+    "meaning": "sıfır",
+    "translit": "sıfr",
+    "note": "\"Sıfır\", İngilizce \"zero\" ve \"cipher\" aynı sözcükten gelir."
+  },
+  "saff": {
+    "meaning": "saf, sıra",
+    "translit": "saff",
+    "note": "Namazdaki \"saf\" buradan gelir."
+  },
+  "suq": {
+    "meaning": "çarşı, pazar",
+    "translit": "sûk",
+    "note": "Dubai ve Abu Dabi'de \"sûk\" geleneksel çarşıdır."
+  },
+  "tariq": {
+    "meaning": "yol",
+    "translit": "tarîk",
+    "note": "\"Tarikat\" (yol) ve \"Tarık\" adı aynı kökten gelir."
+  },
+  "aql": {
+    "meaning": "akıl",
+    "translit": "akl",
+    "note": "Türkçedeki \"akıl\" buradan gelir."
+  },
+  "mubarak": {
+    "meaning": "mübarek, kutlu",
+    "translit": "mübârek",
+    "note": "\"Eid Mubarak\" (عيد مبارك) = \"Bayramınız kutlu olsun\"."
+  },
+  "malik": {
+    "meaning": "melik, kral",
+    "translit": "melik",
+    "note": "Aynı yazılan مُلْك (mülk) ve مَلَك (melek) farklı sözcüklerdir; ayrım harekelerle yapılır."
+  },
+  "layl": {
+    "meaning": "gece",
+    "translit": "leyl",
+    "note": "\"Leylâ\" adı \"gece\" ile ilgilidir."
+  },
+  "jamal": {
+    "meaning": "güzellik, cemal",
+    "translit": "cemâl",
+    "note": "\"Cemal\" adı buradan gelir."
+  },
+  "samaa": {
+    "meaning": "gök, sema",
+    "translit": "semâ",
+    "note": "Sondaki ء ayrı bir harftir: hemze."
+  },
+  "unwan": {
+    "meaning": "adres, başlık, unvan",
+    "translit": "unvân",
+    "note": "Türkçedeki \"unvan\" buradan gelir."
+  },
+  "din": {
+    "meaning": "din",
+    "translit": "dîn",
+    "note": "Türkçedeki \"din\" buradan gelir."
+  },
+  "ayn": {
+    "meaning": "göz; pınar",
+    "translit": "ayn",
+    "note": "ع harfinin adı da budur: \"Ayın\"."
+  },
+  "wajh": {
+    "meaning": "yüz, vech",
+    "translit": "vech",
+    "note": "Türkçedeki \"vech\" (yüz, yön) buradan gelir."
+  },
+  "hilal": {
+    "meaning": "hilal, yeni ay",
+    "translit": "hilâl",
+    "note": "Türkçedeki \"hilal\" buradan gelir."
+  },
+  "mashhur": {
+    "meaning": "meşhur, ünlü",
+    "translit": "meşhûr",
+    "note": "Türkçedeki \"meşhur\" buradan gelir."
+  },
+  "ahl": {
+    "meaning": "ehil, halk, aile",
+    "translit": "ehl",
+    "note": "\"Ehil, ehliyet\" ve \"ehlen ve sehlen\" aynı sözcükten gelir."
+  },
+  "yawm": {
+    "meaning": "gün",
+    "translit": "yevm",
+    "note": "\"Yevmiye\" (günlük ücret) buradan gelir."
+  },
+  "yad": {
+    "meaning": "el",
+    "translit": "yed"
+  },
+  "shay": {
+    "meaning": "çay",
+    "translit": "şây",
+    "note": "Arapçada da \"çay\" gibi \"şây\" denir."
+  },
+  "adi": {
+    "meaning": "sıradan, normal",
+    "translit": "âdî",
+    "note": "Türkçedeki \"adî\" buradan gelir."
+  },
+  "kursi": {
+    "meaning": "sandalye, kürsü",
+    "translit": "kürsî",
+    "note": "Türkçedeki \"kürsü\" buradan gelir."
+  },
+  "arabi": {
+    "meaning": "Arap, Arapça",
+    "translit": "arabî",
+    "note": "Sondaki ي üzerinde şedde var; \"-î\" eki."
+  },
+  "shajara": {
+    "meaning": "ağaç",
+    "translit": "şecere",
+    "note": "\"Şecere\" (soy ağacı) buradan gelir."
+  },
+  "fath": {
+    "meaning": "fetih, açma",
+    "translit": "fetih",
+    "note": "\"Fetih\", \"fatih\" ve \"miftah\" (anahtar) aynı kökten gelir."
+  },
+  "mawj": {
+    "meaning": "dalga",
+    "translit": "mevc",
+    "note": "\"Mevcut\" (موجود) aynı kökten gelir."
+  },
+  "matam": {
+    "meaning": "restoran",
+    "translit": "mat'am"
+  },
+  "taam": {
+    "meaning": "yemek, taam",
+    "translit": "ta'âm",
+    "note": "Türkçedeki \"taam\" (yemek) buradan gelir."
+  },
+  "matar": {
+    "meaning": "havalimanı",
+    "translit": "matâr",
+    "note": "Tabelalarda \"مطار\" = \"Havalimanı\"."
+  },
+  "bank": {
+    "meaning": "banka",
+    "translit": "bank"
+  },
+  "dirham": {
+    "meaning": "dirhem (BAE para birimi)",
+    "translit": "dirhem",
+    "note": "Türkçede \"dirhem\" eski bir ağırlık ölçüsüdür de."
+  },
+  "dubai": {
+    "meaning": "Dubai",
+    "translit": "dubeyy"
+  },
+  "zaby": {
+    "meaning": "ceylan",
+    "translit": "zabî",
+    "note": "\"Abu Dabi\" (أبو ظبي) = \"ceylanın babası\"."
+  },
+  "abu": {
+    "meaning": "baba (…'ın babası)",
+    "translit": "ebû",
+    "note": "\"Ebû\" Osmanlıcada kunyelerde geçer (Ebû Bekir)."
+  },
+  "imarat": {
+    "meaning": "emirlikler",
+    "translit": "emârât",
+    "note": "الإمارات = BAE'nin Arapça adındaki sözcük."
+  },
+  "qahwa": {
+    "meaning": "kahve",
+    "translit": "kahve",
+    "note": "Türkçedeki \"kahve\" buradan gelir; Körfez'de \"gahwa\" diye söylenir."
+  },
+  "mai": {
+    "meaning": "su",
+    "translit": "mâ"
+  },
+  "halal": {
+    "meaning": "helal",
+    "translit": "helâl",
+    "note": "Türkçedeki \"helal\" buradan gelir."
+  },
+  "haram": {
+    "meaning": "haram, yasak",
+    "translit": "harâm",
+    "note": "Türkçedeki \"haram\" buradan gelir."
+  },
+  "ayd": {
+    "meaning": "bayram",
+    "translit": "ıyd",
+    "note": "\"Eid Mubarak\" = \"Bayramınız kutlu olsun\"."
+  },
+  "ramadan": {
+    "meaning": "Ramazan",
+    "translit": "ramazân",
+    "note": "Türkçedeki \"Ramazan\" buradan gelir."
+  },
+  "jumua": {
+    "meaning": "cuma",
+    "translit": "cuma",
+    "note": "Kökü \"toplanmak\"tır (جمع): cuma, cami, cemaat."
+  },
+  "salah": {
+    "meaning": "namaz, salât",
+    "translit": "salât",
+    "note": "Türkçedeki \"salât\" buradan gelir."
+  },
+  "muhammad": {
+    "meaning": "Muhammed (özel isim)",
+    "translit": "muhammed",
+    "note": "\"Övülmüş\" anlamında yaygın bir erkek adı."
+  },
+  "sabun": {
+    "meaning": "sabun",
+    "translit": "sâbûn",
+    "note": "Türkçedeki \"sabun\" buradan gelir."
+  },
+  "sunduq": {
+    "meaning": "sandık",
+    "translit": "sandûk",
+    "note": "Türkçedeki \"sandık\" buradan gelir."
+  },
+  "askar": {
+    "meaning": "asker, ordu",
+    "translit": "asker",
+    "note": "Türkçedeki \"asker\" buradan gelir."
+  },
+  "sharab": {
+    "meaning": "içecek, şurup",
+    "translit": "şarâb",
+    "note": "\"Şerbet, şarap, şurup\" aynı kökten (ش ر ب) gelir."
+  },
+  "naqqash": {
+    "meaning": "nakkaş; boyacı",
+    "translit": "nakkâş",
+    "note": "Türkçedeki \"nakkaş\" buradan gelir."
+  },
+  "naqsh": {
+    "meaning": "nakış, desen",
+    "translit": "nakş",
+    "note": "Türkçedeki \"nakış\" buradan gelir."
+  },
+  "naqs": {
+    "meaning": "eksiklik, noksan",
+    "translit": "naks",
+    "note": "Türkçedeki \"noksan\" buradan gelir."
+  },
+  "khass": {
+    "meaning": "özel, has",
+    "translit": "hâss",
+    "note": "Türkçedeki \"has\" ve \"hususi\" buradan gelir."
+  },
+  "mustashfa": {
+    "meaning": "hastane",
+    "translit": "müstaşfâ",
+    "note": "Kökü \"şifa\"dır (ش ف ي). Tabelalarda sık görülür."
+  },
+  "mana": {
+    "meaning": "anlam, mana",
+    "translit": "ma'nâ",
+    "note": "Türkçedeki \"mana\" buradan gelir."
+  },
+  "ala": {
+    "meaning": "üzerinde, -e",
+    "translit": "alâ",
+    "note": "Elif maksûre ile biten çok yaygın bir edat."
+  },
+  "suaal": {
+    "meaning": "soru",
+    "translit": "sü'âl",
+    "note": "Türkçedeki \"sual\" buradan gelir."
+  },
+  "ruya": {
+    "meaning": "görme, görüş",
+    "translit": "ru'ye",
+    "note": "Türkçedeki \"rüya\" ise رؤيا yazılır, çok yakın bir sözcüktür."
+  },
+  "shati": {
+    "meaning": "sahil, plaj",
+    "translit": "şâtı",
+    "note": "Abu Dabi tabelalarında plajlar için görürsün."
+  },
+  "hayaa": {
+    "meaning": "heyet, kurum",
+    "translit": "hey'e",
+    "note": "Türkçedeki \"heyet\" buradan gelir; BAE'de kurum adlarında geçer."
+  },
+  "aimma": {
+    "meaning": "imamlar",
+    "translit": "eimme",
+    "note": "\"İmam\"ın Arapça çoğulu."
+  },
+  "malja": {
+    "meaning": "sığınak",
+    "translit": "melce",
+    "note": "Türkçedeki \"melce\" buradan gelir."
+  },
+  "naba": {
+    "meaning": "haber, havadis",
+    "translit": "nebe'",
+    "note": "\"Nebi\" (peygamber) ve \"inba\" aynı kökten gelir."
+  },
+  "alat": {
+    "meaning": "alet, makine",
+    "translit": "âle",
+    "note": "Türkçedeki \"alet\" buradan gelir."
+  },
+  "akhir": {
+    "meaning": "son, sonuncu",
+    "translit": "âhir",
+    "note": "\"Âhir\" ve \"âhiret\" aynı kökten gelir."
+  },
+  "quran": {
+    "meaning": "Kur'an",
+    "translit": "kur'ân",
+    "note": "\"Okunan (kitap)\" anlamındadır."
+  },
+  "la": {
+    "meaning": "hayır, -me",
+    "translit": "lâ",
+    "note": "Lâm + elif'in zorunlu bağıyla yazılan en yaygın sözcük."
+  },
+  "kalam": {
+    "meaning": "söz, konuşma, kelâm",
+    "translit": "kelâm",
+    "note": "Türkçedeki \"kelâm\" buradan gelir."
+  },
+  "hawa": {
+    "meaning": "hava",
+    "translit": "havâ",
+    "note": "Türkçedeki \"hava\" buradan gelir."
+  },
+  "wazir": {
+    "meaning": "vezir, bakan",
+    "translit": "vezîr",
+    "note": "Türkçedeki \"vezir\" buradan gelir."
+  },
+  "waraqa": {
+    "meaning": "kâğıt, yaprak",
+    "translit": "varaka",
+    "note": "\"Varak\" ve \"evrak\" aynı kökten gelir."
+  },
+  "mawsim": {
+    "meaning": "mevsim",
+    "translit": "mevsim",
+    "note": "Türkçedeki \"mevsim\" buradan gelir."
+  },
+  "mudir": {
+    "meaning": "müdür, yönetici",
+    "translit": "müdîr",
+    "note": "Türkçedeki \"müdür\" buradan gelir."
+  },
+  "sharika": {
+    "meaning": "şirket",
+    "translit": "şirke",
+    "note": "Türkçedeki \"şirket\" buradan gelir."
+  },
+  "amal": {
+    "meaning": "iş, amel",
+    "translit": "amel",
+    "note": "\"Amele\" (işçi) ve \"ameliyat\" aynı kökten gelir."
+  },
+  "jawaz": {
+    "meaning": "geçiş izni, pasaport (جواز سفر)",
+    "translit": "cevâz",
+    "note": "Pasaport \"جواز سفر\" (cevâz-ı sefer) demektir."
+  },
+  "ghurfa": {
+    "meaning": "oda",
+    "translit": "gurfe",
+    "note": "Otel ve ev ilanlarında \"غرفة\" = \"oda\"."
+  },
+  "tabib": {
+    "meaning": "doktor, tabip",
+    "translit": "tabîb",
+    "note": "Türkçedeki \"tabip\" buradan gelir."
+  },
+  "tabia": {
+    "meaning": "doğa, tabiat",
+    "translit": "tabîa",
+    "note": "Türkçedeki \"tabiat\" buradan gelir."
+  },
+  "qissa": {
+    "meaning": "hikâye, kıssa",
+    "translit": "kıssa",
+    "note": "Türkçedeki \"kıssa\" buradan gelir."
+  },
+  "qadim": {
+    "meaning": "eski, kadim",
+    "translit": "kadîm",
+    "note": "Türkçedeki \"kadim\" buradan gelir."
+  },
+  "jadid": {
+    "meaning": "yeni, cedit",
+    "translit": "cedîd",
+    "note": "\"Cedit\" (yeni) ve \"Usul-i Cedit\" buradan gelir."
+  },
+  "kabir": {
+    "meaning": "büyük",
+    "translit": "kebîr",
+    "note": "Türkçedeki \"kebir\" buradan gelir."
+  },
+  "khayr": {
+    "meaning": "hayır, iyilik",
+    "translit": "hayr",
+    "note": "\"Hayırlı olsun\" ve \"sabâhu'l-hayr\" buradan gelir."
+  },
+  "shar": {
+    "meaning": "şer, kötülük",
+    "translit": "şerr",
+    "note": "\"Hayır ve şer\" birlikte kullanılır."
+  },
+  "hadir": {
+    "meaning": "hazır, mevcut",
+    "translit": "hâzır",
+    "note": "Türkçedeki \"hazır\" buradan gelir."
+  },
+  "shukran": {
+    "meaning": "teşekkürler",
+    "translit": "şükran",
+    "note": "\"Şükran\" (şükür) sözcüğünden gelir."
+  },
+  "marhaba": {
+    "meaning": "merhaba",
+    "translit": "merhaba",
+    "note": "Türkçedeki \"merhaba\" buradan gelir."
+  },
+  "ahlan": {
+    "meaning": "hoş geldin",
+    "translit": "ehlen",
+    "note": "\"Ehlen ve sehlen\" (أهلا وسهلا) = \"Hoş geldin\"."
+  },
+  "naam": {
+    "meaning": "evet",
+    "translit": "ne'am"
+  },
+  "asir": {
+    "meaning": "meyve suyu",
+    "translit": "asîr"
+  },
+  "nur": {
+    "meaning": "nur, ışık",
+    "translit": "nûr",
+    "note": "Türkçedeki \"nur\" buradan gelir."
+  },
+  "aruzz": {
+    "meaning": "pirinç, pilav",
+    "translit": "aruzz",
+    "note": "Körfez mutfağının temel yiyeceği; \"ruzz\" (رز) diye de söylenir."
+  },
+  "buyut": {
+    "meaning": "evler",
+    "translit": "büyût",
+    "note": "\"Beyt\" (ev) sözcüğünün çoğulu."
+  },
+  "mirath": {
+    "meaning": "miras",
+    "translit": "mîrâs",
+    "note": "Türkçedeki \"miras\" buradan gelir."
+  },
+  "kathir": {
+    "meaning": "çok, bol",
+    "translit": "kesîr",
+    "note": "Türkçedeki \"kesir\" (matematik) aynı kökten gelir."
+  },
+  "hadith": {
+    "meaning": "hadis, söz; yeni",
+    "translit": "hadîs",
+    "note": "Türkçedeki \"hadis\" buradan gelir."
+  }
+}

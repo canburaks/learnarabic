@@ -1,0 +1,106 @@
+{
+  "brand": {
+    "name": "Harf Harf",
+    "glyph": "ح",
+    "tagline": "Arabic script for Turkish speakers"
+  },
+  "meta": {
+    "defaultTitle": "Harf Harf · Learn the Arabic letters",
+    "titleTemplate": "{{title}} · Harf Harf",
+    "defaultDescription": "Learn the Arabic letters, their four forms and reading through interactive lessons. Built for people moving to Abu Dhabi."
+  },
+  "nav": {
+    "label": "Main menu",
+    "open": "Open menu",
+    "learn": "Lessons",
+    "alphabet": "Alphabet",
+    "practice": "Practice",
+    "progress": "Progress"
+  },
+  "locale": {
+    "label": "Choose language",
+    "names": {
+      "tr": "Türkçe",
+      "en": "English"
+    }
+  },
+  "theme": {
+    "toggle": "Light / dark theme"
+  },
+  "positions": {
+    "isolated": "Isolated",
+    "initial": "Initial",
+    "medial": "Medial",
+    "final": "Final"
+  },
+  "forms": {
+    "legend": "Form colours",
+    "isPosition": "This is the {{position}} form of {{letter}}.",
+    "noInitialMedial": "This letter never connects to the letter on its left, so it has no initial or medial form."
+  },
+  "levels": {
+    "beginner": "Beginner",
+    "elementary": "Elementary",
+    "intermediate": "Intermediate"
+  },
+  "progress": {
+    "lessons": "{{done}}/{{total}} lessons"
+  },
+  "status": {
+    "comingSoon": "Coming soon",
+    "loading": "Loading…"
+  },
+  "actions": {
+    "listen": "Listen",
+    "replay": "Replay",
+    "close": "Close",
+    "showMore": "Show more"
+  },
+  "settings": {
+    "open": "Settings",
+    "title": "Reading settings",
+    "description": "Adjust how Arabic text is shown.",
+    "shouldShowTransliteration": {
+      "label": "Show transliteration",
+      "hint": "Latin-letter pronunciation under Arabic words."
+    },
+    "shouldShowHarakat": {
+      "label": "Show harakat",
+      "hint": "Short-vowel marks (fatha, kasra, damma)."
+    },
+    "shouldColorForms": {
+      "label": "Colour-code forms",
+      "hint": "Isolated, initial, medial and final forms in different colours."
+    },
+    "isSoundEnabled": {
+      "label": "Sound",
+      "hint": "Hear pronunciation when your browser has an Arabic voice."
+    },
+    "arabicFont": {
+      "label": "Arabic typeface",
+      "options": {
+        "amiri": "Amiri (classic Naskh)",
+        "naskh": "Noto Naskh (plain)"
+      }
+    },
+    "arabicFontScale": {
+      "label": "Arabic text size"
+    },
+    "sampleArabic": "مَرْحَبًا بِكَ فِي أَبُوظَبِي",
+    "reset": "Reset to defaults"
+  },
+  "footer": {
+    "note": "An Arabic-script course designed for Turkish-speaking learners.",
+    "fonts": "Typefaces: Amiri & Noto Naskh Arabic (SIL OFL)"
+  },
+  "notFound": {
+    "glyph": "؟",
+    "title": "Page not found",
+    "description": "The page you are looking for may have moved or never existed.",
+    "cta": "Back to home"
+  },
+  "serverError": {
+    "title": "Something went wrong",
+    "description": "An unexpected error occurred while loading the page. Please try again shortly."
+  }
+}

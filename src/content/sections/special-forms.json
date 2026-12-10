@@ -1,0 +1,565 @@
+{
+  "id": "special-forms",
+  "lessons": [
+    {
+      "id": "hamza-and-seats",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "spot-hamza",
+          "type": "letter-spotlight",
+          "params": {
+            "letterId": "hamza"
+          }
+        },
+        {
+          "id": "spot-alif-hamza-above",
+          "type": "letter-spotlight",
+          "params": {
+            "letterId": "alif-hamza-above"
+          }
+        },
+        {
+          "id": "spot-alif-hamza-below",
+          "type": "letter-spotlight",
+          "params": {
+            "letterId": "alif-hamza-below"
+          }
+        },
+        {
+          "id": "tip-rule",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "quiz-recognize",
+          "type": "activity",
+          "params": {
+            "activity": "letter-recognize",
+            "params": {
+              "letterIds": [
+                "hamza",
+                "alif-hamza-above",
+                "alif-hamza-below"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "compare",
+          "type": "letter-compare",
+          "params": {
+            "letterIds": [
+              "alif-hamza-above",
+              "alif-hamza-below"
+            ]
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "insan",
+              "akh",
+              "ahl",
+              "samaa"
+            ]
+          }
+        },
+        {
+          "id": "tip-uae",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "trace",
+          "type": "glyph-trace",
+          "params": {
+            "letterId": "hamza"
+          }
+        },
+        {
+          "id": "quiz-find",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "alif-hamza-above",
+              "wordIds": [
+                "akh",
+                "ustadh",
+                "malja",
+                "ahl",
+                "ahlan",
+                "abu",
+                "abyad"
+              ],
+              "rounds": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "hamza-on-waw-ya",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "spot-waw-hamza",
+          "type": "letter-spotlight",
+          "params": {
+            "letterId": "waw-hamza"
+          }
+        },
+        {
+          "id": "spot-ya-hamza",
+          "type": "letter-spotlight",
+          "params": {
+            "letterId": "ya-hamza"
+          }
+        },
+        {
+          "id": "tip-rule",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "quiz-recognize",
+          "type": "activity",
+          "params": {
+            "activity": "letter-recognize",
+            "params": {
+              "letterIds": [
+                "waw-hamza",
+                "ya-hamza",
+                "hamza",
+                "alif-hamza-above"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "compare",
+          "type": "letter-compare",
+          "params": {
+            "letterIds": [
+              "waw-hamza",
+              "ya-hamza"
+            ]
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "suaal",
+              "ruya",
+              "shati",
+              "hayaa"
+            ]
+          }
+        },
+        {
+          "id": "joining",
+          "type": "joining-demo",
+          "params": {
+            "wordId": "shati"
+          }
+        },
+        {
+          "id": "trace",
+          "type": "glyph-trace",
+          "params": {
+            "letterId": "ya-hamza"
+          }
+        },
+        {
+          "id": "quiz-find",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "ya-hamza",
+              "wordIds": [
+                "shati",
+                "hayaa",
+                "aimma"
+              ],
+              "rounds": 3
+            }
+          }
+        },
+        {
+          "id": "quiz-predict",
+          "type": "activity",
+          "params": {
+            "activity": "position-predict",
+            "params": {
+              "wordIds": [
+                "suaal",
+                "shati",
+                "hayaa",
+                "ruya",
+                "aimma"
+              ],
+              "rounds": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ta-marbuta",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "spot-ta-marbuta",
+          "type": "letter-spotlight",
+          "params": {
+            "letterId": "ta-marbuta"
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "madina",
+              "sharika",
+              "hayat",
+              "saa"
+            ]
+          }
+        },
+        {
+          "id": "tip-turkish",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "quiz-find",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "ta-marbuta",
+              "wordIds": [
+                "madina",
+                "madrasa",
+                "sharika",
+                "saa",
+                "hayat",
+                "shajara",
+                "qahwa"
+              ],
+              "rounds": 4
+            }
+          }
+        },
+        {
+          "id": "compare",
+          "type": "letter-compare",
+          "params": {
+            "letterIds": [
+              "ta-marbuta",
+              "ha",
+              "ta"
+            ]
+          }
+        },
+        {
+          "id": "tip-dots",
+          "type": "tip",
+          "params": {
+            "variant": "warning"
+          }
+        },
+        {
+          "id": "trace",
+          "type": "glyph-trace",
+          "params": {
+            "letterId": "ta-marbuta"
+          }
+        },
+        {
+          "id": "quiz-recognize",
+          "type": "activity",
+          "params": {
+            "activity": "letter-recognize",
+            "params": {
+              "letterIds": [
+                "ta-marbuta",
+                "ha",
+                "ta"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-predict",
+          "type": "activity",
+          "params": {
+            "activity": "position-predict",
+            "params": {
+              "wordIds": [
+                "madina",
+                "hayat",
+                "qahwa",
+                "shajara",
+                "salah"
+              ],
+              "rounds": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "alif-maqsura",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "spot-alif-maqsura",
+          "type": "letter-spotlight",
+          "params": {
+            "letterId": "alif-maqsura"
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "mana",
+              "mustashfa",
+              "ala"
+            ]
+          }
+        },
+        {
+          "id": "tip-turkish",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "quiz-find",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "alif-maqsura",
+              "wordIds": [
+                "mana",
+                "mustashfa",
+                "ala"
+              ],
+              "rounds": 3
+            }
+          }
+        },
+        {
+          "id": "compare",
+          "type": "letter-compare",
+          "params": {
+            "letterIds": [
+              "alif-maqsura",
+              "ya",
+              "alif"
+            ]
+          }
+        },
+        {
+          "id": "tip-dots",
+          "type": "tip",
+          "params": {
+            "variant": "warning"
+          }
+        },
+        {
+          "id": "forms-table",
+          "type": "forms-table",
+          "params": {
+            "letterIds": [
+              "alif-maqsura",
+              "ya"
+            ]
+          }
+        },
+        {
+          "id": "quiz-recognize",
+          "type": "activity",
+          "params": {
+            "activity": "letter-recognize",
+            "params": {
+              "letterIds": [
+                "alif-maqsura",
+                "ya",
+                "alif"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-predict",
+          "type": "activity",
+          "params": {
+            "activity": "position-predict",
+            "params": {
+              "wordIds": [
+                "mana",
+                "mustashfa",
+                "ala",
+                "arabi",
+                "kursi"
+              ],
+              "rounds": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lam-alif-and-madda",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "spot-lam-alif",
+          "type": "letter-spotlight",
+          "params": {
+            "letterId": "lam-alif"
+          }
+        },
+        {
+          "id": "joining",
+          "type": "joining-demo",
+          "params": {
+            "wordId": "kalam"
+          }
+        },
+        {
+          "id": "tip-turkish",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "quiz-recognize",
+          "type": "activity",
+          "params": {
+            "activity": "letter-recognize",
+            "params": {
+              "letterIds": [
+                "lam-alif",
+                "lam",
+                "alif"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "spot-alif-madda",
+          "type": "letter-spotlight",
+          "params": {
+            "letterId": "alif-madda"
+          }
+        },
+        {
+          "id": "tip-forms",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "trace",
+          "type": "glyph-trace",
+          "params": {
+            "letterId": "alif-madda"
+          }
+        },
+        {
+          "id": "quiz-find",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "alif-madda",
+              "wordIds": [
+                "akhir",
+                "alat",
+                "quran"
+              ],
+              "rounds": 3
+            }
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "la",
+              "salam",
+              "kalam",
+              "hilal"
+            ]
+          }
+        },
+        {
+          "id": "quiz-build",
+          "type": "activity",
+          "params": {
+            "activity": "word-builder",
+            "params": {
+              "wordIds": [
+                "la",
+                "salam",
+                "kalam",
+                "hilal"
+              ],
+              "rounds": 4
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

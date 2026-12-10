@@ -1,0 +1,119 @@
+{
+  "n0": {
+    "name": "zero",
+    "note": "Turkish \"sıfır\" and English \"zero\" and \"cipher\" all come from ṣifr."
+  },
+  "n1": {
+    "name": "one",
+    "note": "Feminine: وَاحِدَة (wāḥida)."
+  },
+  "n2": {
+    "name": "two",
+    "note": "Nominative اِثْنَان; in speech you hear اِثْنَيْن (ithnayn)."
+  },
+  "n3": {
+    "name": "three",
+    "note": "The ث is the \"th\" of \"think\"."
+  },
+  "n4": {
+    "name": "four",
+    "note": "Digit shape ٤."
+  },
+  "n5": {
+    "name": "five",
+    "note": "The digit ٥ looks like a small circle; zero ٠ is just a dot."
+  },
+  "n6": {
+    "name": "six",
+    "note": "Digit ٦."
+  },
+  "n7": {
+    "name": "seven",
+    "note": "The digit ٧ looks like a V."
+  },
+  "n8": {
+    "name": "eight",
+    "note": "The digit ٨ is an upside-down V."
+  },
+  "n9": {
+    "name": "nine",
+    "note": "The digit ٩ is similar to the Western 9."
+  },
+  "n10": {
+    "name": "ten",
+    "note": "Two digits: ١٠. In the UAE you will see both ١٠ and 10: tags and plates often show both."
+  },
+  "n11": {
+    "name": "eleven",
+    "note": "11–19: ones + ʿashar."
+  },
+  "n12": {
+    "name": "twelve"
+  },
+  "n13": {
+    "name": "thirteen"
+  },
+  "n14": {
+    "name": "fourteen"
+  },
+  "n15": {
+    "name": "fifteen"
+  },
+  "n16": {
+    "name": "sixteen"
+  },
+  "n17": {
+    "name": "seventeen"
+  },
+  "n18": {
+    "name": "eighteen"
+  },
+  "n19": {
+    "name": "nineteen"
+  },
+  "n20": {
+    "name": "twenty",
+    "note": "Tens end in -ūn (in speech -īn)."
+  },
+  "n25": {
+    "name": "twenty-five",
+    "note": "Ones first, then \"and\" and the tens: \"five and twenty\"."
+  },
+  "n30": {
+    "name": "thirty"
+  },
+  "n40": {
+    "name": "forty"
+  },
+  "n50": {
+    "name": "fifty"
+  },
+  "n60": {
+    "name": "sixty"
+  },
+  "n70": {
+    "name": "seventy"
+  },
+  "n80": {
+    "name": "eighty"
+  },
+  "n90": {
+    "name": "ninety"
+  },
+  "n100": {
+    "name": "one hundred",
+    "note": "Often written مئة; Ottoman Turkish used \"mie\" for hundred."
+  },
+  "n200": {
+    "name": "two hundred",
+    "note": "Dual ending -tān."
+  },
+  "n500": {
+    "name": "five hundred",
+    "note": "Written as a single word."
+  },
+  "n1000": {
+    "name": "one thousand",
+    "note": "Ottoman Turkish \"elf\" is the same word."
+  }
+}

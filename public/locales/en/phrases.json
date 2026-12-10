@@ -1,0 +1,438 @@
+{
+  "salam-alaykum": {
+    "meaning": "Peace be upon you (hello)",
+    "translit": "as-salāmu ʿalaykum",
+    "usage": "Used everywhere, to anyone, at any hour."
+  },
+  "wa-alaykum-salam": {
+    "meaning": "And upon you peace (reply)",
+    "translit": "wa-ʿalaykumu s-salām",
+    "usage": "The standard reply."
+  },
+  "marhaba": {
+    "meaning": "Hello",
+    "translit": "marḥaban",
+    "usage": "Same word as Turkish \"merhaba\"; informal and safe everywhere."
+  },
+  "marhabtayn": {
+    "meaning": "Hello back (\"twice hello\")",
+    "translit": "marḥabtayn",
+    "usage": "A warm Gulf/Levant reply to marḥaba: \"double hello\"."
+  },
+  "ahlan-wa-sahlan": {
+    "meaning": "Welcome",
+    "translit": "ahlan wa sahlan",
+    "usage": "Welcoming a guest or greeting at a shop door."
+  },
+  "ahlan-bik": {
+    "meaning": "Welcome to you too",
+    "translit": "ahlan bik",
+    "usage": "Reply to ahlan wa sahlan."
+  },
+  "sabah-khayr": {
+    "meaning": "Good morning",
+    "translit": "ṣabāḥu l-khayr",
+    "usage": "Used until midday."
+  },
+  "sabah-nur": {
+    "meaning": "Good morning (reply, \"morning of light\")",
+    "translit": "ṣabāḥu n-nūr",
+    "usage": "The reply always tries to outdo the greeting."
+  },
+  "masa-khayr": {
+    "meaning": "Good evening",
+    "translit": "masāʾu l-khayr",
+    "usage": "Afternoon and evening."
+  },
+  "masa-nur": {
+    "meaning": "Good evening (reply)",
+    "translit": "masāʾu n-nūr"
+  },
+  "kayf-halak": {
+    "meaning": "How are you?",
+    "translit": "kayfa ḥāluk",
+    "usage": "Standard Arabic. To a woman: kayfa ḥāluki."
+  },
+  "alhamdulillah": {
+    "meaning": "Praise be to God (I'm fine)",
+    "translit": "al-ḥamdu lillāh",
+    "usage": "The most common answer to \"how are you\"."
+  },
+  "shlonak": {
+    "meaning": "How are you? (Gulf)",
+    "translit": "shlōnak",
+    "usage": "To a man: shlōnak; to a woman: shlōnich. The most common Gulf greeting."
+  },
+  "shakhbarak": {
+    "meaning": "What's your news? (Gulf)",
+    "translit": "shakhbārak",
+    "usage": "Friendly, among acquaintances."
+  },
+  "zayn-alhamdulillah": {
+    "meaning": "Good, thank God",
+    "translit": "zayn, al-ḥamdu lillāh",
+    "usage": "In the Gulf zayn = good."
+  },
+  "ma-salama": {
+    "meaning": "Goodbye",
+    "translit": "maʿa s-salāma",
+    "usage": "\"With safety\", used when parting."
+  },
+  "fi-aman-allah": {
+    "meaning": "In God's keeping (reply)",
+    "translit": "fī amāni llāh"
+  },
+  "ma-ismak": {
+    "meaning": "What is your name?",
+    "translit": "mā smuk",
+    "usage": "To a woman: mā smuki."
+  },
+  "tasharrafna": {
+    "meaning": "Pleased to meet you",
+    "translit": "tasharrafnā",
+    "usage": "On meeting someone: literally \"we are honoured\"."
+  },
+  "min-ayn-anta": {
+    "meaning": "Where are you from?",
+    "translit": "min ayna anta"
+  },
+  "ana-min-turkiya": {
+    "meaning": "I'm from Turkey",
+    "translit": "ana min Turkiyā",
+    "usage": "Turks are generally met with warm interest in the UAE."
+  },
+  "atakallam-qalilan": {
+    "meaning": "I speak a little Arabic",
+    "translit": "atakallamu l-ʿarabiyya qalīlan",
+    "usage": "Making an effort is very much appreciated."
+  },
+  "hal-tatakallam-inglizi": {
+    "meaning": "Do you speak English?",
+    "translit": "hal tatakallamu l-inglīziyya",
+    "usage": "In Abu Dhabi English usually works almost everywhere."
+  },
+  "al-jaw-har": {
+    "meaning": "It is hot",
+    "translit": "al-jawwu ḥārr",
+    "usage": "The favourite summer topic."
+  },
+  "wayed": {
+    "meaning": "a lot, very (Gulf)",
+    "translit": "wāyid",
+    "usage": "Gulf dialect: \"wāyid ḥilw\" = very nice."
+  },
+  "shukran": {
+    "meaning": "Thank you",
+    "translit": "shukran",
+    "usage": "Works everywhere."
+  },
+  "afwan": {
+    "meaning": "You're welcome / Excuse me",
+    "translit": "ʿafwan",
+    "usage": "Both \"you're welcome\" and \"excuse me\"."
+  },
+  "shukran-wayed": {
+    "meaning": "Thank you very much (Gulf)",
+    "translit": "shukran wāyid",
+    "usage": "Standard shukran plus Gulf wāyid."
+  },
+  "mashkur": {
+    "meaning": "Thanks (Gulf)",
+    "translit": "mashkūr",
+    "usage": "Casual \"thanks\" in the Gulf."
+  },
+  "min-fadlak": {
+    "meaning": "Please",
+    "translit": "min faḍlak",
+    "usage": "To a woman: min faḍlik."
+  },
+  "law-samaht": {
+    "meaning": "Please / Excuse me",
+    "translit": "law samaḥt",
+    "usage": "Very common in daily speech instead of min faḍlak."
+  },
+  "tafaddal": {
+    "meaning": "Please, go ahead / here you are",
+    "translit": "tafaḍḍal",
+    "usage": "Offering something or inviting someone to go first."
+  },
+  "asif": {
+    "meaning": "Sorry",
+    "translit": "āsif",
+    "usage": "A woman says: āsifa."
+  },
+  "la-bas": {
+    "meaning": "No problem",
+    "translit": "lā baʾs"
+  },
+  "ma-fi-mushkila": {
+    "meaning": "No problem (colloquial)",
+    "translit": "mā fī mushkila",
+    "usage": "Colloquial \"mafi mushkila\"."
+  },
+  "inshallah": {
+    "meaning": "God willing",
+    "translit": "in shāʾa llāh",
+    "usage": "Used for anything in the future; sometimes it means \"maybe\"."
+  },
+  "mashallah": {
+    "meaning": "How wonderful, God has willed it",
+    "translit": "mā shāʾa llāh",
+    "usage": "When admiring something."
+  },
+  "yalla": {
+    "meaning": "Let's go!",
+    "translit": "yallā",
+    "usage": "Come on, let's go, okay."
+  },
+  "khalas": {
+    "meaning": "Done, enough, finished",
+    "translit": "khalāṣ",
+    "usage": "Very common in the Gulf: \"done, enough, okay\"."
+  },
+  "naam": {
+    "meaning": "Yes",
+    "translit": "naʿam"
+  },
+  "la": {
+    "meaning": "No",
+    "translit": "lā"
+  },
+  "zayn": {
+    "meaning": "Good, okay (Gulf)",
+    "translit": "zayn",
+    "usage": "Gulf for \"good/okay\"; MSA says jayyid."
+  },
+  "tamam": {
+    "meaning": "Okay, perfect",
+    "translit": "tamām",
+    "usage": "Source of Turkish \"tamam\"."
+  },
+  "indi-ijtima": {
+    "meaning": "I have a meeting",
+    "translit": "ʿindī ijtimāʿ",
+    "usage": "A very common office phrase."
+  },
+  "hadha-zamili": {
+    "meaning": "This is my colleague",
+    "translit": "hādhā zamīlī",
+    "usage": "For a woman: hādhihi zamīlatī."
+  },
+  "ana-aamal-fi-sharika": {
+    "meaning": "I work at a company",
+    "translit": "ana aʿmalu fī sharika"
+  },
+  "ayna-maktab-mudir": {
+    "meaning": "Where is the manager's office?",
+    "translit": "ayna maktabu l-mudīr"
+  },
+  "kam-as-saa": {
+    "meaning": "What time is it?",
+    "translit": "kami s-sāʿa"
+  },
+  "ana-fi-tariq": {
+    "meaning": "I'm on my way",
+    "translit": "ana fī ṭ-ṭarīq",
+    "usage": "Useful when you're running late."
+  },
+  "ma-fahimt": {
+    "meaning": "I didn't understand",
+    "translit": "mā fahimt"
+  },
+  "mumkin-tiid": {
+    "meaning": "Could you repeat?",
+    "translit": "mumkin tuʿīd",
+    "usage": "Colloquial; MSA would be more formal."
+  },
+  "yamin": {
+    "meaning": "right",
+    "translit": "yamīn",
+    "usage": "To a taxi driver: ʿalā l-yamīn."
+  },
+  "yasar": {
+    "meaning": "left",
+    "translit": "yasār"
+  },
+  "ala-tul": {
+    "meaning": "Straight ahead",
+    "translit": "ʿalā ṭūl",
+    "usage": "Colloquial; MSA would be mustaqīm."
+  },
+  "dughri": {
+    "meaning": "Straight (Gulf, from Turkish)",
+    "translit": "dughrī",
+    "usage": "Gulf Arabic borrowed it from Turkish \"doğru\"."
+  },
+  "ayna-al-matar": {
+    "meaning": "Where is the airport?",
+    "translit": "ayna l-maṭār"
+  },
+  "ayna-al-hammam": {
+    "meaning": "Where is the restroom?",
+    "translit": "ayna l-ḥammām"
+  },
+  "khudhni-al-matar": {
+    "meaning": "Take me to the airport",
+    "translit": "khudhnī ilā l-maṭār",
+    "usage": "When you get into a taxi."
+  },
+  "hina-min-fadlak": {
+    "meaning": "Here, please (stop)",
+    "translit": "hunā min faḍlak",
+    "usage": "When getting out of a taxi."
+  },
+  "shaghghil-addad": {
+    "meaning": "Turn on the meter",
+    "translit": "shaghghili l-ʿaddād",
+    "usage": "UAE taxis have meters."
+  },
+  "hal-huwa-qarib": {
+    "meaning": "Is it close?",
+    "translit": "hal huwa qarīb"
+  },
+  "bikam-hatha": {
+    "meaning": "How much is this?",
+    "translit": "bikam hādhā",
+    "usage": "The handiest way to ask a price."
+  },
+  "kam-as-sir": {
+    "meaning": "What is the price?",
+    "translit": "kami s-siʿr",
+    "usage": "More formal; bikam sounds more natural."
+  },
+  "ghali-jiddan": {
+    "meaning": "Very expensive",
+    "translit": "ghālī jiddan"
+  },
+  "mumkin-khasm": {
+    "meaning": "Any discount?",
+    "translit": "mumkin khaṣm",
+    "usage": "You can bargain in souks; malls usually have fixed prices."
+  },
+  "uridu-hadha": {
+    "meaning": "I want this",
+    "translit": "urīdu hādhā"
+  },
+  "abghi-hadha": {
+    "meaning": "I want this (Gulf)",
+    "translit": "abghī hādhā",
+    "usage": "Gulf for \"I want\": abghī."
+  },
+  "bas-ashuf": {
+    "meaning": "Just looking",
+    "translit": "bas ashūf",
+    "usage": "To a shop assistant."
+  },
+  "taqbal-bitaqa": {
+    "meaning": "Do you accept cards?",
+    "translit": "hal taqbalūna l-biṭāqa",
+    "usage": "Cards work in malls and most places."
+  },
+  "naqdan": {
+    "meaning": "Cash",
+    "translit": "naqdan",
+    "usage": "Same root as Turkish \"nakit\"."
+  },
+  "uridu-qahwa": {
+    "meaning": "I would like coffee",
+    "translit": "urīdu qahwa",
+    "usage": "Gulf coffee is flavoured with cardamom."
+  },
+  "ma-min-fadlak": {
+    "meaning": "Water, please",
+    "translit": "māʾ min faḍlak"
+  },
+  "al-qaima": {
+    "meaning": "The menu, please",
+    "translit": "al-qāʾima min faḍlak"
+  },
+  "al-hisab": {
+    "meaning": "The bill, please",
+    "translit": "al-ḥisāb law samaḥt"
+  },
+  "bidun-sukkar": {
+    "meaning": "Without sugar",
+    "translit": "bi-dūni sukkar"
+  },
+  "bidun-lahm": {
+    "meaning": "Without meat",
+    "translit": "bi-dūni laḥm",
+    "usage": "For vegetarian orders."
+  },
+  "hal-hadha-halal": {
+    "meaning": "Is this halal?",
+    "translit": "hal hādhā ḥalāl",
+    "usage": "Most restaurants are halal; pork is sold in designated places."
+  },
+  "ladhidh": {
+    "meaning": "Delicious",
+    "translit": "ladhīdh",
+    "usage": "From the same root as Turkish \"lezzet\"."
+  },
+  "indi-hasasiyya": {
+    "meaning": "I have an allergy",
+    "translit": "ʿindī ḥassāsiyya",
+    "usage": "Important when ordering food."
+  },
+  "yakfi": {
+    "meaning": "That's enough, thanks",
+    "translit": "yakfī, shukran",
+    "usage": "A polite way to stop being served more food."
+  },
+  "musaada": {
+    "meaning": "Help!",
+    "translit": "musāʿada",
+    "usage": "When you need help."
+  },
+  "sa-iduni": {
+    "meaning": "Help me",
+    "translit": "sāʿidūnī"
+  },
+  "ana-bihaja-tabib": {
+    "meaning": "I need a doctor",
+    "translit": "ana bi-ḥāja ilā ṭabīb"
+  },
+  "ayna-mustashfa": {
+    "meaning": "Where is the hospital?",
+    "translit": "ayna l-mustashfā"
+  },
+  "ittasil-isaaf": {
+    "meaning": "Call an ambulance",
+    "translit": "ittaṣil bi-l-isʿāf",
+    "usage": "UAE ambulance: 998."
+  },
+  "ittasil-shurta": {
+    "meaning": "Call the police",
+    "translit": "ittaṣil bi-sh-shurṭa",
+    "usage": "UAE police: 999."
+  },
+  "hariq": {
+    "meaning": "Fire",
+    "translit": "ḥarīq",
+    "usage": "UAE fire brigade: 997."
+  },
+  "khatar": {
+    "meaning": "Danger",
+    "translit": "khaṭar",
+    "usage": "Same root as Turkish \"hatar\"."
+  },
+  "ana-maridh": {
+    "meaning": "I'm ill",
+    "translit": "ana marīḍ",
+    "usage": "A woman says: ana marīḍa."
+  },
+  "indi-alam": {
+    "meaning": "I'm in pain",
+    "translit": "ʿindī alam",
+    "usage": "Same word as Turkish \"elem\"."
+  },
+  "daa-hatifi": {
+    "meaning": "I lost my phone",
+    "translit": "ḍāʿa hātifī"
+  },
+  "ana-taih": {
+    "meaning": "I'm lost",
+    "translit": "ana tāʾih",
+    "usage": "A woman says: ana tāʾiha."
+  }
+}

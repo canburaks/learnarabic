@@ -1,0 +1,197 @@
+{
+  "lessons": {
+    "hamza-and-seats": {
+      "title": "Hamza and the alif seats",
+      "summary": "How hamza (ء) is written alone and on alif: ء أ إ.",
+      "goals": "You will recognise hamza (ء) and its two alif forms (أ إ).\nYou will know that at the start of a word hamza always sits on alif.\nYou will recognise words written without hamza (انسان).",
+      "recap": "Hamza is a short stop in the throat; its seat changes with the vowel. At the start of a word it is always on alif: أ with a/u, إ with i. Trap: in everyday writing hamza is often left out (انسان); use context. Memory hook: hamza is a small ء, and alif lends it a seat.",
+      "blocks": {
+        "intro": {
+          "title": "One sound, several seats",
+          "body": "Hamza (ء) is the glottal stop: the throat closing and opening briefly. The apostrophe we write in Turkish words like sü'âl and şe'n is exactly a hamza. In writing it is a small ء; it can stand alone or \"sit\" on a letter.\n\nIn this lesson we look at hamza on its own and on alif (أ and إ). Hamza on wāw and yā' comes in the next lesson. The sound is the same; only the seat changes."
+        },
+        "tip-rule": {
+          "body": "A rough rule: at the start of a word hamza always sits on alif: أ with a or u, إ with i. In the middle and at the end the seat can change; we see that in the next lesson."
+        },
+        "quiz-recognize": {
+          "title": "Your turn"
+        },
+        "compare": {
+          "title": "Two alif seats",
+          "body": "أ (hamza above): with a or u. إ (hamza below): with i."
+        },
+        "anatomy": {
+          "title": "Hamza in words",
+          "body": "In إنسان the hamza is below the alif, in أخ and أهل above it; in سماء it stands alone at the end of the word."
+        },
+        "tip-uae": {
+          "body": "In everyday writing, messages and some signs, hamza is often dropped: you will see انسان instead of إنسان. Don't be thrown: read the letters first, then use context."
+        },
+        "trace": {
+          "title": "Trace the hamza",
+          "body": "A small ء: its curled head and its tail."
+        },
+        "quiz-find": {
+          "title": "Find the hamzated alif"
+        }
+      }
+    },
+    "hamza-on-waw-ya": {
+      "title": "Hamza on wāw and yā'",
+      "summary": "In the middle and at the end hamza also sits on wāw and yā': ؤ ئ.",
+      "goals": "You will recognise hamza on wāw (ؤ) and on yā' (ئ).\nYou will know the ranking that picks the seat (i, u, a).\nYou will be able to decode words such as سؤال and شاطئ.",
+      "recap": "In the middle and at the end the strongest vowel picks the seat: i (yā') > u (wāw) > a (alif). Trap: ؤ does not join to the left, but ئ joins on both sides like yā'. Memory hook: the seat changes the spelling, never the sound.",
+      "blocks": {
+        "intro": {
+          "title": "Wāw and yā' are seats too",
+          "body": "Depending on the surrounding vowels, hamza can also sit on wāw or yā': سؤال (sü'âl, question), شاطئ (shāṭi', shore). The sound is still the same hamza; only the seat has changed.\n\nHamza on wāw (ؤ) does not join to the left; hamza on yā' (ئ) joins on both sides like a yā'."
+        },
+        "tip-rule": {
+          "body": "A rough rule: the strongest of the neighbouring vowels picks the seat. The order is i (yā') > u (wāw) > a (alif). This is a simplified summary; the details come later."
+        },
+        "quiz-recognize": {
+          "title": "Your turn"
+        },
+        "compare": {
+          "title": "Two seats",
+          "body": "ؤ (u) and ئ (i): a small hamza sitting on a wāw or yā' body."
+        },
+        "anatomy": {
+          "title": "Hamza in words",
+          "body": "Wāw seat in سؤال and رؤية, yā' seat in شاطئ and هيئة."
+        },
+        "joining": {
+          "title": "Hamza on yā' at the end",
+          "body": "In شاطئ the hamza-yā' stands alone at the end; in the middle it would join on both sides like a yā'."
+        },
+        "trace": {
+          "title": "Trace hamza on yā'",
+          "body": "Trace the yā' body and the small hamza above it."
+        },
+        "quiz-find": {
+          "title": "Find the hamza on yā'"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "ta-marbuta": {
+      "title": "Tā' marbūṭa (ة)",
+      "summary": "What the final ة is and how it differs from ه and ت.",
+      "goals": "You will recognise the final ة (tā' marbūṭa, the \"tied tā'\").\nYou will tell it from ه and ت by the dots.\nYou will know that ة reads -a/-e or -t.",
+      "recap": "ة is a feminine ending at the end of a word: a hā' body with tā' dots. Trap: a dotless ه is something else (a pronoun or a letter). Memory hook: two dots mean ة, none mean ه.",
+      "blocks": {
+        "intro": {
+          "title": "The tied tā'",
+          "body": "Feminine words in Arabic mostly end in ة. It is called tā' marbūṭa, \"tied tā'\": the two dots of tā' appear tied onto the body of hā'. It sits at the end of a word and joins only to the letter on its right.\n\nAs a sound, when the word stands alone it reads -a or -e (مدينة → madīna); when another word follows, a -t sound appears (madīnat...)."
+        },
+        "anatomy": {
+          "title": "The final ة",
+          "body": "All are feminine words. ة is always at the far left, at the end of the word."
+        },
+        "tip-turkish": {
+          "body": "Turkish took these words as -e, -a, -et, -at: medrese, hükûmet, hayat, saat, şirket, cemaat, kıssa. When you see a final ة, look for its Turkish cousin."
+        },
+        "quiz-find": {
+          "title": "Find the ة"
+        },
+        "compare": {
+          "title": "Three similar letters",
+          "body": "ة: hā' body with tā' dots. ه: no dots. ت: the tā' tooth."
+        },
+        "tip-dots": {
+          "body": "Don't skip the dots: a final ه without them can be something else (a pronoun or a letter). With the two dots it is ة. Dots occasionally go missing in handwriting, but in print you can rely on them."
+        },
+        "trace": {
+          "title": "Trace ة",
+          "body": "First the body, then the two dots."
+        },
+        "quiz-recognize": {
+          "title": "Your turn"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "alif-maqsura": {
+      "title": "Alif maqṣūra (ى)",
+      "summary": "The dotless-yā'-shaped ى that is read as ā at the end of a word.",
+      "goals": "You will recognise the final ى (alif maqṣūra).\nYou will tell ى (â) from ي (î) by the dots.\nYou will read words such as على and معنى.",
+      "recap": "ى is written like a dotless yā' at the end of a word but is read â. Trap: a final ي has two dots and is read î. Memory hook: dots mean î, no dots mean â.",
+      "blocks": {
+        "intro": {
+          "title": "A yā' that acts as alif",
+          "body": "Alif maqṣūra (ى) appears at the end of a word and gives a long ā. It looks like a yā' without dots: a tail curling left. \"Maqṣūra\" means shortened, i.e. a yā'-shaped stand-in for alif.\n\nIt joins to the letter on its right but not to the left. When you see it at the end of a word, read ā."
+        },
+        "anatomy": {
+          "title": "The final ى",
+          "body": "In all three words ى is last and read as ā."
+        },
+        "tip-turkish": {
+          "body": "Turkish keeps these words with â: mânâ (معنى), Mevlâ (مولى), Mûsâ (موسى), Mustafa (مصطفى). A final â in Turkish is often an Arabic ى."
+        },
+        "quiz-find": {
+          "title": "Find the ى"
+        },
+        "compare": {
+          "title": "Yā' or alif?",
+          "body": "ى has no dots, ي has two dots, ا is a plain pole. All three can carry long vowels."
+        },
+        "tip-dots": {
+          "body": "Remember the dots: a final ي has two dots and usually reads ī (عربي ʿarabī). A final ى has none and reads ā (على ʿalā). In Egyptian and Sudanese orthography a final ي is often written without dots; that is a convention, not a mistake."
+        },
+        "forms-table": {
+          "title": "Isolated and final forms",
+          "body": "ى has only isolated and final forms."
+        },
+        "quiz-recognize": {
+          "title": "Your turn"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "lam-alif-and-madda": {
+      "title": "Lām-alif (لا) and madda (آ)",
+      "summary": "The compulsory ligature when lām meets alif, and the madda that marks a long ā.",
+      "goals": "You will know that lām + alif always becomes لا.\nYou will recognise آ with its madda mark.\nYou will read words containing لا and آ.",
+      "recap": "Lām + alif always becomes لا; آ is hamza fused with a long â. Trap: لا looks like one letter but is two (ل + ا). Memory hook: when lām sees alif, it wraps around it diagonally.",
+      "blocks": {
+        "intro": {
+          "title": "Two special cases",
+          "body": "Look at سلام (selâm) and كلام (kelâm): when ل meets ا they are not written separately; they merge into the crossed shape لا. This is compulsory: lām + alif always looks like لا. It reads \"lā\" (no).\n\nMadda (آ) is the wavy mark over alif: hamza and long ā fused. At the start of a word it reads \"â\": âlet, âhir."
+        },
+        "joining": {
+          "title": "How لا is built",
+          "body": "ك joins at the start; then ل and ا merge into لا; finally م stands apart."
+        },
+        "tip-turkish": {
+          "body": "The sound \"lâ\" is heard in many Turkish words of Arabic origin: lâzım, lâyık, lâmekân. When you write these words in Arabic you use the لا ligature."
+        },
+        "quiz-recognize": {
+          "title": "Your turn"
+        },
+        "tip-forms": {
+          "body": "Lām also merges with the hamzated alifs: لأ، لإ، لآ. They all use the same crossed shape, with the hamza or madda added on top or below."
+        },
+        "trace": {
+          "title": "Trace the madda",
+          "body": "First alif, then the wavy mark above it."
+        },
+        "quiz-find": {
+          "title": "Find the madda"
+        },
+        "anatomy": {
+          "title": "Lām-alif in words",
+          "body": "In سلام, كلام and هلال the لا appears as one separate piece."
+        },
+        "quiz-build": {
+          "title": "Build the words"
+        }
+      }
+    }
+  }
+}

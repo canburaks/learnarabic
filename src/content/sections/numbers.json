@@ -1,0 +1,514 @@
+{
+  "id": "numbers",
+  "lessons": [
+    {
+      "id": "digits",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "grid",
+          "type": "number-grid",
+          "params": {
+            "numberIds": [
+              "n0",
+              "n1",
+              "n2",
+              "n3",
+              "n4",
+              "n5",
+              "n6",
+              "n7",
+              "n8",
+              "n9"
+            ]
+          }
+        },
+        {
+          "id": "lookalike",
+          "type": "tip",
+          "params": {
+            "variant": "warning"
+          }
+        },
+        {
+          "id": "uae",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "number-match",
+            "params": {
+              "numberIds": [
+                "n0",
+                "n1",
+                "n2",
+                "n3",
+                "n4",
+                "n5",
+                "n6",
+                "n7",
+                "n8",
+                "n9"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "number",
+              "itemIds": [
+                "n0",
+                "n1",
+                "n2",
+                "n3",
+                "n4",
+                "n5",
+                "n6",
+                "n7",
+                "n8",
+                "n9"
+              ],
+              "rounds": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "one-to-ten",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "grid",
+          "type": "number-grid",
+          "params": {
+            "numberIds": [
+              "n1",
+              "n2",
+              "n3",
+              "n4",
+              "n5",
+              "n6",
+              "n7",
+              "n8",
+              "n9",
+              "n10"
+            ]
+          }
+        },
+        {
+          "id": "tr-note",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "two",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-saa",
+              "r-dirham"
+            ]
+          }
+        },
+        {
+          "id": "match1",
+          "type": "activity",
+          "params": {
+            "activity": "number-match",
+            "params": {
+              "numberIds": [
+                "n1",
+                "n2",
+                "n3",
+                "n4",
+                "n5",
+                "n6",
+                "n7",
+                "n8",
+                "n9",
+                "n10"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "number",
+              "itemIds": [
+                "n1",
+                "n2",
+                "n3",
+                "n4",
+                "n5",
+                "n6",
+                "n7",
+                "n8",
+                "n9",
+                "n10"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "match2",
+          "type": "activity",
+          "params": {
+            "activity": "number-match",
+            "params": {
+              "numberIds": [
+                "n0",
+                "n1",
+                "n2",
+                "n3",
+                "n4",
+                "n5",
+                "n6",
+                "n7",
+                "n8",
+                "n9",
+                "n10"
+              ],
+              "rounds": 10,
+              "difficulty": "hard"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bigger-numbers",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "teens",
+          "type": "number-grid",
+          "params": {
+            "numberIds": [
+              "n11",
+              "n12",
+              "n13",
+              "n14",
+              "n15",
+              "n16",
+              "n17",
+              "n18",
+              "n19",
+              "n20"
+            ]
+          }
+        },
+        {
+          "id": "tens",
+          "type": "number-grid",
+          "params": {
+            "numberIds": [
+              "n25",
+              "n30",
+              "n40",
+              "n50",
+              "n60",
+              "n70",
+              "n80",
+              "n90"
+            ]
+          }
+        },
+        {
+          "id": "tip",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "number-match",
+            "params": {
+              "numberIds": [
+                "n11",
+                "n12",
+                "n13",
+                "n14",
+                "n15",
+                "n16",
+                "n17",
+                "n18",
+                "n19",
+                "n20",
+                "n25",
+                "n30",
+                "n40",
+                "n50",
+                "n60",
+                "n70",
+                "n80",
+                "n90"
+              ],
+              "rounds": 10
+            }
+          }
+        },
+        {
+          "id": "hundreds",
+          "type": "number-grid",
+          "params": {
+            "numberIds": [
+              "n100",
+              "n200",
+              "n500",
+              "n1000"
+            ]
+          }
+        },
+        {
+          "id": "match2",
+          "type": "activity",
+          "params": {
+            "activity": "number-match",
+            "params": {
+              "numberIds": [
+                "n20",
+                "n25",
+                "n30",
+                "n50",
+                "n100",
+                "n200",
+                "n500",
+                "n1000"
+              ],
+              "rounds": 8,
+              "difficulty": "hard"
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "number",
+              "itemIds": [
+                "n11",
+                "n15",
+                "n20",
+                "n25",
+                "n50",
+                "n90",
+                "n100",
+                "n1000"
+              ],
+              "rounds": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prices-and-phones",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "dirham",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-dirham",
+              "r-khasm",
+              "r-mal"
+            ]
+          }
+        },
+        {
+          "id": "price-grid",
+          "type": "number-grid",
+          "params": {
+            "numberIds": [
+              "n5",
+              "n10",
+              "n20",
+              "n25",
+              "n50",
+              "n100",
+              "n200",
+              "n500"
+            ]
+          }
+        },
+        {
+          "id": "phrases",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "bikam-hatha",
+              "kam-as-sir",
+              "ghali-jiddan"
+            ]
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "number-match",
+            "params": {
+              "numberIds": [
+                "n5",
+                "n10",
+                "n20",
+                "n25",
+                "n50",
+                "n100",
+                "n200",
+                "n500",
+                "n1000"
+              ],
+              "rounds": 10
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "number",
+              "itemIds": [
+                "n5",
+                "n10",
+                "n20",
+                "n25",
+                "n50",
+                "n100",
+                "n200",
+                "n500"
+              ],
+              "rounds": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phones-and-plates",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "grid",
+          "type": "number-grid",
+          "params": {
+            "numberIds": [
+              "n0",
+              "n1",
+              "n2",
+              "n3",
+              "n4",
+              "n5",
+              "n6",
+              "n7",
+              "n8",
+              "n9"
+            ]
+          }
+        },
+        {
+          "id": "phones",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "plates",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "number-match",
+            "params": {
+              "numberIds": [
+                "n0",
+                "n1",
+                "n2",
+                "n3",
+                "n4",
+                "n5",
+                "n6",
+                "n7",
+                "n8",
+                "n9"
+              ],
+              "rounds": 8,
+              "difficulty": "hard"
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "number",
+              "itemIds": [
+                "n0",
+                "n5",
+                "n7",
+                "n8",
+                "n9"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "n0": {
+    "name": "sıfır",
+    "note": "\"Sıfır\" kelimesi doğrudan Arapça ṣifr'den gelir; \"cipher\" de öyle."
+  },
+  "n1": {
+    "name": "bir",
+    "note": "Dişil: وَاحِدَة (wâhida)."
+  },
+  "n2": {
+    "name": "iki",
+    "note": "Yalın hâlde اِثْنَان, tamlamada اِثْنَيْن (ithnayn) okunur."
+  },
+  "n3": {
+    "name": "üç",
+    "note": "ث harfi Türkçe \"s\" gibi, \"th\" dil ucuyla okunur."
+  },
+  "n4": {
+    "name": "dört",
+    "note": "Rakam yazılışı ٤."
+  },
+  "n5": {
+    "name": "beş",
+    "note": "Rakam ٥ küçük bir daireye benzer; sıfırla (٠ nokta) karıştırma."
+  },
+  "n6": {
+    "name": "altı",
+    "note": "Rakam ٦."
+  },
+  "n7": {
+    "name": "yedi",
+    "note": "Rakam ٧ ters bir V gibi; \"V\" ile karıştırma."
+  },
+  "n8": {
+    "name": "sekiz",
+    "note": "Rakam ٨ ters bir V'ye benzer."
+  },
+  "n9": {
+    "name": "dokuz",
+    "note": "Rakam ٩ Batı'daki 9'a benzer."
+  },
+  "n10": {
+    "name": "on",
+    "note": "İki rakam: ١٠. BAE'de hem ١٠ hem 10 görürsün: etiket ve plakalarda iki yazım da yaygındır."
+  },
+  "n11": {
+    "name": "on bir",
+    "note": "11–19 arası: birler + عَشَر."
+  },
+  "n12": {
+    "name": "on iki"
+  },
+  "n13": {
+    "name": "on üç"
+  },
+  "n14": {
+    "name": "on dört"
+  },
+  "n15": {
+    "name": "on beş"
+  },
+  "n16": {
+    "name": "on altı"
+  },
+  "n17": {
+    "name": "on yedi"
+  },
+  "n18": {
+    "name": "on sekiz"
+  },
+  "n19": {
+    "name": "on dokuz"
+  },
+  "n20": {
+    "name": "yirmi",
+    "note": "Onlar \"-ûn\" ile biter (konuşmada -în)."
+  },
+  "n25": {
+    "name": "yirmi beş",
+    "note": "Önce birler, sonra \"ve\" ile onlar: \"beş ve yirmi\"."
+  },
+  "n30": {
+    "name": "otuz"
+  },
+  "n40": {
+    "name": "kırk"
+  },
+  "n50": {
+    "name": "elli"
+  },
+  "n60": {
+    "name": "altmış"
+  },
+  "n70": {
+    "name": "yetmiş"
+  },
+  "n80": {
+    "name": "seksen"
+  },
+  "n90": {
+    "name": "doksan"
+  },
+  "n100": {
+    "name": "yüz",
+    "note": "Yazıda ي yok: مائة ya da مئة; Türkçedeki \"mie\" (yüz) ile aynı kök."
+  },
+  "n200": {
+    "name": "iki yüz",
+    "note": "İkil: sonu \"-tân\"."
+  },
+  "n500": {
+    "name": "beş yüz",
+    "note": "Beş + yüz tek kelime olarak yazılır."
+  },
+  "n1000": {
+    "name": "bin",
+    "note": "Türkçedeki \"elf\" (bin) Osmanlıca kullanımla aynı."
+  }
+}

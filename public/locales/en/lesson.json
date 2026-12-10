@@ -1,0 +1,49 @@
+{
+  "minutes_one": "{{count}} min",
+  "minutes_other": "{{count}} min",
+  "completed": "Completed",
+  "complete": "Complete lesson",
+  "nav": {
+    "prev": "Previous lesson",
+    "next": "Next lesson"
+  },
+  "footer": {
+    "pending": "Finish the exercises to complete the lesson ({{done}}/{{total}}).",
+    "ready": "Great! You scored {{percent}}%. You can complete the lesson.",
+    "retry": "You scored {{percent}}%. Try the exercises again to pass."
+  },
+  "tip": {
+    "info": "Good to know",
+    "turkish": "For Turkish speakers",
+    "uae": "In the UAE",
+    "warning": "Watch out"
+  },
+  "player": {
+    "step": "Step {{current}} of {{total}}",
+    "outline": "Lesson steps",
+    "goalsTitle": "In this lesson",
+    "recapTitle": "Recap",
+    "checkGoals": "Now you can",
+    "continue": "Continue",
+    "back": "Back",
+    "skip": "Skip for now",
+    "toRecap": "Go to recap",
+    "doneMessage": "You completed this lesson. Come back any time to repeat the exercises.",
+    "pendingMessage": "Finish the exercises you skipped to complete the lesson:",
+    "kind": {
+      "intro": "Introduction",
+      "tip": "Tip",
+      "letter-spotlight": "Letter",
+      "letter-compare": "Comparison",
+      "forms-table": "Forms",
+      "word-anatomy": "Word",
+      "joining-demo": "Joining",
+      "glyph-trace": "Drawing",
+      "diacritic-spotlight": "Mark",
+      "number-grid": "Numbers",
+      "phrase-list": "Phrases",
+      "word-list": "Words",
+      "activity": "Exercise"
+    }
+  }
+}

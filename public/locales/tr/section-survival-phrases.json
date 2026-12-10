@@ -1,0 +1,195 @@
+{
+  "lessons": {
+    "greetings": {
+      "title": "Selamlaşma ve tanışma",
+      "summary": "Selam, hal hatır, tanışma ve vedalaşma: ilk 20 saniyede güven ver.",
+      "goals": "Selam verip karşılık vereceksin.\n\"Nasılsın?\" diye soracak ve cevap vereceksin.\nTanışma ve vedalaşma kalıplarını kullanacaksın.",
+      "recap": "Önce selam, sonra hal hatır, en son iş.\nTuzak: Fusha ve Körfez kalıplarını karıştırma (kayf hâluk / şlônak).\nAklında tut: \"es-selâmü aleyküm\" ve \"ve aleyküm es-selâm\".",
+      "blocks": {
+        "intro": {
+          "title": "Selam her kapıyı açar",
+          "body": "Bu bölümü yazıyı bilmeden de başlatabilirsin: her ifadenin okunuşu Türkçe yazımıyla gösterilir. İstersen önce konuşmayı, sonra yazıyı öğren.\n\nArap kültüründe konuşma selamla başlar. Önce selam, sonra hal hatır, en son iş. Sadece \"Merhaba\" demek bile fark yaratır.\n\nBu derste hem Standart Arapça (Fusha) hem Körfez lehçesi ifadelerini göreceksin. Her ifadenin yanındaki rozet hangi kayıtta kullanıldığını gösterir."
+        },
+        "registers": {
+          "body": "MSA haber, tabela ve resmî metinlerde kullanılır; Körfez Arapçası (Khaleeji) ise günlük konuşmanın dili. \"Both\" rozetli ifadeler her ikisinde de anlaşılır. Abu Dabi'de nüfusun çoğu yabancıdır; iş yeri, mağaza ve restoranlarda İngilizce rahatça işe yarar. Arapça selam ve teşekkür ise saygı ve sıcaklık katar."
+        },
+        "hello": {
+          "title": "Selam ve hoş geldin"
+        },
+        "time": {
+          "title": "Gün içindeki selamlar"
+        },
+        "howare": {
+          "title": "Nasılsın?",
+          "body": "Standart: kayf ḥāluk. Körfez: shlōnak. Cevap neredeyse hep \"el-hamdü lillâh\"."
+        },
+        "etiquette": {
+          "body": "Tokalaşma: kadın ve erkek arasında karşı taraf elini uzatmadıkça uzatma; elini kalbine götürüp hafifçe eğilmek her zaman nazik bir selamdır. Ayrılırken \"ma'a s-salâme\" de."
+        },
+        "smalltalk": {
+          "title": "Tanışma ve vedalaşma"
+        },
+        "match": {
+          "title": "İfadeleri eşleştir"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
+    "courtesy": {
+      "title": "Nezaket ifadeleri",
+      "summary": "Teşekkür, rica, özür ve günlük sözcükler: inşallah, yalla, hallas.",
+      "goals": "Teşekkür edip karşılık vereceksin.\n\"Lütfen\" ve \"özür dilerim\" diyeceksin.\nİnşallah, yalla, hallas gibi günlük sözleri tanıyacaksın.",
+      "recap": "Küçük nezaket sözleri büyük kapı açar.\nTuzak: inşallah kesin söz değildir, \"belki\" de olabilir.\nAklında tut: şükran, afven, min fadlik.",
+      "blocks": {
+        "intro": {
+          "title": "Küçük kelimeler, büyük etki",
+          "body": "Nezaket ifadeleri Arapça konuşmada çok yer tutar. Türkçede de bildiğin birçok söz (inşallah, maşallah, tamam) burada aynı anlamda yaşar.\n\nBazı sözler yalnızca Körfezde kullanılır; kaydı hatırlatan rozetlere bak."
+        },
+        "thanks": {
+          "title": "Teşekkür ve karşılık"
+        },
+        "please": {
+          "title": "Lütfen ve özür"
+        },
+        "tr-note": {
+          "body": "Aslında çoğunu biliyorsun: tamam, inşallah, maşallah, yalla (\"yallah\" gibi \"hadi\"), halas (Türkçede \"halas\" kurtuluş, Arapçada \"bitti\"). Türkçe ağızla söylesen bile anlaşılırsın."
+        },
+        "everyday": {
+          "title": "Her gün duyacağın sözler"
+        },
+        "uae": {
+          "body": "إِنْ شَاءَ اللَّه (inşallah) sadece \"Allah izin verirse\" değildir: BAE'de \"belki\", \"umarım\" ya da kibarca \"hayır\" da olabilir. Bir sözün peşine inşallah eklenmişse kesin söz olarak almayabilirsin; tarih ve saat gerekiyorsa tekrar teyit et."
+        },
+        "match": {
+          "title": "İfadeleri eşleştir"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
+    "at-work": {
+      "title": "İş yerinde",
+      "summary": "Toplantı, iş arkadaşı, saat ve anlamadığında söyleyeceklerin.",
+      "goals": "Ofiste kendini tanıtacaksın.\nToplantı ve saat sorabileceksin.\nAnlamadığını söyleyeceksin.",
+      "recap": "Ofiste İngilizce yeter, ama birkaç Arapça bağ kurar.\nTuzak: unvan ve hitap resmî ortamda önemlidir.\nAklında tut: mâ fehimt, mümkin tîd.",
+      "blocks": {
+        "intro": {
+          "title": "Ofiste Arapça",
+          "body": "Abu Dabi'deki iş yerlerinin çoğunda ortak dil İngilizcedir; yine de birkaç Arapça cümle ekibinle bağ kurmanı sağlar. Bu derste tanışma, toplantı, saat sorma ve anlamadığını söyleme kalıplarını öğreneceksin."
+        },
+        "intro-phrases": {
+          "title": "Tanışma ve ofis"
+        },
+        "time-phrases": {
+          "title": "Toplantı ve zaman"
+        },
+        "words": {
+          "title": "Ofis kelimeleri",
+          "body": "Bazıları Türkçeden tanıdık: ofis, vezir, muallim, sultan."
+        },
+        "uae": {
+          "body": "İş hayatında resmî hitap için \"Saadet\" (سَعَادَة) ve \"Şeyh\" (شَيْخ) gibi unvanlar kullanılır. Birine ismiyle seslenmeden önce unvanını öğren."
+        },
+        "repair": {
+          "title": "Anlamadığında"
+        },
+        "match": {
+          "title": "İfadeleri eşleştir"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
+    "shopping-and-taxi": {
+      "title": "Taksi ve alışveriş",
+      "summary": "Yön tarif etme, fiyat sorma ve pazarlık: dışarıdaki günün için.",
+      "goals": "Taksiciye yön söyleyeceksin (sağ, sol, dümdüz).\nFiyat soracak ve pazarlık edeceksin.\nKartla mı nakit mi diyeceksin.",
+      "recap": "Yön ve fiyat için birkaç kalıp yeter.\nTuzak: pazarlık çarşıda olur, AVM'de olmaz.\nAklında tut: yemîn, yesâr, dughri, bikam.",
+      "blocks": {
+        "intro": {
+          "title": "Dışarı çıkıyorsun",
+          "body": "Taksiye bindiğinde ya da çarşıda pazarlık yaparken işine yarayacak ifadeler burada. Önce yön ve taksi, sonra alışveriş var; restoran ifadeleri ayrı bir derste."
+        },
+        "directions": {
+          "title": "Yön ve taksi"
+        },
+        "dughri": {
+          "body": "Körfezde \"دُغْرِي\" (dughrī) Türkçedeki \"doğru\" sözcüğüyle aynıdır; Körfez Arapçasının Türkçeden aldığı bir ödünç sayılır. \"Dümdüz\" demektir. Şoföre \"dughrī\" dersen düz gitmesini istersin."
+        },
+        "shopping": {
+          "title": "Alışveriş"
+        },
+        "bargain": {
+          "body": "Abu Dabi'de AVM'lerde fiyatlar sabittir. Çarşılarda (سُوق) küçük pazarlık beklenir; \"ممكن خصم؟\" demek yeterlidir. \"بِكَمْ\" ve \"كَمِ السِّعْر\" ikisi de doğru, ama günlük hayatta \"بكم\" daha doğal."
+        },
+        "match": {
+          "title": "Alışveriş ifadelerini eşleştir"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        },
+        "match-taxi": {
+          "title": "Yön ifadelerini eşleştir"
+        }
+      }
+    },
+    "emergencies": {
+      "title": "Acil durumlar",
+      "summary": "Yardım iste, doktor çağır, kaybolduğunu söyle. Numaraları ezberle.",
+      "goals": "Yardım isteyeceksin.\nDoktor ya da ambulans çağıracaksın.\nKayboldum diyeceksin.",
+      "recap": "Acilde kısa ve net konuş: yardım, doktor, hastane.\nTuzak: 999, 998, 997 numaralarını karıştırma.\nAklında tut: musâada = yardım.",
+      "blocks": {
+        "intro": {
+          "title": "Umarım hiç lazım olmaz",
+          "body": "Bu derste hiç kullanmayacağın umuduyla öğrendiğin ifadeler var: yardım, doktor, hastane, polis ve kayboldum. Hepsi \"both\" kayıtlıdır: hem Standart hem Körfez Arapçasında anlaşılır."
+        },
+        "numbers": {
+          "body": "BAE acil numaraları: polis 999, ambulans 998, itfaiye 997. Arapça rakamlar: ٩٩٩ ٩٩٨ ٩٩٧. Telefon ekranında hangisi olursa olsun tanıyabilmelisin."
+        },
+        "help": {
+          "title": "Yardım isteme"
+        },
+        "medical": {
+          "title": "Sağlık ve polis"
+        },
+        "signs": {
+          "title": "Tabelalarda göreceğin kelimeler"
+        },
+        "uae": {
+          "body": "BAE'de acil çağrılara İngilizce cevap verilir; yine de adres ya da yer adını Arapça biliyorsan avantajdır. Telefonunda konumunu paylaşma özelliğini hazır tut."
+        },
+        "match": {
+          "title": "İfadeleri eşleştir"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
+    "at-the-restaurant": {
+      "title": "Restoranda",
+      "summary": "Sipariş ver, hesap iste, diyetini söyle.",
+      "goals": "Kahve ya da yemek sipariş edeceksin.\nHesap isteyeceksin.\nŞekersiz, etsiz ya da alerjin olduğunu söyleyeceksin.",
+      "recap": "Sipariş: \"urîdü …\", hesap: \"el-hisâb\".\nTuzak: \"halal mi?\" diye sormak normaldir.\nAklında tut: lezîz = lezzetli, yekfî = yeter.",
+      "blocks": {
+        "intro": {
+          "title": "Masaya otur",
+          "body": "Restoran ifadeleri: sipariş ver, hesap iste, istemediğin bir şeyi söyle. Menüyü okumayı Okuma bölümünde (Yemek ve menüler) çalışabilirsin; burada konuşmaya bakıyoruz."
+        },
+        "food": {
+          "title": "Restoran"
+        },
+        "match": {
+          "title": "İfadeleri eşleştir"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    }
+  }
+}

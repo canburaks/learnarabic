@@ -1,0 +1,49 @@
+{
+  "minutes_one": "{{count}} dk",
+  "minutes_other": "{{count}} dk",
+  "completed": "Tamamlandı",
+  "complete": "Dersi tamamla",
+  "nav": {
+    "prev": "Önceki ders",
+    "next": "Sonraki ders"
+  },
+  "footer": {
+    "pending": "Dersi tamamlamak için alıştırmaları bitir ({{done}}/{{total}}).",
+    "ready": "Harika! Başarın %{{percent}}. Dersi tamamlayabilirsin.",
+    "retry": "Başarın %{{percent}}. Geçmek için alıştırmaları tekrar dene."
+  },
+  "tip": {
+    "info": "Bilgi",
+    "turkish": "Türkçe konuşanlar için",
+    "uae": "BAE'de",
+    "warning": "Dikkat"
+  },
+  "player": {
+    "step": "Adım {{current}} / {{total}}",
+    "outline": "Ders adımları",
+    "goalsTitle": "Bu derste",
+    "recapTitle": "Özet",
+    "checkGoals": "Artık şunları yapabilirsin",
+    "continue": "Devam",
+    "back": "Geri",
+    "skip": "Şimdilik atla",
+    "toRecap": "Özete geç",
+    "doneMessage": "Bu dersi tamamladın. İstediğin zaman geri gelip alıştırmaları tekrarlayabilirsin.",
+    "pendingMessage": "Dersi tamamlamak için atladığın alıştırmaları bitir:",
+    "kind": {
+      "intro": "Giriş",
+      "tip": "İpucu",
+      "letter-spotlight": "Harf",
+      "letter-compare": "Karşılaştırma",
+      "forms-table": "Biçimler",
+      "word-anatomy": "Kelime",
+      "joining-demo": "Birleşme",
+      "glyph-trace": "Çizim",
+      "diacritic-spotlight": "İşaret",
+      "number-grid": "Sayılar",
+      "phrase-list": "İfadeler",
+      "word-list": "Kelimeler",
+      "activity": "Alıştırma"
+    }
+  }
+}

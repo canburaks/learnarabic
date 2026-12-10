@@ -1,0 +1,158 @@
+{
+  "lessons": {
+    "turkish-cognates": {
+      "title": "Turkish cognates",
+      "summary": "Spot Arabic words that entered Turkish: kalp, sabır, hesap…",
+      "goals": "You will recognise at least 10 Arabic words that entered Turkish.\nYou will read a word by predicting the letter forms.\nYou will find ق inside words.",
+      "recap": "Recognising the spelling is half of knowing the word.\nTrap: meanings can drift (musāfir \"traveller\", misafir \"guest\").\nHook: qalb, ṣabr, qalam; these are yours from day one.",
+      "blocks": {
+        "intro": {
+          "title": "You already know half of it",
+          "body": "Turkish borrowed hundreds of Arabic words. Once you can read their spelling, reading becomes both easy and fun: كِتَاب = kitap, قَلْب = kalp, صَبْر = sabır.\n\nNote that vowels often shifted (qalb → kalp) and some sounds softened (ع dropped, ص became s). The skeleton still matches."
+        },
+        "wl1": {
+          "title": "First group"
+        },
+        "anatomy": {
+          "title": "Three words, letter by letter"
+        },
+        "tr-note": {
+          "body": "Meanings can drift: Arabic مُسَافِر means \"traveller\" while Turkish \"misafir\" means \"guest\". Don't rely on a Turkish word when speaking to an Arab, but recognising it in print is a great head start."
+        },
+        "wl2": {
+          "title": "Second group"
+        },
+        "build": {
+          "title": "Build the word"
+        },
+        "find-qaf": {
+          "title": "Find the qaf"
+        },
+        "position": {
+          "title": "Which form?"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        }
+      }
+    },
+    "abu-dhabi-signs": {
+      "title": "Abu Dhabi signs",
+      "summary": "Airport, hospital, exit, parking: the signs you will meet daily.",
+      "goals": "You will read airport, hospital, exit and parking signs.\nYou will recognise warning signs (forbidden, closed, open).\nYou will find م inside words.",
+      "recap": "Signs are short, unvowelled and usually bilingual.\nTrap: دفع means \"push\" on a door, \"payment\" at a till.\nHook: read the skeleton first, then the context.",
+      "blocks": {
+        "intro": {
+          "title": "Reading signs",
+          "body": "Signs in Abu Dhabi are almost always bilingual Arabic and English. The Arabic is unvowelled and short. With what you have learned so far you can read these words.\n\nWhen reading a sign: recognise the letters, guess the vowels from context, then check against the English line. Getting it wrong is fine: it is training."
+        },
+        "wl1": {
+          "title": "Road and building signs"
+        },
+        "anatomy": {
+          "title": "Three signs, letter by letter"
+        },
+        "uae": {
+          "body": "Airport is \"مَطَار\"; a motorway exit is \"مَخْرَج\" (followed by a number: مخرج ١٢). Parking is \"مَوْقِف\"; \"مَوْقِف سَيَّارَات\" means car park."
+        },
+        "wl2": {
+          "title": "Warnings and door signs"
+        },
+        "push-pull": {
+          "body": "On doors, سحب means \"pull\" and دفع means \"push\". But دفع also means \"payment\": read it as \"pay\" at a till, \"push\" on a door. Context rescues you."
+        },
+        "listen": {
+          "title": "Listen and pick"
+        },
+        "build": {
+          "title": "Build the sign"
+        },
+        "find-mim": {
+          "title": "Find the mim"
+        },
+        "position": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "places-in-the-city": {
+      "title": "Places in the city",
+      "summary": "Read Abu Dhabi, Dubai, hotel, office, souk and corniche.",
+      "goals": "You will recognise Abu Dhabi and Dubai in writing.\nYou will read place names like hotel, office, bank and market.\nYou will find ج inside words.",
+      "recap": "City and place names keep appearing on signs.\nTrap: waw does not join the next letter, so أبوظبي shows a gap.\nHook: Abu Dhabi = \"father of the gazelle\".",
+      "blocks": {
+        "intro": {
+          "title": "A map of the city",
+          "body": "City and place names are everywhere on signs. In this lesson you learn how Abu Dhabi (أبوظبي) and Dubai (دبي) are written, plus everyday places such as hotel, office, souk, university and bank."
+        },
+        "wl1": {
+          "title": "Places"
+        },
+        "join": {
+          "title": "How Abu Dhabi is written",
+          "body": "Waw (و) never joins to the next letter, which is why أبوظبي has a visible break in the middle."
+        },
+        "anatomy": {
+          "title": "Three words, letter by letter"
+        },
+        "uae": {
+          "body": "Abu Dhabi means \"father of the gazelle\": abū = father, ẓabī = gazelle. Public transport in Abu Dhabi is by bus (حَافِلَة) and taxi (تَاكْسِي); there is no metro."
+        },
+        "wl2": {
+          "title": "Transport and sights"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        },
+        "find-jim": {
+          "title": "Find the jim"
+        },
+        "build": {
+          "title": "Build the word"
+        },
+        "position": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "food-and-menus": {
+      "title": "Food and menus",
+      "summary": "Coffee, tea, rice, chicken: read the words you see on menus.",
+      "goals": "You will read drink and dish names on a menu.\nYou will recognise ordering and bill phrases.\nYou will find خ inside words.",
+      "recap": "Menu words are short and mostly readable syllable by syllable.\nTrap: pork is generally not on offer; a \"halal\" label is normal.\nHook: coffee, tea, rice; your first menu is ready.",
+      "blocks": {
+        "intro": {
+          "title": "Reading the menu",
+          "body": "Menus in Abu Dhabi are usually bilingual, but being able to read the Arabic side lets you discover local flavours. In this lesson you learn drinks, main dishes and meal names."
+        },
+        "wl1": {
+          "title": "Drinks"
+        },
+        "wl2": {
+          "title": "Foods"
+        },
+        "uae": {
+          "body": "Gulf coffee (\"gahwa\") is cardamom-flavoured, served in small cups with dates (تَمْر). Shaking the cup says \"enough\". Tea (شَاي) is often milky and spiced (karak). Pork and alcohol are only found in designated places; look for \"حَلَال\" (halal)."
+        },
+        "anatomy": {
+          "title": "Three words, letter by letter"
+        },
+        "wl3": {
+          "title": "Meals and the bill"
+        },
+        "phrases": {
+          "title": "Handy for ordering"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        },
+        "build": {
+          "title": "Build the word"
+        },
+        "find-kha": {
+          "title": "Find the kha"
+        }
+      }
+    }
+  }
+}

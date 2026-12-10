@@ -1,0 +1,217 @@
+{
+  "lessons": {
+    "direction-and-joining": {
+      "title": "Right to left, joined up",
+      "summary": "Which way Arabic runs, how letters link together and how words are separated.",
+      "goals": "You will know that Arabic is written and read from right to left.\nYou will see how letters link like a chain to form a word.\nYou will be able to spot lām (ل) inside words.",
+      "recap": "Arabic runs right to left and the letters link like a chain. Trap: your eye will start on the left out of habit; always start with the rightmost letter. Memory hook: the pen leaves the right edge and walks left, just like Ottoman Turkish.",
+      "blocks": {
+        "intro": {
+          "title": "Start the pen on the right",
+          "body": "Arabic is written and read from right to left. You start at the right edge of the line and your eye and pen move left. Even the books run backwards: the first page of an Arabic book is where a Western book ends.\n\nThe script is cursive. Even in print the letters link into one connected chain, and a chain is a word. Words are separated by spaces. There are no capital letters.\n\nBecause letters connect, each one changes shape depending on its place in the word. We cover that in the next lesson."
+        },
+        "tip-turkish": {
+          "body": "Ottoman Turkish used the same script in the same direction: Turkish written in Arabic letters ran from right to left until the 1928 alphabet reform. In this course you are reawakening an old habit."
+        },
+        "demo-qalam": {
+          "title": "Three letters, one word",
+          "body": "The separate letters ق, ل, م link up into «pen». Follow it right to left: ق (q) first, then ل (l), then م (m). In a moment you will hunt for ل."
+        },
+        "anatomy": {
+          "title": "Break a word into letters",
+          "body": "The colours show which form each letter takes in the word. Always find the rightmost letter first."
+        },
+        "tip-numbers": {
+          "body": "Careful: numbers (١٢٣) are read left to right, unlike words. So the direction changes inside a sentence; we handle that in the numbers section."
+        },
+        "practice": {
+          "title": "Find the lām"
+        }
+      }
+    },
+    "four-forms": {
+      "title": "One letter, four forms",
+      "summary": "Why do Arabic letters change shape depending on where they sit in a word?",
+      "goals": "You will recognise bā' (ب) at the start, in the middle, at the end of a word and on its own.\nYou will be able to explain that a letter's shape depends on its neighbours.",
+      "recap": "The same letter takes four shapes depending on how it connects: isolated, initial, medial, final. Trap: the body changes but the dots stay put; bā' keeps its dot below in every form. Memory hook: the core stays the same, only the joining strokes and tail change.",
+      "blocks": {
+        "intro": {
+          "title": "One letter, four looks",
+          "body": "Look at the four words below. Each has a ب, but it looks slightly different every time: sometimes a small tooth, sometimes a little boat with a tail, sometimes standing alone.\n\nThe difference is not random: because Arabic is joined up, a letter changes shape depending on whether it connects to the letter on its right and the one on its left. Look at the examples first; we name the rule right after."
+        },
+        "ba-anatomy": {
+          "title": "Bā' in four words",
+          "body": "Find the ب in باب, جبل, كلب and كتاب. The colours show each letter's form: at the start, in the middle, at the end and alone."
+        },
+        "ba-spotlight": {
+          "title": "A close look at bā' (ب)"
+        },
+        "turkish-note": {
+          "body": "Elders who know Ottoman Turkish already recognise these letters: the word \"kitap\" comes from Arabic كتاب (kitāb). In this course we will use hundreds of words shared with Turkish."
+        },
+        "practice": {
+          "title": "Which form is this bā'?"
+        },
+        "rule": {
+          "title": "The rule: four forms",
+          "body": "Let us name what you just saw. In a word a letter takes one of these forms:\n\nIsolated: it connects to nothing (alone, or the letter before it cannot join to it).\n\nInitial: it connects only to the letter on its left.\n\nMedial: it connects on both sides.\n\nFinal: it connects only to the letter on its right.\n\nThe core stays the same; only the joining strokes and the tail change."
+        },
+        "forms-table": {
+          "title": "The four forms of bā'",
+          "body": "Watch the colours: each column is one form. The same colour always means the same position."
+        },
+        "ba-trace": {
+          "title": "Trace bā'",
+          "body": "Trace the four forms one after another to train your hand."
+        },
+        "position-practice": {
+          "title": "Which form in the word?"
+        }
+      }
+    },
+    "non-connectors": {
+      "title": "The six chain-breakers",
+      "summary": "Why ا د ذ ر ز و never join to the left and how that changes the look of words.",
+      "goals": "You will know that ا د ذ ر ز و never join to the left.\nYou will see where the chain breaks in real words.\nYou will be able to predict a letter's form by looking at the letter before it.",
+      "recap": "These six letters join only to their right and never reach left; a new chain starts after them. Trap: the last ب in كتاب is at the end but isolated, because alif does not join to it. Memory hook: \"ا د ذ ر ز و: grab on the right, leave a gap on the left.\"",
+      "blocks": {
+        "intro": {
+          "title": "Letters that cannot reach left",
+          "body": "Look at كتاب (kitāb, book): why does the last ب stand apart? Because the alif before it does not join to the left.\n\nMost letters join to the letter on their right and the one on their left. But six letters join only to the right and never reach to the left: ا (alif), د (dāl), ذ (dhāl), ر (rā'), ز (zāy) and و (wāw). They have only two forms: isolated and final. The letter after them starts a brand-new chain.\n\nIn this lesson we do not learn the six letters one by one, we only see the rule. Dāl, dhāl, rā', zāy and wāw get their own lessons later."
+        },
+        "demo-kitab": {
+          "title": "Alif breaks the chain",
+          "body": "First ك, ت and ا link up; the ب after the alif stands alone."
+        },
+        "tip-kitab": {
+          "body": "In كتاب the last letter ب is at the end but not in the final form! Because the ا before it does not join to the left, ب starts a new chain and is written in the isolated form. Rule: a letter's form depends not on its place in the word but on whether the letter before it joins to it."
+        },
+        "table-six": {
+          "title": "Six letters, two forms",
+          "body": "Only the isolated and final columns are filled: there are no initial or medial forms."
+        },
+        "quiz-letters": {
+          "title": "Recognise the six"
+        },
+        "anatomy": {
+          "title": "Find the breaks",
+          "body": "In each word, spot where the chain breaks: after one of these six letters, a new chain begins."
+        },
+        "tip-memory": {
+          "body": "One rule is enough to remember the six: ا د ذ ر ز و always cling from the right and leave a gap on the left. When writing, lift your pen after one of them and start a new chain."
+        },
+        "quiz-positions": {
+          "title": "Your turn"
+        }
+      }
+    },
+    "dots-and-skeletons": {
+      "title": "Skeletons and dots",
+      "summary": "Learn to tell letters with the same body apart by their dots: ب ت ث ن ي.",
+      "goals": "You will tell ب ت ث ن ي apart by their dots.\nYou will be able to read the number and position (above or below) of the dots.",
+      "recap": "Letters that share a body differ only by their dots: number and position. Trap: at the start and in the middle five letters look like the same tooth; never read without checking the dots. Memory hook: ب one below, ت two above, ث three above, ن one above, ي two below.",
+      "blocks": {
+        "intro": {
+          "title": "Same body, different dots",
+          "body": "Most Arabic letters are a body plus one or more dots. The only thing that tells letters with the same body apart is the dots: how many there are and where they sit (above or below).\n\nAt the start and in the middle, the five letters ب ت ث ن ي look almost identical: a small tooth. To read correctly, look at the dots. First see how it works in three words."
+        },
+        "anatomy": {
+          "title": "Dots inside words",
+          "body": "How do same-body letters differ inside words? Look at the dots first, then at the form."
+        },
+        "compare": {
+          "title": "Five letters, one body",
+          "body": "Count the dots and note their position: one below (bā'), two above (tā'), three above (thā'), one above (nūn), two below (yā')."
+        },
+        "tip-turkish": {
+          "body": "Think of the dot on an i or the cross on a t: a tiny mark decides what you read. In Arabic that mark is the dot. Misreading a dot turns the word into a different word."
+        },
+        "quiz-recognize": {
+          "title": "Your turn"
+        },
+        "table": {
+          "title": "Same skeleton in every form",
+          "body": "In all four forms the body stays the same; only the dots make the difference."
+        },
+        "tip-handwriting": {
+          "body": "In handwriting and old manuscripts dots are sometimes missing and readers fill them in from context. As a beginner, count the dots carefully."
+        },
+        "quiz-find": {
+          "title": "Find the nūn"
+        }
+      }
+    },
+    "first-vowels": {
+      "title": "The first vowel marks",
+      "summary": "Sound out letters with üstün, esre and ötre (fatha, kasra, damma): بَ بِ بُ.",
+      "goals": "You will recognise the üstün, esre and ötre marks (fatha, kasra, damma).\nYou will be able to sound out a syllable such as بَ بِ بُ.\nYou will learn that ا و ي lengthen a vowel.",
+      "recap": "Three short vowel marks: üstün a, esre i, ötre u. Trap: the esre sits below the letter, üstün and ötre above it; do not mix them up. Memory hook: ا و ي lengthen the vowel (â, î, û).",
+      "blocks": {
+        "intro": {
+          "title": "Letters are consonants, marks add sound",
+          "body": "You have seen small strokes above and below the words. These are marks that show the short vowels (harakāt in Arabic). Arabic letters are basically consonants; these marks supply the a, i, u sounds.\n\nThere are three, and anyone who knows Ottoman Turkish knows their names: üstün (Arabic fatha), esre (kasra) and ötre (damma). In this lesson you will sound out all three on ب ت ن."
+        },
+        "spot-fatha": {
+          "title": "Üstün (fatha) — َ",
+          "body": "A small slanted stroke above the letter. It adds a short a (sometimes e) after the letter: بَ = ba, تَ = ta, نَ = na."
+        },
+        "spot-kasra": {
+          "title": "Esre (kasra) — ِ",
+          "body": "A slanted stroke below the letter. It gives a short i: بِ = bi, تِ = ti, نِ = ni."
+        },
+        "quiz-two": {
+          "title": "Üstün or esre?"
+        },
+        "spot-damma": {
+          "title": "Ötre (damma) — ُ",
+          "body": "A small curl above the letter that looks like a tiny و. It gives a short u (between u and o): بُ = bu, تُ = tu, نُ = nu."
+        },
+        "tip-turkish": {
+          "body": "Anyone who learned the elif-be primer in a Turkish Quran school already knows these: \"elif üstün e, be üstün be\"; esre gives i, ötre gives u. The same three marks, with the same names, are used here."
+        },
+        "long-vowels": {
+          "title": "The lengthening letters: ا و ي",
+          "body": "The mark shows a short vowel; a letter carries a long one. An ا after üstün reads â, a ي after esre reads î, a و after ötre reads û: بَا = bâ, بِي = bî, بُو = bû. Like the circumflex vowels in Turkish: kâtip, dîn, nûr.\n\nYou will study long vowels in depth in the Vowel marks section; for now just know that these three letters stretch the sound."
+        },
+        "tip-signs": {
+          "body": "On signs, in newspapers and in messages these marks are usually left out; you meet them in textbooks, the Quran and children's books. This course shows words with the marks so you can read all of them; with time you will get used to reading without them."
+        },
+        "quiz-all": {
+          "title": "Read the syllable"
+        }
+      }
+    },
+    "first-words": {
+      "title": "First words",
+      "summary": "Read short Arabic words with the letters and vowel marks you have learned.",
+      "goals": "You will read short words from start to finish with the letters you know.\nYou will apply üstün, esre and ötre inside words.\nYou will spot familiar words such as kitap, kalem, nur.",
+      "recap": "Reading order: start on the right, recognise the letter and its dots, read the vowel mark, blend the sounds. Trap: where the chain breaks, the next letter starts in its isolated form. Memory hook: shared words (kitap, kalem, nur) are your bridge into Arabic.",
+      "blocks": {
+        "intro": {
+          "title": "We start reading",
+          "body": "You now know the letters, the joining rule, the dots and the three short vowels: so you can read a word aloud from start to finish. In this lesson words are shown with their vowel marks (for example كِتَاب).\n\nStart on the right; recognise each letter's form; read the mark above or below it; blend the sounds."
+        },
+        "anatomy": {
+          "title": "Four short words",
+          "body": "Recognise each letter and its mark, then blend the sounds."
+        },
+        "tip-method": {
+          "body": "Reading method: (1) start on the right, (2) recognise the letter's form and dots, (3) read the üstün, esre or ötre, (4) mark where the chain breaks, (5) blend the sounds. These five steps fit every word."
+        },
+        "quiz-build": {
+          "title": "Build the words"
+        },
+        "words": {
+          "title": "Let your eye get used to them",
+          "body": "Look at the words and see their meanings. Listen to the ones you like."
+        },
+        "tip-turkish": {
+          "body": "Many words in this list live on in Turkish: kitap, kalem, ders, nur, beyit, dâr (as in Darülfünun). Recognising them makes reading much easier."
+        },
+        "quiz-listen": {
+          "title": "Pick what you hear"
+        }
+      }
+    }
+  }
+}

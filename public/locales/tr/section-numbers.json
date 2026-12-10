@@ -1,0 +1,151 @@
+{
+  "lessons": {
+    "digits": {
+      "title": "Doğu Arap rakamları",
+      "summary": "٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩: on rakamı tanı.",
+      "goals": "٠–٩ rakamlarını tanıyacaksın.\nSayıların soldan sağa okunduğunu söyleyeceksin.\n٥ ile ٠, ٧ ile ٨ ayrımını yapacaksın.",
+      "recap": "Doğu Arap rakamları 0–9'un yerine yazılır; sayılar soldan sağa okunur.\nTuzak: ٥ yuvarlak (beş), ٠ nokta (sıfır).\nAklında tut: ٧ bir V, ٨ ters V.",
+      "blocks": {
+        "intro": {
+          "title": "Rakamlar soldan sağa",
+          "body": "Bizim kullandığımız 0–9 rakamlarına \"Arap rakamları\" denir ama Arap dünyasının büyük kısmı ayrıca Doğu Arap-Hint rakamlarını kullanır: ٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩.\n\nYazı sağdan sola akar, ama sayılar soldan sağa okunur: ١٢٣ = yüz yirmi üç. Yani yüzler basamağı hâlâ solda."
+        },
+        "grid": {
+          "title": "Sıfırdan dokuza",
+          "body": "Her kartta rakam, değer ve Arapça adı var."
+        },
+        "lookalike": {
+          "body": "Karıştırma: ٥ (beş) yuvarlak bir daire, ٠ (sıfır) ise sadece bir nokta. ٧ (yedi) bir V, ٨ (sekiz) ters V gibidir."
+        },
+        "uae": {
+          "body": "BAE'de her iki sistemi de görürsün: fiyat etiketlerinde çoğunlukla 1 2 3, plaka, resmî belge ve bazı tabelalarda ise ١ ٢ ٣ — çoğu zaman yan yana. İkisini de okumayı öğrenmek günlük hayatta işine yarar."
+        },
+        "match": {
+          "title": "Rakamları eşleştir"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
+    "one-to-ten": {
+      "title": "Birden ona",
+      "summary": "Sayma sayılarını söyle ve oku: وَاحِد, اِثْنَان, ثَلَاثَة…",
+      "goals": "1–10 arası sayıları söyleyeceksin.\nArapça yazılışı kelime olarak tanıyacaksın.\nSaat ve dirhemde sayıları kullanacaksın.",
+      "recap": "1 wâhid, 2 ithnân, 3 selâse … 10 aşara.\nTuzak: 3–10 arası sayılar ters cinsiyet alır, şimdilik eril biçim yeterli.\nAklında tut: sıfır, sıfr; Türkçeye girmiş.",
+      "blocks": {
+        "intro": {
+          "title": "On kelime, bir hayat boyu",
+          "body": "Arapça sayma sayıları: 1 wâhid, 2 ithnân, 3 selâse, 4 erbaa, 5 hamse, 6 sitte, 7 seb'a, 8 semâniye, 9 tis'a, 10 aşara. Bunlar eril biçimlerdir ve sayarken kullanılır.\n\n3–10 arası sayılar saydıkları şeyin cinsiyetine ters gider (Arapçada \"ters uyum\" kuralı): eril isimle dişil biçim, dişil isimle eril biçim. Bu ayrıntıyı şimdilik atlayabilirsin; sayarken eril biçim yeterli."
+        },
+        "grid": {
+          "title": "Bir – on"
+        },
+        "tr-note": {
+          "body": "Türkçede de Arapça sayı izleri var: \"sıfır\" (ṣifr), \"elf\" (bin), \"mie\" (yüz), \"aşere-i mübeşşere\" (cennetle müjdelenen on sahabi), \"sülüs\" (üçte bir) ve \"hamse\" (beşli şiir derlemesi)."
+        },
+        "two": {
+          "title": "Sayılar nerede lazım?",
+          "body": "Saat (ساعة) ve dirhem (درهم) en sık sayı kullandığın yerler."
+        },
+        "match1": {
+          "title": "Eşleştir"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        },
+        "match2": {
+          "title": "Zor tur"
+        }
+      }
+    },
+    "bigger-numbers": {
+      "title": "On birden bine",
+      "summary": "11–19, onlar, yüzler ve bin: sayıları parçalarından kur.",
+      "goals": "11–20 arası sayıları tanıyacaksın.\nOnlukları (-ûn/-în) okuyacaksın.\nYüz ve bini tanıyacaksın.",
+      "recap": "11–19 = birler + aşar; onluklar -ûn ya da -în ile biter.\nTuzak: 21–99'da önce birler söylenir.\nAklında tut: \"beş ve yirmi\" = 25.",
+      "blocks": {
+        "intro": {
+          "title": "Parçalardan kurulan sayılar",
+          "body": "11–19: birler + عَشَر (aşar): \"ثَلَاثَةَ عَشَر\" = üç-on = 13. Onlar ise \"-ûn\" ile biter: عِشْرُون (20), ثَلَاثُون (30), أَرْبَعُون (40)…\n\n21–99 arası sayılarda önce birler, sonra \"ve\" ile onlar söylenir: \"beş ve yirmi\" = 25 (خَمْسَةٌ وَعِشْرُون). Almanca gibi tersten söylenir."
+        },
+        "teens": {
+          "title": "On bir – yirmi"
+        },
+        "tens": {
+          "title": "Onlar"
+        },
+        "hundreds": {
+          "title": "Yüzler ve bin",
+          "body": "Yüz yazıda genellikle مائة ya da مئة olarak görülür; ي yazılmaz ya da hemze kullanılır."
+        },
+        "tip": {
+          "body": "Konuşma dilinde onlar \"-în\" ile biter: عِشْرِين (ʿişrîn). Yazıda ise -ûn/-în harekeleri çoğunlukla yazılmaz; önemli olan kelimenin iskeletini tanımak."
+        },
+        "match": {
+          "title": "Eşleştir"
+        },
+        "match2": {
+          "title": "Büyük sayılar"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
+    "prices-and-phones": {
+      "title": "Dirhem ve fiyatlar",
+      "summary": "Dirhem fiyatlarını oku, fiyat sor, indirimi tanı.",
+      "goals": "Dirhem fiyatlarını okuyacaksın.\n\"Bikam?\" (kaç para?) diye soracaksın.\nİndirim ve fiyat etiketlerini tanıyacaksın.",
+      "recap": "AED fiyatlarında sayı soldan sağa okunur, para birimi dirhem.\nTuzak: etiketlerde hem 25 hem ٢٥ görürsün.\nAklında tut: bikam hâza = bu kaç para.",
+      "blocks": {
+        "intro": {
+          "title": "Fiyat etiketini oku",
+          "body": "BAE'nin para birimi درهم (dirhem) ve kısaltması AED'dir; küçük birimi فلس (fils), 100 fils = 1 dirhem. Etiketlerde \"٢٥ درهم\" ya da \"AED 25\" görürsün. Bu derste fiyatları okuyup sormayı öğrenirsin."
+        },
+        "dirham": {
+          "title": "Para ve indirim"
+        },
+        "price-grid": {
+          "title": "Sık görülen fiyatlar"
+        },
+        "phrases": {
+          "title": "Fiyat sorma"
+        },
+        "match": {
+          "title": "Fiyat eşleştirme"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
+    "phones-and-plates": {
+      "title": "Telefon numaraları ve plakalar",
+      "summary": "Rakam rakam okunan numaralar: telefon, plaka ve acil numaralar.",
+      "goals": "Telefon numarasını rakam rakam okuyacaksın.\nPlakadaki Doğu rakamlarını tanıyacaksın.\n999, 998 ve 997'yi hemen tanıyacaksın.",
+      "recap": "Telefon ve plaka sayı gibi değil, rakam rakam okunur.\nTuzak: +971 ve 05x ile başlayan numaraları karıştırma.\nAklında tut: ٩٩٩ polis, ٩٩٨ ambulans, ٩٩٧ itfaiye.",
+      "blocks": {
+        "intro": {
+          "title": "Sayı değil, rakam dizisi",
+          "body": "Telefon numaraları ve plakalar tek tek rakam okunur: ٠٥٠ ١٢٣ ٤٥٦٧. Sayı olarak (\"yüz yirmi üç\") değil, rakam rakam (\"bir, iki, üç\") söylersin."
+        },
+        "grid": {
+          "title": "Sıfırdan dokuza tekrar"
+        },
+        "phones": {
+          "body": "BAE telefon numaraları +971 ile başlar; cep numaraları 05x ile (050, 052, 054, 055, 056). Acil numaralar: polis ٩٩٩, ambulans ٩٩٨, itfaiye ٩٩٧. Bu üç sayıyı ezberle."
+        },
+        "plates": {
+          "body": "Abu Dabi plakalarında emirlik adı (أبوظبي) ve bir kod ile numara bulunur; numara çoğunlukla hem Batı hem Doğu rakamlarıyla yazılır. Plakada gördüğün Doğu rakamlarını okumayı alıştırma yap."
+        },
+        "match": {
+          "title": "Rakamları hızlı eşleştir"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "lessons": {
+    "alif-ba-ta-tha": {
+      "title": "Alif, bā', tā', thā'",
+      "summary": "The first four letters: ا ب ت ث. Alif stands upright; the other three share one body.",
+      "goals": "You will recognise alif, bā', tā' and thā' inside words.\nYou will tell the same-body letters apart by their dots.\nYou will see in real words that alif does not join to the left.",
+      "recap": "Alif stands upright and joins only to the right; bā', tā' and thā' share a body, and the dots decide (1 below, 2 above, 3 above). Trap: the last ب in كتاب is isolated after the alif. Memory hook: say thā' with your tongue between your teeth, like the th of think.",
+      "blocks": {
+        "intro": {
+          "title": "The start of the alphabet",
+          "body": "The Arabic alphabet starts with alif, a plain pole that joins only to the right. The next three, bā', tā' and thā', share a single body; only the dots differ: one below, two above, three above. You already know bā' from the first lessons; now we look closely at alif, tā' and thā'.\n\nWith these four letters you can already pick apart real words: kitāb, bayt, tamr."
+        },
+        "tip": {
+          "body": "Thā' (ث) is a sound Turkish lacks: the th of \"think\". It always entered Turkish as s: sevap, servet, sâbit. Put the tongue between the teeth and blow lightly."
+        },
+        "quiz-forms": {
+          "title": "Recognise the four"
+        },
+        "anatomy": {
+          "title": "Inside words",
+          "body": "See all four letters at work: in kitāb the bā' after alif stands isolated."
+        },
+        "joining": {
+          "title": "Watch them join",
+          "body": "Bā', yā' and tā' chain together: بيت."
+        },
+        "trace": {
+          "title": "Trace it",
+          "body": "Trace tā' in all four forms."
+        },
+        "quiz-find": {
+          "title": "Find the tā'"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "nun-ya": {
+      "title": "Nūn and yā'",
+      "summary": "ن and ي: two dotted siblings of the same body, with a wide bowl and a long tail at the end.",
+      "goals": "You will recognise nūn (ن) and yā' (ي) in all four forms.\nYou will tell the nūn bowl from the yā' tail.\nYou will find nūn and yā' in words such as دين, نور, يوم.",
+      "recap": "At the end nūn is a bowl and yā' a tail curling left; at the start and middle both look like a tooth and the dots decide. Trap: yā' has two dots below, nūn one dot above. Memory hook: nūn = bowl + one dot on top; yā' = tail + two dots below.",
+      "blocks": {
+        "intro": {
+          "title": "Same body, different tails",
+          "body": "At the start and in the middle, nūn and yā' share the little tooth of bā', tā' and thā': the dots decide. Isolated and final they take clear shapes: nūn a bowl, yā' a long tail curling left.\n\nThey are among the most common letters in Arabic. Yā' works both as the consonant y and as the long vowel ī."
+        },
+        "tip": {
+          "body": "Yā' (ي) does two jobs: the consonant y (yawm, Yemen) and the long vowel ī (kabīr, ṣadīq). Many long î sounds you see in Ottoman words are this letter."
+        },
+        "compare": {
+          "title": "Bowl or tail?",
+          "body": "Isolated, nūn is a bowl, yā' a left-curling tail, and bā' a small boat."
+        },
+        "quiz-recognize": {
+          "title": "Your turn"
+        },
+        "anatomy": {
+          "title": "Inside words",
+          "body": "See how nūn and yā' change inside din, nūr, yawm and insān."
+        },
+        "joining": {
+          "title": "Watch them join",
+          "body": "Nūn initial and isolated: إنسان."
+        },
+        "trace": {
+          "title": "Trace it",
+          "body": "Trace the bowl and its dot."
+        },
+        "quiz-find": {
+          "title": "Find the yā'"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "jim-ha-kha": {
+      "title": "Jīm, ḥā', khā'",
+      "summary": "ج ح خ: one body, three sounds depending on the dot: j, a deep h and a rasping kh.",
+      "goals": "You will tell jīm (ج), ḥā' (ح) and khā' (خ) apart by their dots.\nYou will recognise all three at the start, middle and end of words.\nYou will find their traces in Turkish (c, h).",
+      "recap": "The body is the same hook: a dot inside is jīm, no dot is ḥā', a dot above is khā'. Trap: Turkish writes both ḥā' and khā' as h; in Arabic they are two letters (hayat, haber). Memory hook: jīm's dot sits inside the hook.",
+      "blocks": {
+        "intro": {
+          "title": "Three hooks, three sounds",
+          "body": "Jīm, ḥā' and khā' share a body, and again the dots tell them apart: one dot inside for jīm, no dot for ḥā', one dot above for khā'.\n\nIn Turkish they mostly live on as c and h: cevap, hayat, haber. Turkish writes both ḥā' and khā' as h, but in Arabic they are two different sounds."
+        },
+        "tip": {
+          "body": "Turkish h comes from three different Arabic letters: hayat (ح), haber (خ), hilāl (ه). Knowing which one is which is the first step to spelling Arabic correctly."
+        },
+        "compare": {
+          "title": "Where is the dot?",
+          "body": "Dot inside = jīm, no dot = ḥā', dot above = khā'."
+        },
+        "quiz-recognize": {
+          "title": "Your turn"
+        },
+        "anatomy": {
+          "title": "Inside words",
+          "body": "Initial, medial, final: how the three letters shift inside words."
+        },
+        "trace": {
+          "title": "Trace it",
+          "body": "Trace the hook and the dot inside it."
+        },
+        "quiz-find": {
+          "title": "Find the ḥā'"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "dal-dhal": {
+      "title": "Dāl and dhāl",
+      "summary": "د ذ: two angular letters that join on the right but not on the left. Dhāl is dāl plus a dot.",
+      "goals": "You will recognise dāl (د) and dhāl (ذ).\nYou will know they have only an isolated and a final form.\nYou will see the chain break after them in real words.",
+      "recap": "Dāl and dhāl are angular letters that never join to the left; dhāl = dāl + one dot above. Trap: the letter after them starts a new chain in its isolated form. Memory hook: dhāl is the z you make with your tongue between your teeth (English this).",
+      "blocks": {
+        "intro": {
+          "title": "Two angular letters",
+          "body": "Dāl (د) and dhāl (ذ) hold on to the letter on their right but never reach left; both look like a small angular hook. Dhāl is simply dāl with one dot on top.\n\nExample: دار (dār, house, home). If a new letter follows dāl, the chain breaks. That is why both letters have only two forms: isolated and final."
+        },
+        "tip": {
+          "body": "Dāl is the Turkish d: dünya (دنيا), din (دين). Dhāl is a sound made with the tongue tip between the teeth (English this); it usually entered Turkish as z: zikir (ذكر), zevk (ذوق), zeheb, gold (ذهب). When writing, look at the dot: a dot means dhāl, none means dāl."
+        },
+        "quiz-forms": {
+          "title": "Your turn"
+        },
+        "compare": {
+          "title": "Dāl and dhāl",
+          "body": "Dhāl is dāl with a dot added on top. There is no other difference."
+        },
+        "anatomy": {
+          "title": "Inside words",
+          "body": "How do dāl and dhāl look inside a word? Watch the final form and the letter that follows."
+        },
+        "joining": {
+          "title": "Letters joining up",
+          "body": "After dhāl, ه starts a new chain: ذهب."
+        },
+        "trace": {
+          "title": "Trace it",
+          "body": "Trace the corner of dāl."
+        },
+        "quiz-find": {
+          "title": "Find the dāl"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "ra-zay-waw": {
+      "title": "Rā', zāy and wāw",
+      "summary": "ر ز و: three letters that never join to the left. One dot separates rā' from zāy; wāw is a small loop.",
+      "goals": "You will recognise rā' (ر), zāy (ز) and wāw (و).\nYou will tell rā' and zāy apart by the dot.\nYou will know that wāw reads both as v/w and as a long û.",
+      "recap": "Rā', zāy and wāw also join only to the right; zāy = rā' + one dot above. Trap: wāw can be a consonant (w/v) or a long vowel (û); recognise the word to decide. Memory hook: the chain breaks after these three too.",
+      "blocks": {
+        "intro": {
+          "title": "Three letters that cannot reach left",
+          "body": "The first letter of رجل (racül, man) is rā': it comes in from the right, curves down and never reaches left. Zāy (ز) is rā' with a dot on top; wāw (و) is a small loop with a tail.\n\nAll three show up only in isolated and final form, like dāl and dhāl. Wāw works both as the consonant w/v and as the long vowel û: vakit, nûr."
+        },
+        "tip": {
+          "body": "Wāw (و) is mostly v in Turkish: vakit, vatan, vezir. As a long vowel it gives the long û of nûr and mevlûd. Recognising the word is enough to tell them apart."
+        },
+        "quiz-forms": {
+          "title": "Your turn"
+        },
+        "compare": {
+          "title": "Rā', zāy and wāw",
+          "body": "A dot separates rā' from zāy; wāw carries a loop and a tail."
+        },
+        "anatomy": {
+          "title": "Inside words",
+          "body": "The chain breaks after these letters: in ر ج ل the ر stands on its own."
+        },
+        "joining": {
+          "title": "Letters joining up",
+          "body": "After rā', jīm starts a new chain: رجل."
+        },
+        "trace": {
+          "title": "Trace it",
+          "body": "Trace the loop and tail of wāw."
+        },
+        "quiz-find": {
+          "title": "Find the rā'"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "sin-shin": {
+      "title": "Sīn and shīn",
+      "summary": "س ش: two three-toothed letters. Shīn is sīn with three dots on top.",
+      "goals": "You will recognise sīn (س) and shīn (ش) in all four forms.\nYou will tell them apart by the three dots.\nYou will find their forms in words such as سلام and شمس.",
+      "recap": "Sīn is a three-toothed body; shīn adds three dots above the same body. Trap: do not confuse the three teeth of the body with the three dots of shīn. Memory hook: Turkish has the same s / ş contrast: selâm, şems.",
+      "blocks": {
+        "intro": {
+          "title": "Two three-toothed letters",
+          "body": "Sīn (س) and shīn (ش) share a body made of three little teeth; shīn has three dots on top. Sīn is the Turkish s, shīn is ş: selâm (سلام), şems (شمس).\n\nAt the start and in the middle they connect like a three-toothed wave; isolated and final they end in a wide bowl and a tail."
+        },
+        "tip": {
+          "body": "Turkish has s and ş as two letters, and so does Arabic: selâm (سلام), şems (شمس). The only difference is the dots. Do not confuse the three teeth with three dots: the teeth are part of the body, the dots sit above the letter and only on shīn."
+        },
+        "quiz-forms": {
+          "title": "Your turn"
+        },
+        "compare": {
+          "title": "Sīn and shīn",
+          "body": "Shīn is sīn with three dots placed on top."
+        },
+        "anatomy": {
+          "title": "Inside words",
+          "body": "Sīn and shīn in four words: selâm, şems, şükür, ders."
+        },
+        "joining": {
+          "title": "Letters joining up",
+          "body": "Shīn at the start, mīm in the middle, sīn at the end: شمس."
+        },
+        "trace": {
+          "title": "Trace it",
+          "body": "Trace the three teeth and the tail of sīn."
+        },
+        "quiz-find": {
+          "title": "Find the sīn"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "sad-dad": {
+      "title": "Ṣād and ḍād",
+      "summary": "ص ض: the 'heavy' letters. A closed loop and a long tail; ḍād has a dot on top.",
+      "goals": "You will recognise ṣād (ص) and ḍād (ض).\nYou will tell them apart by the dot, and from sīn by the filled loop.\nYou will see how heavy sounds softened in Turkish.",
+      "recap": "Ṣād is a closed loop with a tail; ḍād adds a dot on top. Trap: sīn has three teeth, ṣād a filled loop; do not mix them up. Memory hook: Arabic is called \"the language of ḍād\" because this sound barely exists elsewhere.",
+      "blocks": {
+        "intro": {
+          "title": "Two heavy letters",
+          "body": "Ṣād (ص) and ḍād (ض) carry a closed, egg-shaped loop and a long tail; ḍād has a dot on top. They differ from sīn's three teeth by having a filled loop.\n\nṢād and ḍād are \"heavy\" letters: the mouth is fuller and the sound thicker. Ṣād is a thick s, ḍād a thick d. Turkish lost these nuances, but in Arabic they change meaning."
+        },
+        "tip": {
+          "body": "Ṣād mostly entered Turkish as s: sabah (صباح), saf (صف), kasır (قصر). Ḍād lives on as d or z: ramazan (رمضان), hazır (حاضر), ziyafet (ضيافة). That is why Arabic is called \"the language of ḍād\" (لغة الضاد)."
+        },
+        "quiz-forms": {
+          "title": "Your turn"
+        },
+        "compare": {
+          "title": "Filled loop or three teeth?",
+          "body": "Sīn has three teeth; ṣād and ḍād have a filled loop. Ḍād has a dot on top."
+        },
+        "anatomy": {
+          "title": "Inside words",
+          "body": "Ṣād and ḍād in four words: sabah, kasır, guest (dayf), Ramadan."
+        },
+        "joining": {
+          "title": "Letters joining up",
+          "body": "Ḍād keeps its closed loop in the middle: رمضان."
+        },
+        "trace": {
+          "title": "Trace it",
+          "body": "Trace the loop and the tail of ṣād."
+        },
+        "quiz-find": {
+          "title": "Find the ṣād"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "tta-zza": {
+      "title": "Ṭā' and ẓā'",
+      "summary": "ط ظ: a loop with an upright stick. Ẓā' is ṭā' with a dot on top.",
+      "goals": "You will recognise ṭā' (ط) and ẓā' (ظ).\nYou will tell them apart by the dot, and from ṣād by the stick.\nYou will find their traces in Turkish (t, z).",
+      "recap": "Ṭā' and ẓā' are recognised by the loop with an upright stick; ẓā' = ṭā' + one dot. Trap: the loops of ط and ص look alike; check the stick. Memory hook: stick means ṭā' or ẓā', no stick means ṣād.",
+      "blocks": {
+        "intro": {
+          "title": "A loop with a stick",
+          "body": "Ṭā' (ط) and ẓā' (ظ) have a closed loop like ṣād, but with an upright stick on top of the loop. Ẓā' also has a dot above.\n\nBoth are heavy letters: ṭā' sounds like a thick t, ẓā' like a thick z. In Turkish these become plain t and z: tabip (طبيب), vatan (وطن), zarf (ظرف)."
+        },
+        "tip": {
+          "body": "Dozens of Turkish words were once written with these two letters: tabip, vatan, hat, tarik; nazar, zarf, hafız, hıfz. Even if you cannot hear the difference, your eye will learn the letter: if you see a stick, it is ṭā' or ẓā'."
+        },
+        "quiz-forms": {
+          "title": "Your turn"
+        },
+        "compare": {
+          "title": "Stick or plain loop?",
+          "body": "Ṭā' and ẓā' have a stick on the loop; ṣād does not. Ẓā' differs from ṭā' only by one dot."
+        },
+        "anatomy": {
+          "title": "Inside words",
+          "body": "Ṭā' and ẓā' in four words: tayyib, vatan, noon (zuhr), nazar."
+        },
+        "joining": {
+          "title": "Letters joining up",
+          "body": "Ṭā' keeps its loop and stick in the middle: وطن."
+        },
+        "trace": {
+          "title": "Trace it",
+          "body": "Trace the loop and stick of ṭā'."
+        },
+        "quiz-find": {
+          "title": "Find the ṭā'"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "ayn-ghayn": {
+      "title": "ʿAyn and ghayn",
+      "summary": "ع غ: a small eye shape. ʿAyn is a throat sound, ghayn is close to Turkish ğ.",
+      "goals": "You will recognise ʿayn (ع) and ghayn (غ) in all four forms.\nYou will tell them apart by the dot.\nYou will find their traces in Turkish (ilim, garip).",
+      "recap": "ʿAyn is an eye (triangle) with a tail; ghayn adds a dot above the same eye. Trap: Turkish has no ʿayn; you hear it as a vowel or a pause. Memory hook: ghayn is like ğ (garip, gurbet), ʿayn comes from the throat.",
+      "blocks": {
+        "intro": {
+          "title": "The throat letters",
+          "body": "ʿAyn (ع) and ghayn (غ) consist of a small triangle (an eye) and a body; ghayn has a dot above. At the start and in the middle the eye is closed; isolated and final it opens into a tail.\n\nʿAyn is a throat sound Turkish lacks, but you always hear its trace: saat, ilim, mana. Ghayn is very close to Turkish ğ: garip, gurbet, dimağ."
+        },
+        "tip": {
+          "body": "When ʿayn entered Turkish it usually turned into a vowel: ilim (علم), aşk (عشق), adalet (عدالة). In \"saat\", squeeze your throat slightly between the two a's: that is ʿayn. For ghayn, remember \"garip\" (غريب) and \"gurbet\" (غربة)."
+        },
+        "quiz-forms": {
+          "title": "Your turn"
+        },
+        "compare": {
+          "title": "Eye and dotted eye",
+          "body": "Ghayn is ʿayn with one dot placed on top."
+        },
+        "anatomy": {
+          "title": "Inside words",
+          "body": "ʿAyn and ghayn in four words: ilim, baʿd (after), gharb (west), maghrib."
+        },
+        "joining": {
+          "title": "Letters joining up",
+          "body": "Ghayn keeps its triangle in the middle: مغرب."
+        },
+        "trace": {
+          "title": "Trace it",
+          "body": "Trace the triangle and tail of ʿayn."
+        },
+        "quiz-find": {
+          "title": "Find the ʿayn"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "fa-qaf": {
+      "title": "Fā' and qāf",
+      "summary": "ف ق: the same loop, different dots. Fā' has one dot, qāf has two.",
+      "goals": "You will recognise fā' (ف) and qāf (ق) in all four forms.\nYou will tell them apart by their dots and tails.\nYou will link the thick k (kalem, kasır) with qāf.",
+      "recap": "Fā' and qāf share a loop: fā' has one dot above, qāf two. Trap: isolated and final, qāf's tail hangs like a deep bowl while fā''s stays short. Memory hook: qāf is the thick k close to the throat: kalem, kasır.",
+      "blocks": {
+        "intro": {
+          "title": "Same loop, different dots",
+          "body": "Fā' (ف) and qāf (ق) carry a small loop at the start and in the middle; fā' has one dot above, qāf two. Isolated and final, qāf's tail hangs down like a deep bowl, while fā''s stays short.\n\nFā' is the Turkish f: fikir, fark. Qāf is a deep k: kalem, kasır. Example: قلم (kalem)."
+        },
+        "tip": {
+          "body": "Qāf (ق) corresponds to the Turkish thick k: kalem, kasır, kıssa. Raise the back of your tongue: the mouth is full and the sound is near the throat. Kāf (ك), which comes next, is the light k: kitap."
+        },
+        "quiz-forms": {
+          "title": "Your turn"
+        },
+        "compare": {
+          "title": "One dot or two?",
+          "body": "Fā' has one dot, qāf has two."
+        },
+        "anatomy": {
+          "title": "Inside words",
+          "body": "Fā' and qāf in four words: fikir, saf, kalem, sūk."
+        },
+        "joining": {
+          "title": "Letters joining up",
+          "body": "Fā' joins at the start: فكر."
+        },
+        "trace": {
+          "title": "Trace it",
+          "body": "Trace the loop and the deep tail of qāf."
+        },
+        "quiz-find": {
+          "title": "Find the qāf"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "kaf-lam": {
+      "title": "Kāf and lām",
+      "summary": "ك ل: the light k and the tall l. Lām curls left at the end.",
+      "goals": "You will recognise kāf (ك) and lām (ل) in all four forms.\nYou will tell kāf (light k) from qāf (thick k).\nYou will spot lām's tall stroke in words.",
+      "recap": "Kāf is the light k with a small zigzag; lām is a tall stroke. Trap: kāf and qāf are different sounds: kitap ك, kalem ق. Memory hook: lām rises like a flagpole; the one with the zigzag is kāf.",
+      "blocks": {
+        "intro": {
+          "title": "The light k and the tall l",
+          "body": "Kāf (ك) is the Turkish light k: kitap (كتاب). It carries a small zigzag (a stroke like a hamza) in its body. Lām (ل) is the Turkish l and is a tall stroke that curls left at the end.\n\nExample: كلب (kelb, dog). Do not mix kāf and qāf: kalem is written with ق, kitap with ك."
+        },
+        "tip": {
+          "body": "In Turkish ق and ك are usually split by vowel: kalem (قلم, back k) and kitap (كتاب, front k). Lām (ل) is the Turkish l: lâzım, leyl, kelâm. When it meets alif it takes a special shape (لا); you will see that in the Special forms section."
+        },
+        "quiz-forms": {
+          "title": "Your turn"
+        },
+        "compare": {
+          "title": "Zigzag, loop and stroke",
+          "body": "Kāf has a zigzag inside; qāf is a loop with two dots; lām is a plain tall stroke."
+        },
+        "anatomy": {
+          "title": "Inside words",
+          "body": "Kāf and lām in four words: kitap, mektep, leyl, cemâl."
+        },
+        "joining": {
+          "title": "Letters joining up",
+          "body": "Mīm, kāf, tā', bā' join in turn: مكتب."
+        },
+        "trace": {
+          "title": "Trace it",
+          "body": "Trace the body and the zigzag of kāf."
+        },
+        "quiz-find": {
+          "title": "Find the kāf"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    },
+    "mim-ha": {
+      "title": "Mīm and hā'",
+      "summary": "م ه: two rounded letters. Mīm is a small loop; hā' is a chameleon whose four forms look nothing alike.",
+      "goals": "You will recognise mīm (م) and hā' (ه) in all four forms.\nYou will see how hā' changes at the start, middle and end.\nYou will notice the difference between a final ه and ة.",
+      "recap": "Mīm is a small dotless loop; hā' is a letter whose four forms look nothing alike. Trap: the medial hā' is an \"eye\" shape and is easy to miss. Memory hook: ة with two dots is the \"tied tā'\", not hā'.",
+      "blocks": {
+        "intro": {
+          "title": "Small round letters",
+          "body": "Mīm has a small loop at the start and middle and a tail at the end and isolated; it has no dots. Hā' is the boldest shape-shifter: a loop isolated and final, a half-loop initial, and a little two-lobed \"eyes\" shape medially (ـهـ).\n\nThese two come late in the alphabet but appear everywhere: maktab, madrasa, hilāl, wajh."
+        },
+        "tip": {
+          "body": "At the end of a word hā' (ه) is easily confused with tā' marbūṭa (ة): ة has two dots above. We return to this difference in the Special forms section."
+        },
+        "quiz-forms": {
+          "title": "Your turn"
+        },
+        "compare": {
+          "title": "The loop family",
+          "body": "Don't confuse the letters with little loops: mīm (no dots), wāw (tail, joins right only), fā' (one dot), qāf (two dots)."
+        },
+        "anatomy": {
+          "title": "Inside words",
+          "body": "Mīm and hā' in four situations: initial, medial, final, isolated."
+        },
+        "joining": {
+          "title": "Watch them join",
+          "body": "Hā' takes its \"eyes\" shape in the middle: مشهور."
+        },
+        "trace": {
+          "title": "Trace it",
+          "body": "Trace the four forms of hā' in turn."
+        },
+        "quiz-find": {
+          "title": "Find the hā'"
+        },
+        "quiz-predict": {
+          "title": "Which form?"
+        }
+      }
+    }
+  }
+}

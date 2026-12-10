@@ -1,0 +1,79 @@
+# CHANGELOGS
+
+All notable changes, newest first. Each entry: date, author role, what changed and why.
+See [PLAN.md](PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conventions.
+
+## 2026-12-10
+
+### Coordinator — Repository
+- Initialised git (`main`) and published to GitHub; replaced the create-next-app README with a project README; `.gitignore` now also ignores `.claude/settings.local.json`.
+
+## 2026-12-05
+
+### Coordinator — Phase 3: curriculum for comprehension
+- **CURRICULUM.md** (new): audit of v1, eight teaching principles (one goal per lesson, ≤ 3 new letters, example before rule, learn → check → practise, vowels from day one, Turkish terms first, goals + recap, never block), lesson anatomy and the recommended learning path. Linked from AGENTS.md.
+- **Step-by-step lesson player** (`features/lesson/player/*`, `lesson-view.tsx`): goals card, one block per step (tips ride along), every activity its own step with "Skip for now", segmented clickable progress, recap step with skipped-exercise jump buttons and automatic completion. Visited steps stay mounted so activity state survives Back. Replaces the long `whileInView` scroll.
+- **Schema**: `minutes` removed from section JSON — durations are computed from blocks (`estimateLessonMinutes`, `BLOCK_MINUTES` in `config/learning.ts`); `SectionMeta.recommendedAfter` soft prerequisites; validator requires `goals` (2–3 lines) and `recap` for every lesson and checks `recommendedAfter` ids.
+- **Path hints**: `SectionPathHint` on section cards and section pages (start here / recommended after / start any time); home hero button is now "Start the first lesson" or "Continue where you left off" (`useNextLesson`).
+- Section titles/descriptions: vowels → "Vowel marks in depth", script basics mentions the first vowel marks, numbers and phrases describe their new lessons.
+- **Fix**: wrong answers crashed every multiple-choice activity and find-letter ("Only two keyframes currently supported with spring") — new `Shake` motion token runs the shake as a tween via a per-property transition.
+- **Fix**: activity keyboard shortcuts (number keys, Enter) listened on `window`, so every mounted activity reacted at once — in the old long scroll one key press answered all activities on the page. `ActivityActiveContext` now limits shortcuts to the visible step; focus moves into the new step after Continue so Enter cannot hit "Skip for now".
+- **Fix**: `diacritic-match` decoys came from every mark (tanwin appeared in the first-vowels lesson); decoys now come from the lesson's own letters × marks, widening only when too few.
+
+### Agent A — Alphabet sections reworked
+- script-basics: new `first-vowels` (üstün, esre, ötre on ب ت ن + diacritic-match); lesson 1 ends on find-letter instead of word-builder; `four-forms` concrete-first on ب; `first-words` uses the vowel marks and only taught letters.
+- letter-families split to ≤ 3 new letters: `dal-dhal`, `ra-zay-waw`, `sin-shin`, `sad-dad`, `tta-zza`, `ayn-ghayn`, `fa-qaf`, `kaf-lam` (old ids removed). special-forms: `hamza-and-seats` (ء أ إ) + new `hamza-on-waw-ya` (ؤ ئ).
+- Every lesson: goals + recap (tr/en), interleaved activities, ≤ 12 blocks, Turkish-first terms ("rasm" dropped).
+
+### Agent B — Reading sections reworked
+- Every lesson in vowels, sun-moon, numbers, reading-practice, survival-phrases: goals + recap (tr/en), interleaved activities, Turkish-first titles (üstün/esre/ötre, cezm).
+- `vowels/short-vowels` rewritten as a deepening lesson (thick-letter vowel colour, syllable drill, guessing unvowelled text); new word `r-kataba`.
+- Splits: `numbers/prices-and-phones` → + `phones-and-plates`; `survival-phrases/shopping-and-taxi` → + `at-the-restaurant`. Phrases intro says the section can be started on day one.
+
+## 2026-12-04
+
+### Coordinator — Phase 2 integration & QA
+- `PromptCard` gained a `label` prop rendered in normal flow; diacritic-match, number-match, phrase-match and listen-pick use it instead of an absolutely positioned caption that tall harakat (e.g. the fatha on ضَ) overlapped.
+- `sun-moon-sort`: while answering, the prompt shows the bare spelling and hides audio + transliteration — the shadda, "en-nûr"-style transliteration and speech all revealed the answer.
+- `ShapedWord`: clusters are grouped per word inside `nowrap` spans, so lines break only between words (large scales wrapped mid-word before).
+- `globals.css`: added the custom state variants radix-nova components expect (`data-open`, `data-closed`, `data-checked`, `data-unchecked`, `data-active`, `data-popup-open`, `data-horizontal`, `data-vertical`) — Tabs/Accordion/Toggle layouts were unstyled without them.
+- `globals.css` + `ArabicText`: new `text-arabic-giant` size (13rem) for the home showcase; `cn()` now uses `extendTailwindMerge` so `text-arabic-*` sizes are not dropped when combined with form colours.
+- `MixedText` (`components/arabic/mixed-text.tsx`): Arabic runs inside Turkish/English prose get `lang="ar" dir="rtl"` isolation.
+- Activities generate questions only after hydration (`useActivitySession` exposes `isReady`, `selectedAnswer`; `ActivitySkeleton` meanwhile) — fixes SSR hydration mismatches from random questions.
+- Build: `tsconfig.check.json` (typecheck) and `tsconfig.build.json` (`typescript.tsconfigPath`) avoid duplicate `.next/dev` vs `.next/types` declarations; `fallbackLng: false` keeps page data under 128 kB (en pages were shipping the tr fallback); localized `src/pages/500.tsx` fixes `NO_I18NEXT_INSTANCE` during prerender.
+- DESIGN.md: documented the state variants (§6.1), the `PromptCard` `label` rule and per-word wrapping.
+- QA: `pnpm check`, `pnpm validate:strict` (37 letters, 327 words, 39 lessons) and `pnpm build` (204 pages) green; all 11 activities exercised in the browser; Amiri + Noto Naskh connected forms checked; progress persistence, smart review and 375px layouts (home, lesson, activity, explorer) verified.
+
+### Agent D — Explorer, blocks & glyphs
+- `GlyphStroke` (opentype.js outline → stroke-draw → fill, replay, loading fallback, "shape, not stroke order" label) and `TracePad` (pointer drawing over a guide glyph; coverage + overshoot scoring on a sample grid; undo/clear/check/hint). Shared geometry in `lib/glyph/outline-geometry.ts`.
+- Lesson blocks: `letter-spotlight`, `letter-compare`, `forms-table`, `word-anatomy`, `joining-demo`, `glyph-trace`, `diacritic-spotlight`, `number-grid`, `phrase-list`, `word-list` (placeholder block removed).
+- Alphabet explorer `/alphabet` (grid, family / non-connector / sun-moon filters, "show all in form X") and letter pages `/alphabet/[letterId]` (glyph animation, forms, examples in words, family, prev/next). `alphabet` locale (tr + en).
+
+### Agent C — Activities & practice
+- Ten new activities on the shared shell: `letter-recognize`, `find-letter`, `word-builder`, `position-predict`, `diacritic-match`, `sun-moon-sort`, `number-match`, `phrase-match`, `listen-pick` (transliteration fallback without an Arabic voice), `trace` (wraps `TracePad`).
+- Adaptive picking via `masteryWeight`, similar-first distractors via `pickDistractors`, difficulty levels.
+- Practice hub `/practice` (smart review of the weakest items) and `/practice/[activityType]` (configurable letter sets, rounds, difficulty). `activities` + `practice` locales (tr + en).
+
+### Agent B — Reading content
+- `diacritics.json` (13), `numbers.json` (33, Eastern digits), `phrases.json` (92, 8 categories, MSA/Gulf register, reply pairs), `words/reading.json` (150 words, `r-` ids) + locales.
+- Sections `vowels` (5), `sun-moon` (4), `numbers` (4), `reading-practice` (4), `survival-phrases` (5).
+- Flagged for native-speaker review: Gulf spellings (شلونك، شخبارك، وايد، أبغي), register tags, hand-vowelled numbers 11–19.
+
+### Agent A — Alphabet content
+- `letters` locale for all 37 letters (sound, Turkish hint, tip, mnemonic; tr + en) and validator-clean `examples` for every core letter × position, Turkish cognates preferred.
+- `words/alphabet.json` (177 words) + locale; sections `script-basics` (5), `letter-families` (8), `special-forms` (4).
+- Flagged for native-speaker review: vowelling of حُمُّص / أَرُزّ, rare example words (حِفَاظ، أَخْذ، مَلْجَأ، أَئِمَّة), etymology notes.
+
+### Coordinator — Phase 0 foundation
+- Scaffolded Next.js 16 (Pages Router, TypeScript, Tailwind v4 via Turbopack loader, ESLint) with pnpm.
+- Added next-i18next v16 (`next-i18next/pages`), locales `tr` (default) + `en`, `loadTranslations` helper.
+- Initialised shadcn/ui (radix-nova) and added base components; components import `cn` from `@/lib/utils`.
+- Design system: OKLCH tokens, positional-form colour code, section accents, Arabic type scale, dark mode, motion tokens (`DESIGN.md`, `globals.css`, `config/motion.ts`).
+- Content contract (`src/types/content.ts`) and typed loaders; `letters.json` generated from Unicode data (37 letters incl. hamza seats, ة, ى, لا).
+- Arabic shaping engine (`lib/arabic/shaping.ts`): joining-based positional forms, ZWJ rendering, lam-alif clusters, presentation-form lookup.
+- Zustand stores: settings (harakat, transliteration, colours, font, scale, sound) and progress (Leitner mastery, activities, lessons, study days) with SSR-safe hydration.
+- App shell (header, mobile nav, locale switcher, theme toggle, settings sheet, footer, 404) and pages: home with animated forms showcase, `/learn`, section and lesson pages, `/progress`.
+- Lesson renderer with block/activity registries; activity shell + adaptive question picking; reference activity `form-identify`; blocks `intro`, `tip`.
+- Glyph outline loader (opentype.js + Amiri WOFF) and `GlyphStroke`/`TracePad` placeholders.
+- Content validator (`pnpm validate:content`) checking locale parity, example-word positions, ids and vowel stripping.
+- Docs: AGENTS.md, PLAN.md, DESIGN.md, CHANGELOGS.md.

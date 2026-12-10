@@ -1,0 +1,67 @@
+{
+  "fatha": {
+    "name": "Fatha (üstün) — َ",
+    "description": "A small slanted stroke above a letter. It adds a short \"a\" after the consonant: بَ = ba.",
+    "turkishHint": "Ottoman Turkish calls it \"üstün\" (above)."
+  },
+  "kasra": {
+    "name": "Kasra (esre) — ِ",
+    "description": "A slanted stroke below the letter. It gives a short \"i\": بِ = bi.",
+    "turkishHint": "Ottoman \"esre\" (below)."
+  },
+  "damma": {
+    "name": "Damma (ötre) — ُ",
+    "description": "A tiny curled و above the letter. It gives a short \"u\": بُ = bu.",
+    "turkishHint": "Ottoman \"ötre\"."
+  },
+  "sukun": {
+    "name": "Sukūn (jazm) — ْ",
+    "description": "A small circle above the letter. It says \"no vowel here\": the consonant is closed or joins the next one: بْ = b.",
+    "turkishHint": "Ottoman \"cezm\"."
+  },
+  "shadda": {
+    "name": "Shadda — ّ",
+    "description": "A small \"w\" shape above the letter. It doubles the consonant, and usually carries a vowel as well: بَّ = bba.",
+    "turkishHint": "Think of the double consonant in \"muallim\" or \"hakkı\"."
+  },
+  "tanwin-fath": {
+    "name": "Tanwīn (double fatha) — ً",
+    "description": "Double fatha at the end of a word: \"-an\". Usually written with an alif (بًا). It marks indefiniteness and adverbs: شُكْرًا = shukran (thanks).",
+    "turkishHint": "Turkish adverbs in -en/-an (aslen, tamamen) come from this ending."
+  },
+  "tanwin-kasr": {
+    "name": "Tanwīn (double kasra) — ٍ",
+    "description": "Double kasra at the end of a word: \"-in\". Marks an indefinite noun in the genitive: بَيْتٍ = baytin.",
+    "turkishHint": "You will rarely see it in everyday text."
+  },
+  "tanwin-damm": {
+    "name": "Tanwīn (double damma) — ٌ",
+    "description": "Double damma at the end of a word: \"-un\". Marks an indefinite subject: بَيْتٌ = baytun.",
+    "turkishHint": "Common in dictionaries and the Qur'an, not in daily writing."
+  },
+  "madda": {
+    "name": "Madda — ٓ",
+    "description": "The wave above alif: hamza + long ā in one sign. At the start of a word آ = ā: آسِف (āsif, sorry).",
+    "turkishHint": "Think of it as a long ā with a glottal stop in front."
+  },
+  "dagger-alif": {
+    "name": "Dagger alif — ٰ",
+    "description": "A short vertical stroke above a letter marking an unwritten long ā. هٰذَا = hādhā (this), اللّٰه = Allāh.",
+    "turkishHint": "Only in a few words: hādhā, dhālika, Allāh, lākin… learn them as sight words."
+  },
+  "long-a": {
+    "name": "Long ā — ا",
+    "description": "Alif after a letter with fatha gives a long ā: بَا = bā.",
+    "turkishHint": "Like the circumflex â in Turkish."
+  },
+  "long-i": {
+    "name": "Long ī — ي",
+    "description": "Ya after kasra gives a long ī: بِي = bī. It keeps its two dots below.",
+    "turkishHint": "Like the Turkish suffix -î."
+  },
+  "long-u": {
+    "name": "Long ū — و",
+    "description": "Waw after damma gives a long ū: بُو = bū.",
+    "turkishHint": "Like Turkish \"nûr\"."
+  }
+}

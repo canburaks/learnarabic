@@ -1,0 +1,145 @@
+{
+  "progress": {
+    "counter": "{{current}} / {{total}}"
+  },
+  "feedback": {
+    "correct": "Doğru!",
+    "incorrect": "Tam değil."
+  },
+  "actions": {
+    "continue": "Devam",
+    "finish": "Bitir",
+    "restart": "Yeniden dene",
+    "check": "Kontrol et",
+    "skip": "Geç",
+    "undo": "Geri al",
+    "clear": "Temizle"
+  },
+  "keys": {
+    "enter": "Enter"
+  },
+  "summary": {
+    "score": "{{correct}} / {{total}}",
+    "perfect": "Kusursuz! Bu harfleri artık tanıyorsun.",
+    "good": "Çok iyi. Zorlandığın harfler bir sonraki turda daha sık gelecek.",
+    "retry": "Bir tur daha deneyelim; tekrar en iyi öğretmendir."
+  },
+  "empty": {
+    "title": "Burada henüz soru yok",
+    "description": "Bu alıştırma için uygun içerik bulunamadı. Başka bir harf seti dene ya da daha sonra tekrar bak."
+  },
+  "register": {
+    "msa": "Standart Arapça",
+    "gulf": "Körfez",
+    "both": "Her ikisi"
+  },
+  "letterRecognize": {
+    "isLetter": "Bu harf: {{letter}}."
+  },
+  "findLetter": {
+    "found": "{{found}} / {{total}} bulundu",
+    "reveal": "{{letter}} harfi bu kelimede {{count}} kez geçiyor."
+  },
+  "wordBuilder": {
+    "meaningLabel": "Anlamı",
+    "emptyHint": "Harflere dokun; kelime burada birleşsin.",
+    "answerIs": "Doğrusu:"
+  },
+  "positionPredict": {
+    "ask": "Boş yerde {{letter}} harfi hangi biçimde yazılır?",
+    "reveal": "Burada {{letter}} harfi \"{{position}}\" biçiminde."
+  },
+  "diacriticMatch": {
+    "askSound": "Bu hece nasıl okunur?",
+    "askSyllable": "Bu sesi hangi hece verir?"
+  },
+  "sunMoon": {
+    "sun": "Güneş harfi",
+    "moon": "Ay harfi",
+    "sunHint": "Lâm okunmaz, harf ikilenir",
+    "moonHint": "Lâm okunur",
+    "isSun": "{{letter}} bir güneş (şemsî) harfidir.",
+    "isMoon": "{{letter}} bir ay (kamerî) harfidir.",
+    "explainSun": "ال'deki lâm okunmaz; {{letter}} harfi şeddeyle ikilenir.",
+    "explainMoon": "ال'deki lâm olduğu gibi okunur."
+  },
+  "numberMatch": {
+    "ask": {
+      "digits-to-value": "Bu rakam kaçı gösteriyor?",
+      "digits-to-word": "Bu rakamın Arapça adı hangisi?",
+      "word-to-digits": "Bu sayı adı hangi rakam?",
+      "value-to-digits": "Bu sayının Arapça rakamı hangisi?"
+    }
+  },
+  "phraseMatch": {
+    "askMeaning": "Bu ifade ne anlama geliyor?",
+    "askReply": "Hangisi doğru cevap?"
+  },
+  "listenPick": {
+    "askAudio": "Dinle, doğru yazılışı seç",
+    "askText": "Okunuşa bak, doğru yazılışı seç",
+    "play": "Dinle",
+    "showHint": "Okunuşu göster"
+  },
+  "trace": {
+    "ask": "{{letter}} harfinin \"{{position}}\" biçimini çiz.",
+    "coverage": "Çizimin şekli %{{percent}} kapladı."
+  },
+  "types": {
+    "form-identify": {
+      "title": "Biçimi tanı",
+      "instruction": "Bu harf hangi biçimde yazılmış?",
+      "description": "Yalın, baş, orta ya da son: harfin hangi biçimde olduğunu bul."
+    },
+    "letter-recognize": {
+      "title": "Harfi tanı",
+      "instruction": "Bu harfin adı nedir?",
+      "description": "Farklı biçimlerde gördüğün harfin adını seç; benzer harfler seni şaşırtmaya çalışır."
+    },
+    "find-letter": {
+      "title": "Harfi bul",
+      "instruction": "Kelimede bu harfin geçtiği her yere dokun.",
+      "description": "Kelimelerin içinde saklanan harfi yakala, hangi biçimde olursa olsun."
+    },
+    "word-builder": {
+      "title": "Kelime kur",
+      "instruction": "Harflere sırayla dokun, kelimeyi oluştur.",
+      "description": "Ayrı harfleri sırayla seç ve kelimenin gözünün önünde birleşmesini izle."
+    },
+    "position-predict": {
+      "title": "Biçimi tahmin et",
+      "instruction": "Boş yerdeki harf bu kelimede hangi biçimi alır?",
+      "description": "Kelimede gizlenen harfin o konumdaki biçimini tahmin et."
+    },
+    "diacritic-match": {
+      "title": "Hareke eşleştir",
+      "instruction": "Harf ve harekeyi birlikte oku.",
+      "description": "Fetha, kesra, damme ve diğer işaretlerle hecelerin sesini eşleştir."
+    },
+    "sun-moon-sort": {
+      "title": "Güneş ve ay",
+      "instruction": "Kelime güneş harfiyle mi, ay harfiyle mi başlıyor?",
+      "description": "ال'den sonra gelen harfe bak: lâm okunuyor mu, yoksa yutuluyor mu?"
+    },
+    "number-match": {
+      "title": "Sayı eşleştir",
+      "instruction": "Doğru eşleşmeyi seç.",
+      "description": "Arapça rakamlar, bildiğin rakamlar ve sayı adları arasında gidip gel."
+    },
+    "phrase-match": {
+      "title": "İfade eşleştir",
+      "instruction": "İfadenin anlamını ya da cevabını bul.",
+      "description": "Günlük ifadeleri anlamlarıyla ve doğru cevaplarıyla eşleştir; Körfez ve standart Arapça işaretli."
+    },
+    "listen-pick": {
+      "title": "Dinle ve seç",
+      "instruction": "Duyduğunu doğru yazılışla eşleştir.",
+      "description": "Sesi dinle ve Arapça yazılışını seç. Ses yoksa okunuş yazısı yardımcı olur."
+    },
+    "trace": {
+      "title": "Harfi çiz",
+      "instruction": "Harfin üzerinden kendi elinle geç.",
+      "description": "Rehber çizginin üzerinden harfi çiz; kapladığın alan puanlanır."
+    }
+  }
+}

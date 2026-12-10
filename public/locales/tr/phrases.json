@@ -1,0 +1,438 @@
+{
+  "salam-alaykum": {
+    "meaning": "Selâmün aleyküm (merhaba)",
+    "translit": "es-selâmü aleyküm",
+    "usage": "Her yerde, her kesime, gün boyu söylenir. Türkçedeki \"selamün aleyküm\" ile aynı."
+  },
+  "wa-alaykum-salam": {
+    "meaning": "Aleykümselâm (karşılık)",
+    "translit": "ve aleykümü's-selâm",
+    "usage": "Selamın standart cevabı."
+  },
+  "marhaba": {
+    "meaning": "Merhaba",
+    "translit": "merhaben",
+    "usage": "Türkçedeki \"merhaba\" ile aynı kelime; gayriresmî ve her yerde işe yarar."
+  },
+  "marhabtayn": {
+    "meaning": "Merhaba (iki kat)! (cevap)",
+    "translit": "merhabteyn",
+    "usage": "Körfez ve Şam'da \"merhaba\" cevabı olarak, \"sana iki kat merhaba\"."
+  },
+  "ahlan-wa-sahlan": {
+    "meaning": "Hoş geldin",
+    "translit": "ehlen ve sehlen",
+    "usage": "Misafiri karşılarken ya da mağazaya girişte."
+  },
+  "ahlan-bik": {
+    "meaning": "Hoş bulduk / sana da merhaba",
+    "translit": "ehlen bik",
+    "usage": "Hoş geldin'e cevap."
+  },
+  "sabah-khayr": {
+    "meaning": "Günaydın",
+    "translit": "sabâhu'l-hayr",
+    "usage": "Öğleye kadar."
+  },
+  "sabah-nur": {
+    "meaning": "Günaydın (cevap, \"ışıklı sabahlar\")",
+    "translit": "sabâhu'n-nûr",
+    "usage": "Cevap geleneksel olarak daha güzel bir ifadeyle verilir."
+  },
+  "masa-khayr": {
+    "meaning": "İyi akşamlar",
+    "translit": "mesâ'ü'l-hayr",
+    "usage": "Öğleden sonra ve akşam."
+  },
+  "masa-nur": {
+    "meaning": "İyi akşamlar (cevap)",
+    "translit": "mesâ'ü'n-nûr"
+  },
+  "kayf-halak": {
+    "meaning": "Nasılsın?",
+    "translit": "keyfe hâlük",
+    "usage": "Standart Arapçada. Kadına: kayfa ḥāluki (كيف حالك)."
+  },
+  "alhamdulillah": {
+    "meaning": "Elhamdülillah (iyiyim)",
+    "translit": "el-hamdü lillâh",
+    "usage": "\"Nasılsın?\" sorusunun en yaygın cevabı; Türkçedeki kullanımla aynı."
+  },
+  "shlonak": {
+    "meaning": "Nasılsın? (Körfez)",
+    "translit": "şlonek",
+    "usage": "Erkeğe: shlōnak, kadına: shlōnich. Körfezde en çok duyacağın selam."
+  },
+  "shakhbarak": {
+    "meaning": "Ne haber? (Körfez)",
+    "translit": "şahbârek",
+    "usage": "Samimi, arkadaşça."
+  },
+  "zayn-alhamdulillah": {
+    "meaning": "İyiyim, şükür",
+    "translit": "zeyn, el-hamdü lillâh",
+    "usage": "Körfezde \"zayn\" = iyi."
+  },
+  "ma-salama": {
+    "meaning": "Hoşça kal / güle güle",
+    "translit": "ma'a's-selâme",
+    "usage": "Ayrılırken, \"selametle\"."
+  },
+  "fi-aman-allah": {
+    "meaning": "Allah'a emanet (cevap)",
+    "translit": "fî emâni'llâh"
+  },
+  "ma-ismak": {
+    "meaning": "Adın ne?",
+    "translit": "mâsmük",
+    "usage": "Kadına: mā smuki."
+  },
+  "tasharrafna": {
+    "meaning": "Memnun oldum",
+    "translit": "teşerrafnâ",
+    "usage": "Tanışırken; \"şereflendik\"."
+  },
+  "min-ayn-anta": {
+    "meaning": "Nerelisin?",
+    "translit": "min eyne ente"
+  },
+  "ana-min-turkiya": {
+    "meaning": "Türkiye'denim",
+    "translit": "ene min Türkiyâ",
+    "usage": "BAE'de Türklere karşı genelde sıcak bir ilgi vardır."
+  },
+  "atakallam-qalilan": {
+    "meaning": "Biraz Arapça konuşuyorum",
+    "translit": "etekellemü'l-arabiyye kalîlen",
+    "usage": "Çaba göstermek çok takdir edilir."
+  },
+  "hal-tatakallam-inglizi": {
+    "meaning": "İngilizce konuşuyor musun?",
+    "translit": "hel tetekellemü'l-inglîziyye",
+    "usage": "Abu Dabi'de çoğu yerde İngilizce yeterlidir."
+  },
+  "al-jaw-har": {
+    "meaning": "Hava sıcak",
+    "translit": "el-cevvü hâr",
+    "usage": "Yazın en sık açılan sohbet konusu."
+  },
+  "wayed": {
+    "meaning": "çok",
+    "translit": "vâyid",
+    "usage": "Körfez lehçesi: \"wayed hilu\" = çok güzel."
+  },
+  "shukran": {
+    "meaning": "Teşekkürler",
+    "translit": "şükran",
+    "usage": "Her yerde. Daha kibar: shukran jazīlan."
+  },
+  "afwan": {
+    "meaning": "Rica ederim / Pardon",
+    "translit": "afven",
+    "usage": "Hem \"rica ederim\" hem \"affedersiniz\"."
+  },
+  "shukran-wayed": {
+    "meaning": "Çok teşekkürler (Körfez)",
+    "translit": "şükran vâyid",
+    "usage": "Hem MSA'daki \"shukran\" hem Körfezdeki \"wāyid\" bir arada."
+  },
+  "mashkur": {
+    "meaning": "Sağ ol / teşekkürler",
+    "translit": "meşkûr",
+    "usage": "Körfezde günlük, samimi \"sağ ol\"."
+  },
+  "min-fadlak": {
+    "meaning": "Lütfen",
+    "translit": "min fadlik",
+    "usage": "Kadına: min faḍlik."
+  },
+  "law-samaht": {
+    "meaning": "Lütfen / Affedersiniz",
+    "translit": "lev semahtî",
+    "usage": "Günlük konuşmada \"min fadlak\" yerine çok kullanılır."
+  },
+  "tafaddal": {
+    "meaning": "Buyurun",
+    "translit": "tefaddal",
+    "usage": "Bir şey ikram ederken ya da yol verirken."
+  },
+  "asif": {
+    "meaning": "Özür dilerim",
+    "translit": "âsif",
+    "usage": "Kadın söylerse: āsifa (آسفة)."
+  },
+  "la-bas": {
+    "meaning": "Önemli değil / sorun yok",
+    "translit": "lâ be's"
+  },
+  "ma-fi-mushkila": {
+    "meaning": "Sorun yok",
+    "translit": "mâ fî müşkile",
+    "usage": "Konuşma dilinde \"mafi mushkila\"."
+  },
+  "inshallah": {
+    "meaning": "İnşallah",
+    "translit": "in şâe'llâh",
+    "usage": "Gelecek hakkında konuşurken; BAE'de her gün onlarca kez duyarsın. Bazen \"belki\" anlamına gelir."
+  },
+  "mashallah": {
+    "meaning": "Maşallah",
+    "translit": "mâ şâe'llâh",
+    "usage": "Güzel bir şeyi överken."
+  },
+  "yalla": {
+    "meaning": "Haydi!",
+    "translit": "yallâ",
+    "usage": "Haydi, tamam, hadi gidelim."
+  },
+  "khalas": {
+    "meaning": "Tamam, bitti",
+    "translit": "halâs",
+    "usage": "Körfezde çok kullanılır: \"bitti, yeter, tamam\"."
+  },
+  "naam": {
+    "meaning": "Evet",
+    "translit": "ne'am"
+  },
+  "la": {
+    "meaning": "Hayır",
+    "translit": "lâ"
+  },
+  "zayn": {
+    "meaning": "İyi, tamam",
+    "translit": "zeyn",
+    "usage": "Körfezde \"tamam, iyi\"; MSA'da jayyid."
+  },
+  "tamam": {
+    "meaning": "Tamam",
+    "translit": "temâm",
+    "usage": "Türkçedeki \"tamam\" buradan gelir."
+  },
+  "indi-ijtima": {
+    "meaning": "Toplantım var",
+    "translit": "indî ictimâ'",
+    "usage": "İş yerinde en sık duyacağın cümlelerden."
+  },
+  "hadha-zamili": {
+    "meaning": "Bu benim iş arkadaşım",
+    "translit": "hâzâ zemîlî",
+    "usage": "Kadın için: hādhihi zamīlatī."
+  },
+  "ana-aamal-fi-sharika": {
+    "meaning": "Bir şirkette çalışıyorum",
+    "translit": "ene a'melü fî şirke"
+  },
+  "ayna-maktab-mudir": {
+    "meaning": "Müdürün ofisi nerede?",
+    "translit": "eyne mektebü'l-müdîr"
+  },
+  "kam-as-saa": {
+    "meaning": "Saat kaç?",
+    "translit": "keme's-sâ'a"
+  },
+  "ana-fi-tariq": {
+    "meaning": "Yoldayım",
+    "translit": "ene fî't-tarîk",
+    "usage": "Geç kalırken iyi bir cümle."
+  },
+  "ma-fahimt": {
+    "meaning": "Anlamadım",
+    "translit": "mâ fehimt"
+  },
+  "mumkin-tiid": {
+    "meaning": "Tekrar eder misin?",
+    "translit": "mümkin tu'îd",
+    "usage": "Konuşma dilinde; resmî Arapçada \"hal yumkinuka al-iʿāda\"."
+  },
+  "yamin": {
+    "meaning": "sağ",
+    "translit": "yemîn",
+    "usage": "Taksiciye: \"ʿala l-yamīn\" (sağa)."
+  },
+  "yasar": {
+    "meaning": "sol",
+    "translit": "yesâr"
+  },
+  "ala-tul": {
+    "meaning": "Dümdüz devam",
+    "translit": "alâ tûl",
+    "usage": "Gündelik konuşma; \"mustaqīm\" standart Arapça."
+  },
+  "dughri": {
+    "meaning": "Doğru, dümdüz (Körfez)",
+    "translit": "dugrî",
+    "usage": "Türkçe \"doğru\"dan Körfez Arapçasına geçmiş bir sözcüktür."
+  },
+  "ayna-al-matar": {
+    "meaning": "Havalimanı nerede?",
+    "translit": "eynel matâr"
+  },
+  "ayna-al-hammam": {
+    "meaning": "Tuvalet nerede?",
+    "translit": "eynel hammâm"
+  },
+  "khudhni-al-matar": {
+    "meaning": "Beni havalimanına götür",
+    "translit": "huzni ilel matâr",
+    "usage": "Taksiye binince."
+  },
+  "hina-min-fadlak": {
+    "meaning": "Burada, lütfen (dur)",
+    "translit": "hunâ min fadlik",
+    "usage": "Taksiden inerken."
+  },
+  "shaghghil-addad": {
+    "meaning": "Taksimetreyi aç",
+    "translit": "şaggılel addâd",
+    "usage": "BAE'de taksilerin taksimetresi vardır."
+  },
+  "hal-huwa-qarib": {
+    "meaning": "Yakın mı?",
+    "translit": "hel hüve karîb"
+  },
+  "bikam-hatha": {
+    "meaning": "Bu kaça?",
+    "translit": "bikem hâzâ",
+    "usage": "Fiyat sorarken en pratik kalıp."
+  },
+  "kam-as-sir": {
+    "meaning": "Fiyat nedir?",
+    "translit": "keme's-si'r",
+    "usage": "Daha resmî; \"bikam\" konuşmada daha doğal."
+  },
+  "ghali-jiddan": {
+    "meaning": "Çok pahalı",
+    "translit": "gâlî ciddan"
+  },
+  "mumkin-khasm": {
+    "meaning": "İndirim olur mu?",
+    "translit": "mümkin hasm",
+    "usage": "Çarşılarda pazarlık edilebilir; AVM'de genelde sabit fiyat."
+  },
+  "uridu-hadha": {
+    "meaning": "Bunu istiyorum",
+    "translit": "urîdü hâzâ"
+  },
+  "abghi-hadha": {
+    "meaning": "Bunu istiyorum (Körfez)",
+    "translit": "ebgî hâzâ",
+    "usage": "Körfez lehçesinde \"istemek\": abghī."
+  },
+  "bas-ashuf": {
+    "meaning": "Sadece bakıyorum",
+    "translit": "bes eşûf",
+    "usage": "Satış elemanına."
+  },
+  "taqbal-bitaqa": {
+    "meaning": "Kart kabul ediyor musunuz?",
+    "translit": "hel tekbelûne'l-bitâka",
+    "usage": "AVM'lerde ve çoğu yerde kart geçer."
+  },
+  "naqdan": {
+    "meaning": "Nakit",
+    "translit": "nakden",
+    "usage": "Türkçedeki \"nakit\" aynı kökten."
+  },
+  "uridu-qahwa": {
+    "meaning": "Kahve istiyorum",
+    "translit": "urîdü kahve",
+    "usage": "Körfezde kahve (gahwa) kardamomludur."
+  },
+  "ma-min-fadlak": {
+    "meaning": "Su lütfen",
+    "translit": "mâ' min fadlik"
+  },
+  "al-qaima": {
+    "meaning": "Menü lütfen",
+    "translit": "el-kâ'ime min fadlik"
+  },
+  "al-hisab": {
+    "meaning": "Hesap lütfen",
+    "translit": "el-hisâb lev semaht"
+  },
+  "bidun-sukkar": {
+    "meaning": "Şekersiz",
+    "translit": "bidûni sükker"
+  },
+  "bidun-lahm": {
+    "meaning": "Etsiz",
+    "translit": "bidûni lahm",
+    "usage": "Vejetaryen olarak sipariş verirken."
+  },
+  "hal-hadha-halal": {
+    "meaning": "Bu helal mi?",
+    "translit": "hel hâzâ halâl",
+    "usage": "BAE'de restoranların çoğu helaldir, ama domuz ürünleri belirli yerlerde satılır."
+  },
+  "ladhidh": {
+    "meaning": "Lezzetli",
+    "translit": "lezîz",
+    "usage": "Türkçedeki \"lezzet\" buradan."
+  },
+  "indi-hasasiyya": {
+    "meaning": "Alerjim var",
+    "translit": "indî hassâsiyye",
+    "usage": "Yiyecek siparişinde önemli."
+  },
+  "yakfi": {
+    "meaning": "Yeter, teşekkürler",
+    "translit": "yekfî, şükran",
+    "usage": "İkram edilen yemek için nazikçe \"yeter\"."
+  },
+  "musaada": {
+    "meaning": "Yardım!",
+    "translit": "musâ'ade",
+    "usage": "Yardım için bağırırken \"musāʿada\" ya da \"ʾaghīthūnī\"."
+  },
+  "sa-iduni": {
+    "meaning": "Bana yardım edin",
+    "translit": "sâ'idûnî"
+  },
+  "ana-bihaja-tabib": {
+    "meaning": "Doktora ihtiyacım var",
+    "translit": "ene bi-hâcetin ilâ tabîb"
+  },
+  "ayna-mustashfa": {
+    "meaning": "Hastane nerede?",
+    "translit": "eynel müstaşfâ"
+  },
+  "ittasil-isaaf": {
+    "meaning": "Ambulansı ara",
+    "translit": "ittasıl bil-is'âf",
+    "usage": "BAE'de ambulans: 998."
+  },
+  "ittasil-shurta": {
+    "meaning": "Polisi ara",
+    "translit": "ittasıl biş-şurta",
+    "usage": "BAE'de polis: 999."
+  },
+  "hariq": {
+    "meaning": "Yangın",
+    "translit": "harîk",
+    "usage": "BAE'de itfaiye: 997."
+  },
+  "khatar": {
+    "meaning": "Tehlike",
+    "translit": "hatar",
+    "usage": "Türkçe \"hatar\" (tehlike)."
+  },
+  "ana-maridh": {
+    "meaning": "Hastayım",
+    "translit": "ene merîd",
+    "usage": "Kadın söylerse: ana marīḍa."
+  },
+  "indi-alam": {
+    "meaning": "Ağrım var",
+    "translit": "indî elem",
+    "usage": "Türkçedeki \"elem\" ile aynı kelime."
+  },
+  "daa-hatifi": {
+    "meaning": "Telefonum kayboldu",
+    "translit": "dâ'a hâtifî"
+  },
+  "ana-taih": {
+    "meaning": "Kayboldum (yolumu şaşırdım)",
+    "translit": "ene tâ'ih",
+    "usage": "Kadın söylerse: ana tāʾiha."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "page": {
+    "title": "İlerlemen",
+    "description": "Tamamladığın dersler ve harf ustalığın. Veriler yalnızca bu tarayıcıda saklanır."
+  },
+  "stats": {
+    "lessons": "Tamamlanan ders",
+    "mastered": "Ustalaşılan öğe",
+    "accuracy": "Doğruluk",
+    "days": "Çalışılan gün"
+  },
+  "mastery": {
+    "title": "Harf ustalığı",
+    "description": "Renk ne kadar koyuysa o harfi o kadar iyi tanıyorsun. Bir harfe tıklayıp detayına git.",
+    "level": "%{{percent}} ustalık"
+  },
+  "reset": {
+    "trigger": "İlerlemeyi sıfırla",
+    "title": "Tüm ilerleme silinsin mi?",
+    "description": "Tamamlanan dersler ve ustalık kayıtları bu tarayıcıdan kalıcı olarak silinir. Bu işlem geri alınamaz.",
+    "cancel": "Vazgeç",
+    "confirm": "Evet, sıfırla"
+  }
+}

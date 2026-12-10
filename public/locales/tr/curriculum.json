@@ -1,0 +1,46 @@
+{
+  "page": {
+    "eyebrow": "Müfredat",
+    "title": "Tüm dersler",
+    "description": "Yazının mantığından Abu Dabi'de işine yarayacak ifadelere kadar sekiz bölüm."
+  },
+  "sections": {
+    "script-basics": {
+      "title": "Yazının temelleri",
+      "description": "Sağdan sola bitişik yazı, harflerin dört biçimi ve ilk ünlü işaretleri: üstün, esre, ötre."
+    },
+    "letter-families": {
+      "title": "Harf aileleri",
+      "description": "Aynı iskeleti paylaşan harfler: noktalar nasıl fark yaratır?"
+    },
+    "special-forms": {
+      "title": "Özel biçimler",
+      "description": "Hemze, te merbûta, elif maksûre ve lâm-elif bağı."
+    },
+    "vowels": {
+      "title": "Ünlü işaretleri derinlemesine",
+      "description": "Üstün, esre, ötre, cezm, şedde ve tenvin: kalın harflerde ses değişimi, hece hece okuma ve harekesiz yazıyı tahmin etme."
+    },
+    "sun-moon": {
+      "title": "Şemsî ve kamerî harfler",
+      "description": "\"el-\" takısı ve harf kaynaşması."
+    },
+    "numbers": {
+      "title": "Sayılar",
+      "description": "Rakamlar, 1–100, fiyatlar, telefon numaraları ve plakalar."
+    },
+    "reading-practice": {
+      "title": "Okuma pratiği",
+      "description": "Türkçeyle ortak kelimeler ve Abu Dabi tabelaları."
+    },
+    "survival-phrases": {
+      "title": "Günlük ifadeler",
+      "description": "Selamlaşma, nezaket, iş, taksi, alışveriş, restoran ve acil durumlar; okunuşlar Türkçe harflerle (MSA ve Körfez)."
+    }
+  },
+  "path": {
+    "start": "Buradan başla: diğer her şey bu bölüme dayanır.",
+    "after": "Önerilen: önce {{sections}}",
+    "anyTime": "İstediğin zaman başlayabilirsin: okunuş yazısıyla, alfabeyi bilmeden de olur."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "hero": {
+    "eyebrow": "Abu Dabi'ye hazırlık",
+    "title": "Arapça harfleri dört biçimiyle, adım adım öğren.",
+    "subtitle": "Her harf kelimedeki yerine göre şekil değiştirir. Burada her biçimi renkli olarak görür, kelimenin içinde bulur ve kendin yazarsın. Türkçedeki ortak kelimeler de işini kolaylaştırır.",
+    "ctaSecondary": "Alfabeyi keşfet",
+    "ctaStart": "İlk derse başla",
+    "ctaContinue": "Kaldığın yerden devam et",
+    "continueHint": "Sıradaki: {{section}}, {{number}}. ders"
+  },
+  "how": {
+    "title": "Nasıl çalışır?",
+    "steps": {
+      "see": {
+        "title": "Gör",
+        "body": "Her harfin yalın, baş, orta ve son biçimleri renk koduyla ve canlı yazım animasyonuyla gösterilir."
+      },
+      "compare": {
+        "title": "Karşılaştır",
+        "body": "Benzer harfleri yan yana koy, noktaların farkını gör, harfi gerçek kelimelerin içinde yakala."
+      },
+      "practice": {
+        "title": "Uygula",
+        "body": "Uyarlanabilir alıştırmalar zorlandığın harfleri daha sık sorar; ilerlemen tarayıcında saklanır."
+      }
+    }
+  },
+  "sections": {
+    "title": "Kurs bölümleri",
+    "subtitle": "Her bölüm bağımsızdır; istediğinden başlayabilirsin."
+  }
+}

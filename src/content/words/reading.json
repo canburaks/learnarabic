@@ -1,0 +1,1376 @@
+{
+  "words": [
+    {
+      "id": "r-ash-shams",
+      "ar": "الشمس",
+      "voweled": "اَلشَّمْس",
+      "tags": [
+        "sun-article",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-ash-shari",
+      "ar": "الشارع",
+      "voweled": "اَلشَّارِع",
+      "tags": [
+        "sun-article",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-as-suq",
+      "ar": "السوق",
+      "voweled": "اَلسُّوق",
+      "tags": [
+        "sun-article",
+        "place"
+      ]
+    },
+    {
+      "id": "r-at-taam",
+      "ar": "الطعام",
+      "voweled": "اَلطَّعَام",
+      "tags": [
+        "sun-article",
+        "food"
+      ]
+    },
+    {
+      "id": "r-an-nahr",
+      "ar": "النهر",
+      "voweled": "اَلنَّهْر",
+      "tags": [
+        "sun-article",
+        "place"
+      ]
+    },
+    {
+      "id": "r-ad-dar",
+      "ar": "الدار",
+      "voweled": "اَلدَّار",
+      "tags": [
+        "sun-article",
+        "place"
+      ]
+    },
+    {
+      "id": "r-ar-rajul",
+      "ar": "الرجل",
+      "voweled": "اَلرَّجُل",
+      "tags": [
+        "sun-article",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-at-tamr",
+      "ar": "التمر",
+      "voweled": "اَلتَّمْر",
+      "tags": [
+        "sun-article",
+        "food"
+      ]
+    },
+    {
+      "id": "r-as-sabah",
+      "ar": "الصباح",
+      "voweled": "اَلصَّبَاح",
+      "tags": [
+        "sun-article",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-al-layl",
+      "ar": "الليل",
+      "voweled": "اَللَّيْل",
+      "tags": [
+        "sun-article",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-ath-thalj",
+      "ar": "الثلج",
+      "voweled": "اَلثَّلْج",
+      "tags": [
+        "sun-article",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-adh-dhahab",
+      "ar": "الذهب",
+      "voweled": "اَلذَّهَب",
+      "tags": [
+        "sun-article",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-an-nur",
+      "ar": "النور",
+      "voweled": "اَلنُّور",
+      "tags": [
+        "sun-article",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-az-zayt",
+      "ar": "الزيت",
+      "voweled": "اَلزَّيْت",
+      "tags": [
+        "sun-article",
+        "food"
+      ]
+    },
+    {
+      "id": "r-ad-din",
+      "ar": "الدين",
+      "voweled": "اَلدِّين",
+      "tags": [
+        "sun-article",
+        "turkish-cognate"
+      ]
+    },
+    {
+      "id": "r-ash-shay",
+      "ar": "الشاي",
+      "voweled": "اَلشَّاي",
+      "tags": [
+        "sun-article",
+        "food"
+      ]
+    },
+    {
+      "id": "r-ash-shariqa",
+      "ar": "الشارقة",
+      "voweled": "اَلشَّارِقَة",
+      "tags": [
+        "sun-article",
+        "uae",
+        "place"
+      ]
+    },
+    {
+      "id": "r-al-qamar",
+      "ar": "القمر",
+      "voweled": "اَلْقَمَر",
+      "tags": [
+        "moon-article",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-al-kitab",
+      "ar": "الكتاب",
+      "voweled": "اَلْكِتَاب",
+      "tags": [
+        "moon-article",
+        "turkish-cognate"
+      ]
+    },
+    {
+      "id": "r-al-matar",
+      "ar": "المطار",
+      "voweled": "اَلْمَطَار",
+      "tags": [
+        "moon-article",
+        "sign",
+        "place"
+      ]
+    },
+    {
+      "id": "r-al-bahr",
+      "ar": "البحر",
+      "voweled": "اَلْبَحْر",
+      "tags": [
+        "moon-article",
+        "place"
+      ]
+    },
+    {
+      "id": "r-al-bab",
+      "ar": "الباب",
+      "voweled": "اَلْبَاب",
+      "tags": [
+        "moon-article",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-al-jamia",
+      "ar": "الجامعة",
+      "voweled": "اَلْجَامِعَة",
+      "tags": [
+        "moon-article",
+        "place",
+        "uae"
+      ]
+    },
+    {
+      "id": "r-al-funduq",
+      "ar": "الفندق",
+      "voweled": "اَلْفُنْدُق",
+      "tags": [
+        "moon-article",
+        "place",
+        "uae"
+      ]
+    },
+    {
+      "id": "r-al-ma",
+      "ar": "الماء",
+      "voweled": "اَلْمَاء",
+      "tags": [
+        "moon-article",
+        "food"
+      ]
+    },
+    {
+      "id": "r-al-amal",
+      "ar": "العمل",
+      "voweled": "اَلْعَمَل",
+      "tags": [
+        "moon-article",
+        "work"
+      ]
+    },
+    {
+      "id": "r-al-qahwa",
+      "ar": "القهوة",
+      "voweled": "اَلْقَهْوَة",
+      "tags": [
+        "moon-article",
+        "food"
+      ]
+    },
+    {
+      "id": "r-al-khubz",
+      "ar": "الخبز",
+      "voweled": "اَلْخُبْز",
+      "tags": [
+        "moon-article",
+        "food"
+      ]
+    },
+    {
+      "id": "r-al-halib",
+      "ar": "الحليب",
+      "voweled": "اَلْحَلِيب",
+      "tags": [
+        "moon-article",
+        "food"
+      ]
+    },
+    {
+      "id": "r-al-masjid",
+      "ar": "المسجد",
+      "voweled": "اَلْمَسْجِد",
+      "tags": [
+        "moon-article",
+        "place",
+        "uae"
+      ]
+    },
+    {
+      "id": "r-al-hatif",
+      "ar": "الهاتف",
+      "voweled": "اَلْهَاتِف",
+      "tags": [
+        "moon-article",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-al-bank",
+      "ar": "البنك",
+      "voweled": "اَلْبَنْك",
+      "tags": [
+        "moon-article",
+        "place"
+      ]
+    },
+    {
+      "id": "r-al-maktab",
+      "ar": "المكتب",
+      "voweled": "اَلْمَكْتَب",
+      "tags": [
+        "moon-article",
+        "place",
+        "work"
+      ]
+    },
+    {
+      "id": "r-al-walad",
+      "ar": "الولد",
+      "voweled": "اَلْوَلَد",
+      "tags": [
+        "moon-article",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-al-yawm",
+      "ar": "اليوم",
+      "voweled": "اَلْيَوْم",
+      "tags": [
+        "moon-article",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-al-ghurfa",
+      "ar": "الغرفة",
+      "voweled": "اَلْغُرْفَة",
+      "tags": [
+        "moon-article",
+        "place"
+      ]
+    },
+    {
+      "id": "r-al-ain",
+      "ar": "العين",
+      "voweled": "اَلْعَيْن",
+      "tags": [
+        "moon-article",
+        "uae",
+        "place"
+      ]
+    },
+    {
+      "id": "r-al-emarat",
+      "ar": "الإمارات",
+      "voweled": "اَلْإِمَارَات",
+      "tags": [
+        "moon-article",
+        "uae",
+        "place"
+      ]
+    },
+    {
+      "id": "r-madrasa",
+      "ar": "مدرسة",
+      "voweled": "مَدْرَسَة",
+      "tags": [
+        "turkish-cognate",
+        "place"
+      ]
+    },
+    {
+      "id": "r-masjid",
+      "ar": "مسجد",
+      "voweled": "مَسْجِد",
+      "tags": [
+        "turkish-cognate",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-jami",
+      "ar": "جامع",
+      "voweled": "جَامِع",
+      "tags": [
+        "turkish-cognate",
+        "place"
+      ]
+    },
+    {
+      "id": "r-saa",
+      "ar": "ساعة",
+      "voweled": "سَاعَة",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-hisab",
+      "ar": "حساب",
+      "voweled": "حِسَاب",
+      "tags": [
+        "turkish-cognate",
+        "everyday",
+        "food"
+      ]
+    },
+    {
+      "id": "r-dunya",
+      "ar": "دنيا",
+      "voweled": "دُنْيَا",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-fikr",
+      "ar": "فكر",
+      "voweled": "فِكْر",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-khabar",
+      "ar": "خبر",
+      "voweled": "خَبَر",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-qalb",
+      "ar": "قلب",
+      "voweled": "قَلْب",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-aql",
+      "ar": "عقل",
+      "voweled": "عَقْل",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-sabr",
+      "ar": "صبر",
+      "voweled": "صَبْر",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-shukr",
+      "ar": "شكر",
+      "voweled": "شُكْر",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-salam",
+      "ar": "سلام",
+      "voweled": "سَلَام",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-harf",
+      "ar": "حرف",
+      "voweled": "حَرْف",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-kalima",
+      "ar": "كلمة",
+      "voweled": "كَلِمَة",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-qahwa",
+      "ar": "قهوة",
+      "voweled": "قَهْوَة",
+      "tags": [
+        "turkish-cognate",
+        "food",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-sabab",
+      "ar": "سبب",
+      "voweled": "سَبَب",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-hal",
+      "ar": "حال",
+      "voweled": "حَال",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-waqt",
+      "ar": "وقت",
+      "voweled": "وَقْت",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-ada",
+      "ar": "عادة",
+      "voweled": "عَادَة",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-nasib",
+      "ar": "نصيب",
+      "voweled": "نَصِيب",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-dawa",
+      "ar": "دعوة",
+      "voweled": "دَعْوَة",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-maydan",
+      "ar": "ميدان",
+      "voweled": "مَيْدَان",
+      "tags": [
+        "turkish-cognate",
+        "place"
+      ]
+    },
+    {
+      "id": "r-hukuma",
+      "ar": "حكومة",
+      "voweled": "حُكُومَة",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-madina",
+      "ar": "مدينة",
+      "voweled": "مَدِينَة",
+      "tags": [
+        "turkish-cognate",
+        "place"
+      ]
+    },
+    {
+      "id": "r-mubarak",
+      "ar": "مبارك",
+      "voweled": "مُبَارَك",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-safar",
+      "ar": "سفر",
+      "voweled": "سَفَر",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-darar",
+      "ar": "ضرر",
+      "voweled": "ضَرَر",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-umr",
+      "ar": "عمر",
+      "voweled": "عُمْر",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-saada",
+      "ar": "سعادة",
+      "voweled": "سَعَادَة",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-haqiqa",
+      "ar": "حقيقة",
+      "voweled": "حَقِيقَة",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-qalam",
+      "ar": "قلم",
+      "voweled": "قَلَم",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-daftar",
+      "ar": "دفتر",
+      "voweled": "دَفْتَر",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-tabib",
+      "ar": "طبيب",
+      "voweled": "طَبِيب",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-muallim",
+      "ar": "معلم",
+      "voweled": "مُعَلِّم",
+      "tags": [
+        "turkish-cognate",
+        "work"
+      ]
+    },
+    {
+      "id": "r-shair",
+      "ar": "شاعر",
+      "voweled": "شَاعِر",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-alam",
+      "ar": "عالم",
+      "voweled": "عَالَم",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-karim",
+      "ar": "كريم",
+      "voweled": "كَرِيم",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-sultan",
+      "ar": "سلطان",
+      "voweled": "سُلْطَان",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-amir",
+      "ar": "أمير",
+      "voweled": "أَمِير",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-wazir",
+      "ar": "وزير",
+      "voweled": "وَزِير",
+      "tags": [
+        "turkish-cognate",
+        "work"
+      ]
+    },
+    {
+      "id": "r-shaykh",
+      "ar": "شيخ",
+      "voweled": "شَيْخ",
+      "tags": [
+        "turkish-cognate",
+        "everyday",
+        "uae"
+      ]
+    },
+    {
+      "id": "r-mal",
+      "ar": "مال",
+      "voweled": "مَال",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-musafir",
+      "ar": "مسافر",
+      "voweled": "مُسَافِر",
+      "tags": [
+        "turkish-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-kabir",
+      "ar": "كبير",
+      "voweled": "كَبِير",
+      "tags": [
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-nur",
+      "ar": "نور",
+      "voweled": "نُور",
+      "tags": [
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-abu-dhabi",
+      "ar": "أبوظبي",
+      "voweled": "أَبُوظَبْي",
+      "tags": [
+        "uae",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-dubay",
+      "ar": "دبي",
+      "voweled": "دُبَيّ",
+      "tags": [
+        "uae",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-matar",
+      "ar": "مطار",
+      "voweled": "مَطَار",
+      "tags": [
+        "uae",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-mustashfa",
+      "ar": "مستشفى",
+      "voweled": "مُسْتَشْفَى",
+      "tags": [
+        "uae",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-saydaliyya",
+      "ar": "صيدلية",
+      "voweled": "صَيْدَلِيَّة",
+      "tags": [
+        "uae",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-shari",
+      "ar": "شارع",
+      "voweled": "شَارِع",
+      "tags": [
+        "uae",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-makhraj",
+      "ar": "مخرج",
+      "voweled": "مَخْرَج",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-dukhul",
+      "ar": "دخول",
+      "voweled": "دُخُول",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-khuruj",
+      "ar": "خروج",
+      "voweled": "خُرُوج",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-mawqif",
+      "ar": "موقف",
+      "voweled": "مَوْقِف",
+      "tags": [
+        "uae",
+        "sign",
+        "place"
+      ]
+    },
+    {
+      "id": "r-funduq",
+      "ar": "فندق",
+      "voweled": "فُنْدُق",
+      "tags": [
+        "uae",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-maktab",
+      "ar": "مكتب",
+      "voweled": "مَكْتَب",
+      "tags": [
+        "uae",
+        "work",
+        "place"
+      ]
+    },
+    {
+      "id": "r-suq",
+      "ar": "سوق",
+      "voweled": "سُوق",
+      "tags": [
+        "uae",
+        "place"
+      ]
+    },
+    {
+      "id": "r-kurnish",
+      "ar": "كورنيش",
+      "voweled": "كُورْنِيش",
+      "tags": [
+        "uae",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-jamia",
+      "ar": "جامعة",
+      "voweled": "جَامِعَة",
+      "tags": [
+        "uae",
+        "place"
+      ]
+    },
+    {
+      "id": "r-bank",
+      "ar": "بنك",
+      "voweled": "بَنْك",
+      "tags": [
+        "uae",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-shurta",
+      "ar": "شرطة",
+      "voweled": "شُرْطَة",
+      "tags": [
+        "uae",
+        "sign",
+        "place"
+      ]
+    },
+    {
+      "id": "r-hafila",
+      "ar": "حافلة",
+      "voweled": "حَافِلَة",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-taksi",
+      "ar": "تاكسي",
+      "voweled": "تَاكْسِي",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-mamnu",
+      "ar": "ممنوع",
+      "voweled": "مَمْنُوع",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-tadkhin",
+      "ar": "تدخين",
+      "voweled": "تَدْخِين",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-mughlaq",
+      "ar": "مغلق",
+      "voweled": "مُغْلَق",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-maftuh",
+      "ar": "مفتوح",
+      "voweled": "مَفْتُوح",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-sahb",
+      "ar": "سحب",
+      "voweled": "سَحْب",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-daf",
+      "ar": "دفع",
+      "voweled": "دَفْع",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-misad",
+      "ar": "مصعد",
+      "voweled": "مِصْعَد",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-madkhal",
+      "ar": "مدخل",
+      "voweled": "مَدْخَل",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-tawari",
+      "ar": "طوارئ",
+      "voweled": "طَوَارِئ",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-matam",
+      "ar": "مطعم",
+      "voweled": "مَطْعَم",
+      "tags": [
+        "uae",
+        "food",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-maqha",
+      "ar": "مقهى",
+      "voweled": "مَقْهَى",
+      "tags": [
+        "uae",
+        "food",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-hammam",
+      "ar": "حمام",
+      "voweled": "حَمَّام",
+      "tags": [
+        "uae",
+        "sign",
+        "place"
+      ]
+    },
+    {
+      "id": "r-rijal",
+      "ar": "رجال",
+      "voweled": "رِجَال",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-nisa",
+      "ar": "نساء",
+      "voweled": "نِسَاء",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-mahatta",
+      "ar": "محطة",
+      "voweled": "مَحَطَّة",
+      "tags": [
+        "uae",
+        "sign",
+        "place"
+      ]
+    },
+    {
+      "id": "r-markaz",
+      "ar": "مركز",
+      "voweled": "مَرْكَز",
+      "tags": [
+        "uae",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-mathaf",
+      "ar": "متحف",
+      "voweled": "مَتْحَف",
+      "tags": [
+        "uae",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-jazira",
+      "ar": "جزيرة",
+      "voweled": "جَزِيرَة",
+      "tags": [
+        "uae",
+        "place"
+      ]
+    },
+    {
+      "id": "r-shati",
+      "ar": "شاطئ",
+      "voweled": "شَاطِئ",
+      "tags": [
+        "uae",
+        "place",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-bawwaba",
+      "ar": "بوابة",
+      "voweled": "بَوَّابَة",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-khasm",
+      "ar": "خصم",
+      "voweled": "خَصْم",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-istiqbal",
+      "ar": "استقبال",
+      "voweled": "اِسْتِقْبَال",
+      "tags": [
+        "uae",
+        "sign",
+        "work"
+      ]
+    },
+    {
+      "id": "r-sayyarat",
+      "ar": "سيارات",
+      "voweled": "سَيَّارَات",
+      "tags": [
+        "uae",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-dirham",
+      "ar": "درهم",
+      "voweled": "دِرْهَم",
+      "tags": [
+        "uae",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-shay",
+      "ar": "شاي",
+      "voweled": "شَاي",
+      "tags": [
+        "food",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-maa",
+      "ar": "ماء",
+      "voweled": "مَاء",
+      "tags": [
+        "food",
+        "everyday"
+      ]
+    },
+    {
+      "id": "r-khubz",
+      "ar": "خبز",
+      "voweled": "خُبْز",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-tamr",
+      "ar": "تمر",
+      "voweled": "تَمْر",
+      "tags": [
+        "food",
+        "uae"
+      ]
+    },
+    {
+      "id": "r-ruzz",
+      "ar": "أرز",
+      "voweled": "أَرُزّ",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-dajaj",
+      "ar": "دجاج",
+      "voweled": "دَجَاج",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-lahm",
+      "ar": "لحم",
+      "voweled": "لَحْم",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-samak",
+      "ar": "سمك",
+      "voweled": "سَمَك",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-asir",
+      "ar": "عصير",
+      "voweled": "عَصِير",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-halib",
+      "ar": "حليب",
+      "voweled": "حَلِيب",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-sukkar",
+      "ar": "سكر",
+      "voweled": "سُكَّر",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-milh",
+      "ar": "ملح",
+      "voweled": "مِلْح",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-jubn",
+      "ar": "جبن",
+      "voweled": "جُبْن",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-bayd",
+      "ar": "بيض",
+      "voweled": "بَيْض",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-laymun",
+      "ar": "ليمون",
+      "voweled": "لَيْمُون",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-laban",
+      "ar": "لبن",
+      "voweled": "لَبَن",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-hummus",
+      "ar": "حمص",
+      "voweled": "حُمُّص",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-mashrub",
+      "ar": "مشروب",
+      "voweled": "مَشْرُوب",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-futur",
+      "ar": "فطور",
+      "voweled": "فُطُور",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-ghada",
+      "ar": "غداء",
+      "voweled": "غَدَاء",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-asha",
+      "ar": "عشاء",
+      "voweled": "عَشَاء",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-qaima",
+      "ar": "قائمة",
+      "voweled": "قَائِمَة",
+      "tags": [
+        "food",
+        "sign"
+      ]
+    },
+    {
+      "id": "r-fatura",
+      "ar": "فاتورة",
+      "voweled": "فَاتُورَة",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "r-kataba",
+      "ar": "كتب",
+      "voweled": "كَتَبَ",
+      "tags": [
+        "everyday"
+      ]
+    }
+  ]
+}

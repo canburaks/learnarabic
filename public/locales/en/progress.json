@@ -1,0 +1,24 @@
+{
+  "page": {
+    "title": "Your progress",
+    "description": "Lessons you have completed and your letter mastery. Data is stored only in this browser."
+  },
+  "stats": {
+    "lessons": "Lessons completed",
+    "mastered": "Items mastered",
+    "accuracy": "Accuracy",
+    "days": "Study days"
+  },
+  "mastery": {
+    "title": "Letter mastery",
+    "description": "The darker the tile, the better you know that letter. Tap a letter to open it.",
+    "level": "{{percent}}% mastery"
+  },
+  "reset": {
+    "trigger": "Reset progress",
+    "title": "Delete all progress?",
+    "description": "Completed lessons and mastery records will be permanently removed from this browser. This cannot be undone.",
+    "cancel": "Cancel",
+    "confirm": "Yes, reset"
+  }
+}

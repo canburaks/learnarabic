@@ -1,0 +1,95 @@
+{
+  "diacritics": [
+    {
+      "id": "fatha",
+      "mark": "َ",
+      "kind": "short-vowel",
+      "sound": "a",
+      "sample": "بَ"
+    },
+    {
+      "id": "kasra",
+      "mark": "ِ",
+      "kind": "short-vowel",
+      "sound": "i",
+      "sample": "بِ"
+    },
+    {
+      "id": "damma",
+      "mark": "ُ",
+      "kind": "short-vowel",
+      "sound": "u",
+      "sample": "بُ"
+    },
+    {
+      "id": "sukun",
+      "mark": "ْ",
+      "kind": "sukun",
+      "sound": "",
+      "sample": "بْ"
+    },
+    {
+      "id": "shadda",
+      "mark": "ّ",
+      "kind": "shadda",
+      "sound": "",
+      "sample": "بّ"
+    },
+    {
+      "id": "tanwin-fath",
+      "mark": "ً",
+      "kind": "tanwin",
+      "sound": "an",
+      "sample": "بً"
+    },
+    {
+      "id": "tanwin-kasr",
+      "mark": "ٍ",
+      "kind": "tanwin",
+      "sound": "in",
+      "sample": "بٍ"
+    },
+    {
+      "id": "tanwin-damm",
+      "mark": "ٌ",
+      "kind": "tanwin",
+      "sound": "un",
+      "sample": "بٌ"
+    },
+    {
+      "id": "madda",
+      "mark": "ٓ",
+      "kind": "madda",
+      "sound": "ā",
+      "sample": "آ"
+    },
+    {
+      "id": "dagger-alif",
+      "mark": "ٰ",
+      "kind": "dagger-alif",
+      "sound": "ā",
+      "sample": "هٰذَا"
+    },
+    {
+      "id": "long-a",
+      "mark": "ا",
+      "kind": "long-vowel",
+      "sound": "ā",
+      "sample": "بَا"
+    },
+    {
+      "id": "long-i",
+      "mark": "ي",
+      "kind": "long-vowel",
+      "sound": "ī",
+      "sample": "بِي"
+    },
+    {
+      "id": "long-u",
+      "mark": "و",
+      "kind": "long-vowel",
+      "sound": "ū",
+      "sample": "بُو"
+    }
+  ]
+}

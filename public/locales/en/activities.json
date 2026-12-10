@@ -1,0 +1,145 @@
+{
+  "progress": {
+    "counter": "{{current}} / {{total}}"
+  },
+  "feedback": {
+    "correct": "Correct!",
+    "incorrect": "Not quite."
+  },
+  "actions": {
+    "continue": "Continue",
+    "finish": "Finish",
+    "restart": "Try again",
+    "check": "Check",
+    "skip": "Skip",
+    "undo": "Undo",
+    "clear": "Clear"
+  },
+  "keys": {
+    "enter": "Enter"
+  },
+  "summary": {
+    "score": "{{correct}} / {{total}}",
+    "perfect": "Flawless! You know these letters now.",
+    "good": "Very good. Letters you missed will come up more often next round.",
+    "retry": "Let's do another round — repetition is the best teacher."
+  },
+  "empty": {
+    "title": "No questions here yet",
+    "description": "There is no suitable content for this activity. Try another set of letters or check back later."
+  },
+  "register": {
+    "msa": "Standard Arabic",
+    "gulf": "Gulf",
+    "both": "Both"
+  },
+  "letterRecognize": {
+    "isLetter": "This letter is {{letter}}."
+  },
+  "findLetter": {
+    "found": "{{found}} / {{total}} found",
+    "reveal": "{{letter}} appears {{count}} time(s) in this word."
+  },
+  "wordBuilder": {
+    "meaningLabel": "Meaning",
+    "emptyHint": "Tap the letters and watch the word join up here.",
+    "answerIs": "The answer:"
+  },
+  "positionPredict": {
+    "ask": "Which form does {{letter}} take in the empty slot?",
+    "reveal": "Here {{letter}} takes the \"{{position}}\" form."
+  },
+  "diacriticMatch": {
+    "askSound": "How is this syllable read?",
+    "askSyllable": "Which syllable makes this sound?"
+  },
+  "sunMoon": {
+    "sun": "Sun letter",
+    "moon": "Moon letter",
+    "sunHint": "The lam is silent, the letter doubles",
+    "moonHint": "The lam is pronounced",
+    "isSun": "{{letter}} is a sun letter.",
+    "isMoon": "{{letter}} is a moon letter.",
+    "explainSun": "The lam of ال is silent; {{letter}} is doubled with a shadda.",
+    "explainMoon": "The lam of ال is pronounced as written."
+  },
+  "numberMatch": {
+    "ask": {
+      "digits-to-value": "What number do these digits show?",
+      "digits-to-word": "Which is the Arabic word for these digits?",
+      "word-to-digits": "Which digits match this number word?",
+      "value-to-digits": "Which are the Arabic digits for this number?"
+    }
+  },
+  "phraseMatch": {
+    "askMeaning": "What does this phrase mean?",
+    "askReply": "Which is the correct reply?"
+  },
+  "listenPick": {
+    "askAudio": "Listen, then pick the right spelling",
+    "askText": "Read the pronunciation, then pick the spelling",
+    "play": "Listen",
+    "showHint": "Show pronunciation"
+  },
+  "trace": {
+    "ask": "Trace the \"{{position}}\" form of {{letter}}.",
+    "coverage": "Your trace covered {{percent}}% of the shape."
+  },
+  "types": {
+    "form-identify": {
+      "title": "Identify the form",
+      "instruction": "Which form of the letter is shown?",
+      "description": "Isolated, initial, medial or final: spot which form the letter is in."
+    },
+    "letter-recognize": {
+      "title": "Recognise the letter",
+      "instruction": "What is the name of this letter?",
+      "description": "Name the letter you see in different forms; look-alike letters try to trick you."
+    },
+    "find-letter": {
+      "title": "Find the letter",
+      "instruction": "Tap every place this letter appears in the word.",
+      "description": "Catch the letter hiding inside words, whatever form it takes."
+    },
+    "word-builder": {
+      "title": "Build the word",
+      "instruction": "Tap the letters in order to build the word.",
+      "description": "Pick separate letters in order and watch the word join up before your eyes."
+    },
+    "position-predict": {
+      "title": "Predict the form",
+      "instruction": "Which form does the hidden letter take in this word?",
+      "description": "Guess the form a hidden letter takes in its slot in the word."
+    },
+    "diacritic-match": {
+      "title": "Match the vowel mark",
+      "instruction": "Read the letter together with its mark.",
+      "description": "Match fatha, kasra, damma and other marks to the sound of the syllable."
+    },
+    "sun-moon-sort": {
+      "title": "Sun & moon",
+      "instruction": "Does the word start with a sun letter or a moon letter?",
+      "description": "Look at the letter after ال: is the lam pronounced or swallowed?"
+    },
+    "number-match": {
+      "title": "Match the number",
+      "instruction": "Pick the matching pair.",
+      "description": "Move between Arabic digits, the digits you know and number words."
+    },
+    "phrase-match": {
+      "title": "Match the phrase",
+      "instruction": "Find the meaning or the right reply.",
+      "description": "Match everyday phrases to their meanings and replies; Gulf and Standard Arabic are marked."
+    },
+    "listen-pick": {
+      "title": "Listen & pick",
+      "instruction": "Match what you hear to its written form.",
+      "description": "Listen and pick the Arabic spelling. Without audio, the pronunciation text steps in."
+    },
+    "trace": {
+      "title": "Trace the letter",
+      "instruction": "Draw over the letter with your finger.",
+      "description": "Trace along the guide; the area you cover is scored."
+    }
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "id": "sun-moon",
+  "lessons": [
+    {
+      "id": "the-article",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "r-al-kitab",
+              "r-ash-shams"
+            ]
+          }
+        },
+        {
+          "id": "tr-note",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "join",
+          "type": "joining-demo",
+          "params": {
+            "wordId": "r-al-kitab"
+          }
+        },
+        {
+          "id": "words",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-al-qamar",
+              "r-ash-shams",
+              "r-al-kitab",
+              "r-as-suq"
+            ]
+          }
+        },
+        {
+          "id": "rule",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "r-al-qamar",
+                "r-ash-shams",
+                "r-al-kitab",
+                "r-as-suq",
+                "r-al-bab",
+                "r-an-nur"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "sun-letters",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "compare1",
+          "type": "letter-compare",
+          "params": {
+            "letterIds": [
+              "ta",
+              "tha",
+              "dal",
+              "dhal"
+            ]
+          }
+        },
+        {
+          "id": "compare2",
+          "type": "letter-compare",
+          "params": {
+            "letterIds": [
+              "ra",
+              "zay",
+              "sin",
+              "shin"
+            ]
+          }
+        },
+        {
+          "id": "mnemonic",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "find-sin",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "sin",
+              "wordIds": [
+                "r-ash-shams",
+                "r-as-suq",
+                "r-madrasa",
+                "r-masjid",
+                "r-saa",
+                "r-hisab",
+                "r-salam",
+                "r-sabab"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "words",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-ash-shams",
+              "r-as-suq",
+              "r-an-nahr",
+              "r-ar-rajul",
+              "r-at-tamr",
+              "r-al-layl"
+            ]
+          }
+        },
+        {
+          "id": "tr-note",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "find-shin",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "shin",
+              "wordIds": [
+                "r-ash-shams",
+                "r-ash-shari",
+                "r-ash-shay",
+                "r-ash-shariqa",
+                "r-shukr",
+                "r-shair",
+                "r-shaykh",
+                "r-mustashfa"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "r-ash-shams",
+                "r-as-suq",
+                "r-an-nahr",
+                "r-ar-rajul",
+                "r-at-tamr",
+                "r-al-layl"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "moon-letters",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "compare1",
+          "type": "letter-compare",
+          "params": {
+            "letterIds": [
+              "jim",
+              "hha",
+              "kha"
+            ]
+          }
+        },
+        {
+          "id": "compare2",
+          "type": "letter-compare",
+          "params": {
+            "letterIds": [
+              "ayn",
+              "ghayn",
+              "fa",
+              "qaf"
+            ]
+          }
+        },
+        {
+          "id": "mnemonic",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "find-mim",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "mim",
+              "wordIds": [
+                "r-al-qamar",
+                "r-al-matar",
+                "r-al-jamia",
+                "r-al-ma",
+                "r-al-amal",
+                "r-al-masjid",
+                "r-al-maktab",
+                "r-al-yawm"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "words",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-al-qamar",
+              "r-al-kitab",
+              "r-al-matar",
+              "r-al-bahr",
+              "r-al-bab",
+              "r-al-masjid"
+            ]
+          }
+        },
+        {
+          "id": "alif",
+          "type": "tip",
+          "params": {
+            "variant": "warning"
+          }
+        },
+        {
+          "id": "find-ba",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "ba",
+              "wordIds": [
+                "r-al-kitab",
+                "r-al-bahr",
+                "r-al-bab",
+                "r-al-khubz",
+                "r-al-halib",
+                "r-al-bank",
+                "r-al-maktab",
+                "r-hisab"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "r-al-qamar",
+                "r-al-kitab",
+                "r-al-matar",
+                "r-al-bahr",
+                "r-al-bab",
+                "r-al-masjid"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "sun-moon-practice",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "sort1",
+          "type": "activity",
+          "params": {
+            "activity": "sun-moon-sort",
+            "params": {
+              "wordIds": [
+                "r-ash-shams",
+                "r-al-qamar",
+                "r-as-suq",
+                "r-al-kitab",
+                "r-an-nur",
+                "r-al-bab",
+                "r-ar-rajul",
+                "r-al-bahr"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "words",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-al-matar",
+              "r-ash-shari",
+              "r-al-funduq",
+              "r-at-taam",
+              "r-al-jamia",
+              "r-ad-dar"
+            ]
+          }
+        },
+        {
+          "id": "sort2",
+          "type": "activity",
+          "params": {
+            "activity": "sun-moon-sort",
+            "params": {
+              "wordIds": [
+                "r-al-matar",
+                "r-ash-shari",
+                "r-al-funduq",
+                "r-at-taam",
+                "r-al-jamia",
+                "r-ad-dar",
+                "r-al-masjid",
+                "r-as-sabah",
+                "r-al-hatif",
+                "r-ath-thalj"
+              ],
+              "rounds": 10
+            }
+          }
+        },
+        {
+          "id": "places",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-ash-shariqa",
+              "r-al-ain",
+              "r-al-emarat"
+            ]
+          }
+        },
+        {
+          "id": "uae",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "sort3",
+          "type": "activity",
+          "params": {
+            "activity": "sun-moon-sort",
+            "params": {
+              "wordIds": [
+                "r-ash-shams",
+                "r-ash-shari",
+                "r-as-suq",
+                "r-at-taam",
+                "r-an-nahr",
+                "r-ad-dar",
+                "r-ar-rajul",
+                "r-at-tamr",
+                "r-al-qamar",
+                "r-al-kitab",
+                "r-al-matar",
+                "r-al-bahr",
+                "r-al-bab",
+                "r-al-jamia",
+                "r-al-funduq",
+                "r-al-ma"
+              ],
+              "rounds": 12,
+              "difficulty": "hard"
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "r-ash-shariqa",
+                "r-al-ain",
+                "r-al-emarat",
+                "r-ash-shay",
+                "r-al-halib",
+                "r-az-zayt"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

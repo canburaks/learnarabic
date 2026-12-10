@@ -1,0 +1,157 @@
+{
+  "glyph": {
+    "label": "{{letter}} in its {{position}} form",
+    "note": "This animation shows the letter's shape; it is not the official pen stroke order."
+  },
+  "trace": {
+    "canvasLabel": "Drawing area for tracing {{letter}}",
+    "check": "Check",
+    "undo": "Undo",
+    "clear": "Clear",
+    "hideGuide": "Hide guide",
+    "showGuide": "Show guide",
+    "prompt": "Trace over the faint letter with your finger, pen or mouse.",
+    "result": {
+      "great": "Excellent, you followed the letter closely!",
+      "good": "Nice work! You covered most of the letter.",
+      "retry": "Try once more; the red squares are what you missed."
+    },
+    "details": "Coverage {{coverage}}% · Stray ink {{overshoot}}%"
+  },
+  "spotlight": {
+    "sound": "Sound",
+    "turkishHint": "For Turkish speakers",
+    "tip": "Tip",
+    "mnemonic": "To remember it",
+    "noExample": "No example word for this form yet.",
+    "sunLetter": "Sun letter"
+  },
+  "compare": {
+    "modeLabel": "Comparison view",
+    "mode": {
+      "side": "Side by side",
+      "dots": "Highlight dots",
+      "overlay": "Overlay"
+    },
+    "overlayLabel": "Isolated forms of the letters laid over each other",
+    "noDots": "No dots",
+    "dots": {
+      "above_one": "{{count}} dot above",
+      "above_other": "{{count}} dots above",
+      "below_one": "{{count}} dot below",
+      "below_other": "{{count}} dots below"
+    }
+  },
+  "table": {
+    "caption": "Letters and their forms in the four positions",
+    "letter": "Letter",
+    "previewHint": "Hover or tap a cell for a large preview."
+  },
+  "anatomy": {
+    "explode": "Split into letters",
+    "join": "Join",
+    "letterPosition": "{{name}} · {{position}}"
+  },
+  "joining": {
+    "start": "The letters stand apart in their isolated forms.",
+    "connects": "{{name}} connects to the previous letter and takes its {{position}} form.",
+    "starts": "{{name}} starts a connection: {{position}} form.",
+    "stays": "{{name}} does not connect; it stays isolated.",
+    "done": "Word complete: the letters joined and changed shape.",
+    "play": "Play",
+    "pause": "Pause",
+    "step": "Step",
+    "reset": "Reset",
+    "counter": "{{current}} / {{total}}"
+  },
+  "glyphTrace": {
+    "tabs": "Forms of the letter"
+  },
+  "diacritic": {
+    "sound": "Sound: {{sound}}",
+    "onLetters": "On letters"
+  },
+  "numbers": {
+    "flip": "Flip number {{value}}"
+  },
+  "phrases": {
+    "register": {
+      "msa": "Modern Standard",
+      "gulf": "Gulf",
+      "both": "Standard + Gulf"
+    },
+    "reply": "Reply"
+  },
+  "words": {
+    "tags": {
+      "turkish-cognate": "Turkish cognate",
+      "uae": "UAE",
+      "sun-article": "Sun letter",
+      "moon-article": "Moon letter",
+      "everyday": "Everyday",
+      "sign": "Sign",
+      "food": "Food",
+      "work": "Work",
+      "place": "Place"
+    }
+  },
+  "filters": {
+    "label": "Filter",
+    "all": "All",
+    "nonConnectors": "Non-connectors",
+    "sun": "Sun letters",
+    "moon": "Moon letters",
+    "family": "By family",
+    "familyLabel": "Letter family"
+  },
+  "view": {
+    "label": "Form",
+    "hint": "Show every letter in the chosen position. Letters that cannot connect forward show what they really look like there, with a faded outline.",
+    "fallback": "This letter does not connect to the next one; here it appears in its {{position}} form."
+  },
+  "tile": {
+    "open": "Open the letter {{name}}"
+  },
+  "explorer": {
+    "eyebrow": "Alphabet",
+    "title": "Arabic letters",
+    "description": "All 28 letters with their four forms. Hover a letter to see its forms; open it to watch how it is written.",
+    "count_one": "{{count}} letter",
+    "count_other": "{{count}} letters",
+    "coreTitle": "The 28 core letters",
+    "supplementaryTitle": "Extra letters",
+    "supplementaryHint": "Hamza seats, tā' marbūṭa, alif maqṣūra and lām-alif.",
+    "empty": "No letters match this filter."
+  },
+  "letter": {
+    "backToGrid": "All letters",
+    "pagerLabel": "Browse letters",
+    "prev": "Previous letter",
+    "next": "Next letter",
+    "formsSwitcher": "Form shown in the large glyph",
+    "formsSwitcherItem": "Show the {{position}} form",
+    "formsTitle": "Forms and example words",
+    "formsHint": "The four positions, colour-coded. Pick a card and the large glyph above switches to that form.",
+    "joiningTitle": "How does it connect?",
+    "joining": {
+      "dual": {
+        "label": "Connects on both sides",
+        "body": "This letter joins the letter before it and the letter after it, so it has four forms: isolated, initial, medial and final."
+      },
+      "right": {
+        "label": "Connects to the previous letter only",
+        "body": "This letter joins the letter on its right but never the one on its left. It only has isolated and final forms, and the next letter starts a fresh connection."
+      },
+      "none": {
+        "label": "Never connects",
+        "body": "This letter joins nothing on either side and is always written in one form."
+      }
+    },
+    "familyTitle": "Family members",
+    "familyHint": "Letters that share a skeleton differ only by their dots. Switch the view to see the difference.",
+    "familyAlone": "No other letter shares this letter's skeleton.",
+    "traceTitle": "Write it",
+    "traceHint": "First watch the shape being drawn, then trace the faint guide yourself.",
+    "metaDescription": "The letter {{name}}: its four forms, example words and a tracing exercise."
+  }
+}

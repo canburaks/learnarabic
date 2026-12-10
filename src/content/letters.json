@@ -1,0 +1,790 @@
+{
+  "letters": [
+    {
+      "id": "alif",
+      "char": "ا",
+      "order": 1,
+      "isCore": true,
+      "joining": "right",
+      "family": "alif",
+      "isSunLetter": false,
+      "translit": "ā",
+      "ipa": "aː",
+      "forms": {
+        "isolated": "FE8D",
+        "final": "FE8E"
+      },
+      "examples": {
+        "isolated": "ism",
+        "final": "bab"
+      }
+    },
+    {
+      "id": "ba",
+      "char": "ب",
+      "order": 2,
+      "isCore": true,
+      "joining": "dual",
+      "family": "ba",
+      "isSunLetter": false,
+      "translit": "b",
+      "ipa": "b",
+      "forms": {
+        "isolated": "FE8F",
+        "final": "FE90",
+        "initial": "FE91",
+        "medial": "FE92"
+      },
+      "examples": {
+        "isolated": "kitab",
+        "initial": "bab",
+        "medial": "jabal",
+        "final": "kalb"
+      }
+    },
+    {
+      "id": "ta",
+      "char": "ت",
+      "order": 3,
+      "isCore": true,
+      "joining": "dual",
+      "family": "ba",
+      "isSunLetter": true,
+      "translit": "t",
+      "ipa": "t",
+      "forms": {
+        "isolated": "FE95",
+        "final": "FE96",
+        "initial": "FE97",
+        "medial": "FE98"
+      },
+      "examples": {
+        "isolated": "buyut",
+        "initial": "tamr",
+        "medial": "kitab",
+        "final": "bayt"
+      }
+    },
+    {
+      "id": "tha",
+      "char": "ث",
+      "order": 4,
+      "isCore": true,
+      "joining": "dual",
+      "family": "ba",
+      "isSunLetter": true,
+      "translit": "th",
+      "ipa": "θ",
+      "forms": {
+        "isolated": "FE99",
+        "final": "FE9A",
+        "initial": "FE9B",
+        "medial": "FE9C"
+      },
+      "examples": {
+        "isolated": "mirath",
+        "initial": "thalj",
+        "medial": "kathir",
+        "final": "hadith"
+      }
+    },
+    {
+      "id": "jim",
+      "char": "ج",
+      "order": 5,
+      "isCore": true,
+      "joining": "dual",
+      "family": "jim",
+      "isSunLetter": false,
+      "translit": "j",
+      "ipa": "d͡ʒ",
+      "forms": {
+        "isolated": "FE9D",
+        "final": "FE9E",
+        "initial": "FE9F",
+        "medial": "FEA0"
+      },
+      "examples": {
+        "isolated": "mawj",
+        "initial": "jabal",
+        "medial": "shajara",
+        "final": "thalj"
+      }
+    },
+    {
+      "id": "hha",
+      "char": "ح",
+      "order": 6,
+      "isCore": true,
+      "joining": "dual",
+      "family": "jim",
+      "isSunLetter": false,
+      "translit": "ḥ",
+      "ipa": "ħ",
+      "forms": {
+        "isolated": "FEA1",
+        "final": "FEA2",
+        "initial": "FEA3",
+        "medial": "FEA4"
+      },
+      "examples": {
+        "isolated": "ruh",
+        "initial": "hayat",
+        "medial": "bahr",
+        "final": "fath"
+      }
+    },
+    {
+      "id": "kha",
+      "char": "خ",
+      "order": 7,
+      "isCore": true,
+      "joining": "dual",
+      "family": "jim",
+      "isSunLetter": false,
+      "translit": "kh",
+      "ipa": "x",
+      "forms": {
+        "isolated": "FEA5",
+        "final": "FEA6",
+        "initial": "FEA7",
+        "medial": "FEA8"
+      },
+      "examples": {
+        "isolated": "akh",
+        "initial": "khubz",
+        "medial": "bakhur",
+        "final": "shaykh"
+      }
+    },
+    {
+      "id": "dal",
+      "char": "د",
+      "order": 8,
+      "isCore": true,
+      "joining": "right",
+      "family": "dal",
+      "isSunLetter": true,
+      "translit": "d",
+      "ipa": "d",
+      "forms": {
+        "isolated": "FEA9",
+        "final": "FEAA"
+      },
+      "examples": {
+        "isolated": "dar",
+        "final": "abd"
+      }
+    },
+    {
+      "id": "dhal",
+      "char": "ذ",
+      "order": 9,
+      "isCore": true,
+      "joining": "right",
+      "family": "dal",
+      "isSunLetter": true,
+      "translit": "dh",
+      "ipa": "ð",
+      "forms": {
+        "isolated": "FEAB",
+        "final": "FEAC"
+      },
+      "examples": {
+        "isolated": "dhahab",
+        "final": "akhdh"
+      }
+    },
+    {
+      "id": "ra",
+      "char": "ر",
+      "order": 10,
+      "isCore": true,
+      "joining": "right",
+      "family": "ra",
+      "isSunLetter": true,
+      "translit": "r",
+      "ipa": "r",
+      "forms": {
+        "isolated": "FEAD",
+        "final": "FEAE"
+      },
+      "examples": {
+        "isolated": "rajul",
+        "final": "bahr"
+      }
+    },
+    {
+      "id": "zay",
+      "char": "ز",
+      "order": 11,
+      "isCore": true,
+      "joining": "right",
+      "family": "ra",
+      "isSunLetter": true,
+      "translit": "z",
+      "ipa": "z",
+      "forms": {
+        "isolated": "FEAF",
+        "final": "FEB0"
+      },
+      "examples": {
+        "isolated": "aruzz",
+        "final": "khubz"
+      }
+    },
+    {
+      "id": "sin",
+      "char": "س",
+      "order": 12,
+      "isCore": true,
+      "joining": "dual",
+      "family": "sin",
+      "isSunLetter": true,
+      "translit": "s",
+      "ipa": "s",
+      "forms": {
+        "isolated": "FEB1",
+        "final": "FEB2",
+        "initial": "FEB3",
+        "medial": "FEB4"
+      },
+      "examples": {
+        "isolated": "dars",
+        "initial": "salam",
+        "medial": "insan",
+        "final": "shams"
+      }
+    },
+    {
+      "id": "shin",
+      "char": "ش",
+      "order": 13,
+      "isCore": true,
+      "joining": "dual",
+      "family": "sin",
+      "isSunLetter": true,
+      "translit": "sh",
+      "ipa": "ʃ",
+      "forms": {
+        "isolated": "FEB5",
+        "final": "FEB6",
+        "initial": "FEB7",
+        "medial": "FEB8"
+      },
+      "examples": {
+        "isolated": "naqqash",
+        "initial": "shams",
+        "medial": "mashhur",
+        "final": "naqsh"
+      }
+    },
+    {
+      "id": "sad",
+      "char": "ص",
+      "order": 14,
+      "isCore": true,
+      "joining": "dual",
+      "family": "sad",
+      "isSunLetter": true,
+      "translit": "ṣ",
+      "ipa": "sˤ",
+      "forms": {
+        "isolated": "FEB9",
+        "final": "FEBA",
+        "initial": "FEBB",
+        "medial": "FEBC"
+      },
+      "examples": {
+        "isolated": "khass",
+        "initial": "sabah",
+        "medial": "qasr",
+        "final": "naqs"
+      }
+    },
+    {
+      "id": "dad",
+      "char": "ض",
+      "order": 15,
+      "isCore": true,
+      "joining": "dual",
+      "family": "sad",
+      "isSunLetter": true,
+      "translit": "ḍ",
+      "ipa": "dˤ",
+      "forms": {
+        "isolated": "FEBD",
+        "final": "FEBE",
+        "initial": "FEBF",
+        "medial": "FEC0"
+      },
+      "examples": {
+        "isolated": "ard",
+        "initial": "dayf",
+        "medial": "mazbut",
+        "final": "abyad"
+      }
+    },
+    {
+      "id": "tta",
+      "char": "ط",
+      "order": 16,
+      "isCore": true,
+      "joining": "dual",
+      "family": "tta",
+      "isSunLetter": true,
+      "translit": "ṭ",
+      "ipa": "tˤ",
+      "forms": {
+        "isolated": "FEC1",
+        "final": "FEC2",
+        "initial": "FEC3",
+        "medial": "FEC4"
+      },
+      "examples": {
+        "isolated": "shart",
+        "initial": "tayyib",
+        "medial": "batal",
+        "final": "khatt"
+      }
+    },
+    {
+      "id": "zza",
+      "char": "ظ",
+      "order": 17,
+      "isCore": true,
+      "joining": "dual",
+      "family": "tta",
+      "isSunLetter": true,
+      "translit": "ẓ",
+      "ipa": "ðˤ",
+      "forms": {
+        "isolated": "FEC5",
+        "final": "FEC6",
+        "initial": "FEC7",
+        "medial": "FEC8"
+      },
+      "examples": {
+        "isolated": "hifaz",
+        "initial": "zuhr",
+        "medial": "nazar",
+        "final": "hifz"
+      }
+    },
+    {
+      "id": "ayn",
+      "char": "ع",
+      "order": 18,
+      "isCore": true,
+      "joining": "dual",
+      "family": "ayn",
+      "isSunLetter": false,
+      "translit": "ʿ",
+      "ipa": "ʕ",
+      "forms": {
+        "isolated": "FEC9",
+        "final": "FECA",
+        "initial": "FECB",
+        "medial": "FECC"
+      },
+      "examples": {
+        "isolated": "mawdu",
+        "initial": "ilm",
+        "medial": "baad",
+        "final": "maa"
+      }
+    },
+    {
+      "id": "ghayn",
+      "char": "غ",
+      "order": 19,
+      "isCore": true,
+      "joining": "dual",
+      "family": "ayn",
+      "isSunLetter": false,
+      "translit": "gh",
+      "ipa": "ɣ",
+      "forms": {
+        "isolated": "FECD",
+        "final": "FECE",
+        "initial": "FECF",
+        "medial": "FED0"
+      },
+      "examples": {
+        "isolated": "dimagh",
+        "initial": "gharb",
+        "medial": "maghrib",
+        "final": "tabligh"
+      }
+    },
+    {
+      "id": "fa",
+      "char": "ف",
+      "order": 20,
+      "isCore": true,
+      "joining": "dual",
+      "family": "fa",
+      "isSunLetter": false,
+      "translit": "f",
+      "ipa": "f",
+      "forms": {
+        "isolated": "FED1",
+        "final": "FED2",
+        "initial": "FED3",
+        "medial": "FED4"
+      },
+      "examples": {
+        "isolated": "khawf",
+        "initial": "fikr",
+        "medial": "sifr",
+        "final": "saff"
+      }
+    },
+    {
+      "id": "qaf",
+      "char": "ق",
+      "order": 21,
+      "isCore": true,
+      "joining": "dual",
+      "family": "fa",
+      "isSunLetter": false,
+      "translit": "q",
+      "ipa": "q",
+      "forms": {
+        "isolated": "FED5",
+        "final": "FED6",
+        "initial": "FED7",
+        "medial": "FED8"
+      },
+      "examples": {
+        "isolated": "suq",
+        "initial": "qalam",
+        "medial": "aql",
+        "final": "tariq"
+      }
+    },
+    {
+      "id": "kaf",
+      "char": "ك",
+      "order": 22,
+      "isCore": true,
+      "joining": "dual",
+      "family": "kaf",
+      "isSunLetter": false,
+      "translit": "k",
+      "ipa": "k",
+      "forms": {
+        "isolated": "FED9",
+        "final": "FEDA",
+        "initial": "FEDB",
+        "medial": "FEDC"
+      },
+      "examples": {
+        "isolated": "mubarak",
+        "initial": "kitab",
+        "medial": "maktab",
+        "final": "malik"
+      }
+    },
+    {
+      "id": "lam",
+      "char": "ل",
+      "order": 23,
+      "isCore": true,
+      "joining": "dual",
+      "family": "lam",
+      "isSunLetter": true,
+      "translit": "l",
+      "ipa": "l",
+      "forms": {
+        "isolated": "FEDD",
+        "final": "FEDE",
+        "initial": "FEDF",
+        "medial": "FEE0"
+      },
+      "examples": {
+        "isolated": "jamal",
+        "initial": "layl",
+        "medial": "qalam",
+        "final": "jabal"
+      }
+    },
+    {
+      "id": "mim",
+      "char": "م",
+      "order": 24,
+      "isCore": true,
+      "joining": "dual",
+      "family": "mim",
+      "isSunLetter": false,
+      "translit": "m",
+      "ipa": "m",
+      "forms": {
+        "isolated": "FEE1",
+        "final": "FEE2",
+        "initial": "FEE3",
+        "medial": "FEE4"
+      },
+      "examples": {
+        "isolated": "salam",
+        "initial": "madina",
+        "medial": "samaa",
+        "final": "qalam"
+      }
+    },
+    {
+      "id": "nun",
+      "char": "ن",
+      "order": 25,
+      "isCore": true,
+      "joining": "dual",
+      "family": "nun",
+      "isSunLetter": true,
+      "translit": "n",
+      "ipa": "n",
+      "forms": {
+        "isolated": "FEE5",
+        "final": "FEE6",
+        "initial": "FEE7",
+        "medial": "FEE8"
+      },
+      "examples": {
+        "isolated": "insan",
+        "initial": "nur",
+        "medial": "unwan",
+        "final": "din"
+      }
+    },
+    {
+      "id": "ha",
+      "char": "ه",
+      "order": 26,
+      "isCore": true,
+      "joining": "dual",
+      "family": "ha",
+      "isSunLetter": false,
+      "translit": "h",
+      "ipa": "h",
+      "forms": {
+        "isolated": "FEE9",
+        "final": "FEEA",
+        "initial": "FEEB",
+        "medial": "FEEC"
+      },
+      "examples": {
+        "isolated": "hadhihi",
+        "initial": "hilal",
+        "medial": "mashhur",
+        "final": "wajh"
+      }
+    },
+    {
+      "id": "waw",
+      "char": "و",
+      "order": 27,
+      "isCore": true,
+      "joining": "right",
+      "family": "waw",
+      "isSunLetter": false,
+      "translit": "w",
+      "ipa": "w",
+      "forms": {
+        "isolated": "FEED",
+        "final": "FEEE"
+      },
+      "examples": {
+        "isolated": "waqt",
+        "final": "nur"
+      }
+    },
+    {
+      "id": "ya",
+      "char": "ي",
+      "order": 28,
+      "isCore": true,
+      "joining": "dual",
+      "family": "ya",
+      "isSunLetter": false,
+      "translit": "y",
+      "ipa": "j",
+      "forms": {
+        "isolated": "FEF1",
+        "final": "FEF2",
+        "initial": "FEF3",
+        "medial": "FEF4"
+      },
+      "examples": {
+        "isolated": "shay",
+        "initial": "yawm",
+        "medial": "bayt",
+        "final": "arabi"
+      }
+    },
+    {
+      "id": "hamza",
+      "char": "ء",
+      "order": 29,
+      "isCore": false,
+      "joining": "none",
+      "family": "hamza",
+      "isSunLetter": false,
+      "translit": "ʾ",
+      "ipa": "ʔ",
+      "forms": {
+        "isolated": "FE80"
+      },
+      "examples": {
+        "isolated": "samaa"
+      }
+    },
+    {
+      "id": "alif-hamza-above",
+      "char": "أ",
+      "order": 30,
+      "isCore": false,
+      "joining": "right",
+      "family": "hamza",
+      "isSunLetter": false,
+      "translit": "ʾa",
+      "ipa": "ʔa",
+      "forms": {
+        "isolated": "FE83",
+        "final": "FE84"
+      },
+      "examples": {
+        "isolated": "akh",
+        "final": "malja"
+      }
+    },
+    {
+      "id": "alif-hamza-below",
+      "char": "إ",
+      "order": 31,
+      "isCore": false,
+      "joining": "right",
+      "family": "hamza",
+      "isSunLetter": false,
+      "translit": "ʾi",
+      "ipa": "ʔi",
+      "forms": {
+        "isolated": "FE87",
+        "final": "FE88"
+      },
+      "examples": {
+        "isolated": "insan"
+      }
+    },
+    {
+      "id": "alif-madda",
+      "char": "آ",
+      "order": 32,
+      "isCore": false,
+      "joining": "right",
+      "family": "hamza",
+      "isSunLetter": false,
+      "translit": "ʾā",
+      "ipa": "ʔaː",
+      "forms": {
+        "isolated": "FE81",
+        "final": "FE82"
+      },
+      "examples": {
+        "isolated": "akhir"
+      }
+    },
+    {
+      "id": "waw-hamza",
+      "char": "ؤ",
+      "order": 33,
+      "isCore": false,
+      "joining": "right",
+      "family": "hamza",
+      "isSunLetter": false,
+      "translit": "ʾ",
+      "ipa": "ʔ",
+      "forms": {
+        "isolated": "FE85",
+        "final": "FE86"
+      },
+      "examples": {
+        "isolated": "ruya",
+        "final": "suaal"
+      }
+    },
+    {
+      "id": "ya-hamza",
+      "char": "ئ",
+      "order": 34,
+      "isCore": false,
+      "joining": "dual",
+      "family": "hamza",
+      "isSunLetter": false,
+      "translit": "ʾ",
+      "ipa": "ʔ",
+      "forms": {
+        "isolated": "FE89",
+        "final": "FE8A",
+        "initial": "FE8B",
+        "medial": "FE8C"
+      },
+      "examples": {
+        "initial": "aimma",
+        "medial": "hayaa",
+        "final": "shati"
+      }
+    },
+    {
+      "id": "ta-marbuta",
+      "char": "ة",
+      "order": 35,
+      "isCore": false,
+      "joining": "right",
+      "family": "ha",
+      "isSunLetter": false,
+      "translit": "a / at",
+      "ipa": "a / at",
+      "forms": {
+        "isolated": "FE93",
+        "final": "FE94"
+      },
+      "examples": {
+        "isolated": "hayat",
+        "final": "madina"
+      }
+    },
+    {
+      "id": "alif-maqsura",
+      "char": "ى",
+      "order": 36,
+      "isCore": false,
+      "joining": "right",
+      "family": "ya",
+      "isSunLetter": false,
+      "translit": "ā",
+      "ipa": "aː",
+      "forms": {
+        "isolated": "FEEF",
+        "final": "FEF0"
+      },
+      "examples": {
+        "final": "mana"
+      }
+    },
+    {
+      "id": "lam-alif",
+      "char": "لا",
+      "order": 37,
+      "isCore": false,
+      "joining": "right",
+      "family": "lam",
+      "isSunLetter": false,
+      "translit": "lā",
+      "ipa": "laː",
+      "forms": {
+        "isolated": "FEFB",
+        "final": "FEFC"
+      },
+      "examples": {}
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "id": "vowels",
+  "lessons": [
+    {
+      "id": "short-vowels",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "sp-fatha",
+          "type": "diacritic-spotlight",
+          "params": {
+            "diacriticId": "fatha",
+            "letterIds": [
+              "ba",
+              "sad",
+              "tta",
+              "qaf"
+            ]
+          }
+        },
+        {
+          "id": "colour",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-kataba",
+              "sabah",
+              "qalam",
+              "matar"
+            ]
+          }
+        },
+        {
+          "id": "tr-note",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "diacritic-match",
+            "params": {
+              "diacriticIds": [
+                "fatha",
+                "kasra",
+                "damma"
+              ],
+              "letterIds": [
+                "ba",
+                "ta",
+                "sad",
+                "qaf",
+                "mim"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "syllables",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "r-kataba",
+              "malik",
+              "qalam"
+            ]
+          }
+        },
+        {
+          "id": "bare",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "kitab",
+              "qalam",
+              "salam",
+              "sabah"
+            ]
+          }
+        },
+        {
+          "id": "guess",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "qalam",
+                "malik",
+                "r-kataba",
+                "sabah",
+                "kitab",
+                "matar"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "build",
+          "type": "activity",
+          "params": {
+            "activity": "word-builder",
+            "params": {
+              "wordIds": [
+                "qalam",
+                "malik",
+                "sabah",
+                "matar",
+                "r-kataba"
+              ],
+              "rounds": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "long-vowels",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "kitab",
+              "bab",
+              "r-nur"
+            ]
+          }
+        },
+        {
+          "id": "sp-long-a",
+          "type": "diacritic-spotlight",
+          "params": {
+            "diacriticId": "long-a",
+            "letterIds": [
+              "ba",
+              "sin",
+              "mim"
+            ]
+          }
+        },
+        {
+          "id": "sp-long-i",
+          "type": "diacritic-spotlight",
+          "params": {
+            "diacriticId": "long-i",
+            "letterIds": [
+              "ba",
+              "kaf",
+              "nun"
+            ]
+          }
+        },
+        {
+          "id": "sp-long-u",
+          "type": "diacritic-spotlight",
+          "params": {
+            "diacriticId": "long-u",
+            "letterIds": [
+              "ba",
+              "nun",
+              "sin"
+            ]
+          }
+        },
+        {
+          "id": "consonant",
+          "type": "tip",
+          "params": {
+            "variant": "warning"
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "diacritic-match",
+            "params": {
+              "diacriticIds": [
+                "long-a",
+                "long-i",
+                "long-u",
+                "fatha",
+                "kasra",
+                "damma"
+              ],
+              "letterIds": [
+                "ba",
+                "sin",
+                "mim",
+                "nun"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "words",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-kabir",
+              "r-nur",
+              "r-suq",
+              "r-madina",
+              "r-tabib"
+            ]
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "r-kabir",
+                "r-nur",
+                "r-suq",
+                "r-madina",
+                "r-tabib",
+                "kitab"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "build",
+          "type": "activity",
+          "params": {
+            "activity": "word-builder",
+            "params": {
+              "wordIds": [
+                "bab",
+                "r-nur",
+                "r-suq",
+                "kitab"
+              ],
+              "rounds": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "sukun-and-shadda",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "sp-sukun",
+          "type": "diacritic-spotlight",
+          "params": {
+            "diacriticId": "sukun",
+            "letterIds": [
+              "ba",
+              "lam",
+              "mim",
+              "nun"
+            ]
+          }
+        },
+        {
+          "id": "sp-shadda",
+          "type": "diacritic-spotlight",
+          "params": {
+            "diacriticId": "shadda",
+            "letterIds": [
+              "ba",
+              "mim",
+              "dal",
+              "lam"
+            ]
+          }
+        },
+        {
+          "id": "tr-note",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "diacritic-match",
+            "params": {
+              "diacriticIds": [
+                "sukun",
+                "shadda",
+                "fatha",
+                "kasra",
+                "damma"
+              ],
+              "letterIds": [
+                "ba",
+                "lam",
+                "mim",
+                "dal",
+                "nun"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "r-qalb",
+              "r-sabr",
+              "r-muallim"
+            ]
+          }
+        },
+        {
+          "id": "words",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-hammam",
+              "r-dubay",
+              "r-sayyarat",
+              "r-madrasa"
+            ]
+          }
+        },
+        {
+          "id": "uae",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "r-qalb",
+                "r-sabr",
+                "r-muallim",
+                "r-hammam",
+                "r-dubay",
+                "r-madrasa"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tanwin",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "sp-tf",
+          "type": "diacritic-spotlight",
+          "params": {
+            "diacriticId": "tanwin-fath",
+            "letterIds": [
+              "ba",
+              "ta",
+              "kaf",
+              "mim"
+            ]
+          }
+        },
+        {
+          "id": "sp-tk",
+          "type": "diacritic-spotlight",
+          "params": {
+            "diacriticId": "tanwin-kasr",
+            "letterIds": [
+              "ba",
+              "ta",
+              "kaf",
+              "mim"
+            ]
+          }
+        },
+        {
+          "id": "sp-td",
+          "type": "diacritic-spotlight",
+          "params": {
+            "diacriticId": "tanwin-damm",
+            "letterIds": [
+              "ba",
+              "ta",
+              "kaf",
+              "mim"
+            ]
+          }
+        },
+        {
+          "id": "tr-note",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "diacritic-match",
+            "params": {
+              "diacriticIds": [
+                "tanwin-fath",
+                "tanwin-kasr",
+                "tanwin-damm"
+              ],
+              "letterIds": [
+                "ba",
+                "ta",
+                "kaf",
+                "mim"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "phrases",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "shukran",
+              "afwan",
+              "marhaba",
+              "ahlan-wa-sahlan"
+            ]
+          }
+        },
+        {
+          "id": "uae",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "phrase",
+              "itemIds": [
+                "shukran",
+                "afwan",
+                "marhaba",
+                "ahlan-wa-sahlan",
+                "naqdan"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "reading-syllables",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "recipe",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "r-madrasa",
+              "r-kalima",
+              "r-maktab"
+            ]
+          }
+        },
+        {
+          "id": "join",
+          "type": "joining-demo",
+          "params": {
+            "wordId": "r-madrasa"
+          }
+        },
+        {
+          "id": "build",
+          "type": "activity",
+          "params": {
+            "activity": "word-builder",
+            "params": {
+              "wordIds": [
+                "r-qalam",
+                "r-daftar",
+                "r-kalima",
+                "r-madrasa"
+              ],
+              "rounds": 4
+            }
+          }
+        },
+        {
+          "id": "words",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-qalam",
+              "r-daftar",
+              "r-maktab",
+              "r-madrasa",
+              "r-kalima"
+            ]
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "r-qalam",
+                "r-daftar",
+                "r-maktab",
+                "r-madrasa",
+                "r-kalima",
+                "r-qalb"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "diacritic-match",
+            "params": {
+              "diacriticIds": [
+                "fatha",
+                "kasra",
+                "damma",
+                "sukun",
+                "shadda",
+                "tanwin-fath",
+                "long-a",
+                "long-i",
+                "long-u"
+              ],
+              "letterIds": [
+                "ba",
+                "ta",
+                "sin",
+                "mim",
+                "nun",
+                "kaf"
+              ],
+              "rounds": 10,
+              "difficulty": "hard"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

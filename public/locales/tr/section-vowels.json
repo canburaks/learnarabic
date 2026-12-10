@@ -1,0 +1,191 @@
+{
+  "lessons": {
+    "short-vowels": {
+      "title": "Kısa ünlüler derinlemesine",
+      "summary": "Üstün, esre, ötre: kalın harflerde renk değişimi, hece alıştırması ve ünlüsüz yazıyı tahmin etme.",
+      "goals": "Kalın ve ince harflerin yanında üstünün farklı duyulduğunu fark edeceksin.\nÜç harfli bir kelimeyi hece hece okuyabileceksin.\nÜnlü işaretsiz yazılmış tanıdık bir kelimeyi tahmin edebileceksin.",
+      "recap": "Üstün, esre, ötre harften SONRA okunur; kalın harflerin (ص ض ط ظ ق) yanında a koyulaşır.\nTuzak: harekesiz yazıda aynı iskelet birden çok kelime olabilir, bağlama bak.\nAklında tut: önce ünsüz iskeleti, sonra bildiğin kelimeyi ara.",
+      "blocks": {
+        "intro": {
+          "title": "Bu üç işareti zaten tanıyorsun",
+          "body": "Yazının temelleri bölümünde üç kısa ünlüyü gördün: üstün (a), esre (i) ve ötre (u). Bunlara Arapça harekât denir; yani ünlü işaretleri. Bu derste onları daha iyi kullanmayı öğreneceksin: kalın harflerin yanında ses nasıl değişir, kelime nasıl hecelenir, ünlüler yazılmadığında ne yaparsın?\n\nKısa hatırlatma: ünlü işareti harften SONRA okunur. بَ = b + a = \"ba\"."
+        },
+        "sp-fatha": {
+          "title": "Üstün (fetha): ince ve kalın harfler"
+        },
+        "tr-note": {
+          "body": "Türkçedeki kalın-ince ünlü ayrımına benzer: \"kal\" ve \"kel\", \"sal\" ve \"sel\". Arapçada bu ayrımı ünlünün işareti değil, yanındaki harf yapar. Pratik kural: ص ض ط ظ ق görünce üstünü kalın a gibi (sabâh, matâr), diğerlerinde ince oku. Tam renk lehçeye göre biraz değişir."
+        },
+        "match": {
+          "title": "Heceleri eşleştir"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        },
+        "colour": {
+          "title": "Aynı üstün, iki ses",
+          "body": "Önce kelimelere bak: كَتَبَ (ketebe, \"yazdı\") ve صَبَاح (sabâh, \"sabah\"). İkisinde de üstün var ama aynı duyulmaz. ك ve ت yanında a ince, e'ye yakın; ص yanında ise kalın ve koyudur.\n\nKalın (vurgulu) harfler şunlardır: ص ض ط ظ ق. Ses farkı yazıda gösterilmez; harfi tanıman yeterlidir."
+        },
+        "syllables": {
+          "title": "Hece hece: ünsüz + ünlü",
+          "body": "كَتَبَ = ke-te-be: üç ünsüz, üç üstün, üç hece. مَلِك = me-lik: son harfte işaret yok, ünsüzle biter. Hızlı okumanın sırrı: harfi tanı, işaretine bak, heceyi kapat, sıradakine geç."
+        },
+        "bare": {
+          "title": "İşaretler yazılmayınca",
+          "body": "Gazete, tabela ve mesajlarda kısa ünlüler yazılmaz: كتاب, قلم, سلام, صباح. Bu kelimeleri harekesiz de okursun çünkü kelimenin kendisini tanırsın; ünlüleri aklın tamamlar."
+        },
+        "guess": {
+          "body": "Harekesiz yazıda ünlüleri tahmin etmek için: 1) Önce ünsüz iskeleti oku (k-t-b). 2) Bildiğin bir kelimeye benzet (kitâb, ketebe). 3) Bağlama bak: tabela mı, menü mü? Aynı iskelet birden çok kelime olabilir: كتب hem \"yazdı\" (ketebe) hem \"kitaplar\" (kütüb) demektir. Bu yüzden önce sık geçen kelimeleri öğreniyorsun."
+        },
+        "build": {
+          "title": "Kelimeyi kur"
+        }
+      }
+    },
+    "long-vowels": {
+      "title": "Uzun ünlüler: ا و ي",
+      "summary": "Üç harf kısa ünlüyü uzatır: â, û ve î.",
+      "goals": "Kısa ve uzun ünlüyü yazıdan ayırt edeceksin.\nElif, vav ve ye'nin hangi durumda uzun ünlü olduğunu söyleyeceksin.\nكِتَاب gibi kelimelerdeki uzun ünlüyü okuyacaksın.",
+      "recap": "Üstün + elif = â, ötre + vav = û, esre + ye = î.\nTuzak: vav ve ye kendi ünlüsünü taşıyorsa ünsüzdür (veled, yevm).\nAklında tut: kitâb = ki-TÂB; uzun ünlü hecenin süresini ikiye katlar.",
+      "blocks": {
+        "intro": {
+          "title": "كِتَاب: ortadaki elif ne yapıyor?",
+          "body": "كِتَاب (kitâb) kelimesinde ت'den sonra bir elif var ve â sesi veriyor. Elif (ا), vav (و) ve ye (ي) kısa ünlü işaretiyle yan yana gelince ünlüyü iki kat uzatır.\n\nKural: üstün + elif = â, ötre + vav = û, esre + ye = î. Türkçede şapkalı yazdığımız â, û ve î seslerinin ta kendisi."
+        },
+        "sp-long-a": {
+          "title": "Uzun â"
+        },
+        "sp-long-i": {
+          "title": "Uzun î"
+        },
+        "sp-long-u": {
+          "title": "Uzun û"
+        },
+        "consonant": {
+          "body": "و ve ي aynı zamanda ünsüzdür: وَلَد (veled) kelimesinde w, يَوْم (yevm) kelimesinde y okunur. Kendi ünlüsü ya da cezmi (ْ) varsa ünsüz; önündeki harfin ünlüsüyle aynı yöndeyse uzun ünlüdür."
+        },
+        "anatomy": {
+          "title": "Önce kelimeleri gör"
+        },
+        "words": {
+          "title": "Uzun ünlülü kelimeler"
+        },
+        "match": {
+          "title": "Kısa mı, uzun mu?"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        },
+        "build": {
+          "title": "Kelimeyi kur"
+        }
+      }
+    },
+    "sukun-and-shadda": {
+      "title": "Cezm ve şedde",
+      "summary": "Ünlüsüz harf ve ikiz harf: iki küçük işaret, çok iş.",
+      "goals": "Cezmi görüp heceyi kapatacaksın (قَلْب = kalb).\nŞeddeli harfi iki kez okuyacaksın (مُعَلِّم = muallim).\nدبي gibi harekesiz bir yazıda ikizleşmeyi tahmin edeceksin.",
+      "recap": "Cezm (ْ) \"ünlü yok\", şedde (ّ) \"harf iki kez\" demektir.\nTuzak: şeddede harf iki kere sayılır, ama iki ayrı harf yazılmaz.\nAklında tut: Türkçede \"hakkı\", \"mektep\", \"muallim\" aynı ikilemeyi yapıyor.",
+      "blocks": {
+        "intro": {
+          "title": "Ünlü yok, ya da iki kat",
+          "body": "Önce iki kelimeye bak: قَلْب (kalb, kalp) ve مُعَلِّم (muallim, öğretmen). İlkinde ل'nin üstünde küçük bir daire, ikincisinde bir küçük \"w\" biçimi var.\n\nCezm (ْ, Arapça adıyla sükûn) küçük bir dairedir: \"bu harften sonra ünlü yok\" der. Böylece iki ünsüz yan yana gelebilir: قَلْب = kalb.\n\nŞedde (ّ) harfin üstüne konan küçük bir w'dir: harf iki kez okunur. Önce harf sessiz, sonra ünlülü okunur: مُعَلِّم = mu-al-lim."
+        },
+        "sp-sukun": {
+          "title": "Cezm (sükûn)"
+        },
+        "sp-shadda": {
+          "title": "Şedde"
+        },
+        "tr-note": {
+          "body": "Türkçede de \"şedde\" ve \"cezm\" terimlerini duyarsın. Çift ünsüzü zaten biliyorsun: hak-kı, mek-tep, mual-lim. Arapçada bu \"kk\" ve \"ll\" hep şeddeyle gösterilir."
+        },
+        "anatomy": {
+          "title": "Sükûn ve şedde iş başında"
+        },
+        "words": {
+          "title": "Şeddeli kelimeler"
+        },
+        "uae": {
+          "body": "Abu Dabi'de gördüğün tabelada دبي yazar: şedde ve ünlüler yazılmaz, ama \"Dubayy\" diye okunur. Şeddeyi görmesen de bazı kelimelerde ikizleştiğini bilmelisin: sayyâra (araba), hammâm (tuvalet)."
+        },
+        "match": {
+          "title": "Hangi işaret?"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
+    "tanwin": {
+      "title": "Tenvin: -an, -in, -un",
+      "summary": "Kelime sonundaki çift işaret belirsizlik ve zarf bildirir.",
+      "goals": "Kelime sonundaki çift işareti görüp -an, -in veya -un okuyacaksın.\nشُكْرًا ve أَهْلًا gibi tenvinli ilk ifadeleri okuyacaksın.\nYazıda tenvin kaybolsa bile alifi tanıyacaksın.",
+      "recap": "Tenvin, kelime sonunda çift işaret: üstün tenvini -an, esre tenvini -in, ötre tenvini -un.\nTuzak: tenvin n sesi verir ama n harfi yazılmaz.\nAklında tut: aslen, tamamen, mutlaka; Türkçedeki -en/-an zarfları tenvinden gelir.",
+      "blocks": {
+        "intro": {
+          "title": "Çift işaret, sondaki n",
+          "body": "En çok duyacağın söz şükran (شُكْرًا, teşekkürler): sonunda çift işaret ve bir elif var. Bu çift işarete tenvin denir.\n\nTenvin, kelimenin son harfinde işareti ikiye katlamaktır: ً (-an), ٍ (-in), ٌ (-un). Sesi kısa ünlü + n olarak okursun. Anlamı genelde belirsizliktir: \"bir ev\", \"bir kitap\".\n\nÜstün tenvini (fetha tenvini) çoğunlukla elif ile yazılır (ـًا) ve zarf yapar: شُكْرًا (şükran), أَهْلًا (ehlen, hoş geldin)."
+        },
+        "sp-tf": {
+          "title": "Üstün tenvini"
+        },
+        "sp-tk": {
+          "title": "Esre tenvini"
+        },
+        "sp-td": {
+          "title": "Ötre tenvini"
+        },
+        "tr-note": {
+          "body": "Türkçedeki \"aslen, tamamen, mutlaka, mesela, nihayet\" gibi -en/-an ile biten zarflar Arapçadaki fetha tenvininden gelir: أَصْلًا = aslen, تَمَامًا = tamamen."
+        },
+        "uae": {
+          "body": "Günlük hayatta en çok duyacağın tenvinli sözler: شُكْرًا, عَفْوًا, مَرْحَبًا, أَهْلًا وَسَهْلًا. Hepsi -an ile biter. Yazıda tenvin işareti çoğu zaman kaybolur, alif kalır: شكرا."
+        },
+        "phrases": {
+          "title": "Tenvinli ilk ifadeler"
+        },
+        "match": {
+          "title": "Tenvini tanı"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
+    "reading-syllables": {
+      "title": "Hece hece okuma",
+      "summary": "Harfleri, işaretleri ve uzun ünlüleri birleştirip tam kelimeleri oku.",
+      "goals": "Tam harekeli bir kelimeyi sağdan sola hece hece okuyacaksın.\nHarf, ünlü, cezm ve şeddeyi tek bir okuma akışında birleştireceksin.\nOkul masasındaki kelimeleri (kalem, defter, mektep) yazıdan tanıyacaksın.",
+      "recap": "Okuma tarifi: harfi tanı, işaretine bak, heceyi kapat, birleştir.\nTuzak: sağdan sola okurken ünlü işareti harften sonra gelir.\nAklında tut: takılırsan bir harf geri git; bağlantı şekli ipucu verir.",
+      "blocks": {
+        "intro": {
+          "title": "Tüm işaretler bir arada",
+          "body": "Artık tüm parçaların var: harfler, kısa ve uzun ünlüler, cezm, şedde ve tenvin. Bu derste hepsini birleştirip tam harekeli kelimeleri okuyacaksın.\n\nBir kelimeyi hece hece oku: مَدْرَسَة = med-re-se (medrese). Her hece bir ünsüzle başlar; ünlü ünsüzden sonra gelir."
+        },
+        "recipe": {
+          "body": "Okuma tarifi: 1) Sağdan sola harfleri tanı. 2) Her harfin işaretine bak. 3) Heceleri ayır. 4) Hızla birleştir. Takılırsan bir harf geri git: bağlantı şekli ipucu verir."
+        },
+        "anatomy": {
+          "title": "Üç kelime, hece hece"
+        },
+        "join": {
+          "title": "Harfler birleşiyor"
+        },
+        "words": {
+          "title": "Okul masası",
+          "body": "Bu kelimelerin hepsi Türkçede de var ya da tanıdık gelir: kalem, defter, mektep, medrese, kelime."
+        },
+        "build": {
+          "title": "Kelimeyi kur"
+        },
+        "match": {
+          "title": "Tüm işaretler"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    }
+  }
+}

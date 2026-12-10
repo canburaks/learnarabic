@@ -1,0 +1,575 @@
+{
+  "id": "reading-practice",
+  "lessons": [
+    {
+      "id": "turkish-cognates",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "wl1",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-madrasa",
+              "r-saa",
+              "r-hisab",
+              "r-dunya",
+              "r-fikr",
+              "r-khabar",
+              "r-qalb",
+              "r-aql"
+            ]
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "r-hisab",
+              "r-sabr",
+              "r-shukr"
+            ]
+          }
+        },
+        {
+          "id": "position",
+          "type": "activity",
+          "params": {
+            "activity": "position-predict",
+            "params": {
+              "wordIds": [
+                "r-hisab",
+                "r-fikr",
+                "r-khabar",
+                "r-sabr",
+                "r-qalam",
+                "r-shukr"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "wl2",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-sabr",
+              "r-shukr",
+              "r-salam",
+              "r-harf",
+              "r-kalima",
+              "r-waqt",
+              "r-hukuma",
+              "r-qalam"
+            ]
+          }
+        },
+        {
+          "id": "tr-note",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "build",
+          "type": "activity",
+          "params": {
+            "activity": "word-builder",
+            "params": {
+              "wordIds": [
+                "r-hisab",
+                "r-fikr",
+                "r-khabar",
+                "r-qalb",
+                "r-sabr",
+                "r-qalam"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "find-qaf",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "qaf",
+              "wordIds": [
+                "r-qalb",
+                "r-aql",
+                "r-waqt",
+                "r-qalam",
+                "r-haqiqa",
+                "r-qahwa",
+                "r-al-qamar",
+                "r-ash-shariqa"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "r-madrasa",
+                "r-hisab",
+                "r-dunya",
+                "r-qalb",
+                "r-sabr",
+                "r-qalam",
+                "r-kalima",
+                "r-waqt"
+              ],
+              "rounds": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "abu-dhabi-signs",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "wl1",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-matar",
+              "r-mustashfa",
+              "r-saydaliyya",
+              "r-shari",
+              "r-makhraj",
+              "r-dukhul",
+              "r-khuruj",
+              "r-mawqif"
+            ]
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "r-mawqif",
+              "r-makhraj",
+              "r-matar"
+            ]
+          }
+        },
+        {
+          "id": "uae",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "position",
+          "type": "activity",
+          "params": {
+            "activity": "position-predict",
+            "params": {
+              "wordIds": [
+                "r-matar",
+                "r-mawqif",
+                "r-makhraj",
+                "r-dukhul",
+                "r-khuruj",
+                "r-mamnu"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "wl2",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-mamnu",
+              "r-tadkhin",
+              "r-mughlaq",
+              "r-maftuh",
+              "r-sahb",
+              "r-daf",
+              "r-misad",
+              "r-tawari"
+            ]
+          }
+        },
+        {
+          "id": "push-pull",
+          "type": "tip",
+          "params": {
+            "variant": "warning"
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "r-matar",
+                "r-mustashfa",
+                "r-saydaliyya",
+                "r-makhraj",
+                "r-dukhul",
+                "r-khuruj",
+                "r-mawqif",
+                "r-misad"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "build",
+          "type": "activity",
+          "params": {
+            "activity": "word-builder",
+            "params": {
+              "wordIds": [
+                "r-matar",
+                "r-mawqif",
+                "r-makhraj",
+                "r-dukhul",
+                "r-khuruj",
+                "r-mughlaq"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "find-mim",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "mim",
+              "wordIds": [
+                "r-matar",
+                "r-mustashfa",
+                "r-makhraj",
+                "r-mawqif",
+                "r-mamnu",
+                "r-mughlaq",
+                "r-misad",
+                "r-madkhal"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "places-in-the-city",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "wl1",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-abu-dhabi",
+              "r-dubay",
+              "r-funduq",
+              "r-maktab",
+              "r-suq",
+              "r-kurnish",
+              "r-jamia",
+              "r-bank"
+            ]
+          }
+        },
+        {
+          "id": "join",
+          "type": "joining-demo",
+          "params": {
+            "wordId": "r-abu-dhabi"
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "r-abu-dhabi",
+              "r-kurnish",
+              "r-funduq"
+            ]
+          }
+        },
+        {
+          "id": "uae",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "r-abu-dhabi",
+                "r-dubay",
+                "r-funduq",
+                "r-maktab",
+                "r-suq",
+                "r-kurnish",
+                "r-jamia",
+                "r-bank"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "wl2",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-shurta",
+              "r-hafila",
+              "r-taksi",
+              "r-mahatta",
+              "r-markaz",
+              "r-mathaf",
+              "r-jazira",
+              "r-shati"
+            ]
+          }
+        },
+        {
+          "id": "position",
+          "type": "activity",
+          "params": {
+            "activity": "position-predict",
+            "params": {
+              "wordIds": [
+                "r-abu-dhabi",
+                "r-dubay",
+                "r-kurnish",
+                "r-markaz",
+                "r-mathaf",
+                "r-jazira"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "find-jim",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "jim",
+              "wordIds": [
+                "r-jamia",
+                "r-jazira",
+                "r-makhraj",
+                "r-al-jamia"
+              ],
+              "rounds": 5
+            }
+          }
+        },
+        {
+          "id": "build",
+          "type": "activity",
+          "params": {
+            "activity": "word-builder",
+            "params": {
+              "wordIds": [
+                "r-funduq",
+                "r-maktab",
+                "r-suq",
+                "r-bank",
+                "r-shurta",
+                "r-taksi"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "food-and-menus",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "wl1",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-qahwa",
+              "r-shay",
+              "r-maa",
+              "r-asir",
+              "r-halib",
+              "r-laban",
+              "r-mashrub"
+            ]
+          }
+        },
+        {
+          "id": "wl2",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-khubz",
+              "r-ruzz",
+              "r-dajaj",
+              "r-lahm",
+              "r-samak",
+              "r-tamr",
+              "r-hummus",
+              "r-jubn"
+            ]
+          }
+        },
+        {
+          "id": "uae",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "r-qahwa",
+                "r-shay",
+                "r-maa",
+                "r-khubz",
+                "r-ruzz",
+                "r-dajaj",
+                "r-lahm",
+                "r-samak"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "r-qahwa",
+              "r-ruzz",
+              "r-dajaj"
+            ]
+          }
+        },
+        {
+          "id": "build",
+          "type": "activity",
+          "params": {
+            "activity": "word-builder",
+            "params": {
+              "wordIds": [
+                "r-shay",
+                "r-khubz",
+                "r-lahm",
+                "r-samak",
+                "r-tamr",
+                "r-jubn"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "wl3",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-futur",
+              "r-ghada",
+              "r-asha",
+              "r-qaima",
+              "r-hisab",
+              "r-fatura",
+              "r-matam",
+              "r-maqha"
+            ]
+          }
+        },
+        {
+          "id": "phrases",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "uridu-qahwa",
+              "ma-min-fadlak",
+              "al-qaima",
+              "al-hisab"
+            ]
+          }
+        },
+        {
+          "id": "find-kha",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "kha",
+              "wordIds": [
+                "r-khubz",
+                "r-makhraj",
+                "r-khuruj",
+                "r-dukhul",
+                "r-madkhal",
+                "r-al-khubz",
+                "r-tadkhin"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

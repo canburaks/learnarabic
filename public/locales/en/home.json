@@ -1,0 +1,32 @@
+{
+  "hero": {
+    "eyebrow": "Getting ready for Abu Dhabi",
+    "title": "Learn the Arabic letters in all four forms, step by step.",
+    "subtitle": "Every letter changes shape depending on where it sits in a word. Here you see each form colour-coded, spot it inside real words and write it yourself, with help from words Turkish already shares with Arabic.",
+    "ctaSecondary": "Explore the alphabet",
+    "ctaStart": "Start the first lesson",
+    "ctaContinue": "Continue where you left off",
+    "continueHint": "Up next: {{section}}, lesson {{number}}"
+  },
+  "how": {
+    "title": "How it works",
+    "steps": {
+      "see": {
+        "title": "See",
+        "body": "Each letter's isolated, initial, medial and final forms are shown with a colour code and a live drawing animation."
+      },
+      "compare": {
+        "title": "Compare",
+        "body": "Put look-alike letters side by side, notice the dots, and catch each letter inside real words."
+      },
+      "practice": {
+        "title": "Practise",
+        "body": "Adaptive exercises bring back the letters you struggle with; your progress is saved in your browser."
+      }
+    }
+  },
+  "sections": {
+    "title": "Course sections",
+    "subtitle": "Each section stands on its own — start wherever you like."
+  }
+}

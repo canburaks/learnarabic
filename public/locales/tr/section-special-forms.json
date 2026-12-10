@@ -1,0 +1,197 @@
+{
+  "lessons": {
+    "hamza-and-seats": {
+      "title": "Hemze ve elif koltukları",
+      "summary": "Hemze (ء) tek başına ve elif üzerinde nasıl yazılır: ء أ إ.",
+      "goals": "Hemzeyi (ء) ve elif üzerindeki iki hâlini (أ إ) tanıyacaksın.\nSözcük başında hemzenin hep elif üzerinde durduğunu bileceksin.\nHemzesiz yazılmış sözcükleri (انسان) tanıyacaksın.",
+      "recap": "Hemze boğazda kısa bir duraklamadır; koltuğu ünlüye göre değişir. Sözcük başında hep elif üzerindedir: a/u ile أ, i ile إ. Tuzak: günlük yazıda hemze çoğu kez yazılmaz (انسان); bağlamdan çöz. Hatırlatma: hemze küçük bir ء, elif ona koltuk olur.",
+      "blocks": {
+        "intro": {
+          "title": "Bir ses, birkaç koltuk",
+          "body": "Hemze (ء), boğazın kısa bir kapanıp açılmasıyla çıkan sestir. Türkçedeki sü'âl, şe'n gibi sözcüklerde yazdığımız kesme işareti tam olarak hemzedir. Yazıda küçük bir ء ile gösterilir; kendi başına durabilir ya da bir harfin üstüne \"oturabilir\".\n\nBu derste hemzenin kendi başına hâline ve elif üzerindeki iki hâline bakıyoruz (أ ve إ). Vav ve ye üzerindeki hâli sonraki derste. Ses aynıdır; yalnızca koltuk değişir."
+        },
+        "tip-rule": {
+          "body": "Kabaca kural: sözcük başında hemze her zaman elifin üzerindedir: a ya da u ile أ, i ile إ. Ortada ve sonda koltuk değişebilir; onu sonraki derste göreceğiz."
+        },
+        "quiz-recognize": {
+          "title": "Sıra sende"
+        },
+        "compare": {
+          "title": "İki elif koltuğu",
+          "body": "أ (hemze üstte): a ya da u sesiyle. إ (hemze altta): i sesiyle."
+        },
+        "anatomy": {
+          "title": "Hemze sözcüklerde",
+          "body": "إنسان'da hemze elifin altında, أخ ve أهل'de üstünde; سماء'da ise tek başına sözcük sonunda."
+        },
+        "tip-uae": {
+          "body": "Günlük yazıda, mesajlarda ve bazı tabelalarda hemze sıkça atlanır: إنسان yerine انسان görürsün. Okurken şaşırma: önce harfleri, sonra bağlamı tanı."
+        },
+        "trace": {
+          "title": "Hemzeyi çiz",
+          "body": "Küçük bir ء: kıvrık başı ve kuyruğu."
+        },
+        "quiz-find": {
+          "title": "Hemzeli elif'i bul"
+        }
+      }
+    },
+    "hamza-on-waw-ya": {
+      "title": "Hemze vav ve ye üzerinde",
+      "summary": "Ortada ve sonda hemzenin vav ve ye koltukları: ؤ ئ.",
+      "goals": "Hemzeli vav (ؤ) ve hemzeli ye (ئ) harflerini tanıyacaksın.\nKoltuğu belirleyen sıralamayı (i, u, a) bileceksin.\nسؤال ve شاطئ gibi sözcükleri çözebileceksin.",
+      "recap": "Ortada ve sonda en güçlü ünlü koltuğu seçer: i (ye) > u (vav) > a (elif). Tuzak: ؤ elif gibi sola bağlanmaz; ئ ise ye gibi iki yana bağlanır. Hatırlatma: koltuk sesi değil, yalnızca yazımı değiştirir.",
+      "blocks": {
+        "intro": {
+          "title": "Vav ve ye de koltuk olur",
+          "body": "Hemze, çevresindeki ünlülere göre vav ya da ye üzerine de oturur: سؤال (sü'âl, soru), شاطئ (şâtı', sahil). Ses hâlâ aynı hemzedir; yalnızca koltuk değişmiştir.\n\nHemzeli vav (ؤ) sola bağlanmaz; hemzeli ye (ئ) ise bir ye gibi iki yana bağlanır."
+        },
+        "tip-rule": {
+          "body": "Kabaca kural: hemzenin yanındaki ünlülerden en \"güçlü\" olanı koltuğu belirler. Sıra: i (ye) > u (vav) > a (elif). Basitleştirilmiş bir özettir; ayrıntılar ilerleyen derslerde gelecek."
+        },
+        "quiz-recognize": {
+          "title": "Sıra sende"
+        },
+        "compare": {
+          "title": "İki koltuk",
+          "body": "ؤ (u) ve ئ (i): vav ya da ye gövdesinin üzerine küçük bir hemze oturmuş."
+        },
+        "anatomy": {
+          "title": "Hemze sözcüklerde",
+          "body": "سؤال ve رؤية'da vav, شاطئ ve هيئة'de ye koltuğu."
+        },
+        "joining": {
+          "title": "Hemzeli ye sonda",
+          "body": "شاطئ sözcüğünde hemzeli ye sonda tek başına kalır; ortada olsaydı ye gibi iki yana bağlanırdı."
+        },
+        "trace": {
+          "title": "Hemzeli ye'yi çiz",
+          "body": "Ye'nin gövdesini ve üstündeki küçük hemzeyi çiz."
+        },
+        "quiz-find": {
+          "title": "Hemzeli ye'yi bul"
+        },
+        "quiz-predict": {
+          "title": "Hangi biçim?"
+        }
+      }
+    },
+    "ta-marbuta": {
+      "title": "Te merbûta (ة)",
+      "summary": "Sözcük sonundaki ة nedir ve ه ile ت'den nasıl ayrılır?",
+      "goals": "Sondaki ة'yi (te merbûta, \"bağlı te\") tanıyacaksın.\nه ve ت ile farkını noktalardan ayıracaksın.\nة'nin -a/-e ya da -t diye okunduğunu bileceksin.",
+      "recap": "ة sözcük sonunda dişil bir sondur: gövdesi he, noktaları te gibi. Tuzak: noktasız ه başka bir şeydir (zamir ya da harf). Hatırlatma: iki nokta varsa ة, yoksa ه.",
+      "blocks": {
+        "intro": {
+          "title": "Bağlı te",
+          "body": "Arapçada dişil sözcükler çoğunlukla ة ile biter. Adı \"te merbûta\" yani \"bağlı te\"dir: te'nin iki noktası, he'nin gövdesine bağlanmış gibi görünür. Sözcük sonunda bulunur ve yalnızca sağdaki harfe bağlanır.\n\nSes olarak, sözcük tek başına söylendiğinde -a ya da -e okunur (مدينة → medîne); bir sözcük izlediğinde -t sesi çıkar (madînetu...)."
+        },
+        "anatomy": {
+          "title": "Sondaki ة",
+          "body": "Hepsi dişil sözcüklerdir. ة her zaman en solda, sözcüğün sonundadır."
+        },
+        "tip-turkish": {
+          "body": "Türkçeye bu sözcükler -e, -a, -et, -at olarak girmiştir: medrese, hükûmet, hayat, saat, şirket, cemaat, kıssa. Sonunda ة gördüğünde Türkçedeki karşılığını ara."
+        },
+        "quiz-find": {
+          "title": "ة'yi bul"
+        },
+        "compare": {
+          "title": "Üç benzer harf",
+          "body": "ة: gövde he gibi, noktalar te gibi. ه: nokta yok. ت: gövde te'nin dişi."
+        },
+        "tip-dots": {
+          "body": "Noktaları atlama: iki noktası olmayan ه sözcüğün sonunda başka bir şey olabilir (zamir ya da harf). İki nokta varsa ة'dir. Bazı el yazılarında noktalar yanlışlıkla düşer; ama matbu metinde güvenle ayırt edersin."
+        },
+        "trace": {
+          "title": "ة'yi çiz",
+          "body": "Önce gövdeyi, sonra iki noktayı çiz."
+        },
+        "quiz-recognize": {
+          "title": "Sıra sende"
+        },
+        "quiz-predict": {
+          "title": "Hangi biçim?"
+        }
+      }
+    },
+    "alif-maqsura": {
+      "title": "Elif maksûre (ى)",
+      "summary": "Sözcük sonunda noktasız ye gibi duran ama â okunan ى.",
+      "goals": "Sondaki ى'yi (elif maksûre) tanıyacaksın.\nى (â) ile ي (î) farkını noktadan ayıracaksın.\nعلى ve معنى gibi sözcükleri okuyacaksın.",
+      "recap": "ى sözcük sonunda noktasız ye gibi yazılır ama â okunur. Tuzak: sondaki ي iki noktalıdır ve î okunur. Hatırlatma: nokta varsa î, nokta yoksa â.",
+      "blocks": {
+        "intro": {
+          "title": "Ye gibi yazılan elif",
+          "body": "Elif maksûre (ى), sözcük sonunda yazılır ve uzun â sesini verir. Yazılışı noktasız bir ye'ye benzer: sola kıvrılan bir kuyruk. \"Maksûre\" kısaltılmış demektir; yani elifin yerini alan, ye şeklindeki bir harf.\n\nSağdaki harfe bağlanır ama sola uzanmaz; yalnızca yalın ve son biçimleri vardır. Sözcük sonunda gördüğünde â oku."
+        },
+        "anatomy": {
+          "title": "Sondaki ى",
+          "body": "Üç sözcükte de ى sondadır ve â okunur."
+        },
+        "tip-turkish": {
+          "body": "Türkçede bu sözcükler â ile yaşar: mânâ (معنى), müstaşfâ, Mevlâ (مولى), Mûsâ (موسى), Mustafa (مصطفى). Sonda â görürsen Arapça ى olabilir."
+        },
+        "quiz-find": {
+          "title": "ى'yi bul"
+        },
+        "compare": {
+          "title": "Ye mi, elif mi?",
+          "body": "ى noktasız, ي iki noktalı; ا düz bir direk. Üçü de â/î/a gibi uzun sesler verebilir."
+        },
+        "tip-dots": {
+          "body": "Nokta ayrımını unutma: sondaki ي iki noktalıdır ve genellikle î okunur (عربي arabî). ى ise noktasızdır ve â okunur (على alâ). Mısır ve Sudan yazımında sondaki ي çoğu kez noktasız yazılır; bu bir gelenektir, hata değil."
+        },
+        "forms-table": {
+          "title": "Yalın ve son biçimler",
+          "body": "ى'nin yalnızca yalın ve son biçimi vardır."
+        },
+        "quiz-recognize": {
+          "title": "Sıra sende"
+        },
+        "quiz-predict": {
+          "title": "Hangi biçim?"
+        }
+      }
+    },
+    "lam-alif-and-madda": {
+      "title": "Lâm-elif (لا) ve medd (آ)",
+      "summary": "Lam elifi görünce yaptığı zorunlu birleşim ve uzun â'yı gösteren medd işareti.",
+      "goals": "Lam ile elif yan yana gelince لا biçimini aldığını bileceksin.\nMedd işaretli آ harfini tanıyacaksın.\nلا ve آ geçen sözcükleri okuyacaksın.",
+      "recap": "Lam + elif her zaman لا olur; آ ise hemze ile uzun â'nın birleşimidir. Tuzak: لا tek harf gibi görünür ama iki harftir (ل + ا). Hatırlatma: lam elifi görünce ona çapraz sarılır.",
+      "blocks": {
+        "intro": {
+          "title": "İki özel durum",
+          "body": "Selâm (سلام) ve kelâm (كلام) sözcüklerine bak: ل ile ا yan yana geldiğinde ayrı yazılmaz; çapraz bir birleşim olan لا oluşur. Bu zorunludur: lam + elif her zaman لا şeklinde görünür. Sesi \"lâ\"dır (hayır).\n\nMedd (آ) ise elifin üstündeki yatık dalga işaretidir: hemze ile uzun â birleşmiştir. Sözcük başında \"â\" okunur: âlet, âhir."
+        },
+        "joining": {
+          "title": "لا nasıl kurulur",
+          "body": "ك başta bağlanır; sonra ل ve ا birleşip لا olur; son olarak م ayrı durur."
+        },
+        "tip-turkish": {
+          "body": "Türkçede \"lâ\" sesi Arapça kökenli birçok sözcükte duyulur: lâzım, lâyık, lâmekân. Bu sözcükleri Arapça yazdığında لا birleşimini kullanırsın."
+        },
+        "quiz-recognize": {
+          "title": "Sıra sende"
+        },
+        "tip-forms": {
+          "body": "Lam hemzeli elifle karşılaşınca da birleşir: لأ، لإ، لآ. Hepsi aynı çapraz biçimi kullanır; hemze ya da medd üstte ya da altta eklenir."
+        },
+        "trace": {
+          "title": "Meddi çiz",
+          "body": "Önce elif'i, sonra üstündeki dalgalı işareti çiz."
+        },
+        "quiz-find": {
+          "title": "Medd'i bul"
+        },
+        "anatomy": {
+          "title": "Lâm-elif sözcüklerde",
+          "body": "Selâm (سلام), kelâm (كلام) ve hilâl (هلال) sözcüklerinde لا ayrı bir parça olarak görünür."
+        },
+        "quiz-build": {
+          "title": "Sözcük kur"
+        }
+      }
+    }
+  }
+}

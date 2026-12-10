@@ -1,0 +1,158 @@
+{
+  "lessons": {
+    "turkish-cognates": {
+      "title": "Türkçeden tanıdık kelimeler",
+      "summary": "Türkçeye geçen Arapça kelimeleri yazıdan tanı: kalp, sabır, hesap…",
+      "goals": "Türkçeye geçen en az 10 Arapça kelimeyi yazıdan tanıyacaksın.\nHarf biçimlerini tahmin ederek kelimeyi okuyacaksın.\nق'yi kelime içinde bulacaksın.",
+      "recap": "Yazılışı tanımak, kelimeyi yarı yarıya bilmektir.\nTuzak: anlam kayabilir (müsâfir \"yolcu\", misafir \"konuk\").\nAklında tut: kalp, sabır, kalem; hepsi ilk günden senin.",
+      "blocks": {
+        "intro": {
+          "title": "Yarısını zaten biliyorsun",
+          "body": "Türkçede yüzlerce Arapça kökenli kelime vardır. Yazılışlarını öğrendiğinde, okumayı hem kolay hem eğlenceli bulacaksın: كِتَاب = kitap, قَلْب = kalp, صَبْر = sabır.\n\nDikkat: Türkçede ünlüler değişmiş olabilir (qalb → kalp) ve bazı sesler yumuşamış (ع yutulmuş, ص s olmuş). Yine de iskelet aynıdır."
+        },
+        "wl1": {
+          "title": "İlk grup"
+        },
+        "anatomy": {
+          "title": "Üç kelime, harf harf"
+        },
+        "tr-note": {
+          "body": "Anlamlar da kayabilir: Arapçada مُسَافِر \"yolcu\"dur, Türkçede \"misafir\" oldu. حَال \"durum\" demektir, Türkçede \"hâl\" olarak yaşar. Körfezde bir Arapla konuşurken Türkçe kelimeye güvenme; ama yazılıştan tanımak sana büyük avantaj sağlar."
+        },
+        "wl2": {
+          "title": "İkinci grup"
+        },
+        "build": {
+          "title": "Kelimeyi kur"
+        },
+        "find-qaf": {
+          "title": "ق'yi bul"
+        },
+        "position": {
+          "title": "Harf hangi biçimde?"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
+    "abu-dhabi-signs": {
+      "title": "Abu Dabi tabelaları",
+      "summary": "Havalimanı, hastane, çıkış, otopark: günlük hayatta karşılaşacağın tabelalar.",
+      "goals": "Havalimanı, hastane, çıkış ve otopark tabelalarını okuyacaksın.\nUyarı tabelalarını (yasak, kapalı, açık) tanıyacaksın.\nم'yi kelime içinde bulacaksın.",
+      "recap": "Tabelalar kısa, harekesiz ve çoğu zaman iki dillidir.\nTuzak: دفع kapıda \"it\", kasada \"ödeme\" demektir.\nAklında tut: önce iskeleti, sonra bağlamı oku.",
+      "blocks": {
+        "intro": {
+          "title": "Tabela okumak",
+          "body": "Abu Dabi'de tabelalar neredeyse her zaman iki dillidir: Arapça ve İngilizce. Arapça kısım harekesizdir ve kısa tutulur. Şimdiye kadar öğrendiklerinle bu kelimeleri okuyabilirsin.\n\nBir tabela okurken: harfleri tanı, ünlüleri bağlamdan tahmin et, sonra İngilizce karşılığıyla doğrula. Yanılırsan sorun yok: bu bir antrenman."
+        },
+        "wl1": {
+          "title": "Yol ve bina tabelaları"
+        },
+        "anatomy": {
+          "title": "Üç tabela, harf harf"
+        },
+        "uae": {
+          "body": "Havalimanı \"مَطَار\", otoyol çıkışı \"مَخْرَج\" (çıkış numarasıyla birlikte: مخرج ١٢). Otopark \"مَوْقِف\"; \"مَوْقِف سَيَّارَات\" araba parkı demektir."
+        },
+        "wl2": {
+          "title": "Uyarılar ve kapı yazıları"
+        },
+        "push-pull": {
+          "body": "Kapılarda \"çek\" سحب, \"it\" دفع demektir; ama دفع aynı zamanda \"ödeme\" demektir. Alışverişte gördüğünde \"ödeme\" olarak, kapıda \"it\" olarak oku. Bağlam seni kurtarır."
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        },
+        "build": {
+          "title": "Tabelayı kur"
+        },
+        "find-mim": {
+          "title": "م'yi bul"
+        },
+        "position": {
+          "title": "Harf hangi biçimde?"
+        }
+      }
+    },
+    "places-in-the-city": {
+      "title": "Şehirdeki yerler",
+      "summary": "Abu Dabi, Dubai, otel, ofis, çarşı, kornişi oku.",
+      "goals": "Abu Dabi ve Dubai'yi yazıdan tanıyacaksın.\nOtel, ofis, banka, çarşı gibi yer adlarını okuyacaksın.\nج'yi kelime içinde bulacaksın.",
+      "recap": "Şehir ve yer adları tabelalarda hep karşına çıkar.\nTuzak: vav kendinden sonrakine bağlanmaz, أبوظبي'de boşluk görünür.\nAklında tut: Abu Dabi = \"ceylanın babası\".",
+      "blocks": {
+        "intro": {
+          "title": "Şehrin haritası",
+          "body": "Şehir adları ve yer adları tabelalarda hep karşına çıkar. Bu derste Abu Dabi'nin (أبوظبي) ve Dubai'nin (دبي) yazılışını, ayrıca otel, ofis, çarşı, üniversite ve banka gibi günlük yerleri öğreneceksin."
+        },
+        "wl1": {
+          "title": "Yerler"
+        },
+        "join": {
+          "title": "Abu Dabi nasıl yazılır?",
+          "body": "Vav (و) kendinden sonraki harfe bağlanmaz: bu yüzden أبوظبي'de bir boşluk gibi görünen kesinti vardır."
+        },
+        "anatomy": {
+          "title": "Üç kelime, harf harf"
+        },
+        "uae": {
+          "body": "Abu Dabi'nin adı \"ceylanın babası\" demektir: ebû = baba, zabî = ceylan. Rivayete göre şehir adını bir ceylan avından alır. Toplu taşımada Abu Dabi'de metro yok: otobüs (حَافِلَة) ve taksi (تَاكْسِي) kullanırsın."
+        },
+        "wl2": {
+          "title": "Ulaşım ve gezi"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        },
+        "find-jim": {
+          "title": "ج'yi bul"
+        },
+        "build": {
+          "title": "Kelimeyi kur"
+        },
+        "position": {
+          "title": "Harf hangi biçimde?"
+        }
+      }
+    },
+    "food-and-menus": {
+      "title": "Yemek ve menüler",
+      "summary": "Kahve, çay, pilav, tavuk: menüde gördüğün kelimeleri oku.",
+      "goals": "Menüdeki içecek ve yemek adlarını okuyacaksın.\nSipariş ve hesap isteme kalıplarını tanıyacaksın.\nخ'yi kelime içinde bulacaksın.",
+      "recap": "Menü kelimeleri kısadır ve çoğu hece hece okunabilir.\nTuzak: domuz ürünleri genellikle bulunmaz, \"halal\" etiketi normaldir.\nAklında tut: kahve, çay, pilav; ilk menün hazır.",
+      "blocks": {
+        "intro": {
+          "title": "Menüyü okumak",
+          "body": "Abu Dabi'de restoran ve kafe menüleri genellikle iki dillidir, ama Arapça menü okuyabilmek sana yerel lezzetleri keşfettirir. Bu derste içecek, ana yemek ve öğün adlarını öğreneceksin."
+        },
+        "wl1": {
+          "title": "İçecekler"
+        },
+        "wl2": {
+          "title": "Yiyecekler"
+        },
+        "uae": {
+          "body": "Körfezde kahve (\"gahwa\") kardamomludur ve küçük fincanda, hurmayla (تَمْر) ikram edilir. Fincanı sallayarak \"yeter\" demen gelenektir. Çay (شَاي) çoğunlukla sütlü ve baharatlıdır (karak). Domuz eti ve alkol yalnızca özel yerlerde bulunur; \"حَلَال\" (helal) yazısını arayabilirsin."
+        },
+        "anatomy": {
+          "title": "Üç kelime, harf harf"
+        },
+        "wl3": {
+          "title": "Öğünler ve hesap"
+        },
+        "phrases": {
+          "title": "Siparişte işine yarayacak"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        },
+        "build": {
+          "title": "Kelimeyi kur"
+        },
+        "find-kha": {
+          "title": "خ'yi bul"
+        }
+      }
+    }
+  }
+}

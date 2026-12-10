@@ -1,0 +1,37 @@
+import Link from "next/link";
+import { useRouter } from "next/router";
+import { useTranslation } from "next-i18next/pages";
+import { cn } from "@/lib/utils";
+import { Namespace } from "@/config/i18n";
+import { MAIN_NAV } from "@/config/navigation";
+
+const isActivePath = (current: string, href: string) => current === href || current.startsWith(`${href}/`);
+
+export function MainNav({ orientation = "horizontal", onNavigate }: { orientation?: "horizontal" | "vertical"; onNavigate?: () => void }) {
+  const { t } = useTranslation(Namespace.Common);
+  const { pathname } = useRouter();
+  return (
+    <nav
+      aria-label={t("nav.label")}
+      className={cn("flex gap-1", orientation === "vertical" && "flex-col")}
+    >
+      {MAIN_NAV.map(({ key, href }) => {
+        const isActive = isActivePath(pathname, href);
+        return (
+          <Link
+            key={key}
+            href={href}
+            onClick={onNavigate}
+            aria-current={isActive ? "page" : undefined}
+            className={cn(
+              "rounded-lg px-3 py-2 text-sm font-medium transition-colors",
+              isActive ? "bg-accent text-accent-foreground" : "text-muted-foreground hover:text-foreground hover:bg-muted",
+            )}
+          >
+            {t(`nav.${key}`)}
+          </Link>
+        );
+      })}
+    </nav>
+  );
+}

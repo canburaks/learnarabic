@@ -1,0 +1,141 @@
+{
+  "lessons": {
+    "the-article": {
+      "title": "The article: ال",
+      "summary": "Arabic's single word for \"the\": ال. How it is written and read.",
+      "goals": "You will recognise ال at the start of a word.\nYou will say that \"al-\" makes a word definite.\nYou will notice that the lām is sometimes not pronounced.",
+      "recap": "ال = \"al-\": it makes a word definite and is written attached.\nTrap: the spelling never changes, the pronunciation can.\nHook: in as-salāmu alaykum the lām is not pronounced.",
+      "blocks": {
+        "intro": {
+          "title": "ال = \"al-\"",
+          "body": "Arabic has no word for \"a\": an indefinite noun is written bare (كِتَاب = a book). To make it definite you attach ال (al-): الْكِتَاب = the book.\n\nال is always written joined to the word, and in vowelled text the alif takes a fatha: اَلْكِتَاب, read \"al-kitāb\"."
+        },
+        "anatomy": {
+          "title": "Spot the article",
+          "body": "Both words write ال the same way, but read it differently. You will see why in the next lessons."
+        },
+        "tr-note": {
+          "body": "You already know this rule: \"as-salāmu ʿalaykum\" is written al-salām but read as-salām, with the l swallowed and the s doubled. Names like Nūr ad-Dīn or ʿAbd ar-Raḥmān show the same assimilation."
+        },
+        "join": {
+          "title": "Watch ال join"
+        },
+        "words": {
+          "title": "Four words",
+          "body": "All four start with ال. In which is the l silent?"
+        },
+        "rule": {
+          "body": "The lam is always written. Only its pronunciation changes: it is silent before \"sun letters\". In the next lessons you will tell the 14 sun letters from the 14 moon letters."
+        },
+        "listen": {
+          "title": "Listen and pick"
+        }
+      }
+    },
+    "sun-letters": {
+      "title": "Sun letters",
+      "summary": "14 letters swallow the lam and double up: ash-shams, as-sūq, an-nūr.",
+      "goals": "You will know the 14 sun letters.\nYou will read the lām being swallowed before a sun letter (ash-shams).\nYou will find س and ش inside words.",
+      "recap": "Before a sun letter the lām is silent and the letter doubles.\nTrap: the shadda may not be written, so look at the letter.\nHook: ash-shams, as-sūq, an-nūr.",
+      "blocks": {
+        "intro": {
+          "title": "The lam disappears, the letter doubles",
+          "body": "When the letter after ال is a \"sun letter\", the lam is not pronounced and that letter is doubled as if it had a shadda. الشَّمْس is written al-shams but read \"ash-shams\".\n\nSun letters: ت ث د ذ ر ز س ش ص ض ط ظ ل ن. They are produced with the tongue tip near the teeth, the same area as lam, so they merge."
+        },
+        "compare1": {
+          "title": "Sun letters (1)"
+        },
+        "compare2": {
+          "title": "Sun letters (2)"
+        },
+        "mnemonic": {
+          "body": "The classic mnemonic (14 sun letters in order): طب ثم صل رحما تفز ضف ذا نعم دع سوء ظن زر شريفا للكرم. The first letter of each word is a sun letter."
+        },
+        "words": {
+          "title": "Sun words"
+        },
+        "tr-note": {
+          "body": "Turkish usage of Arabic names shows the same pattern: Eş-Şeyh, Es-Sûd, Ez-Zehrâvî, En-Nâsır, Er-Râzî: the lam is always swallowed."
+        },
+        "find-sin": {
+          "title": "Find the sin"
+        },
+        "find-shin": {
+          "title": "Find the shin"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        }
+      }
+    },
+    "moon-letters": {
+      "title": "Moon letters",
+      "summary": "The other 14 letters keep the lam: al-qamar, al-kitāb, al-maṭār.",
+      "goals": "You will know the 14 moon letters.\nYou will say that the lām is pronounced before a moon letter (al-qamar).\nYou will find م and ب inside words.",
+      "recap": "Before a moon letter the lām is pronounced and carries a sukūn.\nTrap: alif and hamzated alif are also moon letters.\nHook: al-qamar, al-kitāb, al-maṭār.",
+      "blocks": {
+        "intro": {
+          "title": "The lam is pronounced",
+          "body": "When ال is followed by a moon letter, the lam is read normally: القَمَر = al-qamar (the moon). The moon letters are: ا ب ج ح خ ع غ ف ق ك م ه و ي.\n\nIn vowelled text you can see the difference: with moon letters the lam carries a sukun (اَلْقَمَر), with sun letters there is no sukun and the next letter has a shadda (اَلشَّمْس)."
+        },
+        "compare1": {
+          "title": "Moon letters: ج ح خ"
+        },
+        "compare2": {
+          "title": "Moon letters: ع غ ف ق"
+        },
+        "mnemonic": {
+          "body": "Mnemonic for the moon letters: ابغ حجك وخف عقيمه. The 14 letters of this phrase are exactly the moon letters."
+        },
+        "words": {
+          "title": "Moon words"
+        },
+        "alif": {
+          "body": "Alif and hamza-bearing letters are moon letters too: ال + ماء = الماء (al-māʾ, the water), ال + عين = العين (al-ʿAyn). The lam is read."
+        },
+        "find-mim": {
+          "title": "Find the mim"
+        },
+        "find-ba": {
+          "title": "Find the ba"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        }
+      }
+    },
+    "sun-moon-practice": {
+      "title": "Sun or moon? Practice",
+      "summary": "Sort words to lock in the sun and moon letters.",
+      "goals": "You will look at the letter after ال and say sun or moon.\nYou will read ال correctly in Abu Dhabi place names.\nYou will make deciding on an unknown word a habit.",
+      "recap": "Deciding question: which letter follows ال?\nTrap: the urge to pronounce the lām every time when reading fast.\nHook: no lām in Sharjah, a lām in Ayn.",
+      "blocks": {
+        "intro": {
+          "title": "Decide: swallowed or pronounced?",
+          "body": "In the sorting game you look at the letter after ال and put the word on the \"sun\" or \"moon\" side. When you meet a new word, ask yourself: which letter comes after ال?\n\nNo rote memorising needed: after seeing the 14 + 14 letters a few times your hand picks the right side by itself."
+        },
+        "sort1": {
+          "title": "Sorting 1"
+        },
+        "words": {
+          "title": "Everyday words"
+        },
+        "sort2": {
+          "title": "Sorting 2"
+        },
+        "uae": {
+          "body": "UAE place names: الشارقة (ash-Shāriqa, sun letter ش), العين (al-ʿAyn, moon letter ع), الإمارات (al-Imārāt, moon letter ا). Check what follows ال: in Sharjah the l is silent, in Al Ain it is pronounced."
+        },
+        "places": {
+          "title": "Three place names"
+        },
+        "sort3": {
+          "title": "Sorting 3: mixed"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        }
+      }
+    }
+  }
+}

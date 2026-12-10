@@ -1,0 +1,146 @@
+# DESIGN.md — Harf Harf visual system
+
+The **single source of truth for style is `src/styles/globals.css`**. Motion timings live in
+`src/config/motion.ts`. This document explains both; when either changes, update this file
+in the same change (and add a CHANGELOGS.md entry).
+
+## 1. Direction
+
+**"Desert paper & Gulf teal"**: warm sand neutrals, deep teal as the brand colour, date-palm
+gold as the highlight. Calm, airy, generous whitespace so Arabic glyphs can be large. Subtle
+*mashrabiya* dot pattern (`.bg-pattern-mashrabiya`) in hero areas only.
+
+- Rounded, soft geometry: cards `rounded-3xl`, controls `rounded-xl/2xl` (`--radius: 0.875rem`).
+- Light borders, `shadow-xs` at rest, `shadow-lg` on hover for clickable cards.
+- Light + dark themes (next-themes, `class` strategy). Every token has a dark value.
+
+## 2. Colour tokens (OKLCH, in `:root` / `.dark`)
+
+| Token | Use |
+|---|---|
+| `background`, `foreground`, `card`, `popover` | Surfaces & text (shadcn semantic tokens) |
+| `primary` | Gulf teal — primary actions, active nav, focus ring |
+| `secondary`, `muted`, `accent` | Quiet surfaces, chips, hover states |
+| `gold` | Achievements, highlights, trophy |
+| `success`, `destructive`, `warning` | Answer feedback (correct / wrong / caution) |
+
+### 2.1 Positional-form colour code — the core learning aid
+
+Used **everywhere** a letter form is shown. Never reuse these colours for anything else.
+
+| Position | Token | Tailwind | Meaning |
+|---|---|---|---|
+| Isolated | `--form-isolated` (ink slate) | `text-form-isolated` / `bg-form-isolated` | Stand-alone letter |
+| Initial | `--form-initial` (teal) | `text-form-initial` | Start of a connected run |
+| Medial | `--form-medial` (amber) | `text-form-medial` | Connected on both sides |
+| Final | `--form-final` (coral) | `text-form-final` | End of a connected run |
+
+Class maps: `src/components/arabic/form-color.ts` (`FORM_TEXT_CLASS`, `FORM_BG_CLASS`,
+`FORM_SOFT_BG_CLASS`, `FORM_BORDER_CLASS`). The learner can turn colouring off
+(`settings.shouldColorForms`); `LetterForm` respects it. **Activities must not colour a
+form while the learner is answering a question about its position.**
+
+### 2.2 Section accents
+
+One accent per course section (`curriculum.json → accent`): `teal, sand, coral, indigo,
+olive, plum, sky, gold` → `--accent-*` tokens, mapped in `src/lib/accents.ts`
+(`text`, `bg`, `softBg`, `border`).
+
+## 3. Typography
+
+| Role | Family | Source |
+|---|---|---|
+| UI (Latin, full Turkish support) | Plus Jakarta Sans Variable | `@fontsource-variable/plus-jakarta-sans` |
+| Arabic display (default) | Amiri — classical Naskh, precise forms | `@fontsource/amiri` |
+| Arabic plain (user option) | Noto Naskh Arabic | `@fontsource/noto-naskh-arabic` |
+| Glyph vectors (animations) | Amiri WOFF in `public/fonts/` | parsed by opentype.js |
+
+- `--arabic-font-family` switches with `<html data-arabic-font="naskh">` (settings store).
+- Any `:lang(ar)` element gets the Arabic font automatically.
+
+### 3.1 Arabic type scale (all × `--arabic-scale`, user-adjustable 0.8–1.6)
+
+| Utility | Size | Line height | Typical use |
+|---|---|---|---|
+| `text-arabic-sm` | 1.25rem | 1.9 | Inline words in sentences |
+| `text-arabic-base` | 1.625rem | 1.9 | Vocabulary, phrases |
+| `text-arabic-lg` | 2.25rem | 1.8 | Cards, choices |
+| `text-arabic-xl` | 3.25rem | 1.7 | Letter tiles, word anatomy |
+| `text-arabic-display` | 5rem | 1.6 | Letter spotlight |
+| `text-arabic-hero` | 8.5rem | 1.45 | Hero glyph, quiz prompt |
+| `text-arabic-giant` | 13rem | 1.3 | Showcase glyph (Amiri glyphs are small relative to the em box) |
+
+Arabic needs a taller line height than Latin — never set `leading-none` on Arabic except
+inside fixed-size glyph boxes.
+
+## 4. Arabic rendering rules
+
+1. **Always** render Arabic via `<ArabicText>` (sets `lang="ar" dir="rtl"` + font + size).
+2. A single letter form: `<LetterForm letter position />` (ZWJ shaping with the real font).
+3. Word split into coloured letters: use `analyzeLetters` + `toRenderClusters` +
+   `renderCluster` from `src/lib/arabic/shaping.ts` (keeps the لا ligature intact).
+4. Vector glyph paths: `loadGlyphFont()` + `getGlyphOutline(font, presentationChar(letter, pos))`.
+   Outline animations show the **shape**, not real pen stroke order — label them as such.
+5. Non-connecting letters (ا د ذ ر ز و + ء, ة, ى, hamza seats on ا/و) have **no initial/medial
+   form**. Show a clear "doesn't connect forward" note, never a fake form.
+
+## 5. Motion (`src/config/motion.ts`)
+
+| Token | Value | Use |
+|---|---|---|
+| `Duration.instant` | 0.12s | Press feedback |
+| `Duration.fast` | 0.2s | Feedback bars, toggles |
+| `Duration.base` | 0.35s | Question transitions |
+| `Duration.slow` | 0.6s | Section reveals, hero swaps |
+| `Duration.glyphStroke` | 1.6s | Outline drawing of a glyph |
+| `Duration.glyphFill` | 0.5s | Fill-in after the stroke |
+| `Ease.standard / emphasized / exit` | cubic-beziers | Enter / attention / leave |
+| `Spring.gentle / snappy / bouncy` | springs | Cards / choices / celebrations |
+| `Stagger.tight / base / loose` | 0.03 / 0.06 / 0.12s | List reveals |
+
+- Library: `motion` (`motion/react`). `MotionConfig reducedMotion="user"` is global — honour
+  `prefers-reduced-motion`; animations must still make sense when skipped.
+- Wrong answers shake with the `Shake` token (`Shake.x` keyframes + `Shake.transition` as the
+  per-property transition for `x` — keyframes cannot run on a spring); correct answers get a
+  check + success tint.
+
+## 6. Components
+
+- Base components: **shadcn/ui** (`src/components/ui/*`, style `radix-nova`). Do not hand-roll
+  a button, dialog, sheet, tooltip, tabs, progress, switch, slider, toggle-group, etc.
+- App primitives: `src/components/arabic/*`, `src/components/layout/*`, `src/components/common/*`.
+- Feature components live in `src/features/<feature>/` (micro-folders per feature).
+- Layout widths: `max-w-6xl` pages, `max-w-3xl` lessons/reading.
+- Interactive targets ≥ 40px; quiz choices ≥ 80px tall (`min-h-20`).
+- Keyboard: number keys pick choices, Enter continues (see `ChoiceGrid`, `ActivityShell`).
+- Activity prompts sit in `PromptCard`; pass the question caption as its `label` prop (rendered
+  in flow above the prompt) — never position captions absolutely, tall harakat overlap them.
+- Words with large Arabic sizes wrap only between words (`ShapedWord` groups clusters per word).
+
+### 6.1 Lesson player (`features/lesson/player`)
+
+Lessons are played step by step, never as one long scroll (pedagogy: CURRICULUM.md §3).
+
+- `buildLessonSteps`: one block per step; a `tip` joins the explanation step before it; each
+  activity is its own step; a final **recap** step.
+- `StepProgress`: segmented bar (current = `primary`, passed = `primary/40`, upcoming
+  activities = `gold/40`), "Step n of N", every segment clickable — nothing is locked.
+- `LessonGoals` (`primary/5` card) on step 1; `LessonRecap` on the last step (recap text,
+  goals as ticked can-dos, accuracy, jump buttons for skipped activities, next lesson).
+  Reaching the recap with every activity passed completes the lesson automatically.
+- `StepNav`: Back / Continue ("Skip for now" on an unfinished activity), sticky at the bottom
+  on small screens. Visited steps stay mounted (`hidden`) so activity state survives; the
+  active step enters with `animate-in fade-in slide-in-from-bottom-2` (off for reduced motion).
+- Each step is wrapped in `ActivityActiveContext` (`value = isCurrent`): activities read it via
+  `useIsActivityActive()` and ignore window keyboard shortcuts while hidden. On a step change
+  focus moves to the new step container (`tabIndex={-1}`), never staying on Continue/Skip.
+- Section cards and section pages show `SectionPathHint` (start here / recommended after /
+  start any time).
+
+### 6.2 State variants (`globals.css`)
+
+radix-nova components style states with custom variants defined in `globals.css`:
+`data-open`, `data-closed`, `data-checked`, `data-unchecked`, `data-active` (also matches
+`data-state="on"`), `data-popup-open`, `data-horizontal`, `data-vertical`. They match both
+Radix `data-state`/`data-orientation` attributes and bare boolean data attributes. Use these
+instead of raw `data-[state=…]:` selectors.

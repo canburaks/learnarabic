@@ -1,0 +1,534 @@
+{
+  "id": "script-basics",
+  "lessons": [
+    {
+      "id": "direction-and-joining",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "tip-turkish",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "demo-qalam",
+          "type": "joining-demo",
+          "params": {
+            "wordId": "qalam"
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "bayt",
+              "shams",
+              "qalam"
+            ]
+          }
+        },
+        {
+          "id": "tip-numbers",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "practice",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "lam",
+              "wordIds": [
+                "qalam",
+                "kalb",
+                "jabal",
+                "layl"
+              ],
+              "rounds": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "four-forms",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "ba-anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "bab",
+              "jabal",
+              "kalb",
+              "kitab"
+            ]
+          }
+        },
+        {
+          "id": "ba-spotlight",
+          "type": "letter-spotlight",
+          "params": {
+            "letterId": "ba"
+          }
+        },
+        {
+          "id": "turkish-note",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "practice",
+          "type": "activity",
+          "params": {
+            "activity": "form-identify",
+            "params": {
+              "letterIds": [
+                "ba"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "rule",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "forms-table",
+          "type": "forms-table",
+          "params": {
+            "letterIds": [
+              "ba"
+            ]
+          }
+        },
+        {
+          "id": "ba-trace",
+          "type": "glyph-trace",
+          "params": {
+            "letterId": "ba"
+          }
+        },
+        {
+          "id": "position-practice",
+          "type": "activity",
+          "params": {
+            "activity": "position-predict",
+            "params": {
+              "wordIds": [
+                "kalb",
+                "jabal",
+                "bab",
+                "bayt"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "non-connectors",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "demo-kitab",
+          "type": "joining-demo",
+          "params": {
+            "wordId": "kitab"
+          }
+        },
+        {
+          "id": "tip-kitab",
+          "type": "tip",
+          "params": {
+            "variant": "warning"
+          }
+        },
+        {
+          "id": "table-six",
+          "type": "forms-table",
+          "params": {
+            "letterIds": [
+              "alif",
+              "dal",
+              "dhal",
+              "ra",
+              "zay",
+              "waw"
+            ]
+          }
+        },
+        {
+          "id": "quiz-letters",
+          "type": "activity",
+          "params": {
+            "activity": "letter-recognize",
+            "params": {
+              "letterIds": [
+                "alif",
+                "dal",
+                "dhal",
+                "ra",
+                "zay",
+                "waw"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "kitab",
+              "rajul",
+              "ustadh",
+              "dimagh"
+            ]
+          }
+        },
+        {
+          "id": "tip-memory",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "quiz-positions",
+          "type": "activity",
+          "params": {
+            "activity": "position-predict",
+            "params": {
+              "wordIds": [
+                "kitab",
+                "rajul",
+                "ustadh",
+                "ruh",
+                "dimagh",
+                "hadhihi"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "dots-and-skeletons",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "bayt",
+              "tamr",
+              "thalj"
+            ]
+          }
+        },
+        {
+          "id": "compare",
+          "type": "letter-compare",
+          "params": {
+            "letterIds": [
+              "ba",
+              "ta",
+              "tha",
+              "nun",
+              "ya"
+            ]
+          }
+        },
+        {
+          "id": "tip-turkish",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "quiz-recognize",
+          "type": "activity",
+          "params": {
+            "activity": "letter-recognize",
+            "params": {
+              "letterIds": [
+                "ba",
+                "ta",
+                "tha",
+                "nun",
+                "ya"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "table",
+          "type": "forms-table",
+          "params": {
+            "letterIds": [
+              "ba",
+              "ta",
+              "tha",
+              "nun",
+              "ya"
+            ]
+          }
+        },
+        {
+          "id": "tip-handwriting",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "quiz-find",
+          "type": "activity",
+          "params": {
+            "activity": "find-letter",
+            "params": {
+              "letterId": "nun",
+              "wordIds": [
+                "insan",
+                "unwan",
+                "din",
+                "nur"
+              ],
+              "rounds": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "first-vowels",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "spot-fatha",
+          "type": "diacritic-spotlight",
+          "params": {
+            "diacriticId": "fatha",
+            "letterIds": [
+              "ba",
+              "ta",
+              "nun"
+            ]
+          }
+        },
+        {
+          "id": "spot-kasra",
+          "type": "diacritic-spotlight",
+          "params": {
+            "diacriticId": "kasra",
+            "letterIds": [
+              "ba",
+              "ta",
+              "nun"
+            ]
+          }
+        },
+        {
+          "id": "quiz-two",
+          "type": "activity",
+          "params": {
+            "activity": "diacritic-match",
+            "params": {
+              "diacriticIds": [
+                "fatha",
+                "kasra"
+              ],
+              "letterIds": [
+                "ba",
+                "ta"
+              ],
+              "rounds": 5
+            }
+          }
+        },
+        {
+          "id": "spot-damma",
+          "type": "diacritic-spotlight",
+          "params": {
+            "diacriticId": "damma",
+            "letterIds": [
+              "ba",
+              "ta",
+              "nun"
+            ]
+          }
+        },
+        {
+          "id": "tip-turkish",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "long-vowels",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "tip-signs",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "quiz-all",
+          "type": "activity",
+          "params": {
+            "activity": "diacritic-match",
+            "params": {
+              "diacriticIds": [
+                "fatha",
+                "kasra",
+                "damma"
+              ],
+              "letterIds": [
+                "ba",
+                "ta",
+                "nun"
+              ],
+              "rounds": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "first-words",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "bab",
+              "bayt",
+              "nur",
+              "yad"
+            ]
+          }
+        },
+        {
+          "id": "tip-method",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "quiz-build",
+          "type": "activity",
+          "params": {
+            "activity": "word-builder",
+            "params": {
+              "wordIds": [
+                "bab",
+                "nur",
+                "dar",
+                "bayt",
+                "yad",
+                "din"
+              ],
+              "rounds": 5
+            }
+          }
+        },
+        {
+          "id": "words",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "kitab",
+              "qalam",
+              "bab",
+              "bayt",
+              "kalb",
+              "jabal",
+              "nur",
+              "yad",
+              "dar",
+              "dars"
+            ]
+          }
+        },
+        {
+          "id": "tip-turkish",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "quiz-listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "kitab",
+                "qalam",
+                "bab",
+                "bayt",
+                "kalb",
+                "jabal",
+                "nur",
+                "dars"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

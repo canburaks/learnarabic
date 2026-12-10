@@ -1,0 +1,634 @@
+{
+  "id": "survival-phrases",
+  "lessons": [
+    {
+      "id": "greetings",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "registers",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "hello",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "salam-alaykum",
+              "wa-alaykum-salam",
+              "marhaba",
+              "marhabtayn",
+              "ahlan-wa-sahlan",
+              "ahlan-bik"
+            ]
+          }
+        },
+        {
+          "id": "time",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "sabah-khayr",
+              "sabah-nur",
+              "masa-khayr",
+              "masa-nur"
+            ]
+          }
+        },
+        {
+          "id": "howare",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "kayf-halak",
+              "alhamdulillah",
+              "shlonak",
+              "shakhbarak",
+              "zayn-alhamdulillah"
+            ]
+          }
+        },
+        {
+          "id": "etiquette",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "phrase",
+              "itemIds": [
+                "salam-alaykum",
+                "marhaba",
+                "sabah-khayr",
+                "masa-khayr",
+                "kayf-halak",
+                "shlonak",
+                "ma-salama",
+                "tasharrafna"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "smalltalk",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "ma-ismak",
+              "tasharrafna",
+              "min-ayn-anta",
+              "ana-min-turkiya",
+              "atakallam-qalilan",
+              "hal-tatakallam-inglizi",
+              "ma-salama",
+              "fi-aman-allah"
+            ]
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "phrase-match",
+            "params": {
+              "phraseIds": [
+                "salam-alaykum",
+                "marhaba",
+                "sabah-khayr",
+                "kayf-halak",
+                "shlonak",
+                "ma-salama",
+                "ana-min-turkiya",
+                "tasharrafna"
+              ],
+              "rounds": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "courtesy",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "thanks",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "shukran",
+              "afwan",
+              "shukran-wayed",
+              "mashkur",
+              "tafaddal"
+            ]
+          }
+        },
+        {
+          "id": "please",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "min-fadlak",
+              "law-samaht",
+              "asif",
+              "la-bas",
+              "ma-fi-mushkila"
+            ]
+          }
+        },
+        {
+          "id": "tr-note",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "everyday",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "inshallah",
+              "mashallah",
+              "yalla",
+              "khalas",
+              "naam",
+              "la",
+              "zayn",
+              "tamam",
+              "wayed"
+            ]
+          }
+        },
+        {
+          "id": "uae",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "phrase-match",
+            "params": {
+              "phraseIds": [
+                "shukran",
+                "afwan",
+                "min-fadlak",
+                "law-samaht",
+                "asif",
+                "inshallah",
+                "yalla",
+                "khalas",
+                "zayn",
+                "tamam"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "phrase",
+              "itemIds": [
+                "shukran",
+                "afwan",
+                "mashkur",
+                "min-fadlak",
+                "law-samaht",
+                "inshallah",
+                "yalla",
+                "khalas"
+              ],
+              "rounds": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "at-work",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "intro-phrases",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "hadha-zamili",
+              "ana-aamal-fi-sharika",
+              "ayna-maktab-mudir"
+            ]
+          }
+        },
+        {
+          "id": "time-phrases",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "indi-ijtima",
+              "kam-as-saa",
+              "ana-fi-tariq"
+            ]
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "phrase",
+              "itemIds": [
+                "hadha-zamili",
+                "indi-ijtima",
+                "kam-as-saa",
+                "ma-fahimt",
+                "mumkin-tiid",
+                "ana-fi-tariq"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "words",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-maktab",
+              "r-al-amal",
+              "r-istiqbal",
+              "r-wazir",
+              "r-muallim",
+              "r-sultan"
+            ]
+          }
+        },
+        {
+          "id": "uae",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "repair",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "ma-fahimt",
+              "mumkin-tiid",
+              "hal-tatakallam-inglizi"
+            ]
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "phrase-match",
+            "params": {
+              "phraseIds": [
+                "hadha-zamili",
+                "ana-aamal-fi-sharika",
+                "ayna-maktab-mudir",
+                "indi-ijtima",
+                "kam-as-saa",
+                "ana-fi-tariq",
+                "ma-fahimt",
+                "mumkin-tiid"
+              ],
+              "rounds": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "shopping-and-taxi",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "directions",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "yamin",
+              "yasar",
+              "ala-tul",
+              "dughri",
+              "hina-min-fadlak",
+              "khudhni-al-matar",
+              "shaghghil-addad",
+              "ayna-al-hammam",
+              "ayna-al-matar",
+              "hal-huwa-qarib"
+            ]
+          }
+        },
+        {
+          "id": "dughri",
+          "type": "tip",
+          "params": {
+            "variant": "turkish"
+          }
+        },
+        {
+          "id": "match-taxi",
+          "type": "activity",
+          "params": {
+            "activity": "phrase-match",
+            "params": {
+              "phraseIds": [
+                "yamin",
+                "yasar",
+                "ala-tul",
+                "dughri",
+                "hina-min-fadlak",
+                "khudhni-al-matar",
+                "ayna-al-hammam",
+                "hal-huwa-qarib"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "shopping",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "bikam-hatha",
+              "kam-as-sir",
+              "ghali-jiddan",
+              "mumkin-khasm",
+              "uridu-hadha",
+              "abghi-hadha",
+              "bas-ashuf",
+              "taqbal-bitaqa",
+              "naqdan"
+            ]
+          }
+        },
+        {
+          "id": "bargain",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "phrase-match",
+            "params": {
+              "phraseIds": [
+                "bikam-hatha",
+                "kam-as-sir",
+                "ghali-jiddan",
+                "mumkin-khasm",
+                "uridu-hadha",
+                "abghi-hadha",
+                "bas-ashuf",
+                "taqbal-bitaqa",
+                "naqdan"
+              ],
+              "rounds": 9
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "phrase",
+              "itemIds": [
+                "yamin",
+                "yasar",
+                "dughri",
+                "bikam-hatha",
+                "ghali-jiddan",
+                "naqdan"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "emergencies",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "numbers",
+          "type": "tip",
+          "params": {
+            "variant": "warning"
+          }
+        },
+        {
+          "id": "help",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "musaada",
+              "sa-iduni",
+              "khatar",
+              "hariq",
+              "ana-taih",
+              "daa-hatifi"
+            ]
+          }
+        },
+        {
+          "id": "medical",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "ana-bihaja-tabib",
+              "ayna-mustashfa",
+              "ittasil-isaaf",
+              "ittasil-shurta",
+              "ana-maridh",
+              "indi-alam",
+              "indi-hasasiyya"
+            ]
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "phrase-match",
+            "params": {
+              "phraseIds": [
+                "musaada",
+                "khatar",
+                "hariq",
+                "ana-taih",
+                "ayna-mustashfa",
+                "ittasil-isaaf",
+                "ittasil-shurta",
+                "ana-maridh",
+                "indi-alam"
+              ],
+              "rounds": 9
+            }
+          }
+        },
+        {
+          "id": "signs",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "r-mustashfa",
+              "r-saydaliyya",
+              "r-tawari",
+              "r-shurta",
+              "r-tabib"
+            ]
+          }
+        },
+        {
+          "id": "uae",
+          "type": "tip",
+          "params": {
+            "variant": "uae"
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "phrase",
+              "itemIds": [
+                "musaada",
+                "sa-iduni",
+                "ana-bihaja-tabib",
+                "ayna-mustashfa",
+                "ittasil-isaaf",
+                "ittasil-shurta",
+                "ana-maridh",
+                "ana-taih"
+              ],
+              "rounds": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "at-the-restaurant",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "food",
+          "type": "phrase-list",
+          "params": {
+            "phraseIds": [
+              "uridu-qahwa",
+              "ma-min-fadlak",
+              "al-qaima",
+              "bidun-sukkar",
+              "bidun-lahm",
+              "hal-hadha-halal",
+              "ladhidh",
+              "yakfi",
+              "al-hisab",
+              "indi-hasasiyya"
+            ]
+          }
+        },
+        {
+          "id": "match",
+          "type": "activity",
+          "params": {
+            "activity": "phrase-match",
+            "params": {
+              "phraseIds": [
+                "uridu-qahwa",
+                "ma-min-fadlak",
+                "al-qaima",
+                "bidun-sukkar",
+                "bidun-lahm",
+                "hal-hadha-halal",
+                "ladhidh",
+                "yakfi",
+                "al-hisab",
+                "indi-hasasiyya"
+              ],
+              "rounds": 9
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "phrase",
+              "itemIds": [
+                "uridu-qahwa",
+                "al-qaima",
+                "bidun-sukkar",
+                "ladhidh",
+                "yakfi",
+                "al-hisab"
+              ],
+              "rounds": 6
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

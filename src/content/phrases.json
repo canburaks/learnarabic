@@ -1,0 +1,661 @@
+{
+  "phrases": [
+    {
+      "id": "salam-alaykum",
+      "ar": "السلام عليكم",
+      "voweled": "اَلسَّلَامُ عَلَيْكُمْ",
+      "register": "both",
+      "category": "greeting",
+      "replyId": "wa-alaykum-salam"
+    },
+    {
+      "id": "wa-alaykum-salam",
+      "ar": "وعليكم السلام",
+      "voweled": "وَعَلَيْكُمُ السَّلَام",
+      "register": "both",
+      "category": "greeting"
+    },
+    {
+      "id": "marhaba",
+      "ar": "مرحبا",
+      "voweled": "مَرْحَبًا",
+      "register": "both",
+      "category": "greeting",
+      "replyId": "marhabtayn"
+    },
+    {
+      "id": "marhabtayn",
+      "ar": "مرحبتين",
+      "voweled": "مَرْحَبْتَيْن",
+      "register": "gulf",
+      "category": "greeting"
+    },
+    {
+      "id": "ahlan-wa-sahlan",
+      "ar": "أهلا وسهلا",
+      "voweled": "أَهْلًا وَسَهْلًا",
+      "register": "both",
+      "category": "greeting",
+      "replyId": "ahlan-bik"
+    },
+    {
+      "id": "ahlan-bik",
+      "ar": "أهلا بك",
+      "voweled": "أَهْلًا بِك",
+      "register": "both",
+      "category": "greeting"
+    },
+    {
+      "id": "sabah-khayr",
+      "ar": "صباح الخير",
+      "voweled": "صَبَاحُ الْخَيْر",
+      "register": "both",
+      "category": "greeting",
+      "replyId": "sabah-nur"
+    },
+    {
+      "id": "sabah-nur",
+      "ar": "صباح النور",
+      "voweled": "صَبَاحُ النُّور",
+      "register": "both",
+      "category": "greeting"
+    },
+    {
+      "id": "masa-khayr",
+      "ar": "مساء الخير",
+      "voweled": "مَسَاءُ الْخَيْر",
+      "register": "both",
+      "category": "greeting",
+      "replyId": "masa-nur"
+    },
+    {
+      "id": "masa-nur",
+      "ar": "مساء النور",
+      "voweled": "مَسَاءُ النُّور",
+      "register": "both",
+      "category": "greeting"
+    },
+    {
+      "id": "kayf-halak",
+      "ar": "كيف حالك",
+      "voweled": "كَيْفَ حَالُك",
+      "register": "msa",
+      "category": "greeting",
+      "replyId": "alhamdulillah"
+    },
+    {
+      "id": "alhamdulillah",
+      "ar": "الحمد لله",
+      "voweled": "اَلْحَمْدُ لِلَّه",
+      "register": "both",
+      "category": "greeting"
+    },
+    {
+      "id": "shlonak",
+      "ar": "شلونك",
+      "voweled": "شْلُونَك",
+      "register": "gulf",
+      "category": "greeting",
+      "replyId": "zayn-alhamdulillah"
+    },
+    {
+      "id": "shakhbarak",
+      "ar": "شخبارك",
+      "voweled": "شَخْبَارَك",
+      "register": "gulf",
+      "category": "greeting",
+      "replyId": "zayn-alhamdulillah"
+    },
+    {
+      "id": "zayn-alhamdulillah",
+      "ar": "زين، الحمد لله",
+      "voweled": "زَيْن، اَلْحَمْدُ لِلَّه",
+      "register": "gulf",
+      "category": "greeting"
+    },
+    {
+      "id": "ma-salama",
+      "ar": "مع السلامة",
+      "voweled": "مَعَ السَّلَامَة",
+      "register": "both",
+      "category": "greeting",
+      "replyId": "fi-aman-allah"
+    },
+    {
+      "id": "fi-aman-allah",
+      "ar": "في أمان الله",
+      "voweled": "فِي أَمَانِ اللَّه",
+      "register": "both",
+      "category": "greeting"
+    },
+    {
+      "id": "ma-ismak",
+      "ar": "ما اسمك",
+      "voweled": "مَا اسْمُك",
+      "register": "msa",
+      "category": "smalltalk",
+      "replyId": "ana-min-turkiya"
+    },
+    {
+      "id": "tasharrafna",
+      "ar": "تشرفنا",
+      "voweled": "تَشَرَّفْنَا",
+      "register": "both",
+      "category": "smalltalk"
+    },
+    {
+      "id": "min-ayn-anta",
+      "ar": "من أين أنت",
+      "voweled": "مِنْ أَيْنَ أَنْت",
+      "register": "msa",
+      "category": "smalltalk",
+      "replyId": "ana-min-turkiya"
+    },
+    {
+      "id": "ana-min-turkiya",
+      "ar": "أنا من تركيا",
+      "voweled": "أَنَا مِنْ تُرْكِيَا",
+      "register": "both",
+      "category": "smalltalk"
+    },
+    {
+      "id": "atakallam-qalilan",
+      "ar": "أتكلم العربية قليلا",
+      "voweled": "أَتَكَلَّمُ الْعَرَبِيَّةَ قَلِيلًا",
+      "register": "both",
+      "category": "smalltalk"
+    },
+    {
+      "id": "hal-tatakallam-inglizi",
+      "ar": "هل تتكلم الإنجليزية",
+      "voweled": "هَلْ تَتَكَلَّمُ الْإِنْجِلِيزِيَّة",
+      "register": "msa",
+      "category": "smalltalk"
+    },
+    {
+      "id": "al-jaw-har",
+      "ar": "الجو حار",
+      "voweled": "اَلْجَوُّ حَارّ",
+      "register": "both",
+      "category": "smalltalk"
+    },
+    {
+      "id": "wayed",
+      "ar": "وايد",
+      "voweled": "وَايِد",
+      "register": "gulf",
+      "category": "smalltalk"
+    },
+    {
+      "id": "shukran",
+      "ar": "شكرا",
+      "voweled": "شُكْرًا",
+      "register": "both",
+      "category": "courtesy",
+      "replyId": "afwan"
+    },
+    {
+      "id": "afwan",
+      "ar": "عفوا",
+      "voweled": "عَفْوًا",
+      "register": "both",
+      "category": "courtesy"
+    },
+    {
+      "id": "shukran-wayed",
+      "ar": "شكرا وايد",
+      "voweled": "شُكْرًا وَايِد",
+      "register": "gulf",
+      "category": "courtesy"
+    },
+    {
+      "id": "mashkur",
+      "ar": "مشكور",
+      "voweled": "مَشْكُور",
+      "register": "gulf",
+      "category": "courtesy"
+    },
+    {
+      "id": "min-fadlak",
+      "ar": "من فضلك",
+      "voweled": "مِنْ فَضْلِك",
+      "register": "msa",
+      "category": "courtesy"
+    },
+    {
+      "id": "law-samaht",
+      "ar": "لو سمحت",
+      "voweled": "لَوْ سَمَحْت",
+      "register": "both",
+      "category": "courtesy"
+    },
+    {
+      "id": "tafaddal",
+      "ar": "تفضل",
+      "voweled": "تَفَضَّل",
+      "register": "both",
+      "category": "courtesy",
+      "replyId": "shukran"
+    },
+    {
+      "id": "asif",
+      "ar": "آسف",
+      "voweled": "آسِف",
+      "register": "both",
+      "category": "courtesy"
+    },
+    {
+      "id": "la-bas",
+      "ar": "لا بأس",
+      "voweled": "لَا بَأْس",
+      "register": "both",
+      "category": "courtesy"
+    },
+    {
+      "id": "ma-fi-mushkila",
+      "ar": "ما في مشكلة",
+      "voweled": "مَا فِي مُشْكِلَة",
+      "register": "gulf",
+      "category": "courtesy"
+    },
+    {
+      "id": "inshallah",
+      "ar": "إن شاء الله",
+      "voweled": "إِنْ شَاءَ اللَّه",
+      "register": "both",
+      "category": "courtesy"
+    },
+    {
+      "id": "mashallah",
+      "ar": "ما شاء الله",
+      "voweled": "مَا شَاءَ اللَّه",
+      "register": "both",
+      "category": "courtesy"
+    },
+    {
+      "id": "yalla",
+      "ar": "يلا",
+      "voweled": "يَلَّا",
+      "register": "both",
+      "category": "courtesy"
+    },
+    {
+      "id": "khalas",
+      "ar": "خلاص",
+      "voweled": "خَلَاص",
+      "register": "both",
+      "category": "courtesy"
+    },
+    {
+      "id": "naam",
+      "ar": "نعم",
+      "voweled": "نَعَمْ",
+      "register": "both",
+      "category": "courtesy"
+    },
+    {
+      "id": "la",
+      "ar": "لا",
+      "voweled": "لَا",
+      "register": "both",
+      "category": "courtesy"
+    },
+    {
+      "id": "zayn",
+      "ar": "زين",
+      "voweled": "زَيْن",
+      "register": "gulf",
+      "category": "courtesy"
+    },
+    {
+      "id": "tamam",
+      "ar": "تمام",
+      "voweled": "تَمَام",
+      "register": "both",
+      "category": "courtesy"
+    },
+    {
+      "id": "indi-ijtima",
+      "ar": "عندي اجتماع",
+      "voweled": "عِنْدِي اِجْتِمَاع",
+      "register": "both",
+      "category": "work"
+    },
+    {
+      "id": "hadha-zamili",
+      "ar": "هذا زميلي",
+      "voweled": "هَذَا زَمِيلِي",
+      "register": "both",
+      "category": "work"
+    },
+    {
+      "id": "ana-aamal-fi-sharika",
+      "ar": "أنا أعمل في شركة",
+      "voweled": "أَنَا أَعْمَلُ فِي شَرِكَة",
+      "register": "both",
+      "category": "work"
+    },
+    {
+      "id": "ayna-maktab-mudir",
+      "ar": "أين مكتب المدير",
+      "voweled": "أَيْنَ مَكْتَبُ الْمُدِير",
+      "register": "both",
+      "category": "work"
+    },
+    {
+      "id": "kam-as-saa",
+      "ar": "كم الساعة",
+      "voweled": "كَمِ السَّاعَة",
+      "register": "msa",
+      "category": "work"
+    },
+    {
+      "id": "ana-fi-tariq",
+      "ar": "أنا في الطريق",
+      "voweled": "أَنَا فِي الطَّرِيق",
+      "register": "both",
+      "category": "work"
+    },
+    {
+      "id": "ma-fahimt",
+      "ar": "ما فهمت",
+      "voweled": "مَا فَهِمْت",
+      "register": "both",
+      "category": "work"
+    },
+    {
+      "id": "mumkin-tiid",
+      "ar": "ممكن تعيد",
+      "voweled": "مُمْكِن تُعِيد",
+      "register": "gulf",
+      "category": "work"
+    },
+    {
+      "id": "yamin",
+      "ar": "يمين",
+      "voweled": "يَمِين",
+      "register": "both",
+      "category": "directions"
+    },
+    {
+      "id": "yasar",
+      "ar": "يسار",
+      "voweled": "يَسَار",
+      "register": "both",
+      "category": "directions"
+    },
+    {
+      "id": "ala-tul",
+      "ar": "على طول",
+      "voweled": "عَلَى طُول",
+      "register": "gulf",
+      "category": "directions"
+    },
+    {
+      "id": "dughri",
+      "ar": "دغري",
+      "voweled": "دُغْرِي",
+      "register": "gulf",
+      "category": "directions"
+    },
+    {
+      "id": "ayna-al-matar",
+      "ar": "أين المطار",
+      "voweled": "أَيْنَ الْمَطَار",
+      "register": "both",
+      "category": "directions"
+    },
+    {
+      "id": "ayna-al-hammam",
+      "ar": "أين الحمام",
+      "voweled": "أَيْنَ الْحَمَّام",
+      "register": "both",
+      "category": "directions"
+    },
+    {
+      "id": "khudhni-al-matar",
+      "ar": "خذني إلى المطار",
+      "voweled": "خُذْنِي إِلَى الْمَطَار",
+      "register": "both",
+      "category": "directions"
+    },
+    {
+      "id": "hina-min-fadlak",
+      "ar": "هنا من فضلك",
+      "voweled": "هُنَا مِنْ فَضْلِك",
+      "register": "both",
+      "category": "directions"
+    },
+    {
+      "id": "shaghghil-addad",
+      "ar": "شغل العداد",
+      "voweled": "شَغِّلِ الْعَدَّاد",
+      "register": "both",
+      "category": "directions"
+    },
+    {
+      "id": "hal-huwa-qarib",
+      "ar": "هل هو قريب",
+      "voweled": "هَلْ هُوَ قَرِيب",
+      "register": "msa",
+      "category": "directions"
+    },
+    {
+      "id": "bikam-hatha",
+      "ar": "بكم هذا",
+      "voweled": "بِكَمْ هَذَا",
+      "register": "both",
+      "category": "shopping"
+    },
+    {
+      "id": "kam-as-sir",
+      "ar": "كم السعر",
+      "voweled": "كَمِ السِّعْر",
+      "register": "msa",
+      "category": "shopping"
+    },
+    {
+      "id": "ghali-jiddan",
+      "ar": "غالي جدا",
+      "voweled": "غَالِي جِدًّا",
+      "register": "both",
+      "category": "shopping"
+    },
+    {
+      "id": "mumkin-khasm",
+      "ar": "ممكن خصم",
+      "voweled": "مُمْكِن خَصْم",
+      "register": "gulf",
+      "category": "shopping"
+    },
+    {
+      "id": "uridu-hadha",
+      "ar": "أريد هذا",
+      "voweled": "أُرِيدُ هَذَا",
+      "register": "both",
+      "category": "shopping"
+    },
+    {
+      "id": "abghi-hadha",
+      "ar": "أبغي هذا",
+      "voweled": "أَبْغِي هَذَا",
+      "register": "gulf",
+      "category": "shopping"
+    },
+    {
+      "id": "bas-ashuf",
+      "ar": "بس أشوف",
+      "voweled": "بَسْ أَشُوف",
+      "register": "gulf",
+      "category": "shopping"
+    },
+    {
+      "id": "taqbal-bitaqa",
+      "ar": "هل تقبلون البطاقة",
+      "voweled": "هَلْ تَقْبَلُونَ الْبِطَاقَة",
+      "register": "msa",
+      "category": "shopping"
+    },
+    {
+      "id": "naqdan",
+      "ar": "نقدا",
+      "voweled": "نَقْدًا",
+      "register": "both",
+      "category": "shopping"
+    },
+    {
+      "id": "uridu-qahwa",
+      "ar": "أريد قهوة",
+      "voweled": "أُرِيدُ قَهْوَة",
+      "register": "both",
+      "category": "food"
+    },
+    {
+      "id": "ma-min-fadlak",
+      "ar": "ماء من فضلك",
+      "voweled": "مَاء مِنْ فَضْلِك",
+      "register": "both",
+      "category": "food"
+    },
+    {
+      "id": "al-qaima",
+      "ar": "القائمة من فضلك",
+      "voweled": "اَلْقَائِمَة مِنْ فَضْلِك",
+      "register": "both",
+      "category": "food"
+    },
+    {
+      "id": "al-hisab",
+      "ar": "الحساب لو سمحت",
+      "voweled": "اَلْحِسَاب لَوْ سَمَحْت",
+      "register": "both",
+      "category": "food"
+    },
+    {
+      "id": "bidun-sukkar",
+      "ar": "بدون سكر",
+      "voweled": "بِدُونِ سُكَّر",
+      "register": "both",
+      "category": "food"
+    },
+    {
+      "id": "bidun-lahm",
+      "ar": "بدون لحم",
+      "voweled": "بِدُونِ لَحْم",
+      "register": "both",
+      "category": "food"
+    },
+    {
+      "id": "hal-hadha-halal",
+      "ar": "هل هذا حلال",
+      "voweled": "هَلْ هَذَا حَلَال",
+      "register": "msa",
+      "category": "food"
+    },
+    {
+      "id": "ladhidh",
+      "ar": "لذيذ",
+      "voweled": "لَذِيذ",
+      "register": "both",
+      "category": "food"
+    },
+    {
+      "id": "indi-hasasiyya",
+      "ar": "عندي حساسية",
+      "voweled": "عِنْدِي حَسَاسِيَّة",
+      "register": "both",
+      "category": "food"
+    },
+    {
+      "id": "yakfi",
+      "ar": "يكفي، شكرا",
+      "voweled": "يَكْفِي، شُكْرًا",
+      "register": "both",
+      "category": "food"
+    },
+    {
+      "id": "musaada",
+      "ar": "مساعدة",
+      "voweled": "مُسَاعَدَة",
+      "register": "both",
+      "category": "emergency"
+    },
+    {
+      "id": "sa-iduni",
+      "ar": "ساعدوني",
+      "voweled": "سَاعِدُونِي",
+      "register": "both",
+      "category": "emergency"
+    },
+    {
+      "id": "ana-bihaja-tabib",
+      "ar": "أنا بحاجة إلى طبيب",
+      "voweled": "أَنَا بِحَاجَةٍ إِلَى طَبِيب",
+      "register": "both",
+      "category": "emergency"
+    },
+    {
+      "id": "ayna-mustashfa",
+      "ar": "أين المستشفى",
+      "voweled": "أَيْنَ الْمُسْتَشْفَى",
+      "register": "both",
+      "category": "emergency"
+    },
+    {
+      "id": "ittasil-isaaf",
+      "ar": "اتصل بالإسعاف",
+      "voweled": "اِتَّصِلْ بِالْإِسْعَاف",
+      "register": "both",
+      "category": "emergency"
+    },
+    {
+      "id": "ittasil-shurta",
+      "ar": "اتصل بالشرطة",
+      "voweled": "اِتَّصِلْ بِالشُّرْطَة",
+      "register": "both",
+      "category": "emergency"
+    },
+    {
+      "id": "hariq",
+      "ar": "حريق",
+      "voweled": "حَرِيق",
+      "register": "both",
+      "category": "emergency"
+    },
+    {
+      "id": "khatar",
+      "ar": "خطر",
+      "voweled": "خَطَر",
+      "register": "both",
+      "category": "emergency"
+    },
+    {
+      "id": "ana-maridh",
+      "ar": "أنا مريض",
+      "voweled": "أَنَا مَرِيض",
+      "register": "both",
+      "category": "emergency"
+    },
+    {
+      "id": "indi-alam",
+      "ar": "عندي ألم",
+      "voweled": "عِنْدِي أَلَم",
+      "register": "both",
+      "category": "emergency"
+    },
+    {
+      "id": "daa-hatifi",
+      "ar": "ضاع هاتفي",
+      "voweled": "ضَاعَ هَاتِفِي",
+      "register": "both",
+      "category": "emergency"
+    },
+    {
+      "id": "ana-taih",
+      "ar": "أنا تائه",
+      "voweled": "أَنَا تَائِه",
+      "register": "both",
+      "category": "emergency"
+    }
+  ]
+}

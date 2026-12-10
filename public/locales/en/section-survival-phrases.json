@@ -1,0 +1,195 @@
+{
+  "lessons": {
+    "greetings": {
+      "title": "Greetings and introductions",
+      "summary": "Hello, how are you, meeting people and saying goodbye: make the first 20 seconds count.",
+      "goals": "You will greet and answer a greeting.\nYou will ask \"how are you?\" and answer.\nYou will use meeting and parting phrases.",
+      "recap": "First the greeting, then small talk, then business.\nTrap: do not mix MSA and Gulf forms (kayf ḥāluk / shlōnak).\nHook: \"as-salāmu alaykum\" and \"wa alaykum as-salām\".",
+      "blocks": {
+        "intro": {
+          "title": "A greeting opens every door",
+          "body": "You can start this section without knowing the script: every phrase comes with a transliteration. Learn to speak first and read later if you like.\n\nIn Arab culture conversation starts with a greeting: first salaam, then small talk, then business. Even a simple \"hello\" changes the mood.\n\nHere you see both Modern Standard Arabic (Fusha) and Gulf dialect. The badge on each phrase tells you which register it belongs to."
+        },
+        "registers": {
+          "body": "MSA is used in news, signs and official text; Gulf Arabic (Khaleeji) is the everyday spoken language. Phrases marked \"both\" work in both. Most residents of Abu Dhabi are expats, and English works at offices, shops and restaurants. Arabic greetings and thanks add respect and warmth."
+        },
+        "hello": {
+          "title": "Hello and welcome"
+        },
+        "time": {
+          "title": "Greetings through the day"
+        },
+        "howare": {
+          "title": "How are you?",
+          "body": "Standard: kayfa ḥāluk. Gulf: shlōnak. The answer is almost always al-ḥamdu lillāh."
+        },
+        "etiquette": {
+          "body": "Handshakes: between men and women, wait for the other person to offer their hand; placing your hand on your heart with a slight nod is always polite. When leaving, say \"maʿa s-salāma\"."
+        },
+        "smalltalk": {
+          "title": "Meeting and parting"
+        },
+        "match": {
+          "title": "Match the phrases"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        }
+      }
+    },
+    "courtesy": {
+      "title": "Courtesy phrases",
+      "summary": "Thanks, please, sorry and everyday words: inshallah, yalla, khalas.",
+      "goals": "You will thank someone and reply.\nYou will say \"please\" and \"sorry\".\nYou will recognise everyday words like inshallah, yalla, khalas.",
+      "recap": "Small courtesies open big doors.\nTrap: inshallah is not a firm promise; it can mean \"maybe\".\nHook: shukran, afwan, min faḍlak.",
+      "blocks": {
+        "intro": {
+          "title": "Small words, big effect",
+          "body": "Courtesy phrases carry a lot of weight in Arabic conversation. Many you know from Turkish (inshallah, mashallah, tamam) mean the same here.\n\nSome words are Gulf-only; look at the register badges."
+        },
+        "thanks": {
+          "title": "Thanks and replies"
+        },
+        "please": {
+          "title": "Please and sorry"
+        },
+        "tr-note": {
+          "body": "You already know a lot: tamam, inshallah, mashallah. Yalla means \"come on\", khalas means \"done/enough\"."
+        },
+        "everyday": {
+          "title": "Words you will hear daily"
+        },
+        "uae": {
+          "body": "إِنْ شَاءَ اللَّه (inshallah) is not only \"God willing\": in the UAE it can also mean \"maybe\" or a polite \"no\". If a time or date matters, confirm it again."
+        },
+        "match": {
+          "title": "Match the phrases"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        }
+      }
+    },
+    "at-work": {
+      "title": "At work",
+      "summary": "Meetings, colleagues, time and what to say when you did not catch it.",
+      "goals": "You will introduce yourself at work.\nYou will ask about meetings and the time.\nYou will say you did not understand.",
+      "recap": "English is enough at the office, but a few Arabic phrases build rapport.\nTrap: titles and forms of address matter in formal settings.\nHook: mā fahimt, mumkin tiid.",
+      "blocks": {
+        "intro": {
+          "title": "Arabic at the office",
+          "body": "English is the common language at most workplaces in Abu Dhabi, yet a few Arabic sentences help you bond with your team. Here you learn how to introduce yourself, mention meetings, ask the time and say you did not understand."
+        },
+        "intro-phrases": {
+          "title": "Introductions and the office"
+        },
+        "time-phrases": {
+          "title": "Meetings and time"
+        },
+        "words": {
+          "title": "Office words",
+          "body": "Some are familiar from Turkish: vezir, muallim, sultan."
+        },
+        "uae": {
+          "body": "In business, honorifics like \"Saadat\" (سَعَادَة) and \"Sheikh\" (شَيْخ) are used. Learn someone's title before using their name."
+        },
+        "repair": {
+          "title": "When you did not catch it"
+        },
+        "match": {
+          "title": "Match the phrases"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        }
+      }
+    },
+    "shopping-and-taxi": {
+      "title": "Taxi and shopping",
+      "summary": "Giving directions, asking prices and bargaining: for your day out.",
+      "goals": "You will tell a taxi driver the direction (right, left, straight).\nYou will ask the price and bargain.\nYou will say card or cash.",
+      "recap": "A few phrases cover direction and price.\nTrap: you bargain in a souq, not in a mall.\nHook: yamīn, yasār, dughrī, bikam.",
+      "blocks": {
+        "intro": {
+          "title": "Heading out",
+          "body": "These phrases help when you step into a taxi or haggle in a souq. First directions and taxi, then shopping; restaurant phrases have their own lesson."
+        },
+        "directions": {
+          "title": "Directions and taxi"
+        },
+        "dughri": {
+          "body": "In the Gulf \"دُغْرِي\" (dughrī) matches the Turkish word \"doğru\" and is generally considered a Turkish loan, meaning \"straight\". Tell a driver \"dughrī\" to go straight."
+        },
+        "shopping": {
+          "title": "Shopping"
+        },
+        "bargain": {
+          "body": "In Abu Dhabi malls prices are fixed. In souks a little bargaining is expected; \"ممكن خصم؟\" is enough. Both \"bikam\" and \"kam as-siʿr\" are correct, but \"bikam\" is more natural in daily life."
+        },
+        "match": {
+          "title": "Match the shopping phrases"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        },
+        "match-taxi": {
+          "title": "Match the direction phrases"
+        }
+      }
+    },
+    "emergencies": {
+      "title": "Emergencies",
+      "summary": "Ask for help, call a doctor, say you are lost. Memorise the numbers.",
+      "goals": "You will ask for help.\nYou will call a doctor or an ambulance.\nYou will say you are lost.",
+      "recap": "In an emergency be short and clear: help, doctor, hospital.\nTrap: do not mix up 999, 998 and 997.\nHook: musāʿada = help.",
+      "blocks": {
+        "intro": {
+          "title": "Hopefully you never need it",
+          "body": "These are phrases you learn hoping you never use them: help, doctor, hospital, police, lost. They work in both Standard and Gulf Arabic."
+        },
+        "numbers": {
+          "body": "UAE emergency numbers: police 999, ambulance 998, fire 997. In Arabic digits: ٩٩٩ ٩٩٨ ٩٩٧. Make sure you recognise them on any screen."
+        },
+        "help": {
+          "title": "Asking for help"
+        },
+        "medical": {
+          "title": "Medical and police"
+        },
+        "signs": {
+          "title": "Words on signs"
+        },
+        "uae": {
+          "body": "UAE emergency operators answer in English too, but knowing the place name in Arabic helps. Keep your location-sharing feature ready on your phone."
+        },
+        "match": {
+          "title": "Match the phrases"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        }
+      }
+    },
+    "at-the-restaurant": {
+      "title": "At the restaurant",
+      "summary": "Order, ask for the bill, state your diet.",
+      "goals": "You will order coffee or a meal.\nYou will ask for the bill.\nYou will say no sugar, no meat or that you have an allergy.",
+      "recap": "Ordering: \"urīdu …\", bill: \"al-ḥisāb\".\nTrap: asking \"is this halal?\" is normal.\nHook: ladhīdh = delicious, yakfī = enough.",
+      "blocks": {
+        "intro": {
+          "title": "Take a seat",
+          "body": "Restaurant phrases: order, ask for the bill, say what you do not want. You can practise reading menus in the Reading section (Food and menus); here we focus on speaking."
+        },
+        "food": {
+          "title": "Restaurant"
+        },
+        "match": {
+          "title": "Match the phrases"
+        },
+        "listen": {
+          "title": "Listen and choose"
+        }
+      }
+    }
+  }
+}

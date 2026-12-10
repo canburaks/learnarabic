@@ -1,0 +1,46 @@
+{
+  "page": {
+    "eyebrow": "Curriculum",
+    "title": "All lessons",
+    "description": "Eight sections, from how the script works to phrases you will use in Abu Dhabi."
+  },
+  "sections": {
+    "script-basics": {
+      "title": "Script basics",
+      "description": "Right-to-left joined writing, the four forms of every letter and the first vowel marks: fatha, kasra, damma."
+    },
+    "letter-families": {
+      "title": "Letter families",
+      "description": "Letters that share a skeleton — how dots make the difference."
+    },
+    "special-forms": {
+      "title": "Special forms",
+      "description": "Hamza, tā' marbūṭa, alif maqṣūra and the lām-alif ligature."
+    },
+    "vowels": {
+      "title": "Vowel marks in depth",
+      "description": "Fatha, kasra, damma, sukūn, shadda and tanwīn: how vowels shift next to thick letters, syllable reading and guessing unvowelled text."
+    },
+    "sun-moon": {
+      "title": "Sun & moon letters",
+      "description": "The article \"al-\" and letter assimilation."
+    },
+    "numbers": {
+      "title": "Numbers",
+      "description": "Digits, 1–100, prices, phone numbers and plates."
+    },
+    "reading-practice": {
+      "title": "Reading practice",
+      "description": "Words Turkish shares with Arabic, and Abu Dhabi signs."
+    },
+    "survival-phrases": {
+      "title": "Everyday phrases",
+      "description": "Greetings, courtesy, work, taxi, shopping, restaurant and emergencies, with transliteration (MSA and Gulf)."
+    }
+  },
+  "path": {
+    "start": "Start here: everything else builds on this section.",
+    "after": "Recommended: first {{sections}}",
+    "anyTime": "Start any time: transliteration lets you follow it before you know the alphabet."
+  }
+}

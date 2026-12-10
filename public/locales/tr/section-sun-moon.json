@@ -1,0 +1,141 @@
+{
+  "lessons": {
+    "the-article": {
+      "title": "Belirli artikel: ال",
+      "summary": "Arapçadaki tek \"the\": ال. Nasıl yazılır, nasıl okunur?",
+      "goals": "ال'yi bir kelimenin başında tanıyacaksın.\n\"El-\" önekinin kelimeyi belirli yaptığını söyleyeceksin.\nLâm'ın bazen okunmadığını fark edeceksin.",
+      "recap": "ال = \"el-\": kelimeyi belirli yapar ve bitişik yazılır.\nTuzak: yazılışı hep aynıdır, okunuşu değişebilir.\nAklında tut: es-selâmü aleyküm'de lâm okunmaz.",
+      "blocks": {
+        "intro": {
+          "title": "ال = \"el-\"",
+          "body": "Arapçada \"bir\" diye bir sözcük yoktur: belirsiz isim sade yazılır (كِتَاب = bir kitap). \"Belirli\" yapmak için isme ال (el-) eklenir: الْكِتَاب = o kitap, kitap.\n\nال her zaman kelimeye bitişik yazılır ve harekeli metinde alif'e fetha konur: اَلْكِتَاب. Yani \"al-kitâb\" ya da Türkçe okunuşla \"el-kitâb\"."
+        },
+        "anatomy": {
+          "title": "ال'yi gör",
+          "body": "İki kelimede de ال aynı yazılır; ama okunuşları farklıdır. Sebebini sıradaki derslerde göreceksin."
+        },
+        "tr-note": {
+          "body": "Bu kuralı zaten biliyorsun: \"es-selâmü aleyküm\" derken lâm okunmaz, s ikilenir. Arapçada \"el-selâm\" yazılır ama es-selâm okunur. \"Ebûssuûd\", \"Abdürrahman\", \"Nureddin\" gibi adlarda da aynı sessiz kaynaşma vardır."
+        },
+        "join": {
+          "title": "ال birleşiyor"
+        },
+        "words": {
+          "title": "Dört kelime",
+          "body": "Hepsinde ال var. Hangisinde lâm sesi duyulmuyor?"
+        },
+        "rule": {
+          "body": "Lâm yazılırken daima durur; sadece \"güneş harfi\" ile başlayan kelimelerde okunmaz. İlerleyen derslerde 14 güneş ve 14 ay harfini ayırt edeceksin."
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
+    "sun-letters": {
+      "title": "Güneş harfleri",
+      "summary": "14 harf lâm'ı yutar ve ikilenir: eş-şems, es-sûk, en-nûr.",
+      "goals": "14 güneş harfini tanıyacaksın.\nGüneş harfinden önce lâm'ın yutulduğunu okuyacaksın (eş-şems).\nس ve ش'yi kelime içinde bulacaksın.",
+      "recap": "Güneş harfinde lâm okunmaz, harf şeddeli gibi ikilenir.\nTuzak: yazıda şedde görünmeyebilir, harfe bakmayı unutma.\nAklında tut: eş-şems, es-sûk, en-nûr.",
+      "blocks": {
+        "intro": {
+          "title": "Lâm gider, harf ikilenir",
+          "body": "ال'den sonra gelen harf \"güneş harfi\" ise lâm okunmaz ve o harf şeddeli gibi iki kez okunur. الشَّمْس yazılır ama \"eş-şems\" okunur (\"el-şems\" değil).\n\nGüneş harfleri: ت ث د ذ ر ز س ش ص ض ط ظ ل ن. Dilin ucuyla ya da dişlerle çıkan harflerdir, lâm ile aynı yerde üretildikleri için kaynaşırlar."
+        },
+        "compare1": {
+          "title": "Güneş harfleri (1)"
+        },
+        "compare2": {
+          "title": "Güneş harfleri (2)"
+        },
+        "mnemonic": {
+          "body": "Geleneksel ezber cümlesi (14 güneş harfi sırayla): طب ثم صل رحما تفز ضف ذا نعم دع سوء ظن زر شريفا للكرم. Her kelimenin ilk harfi bir güneş harfidir."
+        },
+        "words": {
+          "title": "Güneş kelimeleri"
+        },
+        "tr-note": {
+          "body": "Türkçe okunuşta da böyle: Eş-Şeyh, Es-Sûd, Ez-Zehrâvî, En-Nâsır, Er-Râzî. Soyadı ya da lakap gibi kullandığımız bu isimlerde lâm hep yutulur."
+        },
+        "find-sin": {
+          "title": "س'yi bul"
+        },
+        "find-shin": {
+          "title": "ش'yi bul"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
+    "moon-letters": {
+      "title": "Ay harfleri",
+      "summary": "Diğer 14 harf lâm'ı korur: el-kamer, el-kitâb, el-matâr.",
+      "goals": "14 ay harfini tanıyacaksın.\nAy harfinden önce lâm'ın okunduğunu söyleyeceksin (el-kamer).\nم ve ب'yi kelime içinde bulacaksın.",
+      "recap": "Ay harfinde lâm normal okunur ve cezm alır.\nTuzak: elif ve hemzeli elif de ay harfidir.\nAklında tut: el-kamer, el-kitâb, el-matâr.",
+      "blocks": {
+        "intro": {
+          "title": "Lâm okunur",
+          "body": "Ay harfleri ال'den sonra gelince lâm normal okunur: القَمَر = el-kamer (kamer = ay). Bu harfler: ا ب ج ح خ ع غ ف ق ك م ه و ي.\n\nHarekeli yazıda fark görünür: ay harflerinde lâm'ın üstüne sükûn gelir (اَلْقَمَر), güneş harflerinde sükûn yoktur ve harfin üstünde şedde bulunur (اَلشَّمْس)."
+        },
+        "compare1": {
+          "title": "Ay harfleri: ج ح خ"
+        },
+        "compare2": {
+          "title": "Ay harfleri: ع غ ف ق"
+        },
+        "mnemonic": {
+          "body": "Ay harfleri için ezber cümlesi: ابغ حجك وخف عقيمه. Cümledeki 14 harf, ay harflerinin tamamıdır."
+        },
+        "words": {
+          "title": "Ay kelimeleri"
+        },
+        "alif": {
+          "body": "Alif (ا) ve hemzeli alif da ay harfidir: ال+ ماء = الماء (el-mâ', su), ال+ عين = العين (el-Ayn). Her iki kelimede de lâm normal okunur."
+        },
+        "find-mim": {
+          "title": "م'yi bul"
+        },
+        "find-ba": {
+          "title": "ب'yi bul"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
+    "sun-moon-practice": {
+      "title": "Güneş mi, ay mı? Alıştırma",
+      "summary": "Kelimeleri sıralayarak güneş ve ay harflerini pekiştir.",
+      "goals": "ال'den sonraki harfe bakıp güneş mi ay mı diyeceksin.\nAbu Dabi yer adlarındaki ال'yi doğru okuyacaksın.\nBilmediğin bir kelimede karar vermeyi alışkanlık edineceksin.",
+      "recap": "Karar sorusu: ال'den sonra hangi harf var?\nTuzak: hızlı okurken lâm'ı hep okuma eğilimi.\nAklında tut: Şarika'da lâm yok, Ayn'da var.",
+      "blocks": {
+        "intro": {
+          "title": "Karar ver: yutulur mu, okunur mu?",
+          "body": "Sıralama oyununda ال'den sonraki harfe bakar, kelimeyi \"güneş\" ya da \"ay\" tarafına koyarsın. Yeni bir kelime görünce kendine sor: ال'den sonra hangi harf var?\n\nEzber gerekmez: 14 + 14 harfi birkaç kez gördükten sonra elin kendiliğinden doğrusunu bulur."
+        },
+        "sort1": {
+          "title": "Sıralama 1"
+        },
+        "words": {
+          "title": "Günlük hayattan kelimeler"
+        },
+        "sort2": {
+          "title": "Sıralama 2"
+        },
+        "uae": {
+          "body": "BAE'de gördüğün yer adları: الشارقة (eş-Şâriqa, güneş harfi ش), العين (el-Ayn, ay harfi ع), الإمارات (el-İmârât, ay harfi ا). Okurken ال'den sonrasına dikkat et: Şarika'da lâm duyulmaz, Ayn'da duyulur."
+        },
+        "places": {
+          "title": "Üç yer adı"
+        },
+        "sort3": {
+          "title": "Sıralama 3: karışık"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    }
+  }
+}

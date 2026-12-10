@@ -1,0 +1,157 @@
+{
+  "glyph": {
+    "label": "{{letter}} harfinin {{position}} biçimi",
+    "note": "Bu animasyon harfin biçimini gösterir; resmî kalem sırası değildir."
+  },
+  "trace": {
+    "canvasLabel": "{{letter}} harfini çizmek için yazma alanı",
+    "check": "Kontrol et",
+    "undo": "Geri al",
+    "clear": "Temizle",
+    "hideGuide": "Kılavuzu gizle",
+    "showGuide": "Kılavuzu göster",
+    "prompt": "Parmağınla, kalemle ya da fareyle soluk harfin üzerinden geç.",
+    "result": {
+      "great": "Mükemmel, harfi çok iyi izledin!",
+      "good": "İyi iş! Harfi büyük ölçüde kapladın.",
+      "retry": "Biraz daha dene; kırmızı kareler kaçırdığın yerler."
+    },
+    "details": "Kaplama %{{coverage}} · Taşan çizgi %{{overshoot}}"
+  },
+  "spotlight": {
+    "sound": "Sesi",
+    "turkishHint": "Türkçe konuşanlar için",
+    "tip": "İpucu",
+    "mnemonic": "Aklında tutmak için",
+    "noExample": "Bu biçim için örnek kelime henüz yok.",
+    "sunLetter": "Güneş harfi"
+  },
+  "compare": {
+    "modeLabel": "Karşılaştırma görünümü",
+    "mode": {
+      "side": "Yan yana",
+      "dots": "Noktaları vurgula",
+      "overlay": "Üst üste bindir"
+    },
+    "overlayLabel": "Harflerin yalın biçimleri üst üste bindirilmiş",
+    "noDots": "Noktasız",
+    "dots": {
+      "above_one": "{{count}} nokta üstte",
+      "above_other": "{{count}} nokta üstte",
+      "below_one": "{{count}} nokta altta",
+      "below_other": "{{count}} nokta altta"
+    }
+  },
+  "table": {
+    "caption": "Harfler ve dört konumdaki biçimleri",
+    "letter": "Harf",
+    "previewHint": "Büyük önizleme için bir kutunun üzerine gel ya da dokun."
+  },
+  "anatomy": {
+    "explode": "Harflere ayır",
+    "join": "Birleştir",
+    "letterPosition": "{{name}} · {{position}}"
+  },
+  "joining": {
+    "start": "Harfler tek tek, yalın biçimleriyle duruyor.",
+    "connects": "{{name}} öncekine bağlanır ve {{position}} biçimini alır.",
+    "starts": "{{name}} bağlantıyı başlatır: {{position}} biçimi.",
+    "stays": "{{name}} bağlanmaz; yalın biçimiyle kalır.",
+    "done": "Kelime tamam: harfler bağlandı ve biçimlerini değiştirdi.",
+    "play": "Oynat",
+    "pause": "Duraklat",
+    "step": "Adım adım",
+    "reset": "Başa dön",
+    "counter": "{{current}} / {{total}}"
+  },
+  "glyphTrace": {
+    "tabs": "Harfin biçimleri"
+  },
+  "diacritic": {
+    "sound": "Ses: {{sound}}",
+    "onLetters": "Harfler üzerinde"
+  },
+  "numbers": {
+    "flip": "{{value}} sayısını çevir"
+  },
+  "phrases": {
+    "register": {
+      "msa": "Standart Arapça",
+      "gulf": "Körfez",
+      "both": "Standart + Körfez"
+    },
+    "reply": "Yanıt"
+  },
+  "words": {
+    "tags": {
+      "turkish-cognate": "Türkçedeki karşılığı",
+      "uae": "BAE",
+      "sun-article": "Güneş harfi",
+      "moon-article": "Ay harfi",
+      "everyday": "Günlük",
+      "sign": "Tabela",
+      "food": "Yiyecek",
+      "work": "İş",
+      "place": "Yer"
+    }
+  },
+  "filters": {
+    "label": "Süz",
+    "all": "Hepsi",
+    "nonConnectors": "Bağlanmayanlar",
+    "sun": "Güneş harfleri",
+    "moon": "Ay harfleri",
+    "family": "Aileye göre",
+    "familyLabel": "Harf ailesi"
+  },
+  "view": {
+    "label": "Biçim",
+    "hint": "Her harfi seçtiğin konumda göster. Bağlanmayan harfler o konumda gerçekte nasıl göründüklerini soluk çerçeveyle gösterir.",
+    "fallback": "Bu harf soldaki harfe bağlanmaz; burada {{position}} biçiminde görünür."
+  },
+  "tile": {
+    "open": "{{name}} harfini aç"
+  },
+  "explorer": {
+    "eyebrow": "Alfabe",
+    "title": "Arapça harfler",
+    "description": "28 harfin hepsi, dört biçimiyle. Bir harfin üzerine gel, biçimlerini gör; aç, nasıl yazıldığını izle.",
+    "count_one": "{{count}} harf",
+    "count_other": "{{count}} harf",
+    "coreTitle": "28 temel harf",
+    "supplementaryTitle": "Ek harfler",
+    "supplementaryHint": "Hemze kürsüleri, te merbûta, elif maksûre ve lâm-elif.",
+    "empty": "Bu süzgece uyan harf yok."
+  },
+  "letter": {
+    "backToGrid": "Tüm harfler",
+    "pagerLabel": "Harfler arasında gezin",
+    "prev": "Önceki harf",
+    "next": "Sonraki harf",
+    "formsSwitcher": "Büyük harfte gösterilecek biçim",
+    "formsSwitcherItem": "{{position}} biçimini göster",
+    "formsTitle": "Biçimler ve örnek kelimeler",
+    "formsHint": "Harfin dört konumu renk koduyla. Bir kartı seçince yukarıdaki büyük harf o biçime geçer.",
+    "joiningTitle": "Nasıl bağlanır?",
+    "joining": {
+      "dual": {
+        "label": "Her iki yana bağlanır",
+        "body": "Bu harf hem öncekine hem sonrakine bağlanır; bu yüzden dört biçimi vardır: yalın, başta, ortada ve sonda."
+      },
+      "right": {
+        "label": "Sadece öncekine bağlanır",
+        "body": "Bu harf sağdaki harfe bağlanır ama soldakine bağlanmaz. Bu yüzden yalnızca yalın ve sonda biçimleri vardır; ardından gelen harf yeni bir bağlantı başlatır."
+      },
+      "none": {
+        "label": "Bağlanmaz",
+        "body": "Bu harf hiçbir yana bağlanmaz ve her zaman tek biçimde yazılır."
+      }
+    },
+    "familyTitle": "Aile üyeleri",
+    "familyHint": "Aynı iskeleti paylaşan harfler yalnızca noktalarıyla ayrılır. Farkı görmek için görünümü değiştir.",
+    "familyAlone": "Bu harfin iskeletini paylaşan başka harf yok.",
+    "traceTitle": "Yaz",
+    "traceHint": "Önce şeklin çizilişini izle, sonra soluk kılavuzun üzerinden kendin geç.",
+    "metaDescription": "{{name}} harfi: dört biçimi, örnek kelimeler ve yazma alıştırması."
+  }
+}

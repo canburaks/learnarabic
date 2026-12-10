@@ -1,0 +1,12 @@
+{
+  "sections": [
+    {"id": "script-basics", "icon": "pen-line", "level": "beginner", "accent": "teal"},
+    {"id": "letter-families", "icon": "shapes", "level": "beginner", "accent": "sand", "recommendedAfter": ["script-basics"]},
+    {"id": "special-forms", "icon": "sparkles", "level": "beginner", "accent": "coral", "recommendedAfter": ["letter-families"]},
+    {"id": "vowels", "icon": "audio-lines", "level": "elementary", "accent": "indigo", "recommendedAfter": ["script-basics"]},
+    {"id": "sun-moon", "icon": "sun-moon", "level": "elementary", "accent": "gold", "recommendedAfter": ["vowels"]},
+    {"id": "numbers", "icon": "hash", "level": "elementary", "accent": "olive", "recommendedAfter": ["script-basics"]},
+    {"id": "reading-practice", "icon": "book-open", "level": "intermediate", "accent": "sky", "recommendedAfter": ["letter-families", "vowels"]},
+    {"id": "survival-phrases", "icon": "messages-square", "level": "intermediate", "accent": "plum"}
+  ]
+}

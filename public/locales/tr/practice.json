@@ -1,0 +1,60 @@
+{
+  "page": {
+    "title": "Alıştırma",
+    "description": "Öğrendiklerini pekiştir. Bir alıştırma seç ya da akıllı tekrarla en zorlandığın öğelere odaklan."
+  },
+  "hub": {
+    "allTitle": "Tüm alıştırmalar",
+    "new": "Yeni",
+    "best": "En iyi %{{percent}}",
+    "noContent": "İçerik yakında"
+  },
+  "smartReview": {
+    "title": "Akıllı tekrar",
+    "description": "En çok zorlandığın {{count}} öğe için kısa bir tur hazırladım.",
+    "locked": "Birkaç alıştırma yap; sonra en çok zorlandığın öğeleri burada tekrar ettireceğim.",
+    "start": "Başla",
+    "step": "Adım {{current}} / {{total}}",
+    "next": "Sonraki adım",
+    "finish": "Bitir",
+    "exit": "Çık"
+  },
+  "config": {
+    "start": "Başla",
+    "change": "Ayarları değiştir",
+    "empty": "Bu seçimle henüz soru çıkarılamıyor. Daha fazla harf seç ya da bu alıştırmanın içeriği eklenince tekrar dene.",
+    "letters": {
+      "title": "Harfler",
+      "description": "Benzer harf aileleri bir arada. Çalışmak istediklerini seç.",
+      "all": "Hepsi",
+      "none": "Hiçbiri",
+      "count": "{{count}} harf seçili"
+    },
+    "letter": {
+      "title": "Harf",
+      "description": "Üzerinde çalışacağın harfi seç."
+    },
+    "kind": {
+      "title": "Ne dinleyeceksin?",
+      "options": {
+        "letter": "Harfler",
+        "word": "Kelimeler",
+        "phrase": "İfadeler",
+        "number": "Sayılar",
+        "diacritic": "Hareke heceleri"
+      }
+    },
+    "rounds": {
+      "title": "Soru sayısı"
+    },
+    "difficulty": {
+      "title": "Zorluk",
+      "description": "Varsayılan, ayarlardaki zorluktur.",
+      "options": {
+        "easy": "Kolay",
+        "normal": "Orta",
+        "hard": "Zor"
+      }
+    }
+  }
+}

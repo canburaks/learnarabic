@@ -1,0 +1,106 @@
+{
+  "brand": {
+    "name": "Harf Harf",
+    "glyph": "ح",
+    "tagline": "Türkçe konuşanlar için Arapça yazı"
+  },
+  "meta": {
+    "defaultTitle": "Harf Harf · Arapça harfleri öğren",
+    "titleTemplate": "{{title}} · Harf Harf",
+    "defaultDescription": "Arapça harfleri, dört biçimini ve okuma pratiğini etkileşimli derslerle öğren. Abu Dabi'ye taşınanlar için hazırlandı."
+  },
+  "nav": {
+    "label": "Ana menü",
+    "open": "Menüyü aç",
+    "learn": "Dersler",
+    "alphabet": "Alfabe",
+    "practice": "Alıştırma",
+    "progress": "İlerleme"
+  },
+  "locale": {
+    "label": "Dil seç",
+    "names": {
+      "tr": "Türkçe",
+      "en": "English"
+    }
+  },
+  "theme": {
+    "toggle": "Açık / koyu tema"
+  },
+  "positions": {
+    "isolated": "Yalın",
+    "initial": "Başta",
+    "medial": "Ortada",
+    "final": "Sonda"
+  },
+  "forms": {
+    "legend": "Biçim renkleri",
+    "isPosition": "Bu, {{letter}} harfinin {{position}} biçimi.",
+    "noInitialMedial": "Bu harf soldaki harfe bağlanmaz; başta ve ortada biçimi yoktur."
+  },
+  "levels": {
+    "beginner": "Başlangıç",
+    "elementary": "Temel",
+    "intermediate": "Orta"
+  },
+  "progress": {
+    "lessons": "{{done}}/{{total}} ders"
+  },
+  "status": {
+    "comingSoon": "Yakında",
+    "loading": "Yükleniyor…"
+  },
+  "actions": {
+    "listen": "Dinle",
+    "replay": "Tekrar oynat",
+    "close": "Kapat",
+    "showMore": "Daha fazla göster"
+  },
+  "settings": {
+    "open": "Ayarlar",
+    "title": "Okuma ayarları",
+    "description": "Arapça metnin nasıl görüneceğini kendine göre ayarla.",
+    "shouldShowTransliteration": {
+      "label": "Okunuşu göster",
+      "hint": "Arapça kelimelerin altında Latin harfli okunuş."
+    },
+    "shouldShowHarakat": {
+      "label": "Harekeleri göster",
+      "hint": "Kısa ünlü işaretleri (fetha, kesra, damme)."
+    },
+    "shouldColorForms": {
+      "label": "Biçimleri renklendir",
+      "hint": "Yalın, baş, orta ve son biçimler farklı renkte."
+    },
+    "isSoundEnabled": {
+      "label": "Ses",
+      "hint": "Tarayıcıda Arapça ses varsa telaffuzu dinle."
+    },
+    "arabicFont": {
+      "label": "Arapça yazı tipi",
+      "options": {
+        "amiri": "Amiri (klasik nesih)",
+        "naskh": "Noto Naskh (sade)"
+      }
+    },
+    "arabicFontScale": {
+      "label": "Arapça yazı boyutu"
+    },
+    "sampleArabic": "مَرْحَبًا بِكَ فِي أَبُوظَبِي",
+    "reset": "Varsayılanlara dön"
+  },
+  "footer": {
+    "note": "Türkçe konuşan öğrenenler için hazırlanmış Arapça yazı kursu.",
+    "fonts": "Yazı tipleri: Amiri & Noto Naskh Arabic (SIL OFL)"
+  },
+  "notFound": {
+    "glyph": "؟",
+    "title": "Sayfa bulunamadı",
+    "description": "Aradığın sayfa taşınmış ya da hiç var olmamış olabilir.",
+    "cta": "Ana sayfaya dön"
+  },
+  "serverError": {
+    "title": "Bir şeyler ters gitti",
+    "description": "Sayfa yüklenirken beklenmeyen bir hata oluştu. Lütfen biraz sonra tekrar dene."
+  }
+}

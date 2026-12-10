@@ -1,0 +1,726 @@
+{
+  "r-ash-shams": {
+    "meaning": "güneş",
+    "translit": "eş-şems",
+    "note": "Şin güneş harfidir: ال'deki lâm okunmaz, şin ikilenir."
+  },
+  "r-ash-shari": {
+    "meaning": "cadde, sokak",
+    "translit": "eş-şâri'"
+  },
+  "r-as-suq": {
+    "meaning": "çarşı, pazar",
+    "translit": "es-sûk",
+    "note": "Türkçedeki \"sûk\" ile aynı kök."
+  },
+  "r-at-taam": {
+    "meaning": "yemek",
+    "translit": "et-ta'âm"
+  },
+  "r-an-nahr": {
+    "meaning": "nehir",
+    "translit": "en-nehr",
+    "note": "Türkçedeki \"nehir\" kelimesi buradan gelir."
+  },
+  "r-ad-dar": {
+    "meaning": "ev, yurt",
+    "translit": "ed-dâr",
+    "note": "Türkçedeki \"darülaceze\" gibi bileşiklerdeki \"dâr\"."
+  },
+  "r-ar-rajul": {
+    "meaning": "adam",
+    "translit": "er-racül",
+    "note": "Türkçedeki \"racül\" (adam) Osmanlıca kullanımla aynı."
+  },
+  "r-at-tamr": {
+    "meaning": "hurma",
+    "translit": "et-temr",
+    "note": "Körfezde misafire önce hurma ve kahve ikram edilir."
+  },
+  "r-as-sabah": {
+    "meaning": "sabah",
+    "translit": "es-sabâh",
+    "note": "Türkçedeki \"sabah\" bu kelimedir."
+  },
+  "r-al-layl": {
+    "meaning": "gece",
+    "translit": "el-leyl",
+    "note": "Lâm da güneş harfidir: iki lâm art arda okunur (el-leyl)."
+  },
+  "r-ath-thalj": {
+    "meaning": "kar",
+    "translit": "es-selc",
+    "note": "Abu Dabi'de nadir görülür ama Ski Dubai'de bulabilirsin."
+  },
+  "r-adh-dhahab": {
+    "meaning": "altın",
+    "translit": "ez-zeheb",
+    "note": "Dubai'nin altın çarşısı (Gold Souk) ünlüdür."
+  },
+  "r-an-nur": {
+    "meaning": "ışık",
+    "translit": "en-nûr",
+    "note": "\"Nur\" Türkçede de ad olarak yaşar."
+  },
+  "r-az-zayt": {
+    "meaning": "yağ (zeytinyağı)",
+    "translit": "ez-zeyt",
+    "note": "\"Zeytin\" kelimesi bu kökten gelir."
+  },
+  "r-ad-din": {
+    "meaning": "din",
+    "translit": "ed-dîn",
+    "note": "Türkçede \"din\" olarak aynen kullanılır."
+  },
+  "r-ash-shay": {
+    "meaning": "çay",
+    "translit": "eş-şây"
+  },
+  "r-ash-shariqa": {
+    "meaning": "Şarika (emirlik)",
+    "translit": "eş-Şâriqa",
+    "note": "Birleşik Arap Emirlikleri'nin üçüncü büyük şehri."
+  },
+  "r-al-qamar": {
+    "meaning": "ay",
+    "translit": "el-kamer",
+    "note": "Türkçede \"kamer\" (ay) sözü bu kelimedir; \"kameri\" takvim = ay takvimi."
+  },
+  "r-al-kitab": {
+    "meaning": "kitap",
+    "translit": "el-kitâb"
+  },
+  "r-al-matar": {
+    "meaning": "havalimanı",
+    "translit": "el-matâr",
+    "note": "\"Matar\" yağmur da demektir (مطر); havalimanında uzun ā vardır."
+  },
+  "r-al-bahr": {
+    "meaning": "deniz",
+    "translit": "el-bahr",
+    "note": "\"Bahriye\" (donanma) bu kökten gelir."
+  },
+  "r-al-bab": {
+    "meaning": "kapı",
+    "translit": "el-bâb",
+    "note": "\"Bab-ı Âli\" ve \"Babıâli\" kapı demektir."
+  },
+  "r-al-jamia": {
+    "meaning": "üniversite",
+    "translit": "el-câmia"
+  },
+  "r-al-funduq": {
+    "meaning": "otel",
+    "translit": "el-funduk",
+    "note": "Kelime Yunancadan Arapçaya geçmiştir; \"han\" gibi konaklama yeri demektir."
+  },
+  "r-al-ma": {
+    "meaning": "su",
+    "translit": "el-mâ'",
+    "note": "Sonda hemze vardır; yazıda \"mâ\" okunur."
+  },
+  "r-al-amal": {
+    "meaning": "iş, çalışma",
+    "translit": "el-amel",
+    "note": "Türkçede \"amel\" ve \"âmil\" aynı kökten."
+  },
+  "r-al-qahwa": {
+    "meaning": "kahve",
+    "translit": "el-kahve",
+    "note": "Körfez lehçesinde \"gahwa\" denir."
+  },
+  "r-al-khubz": {
+    "meaning": "ekmek",
+    "translit": "el-hubz"
+  },
+  "r-al-halib": {
+    "meaning": "süt",
+    "translit": "el-halîb"
+  },
+  "r-al-masjid": {
+    "meaning": "mescit, cami",
+    "translit": "el-mescid",
+    "note": "Türkçedeki \"mescit\" kelimesidir."
+  },
+  "r-al-hatif": {
+    "meaning": "telefon",
+    "translit": "el-hâtif"
+  },
+  "r-al-bank": {
+    "meaning": "banka",
+    "translit": "el-bank"
+  },
+  "r-al-maktab": {
+    "meaning": "ofis, büro",
+    "translit": "el-mektep",
+    "note": "Türkçedeki \"mektep\" ile aynı kök (k-t-b = yazmak)."
+  },
+  "r-al-walad": {
+    "meaning": "oğlan, çocuk",
+    "translit": "el-veled",
+    "note": "\"Veled\" Türkçede de çocuk demektir."
+  },
+  "r-al-yawm": {
+    "meaning": "bugün",
+    "translit": "el-yevm",
+    "note": "\"Yevmiye\" (günlük ücret) bu kökten."
+  },
+  "r-al-ghurfa": {
+    "meaning": "oda",
+    "translit": "el-gurfe"
+  },
+  "r-al-ain": {
+    "meaning": "Ayn (şehir)",
+    "translit": "el-Ayn",
+    "note": "Abu Dabi'nin vahalarıyla ünlü iç bölge şehri; \"ayn\" göz, pınar demektir."
+  },
+  "r-al-emarat": {
+    "meaning": "Emirlikler",
+    "translit": "el-İmârât",
+    "note": "\"Emir\" (أمير) kökünden: emirlikler."
+  },
+  "r-madrasa": {
+    "meaning": "okul",
+    "translit": "medrese",
+    "note": "Türkçede \"medrese\"; Arapçada her tür okul demektir."
+  },
+  "r-masjid": {
+    "meaning": "mescit, cami",
+    "translit": "mescid",
+    "note": "Türkçede \"mescit\"."
+  },
+  "r-jami": {
+    "meaning": "cami",
+    "translit": "câmi'",
+    "note": "Türkçe \"cami\" tam olarak bu kelime."
+  },
+  "r-saa": {
+    "meaning": "saat",
+    "translit": "sâ'a",
+    "note": "Türkçe \"saat\"."
+  },
+  "r-hisab": {
+    "meaning": "hesap",
+    "translit": "hisâb",
+    "note": "Türkçe \"hesap\"; restoranda \"el-hisâb\" hesabı istemektir."
+  },
+  "r-dunya": {
+    "meaning": "dünya",
+    "translit": "dünyâ",
+    "note": "Türkçe \"dünya\"."
+  },
+  "r-fikr": {
+    "meaning": "fikir, düşünce",
+    "translit": "fikr",
+    "note": "Türkçe \"fikir\"."
+  },
+  "r-khabar": {
+    "meaning": "haber",
+    "translit": "habar",
+    "note": "Türkçe \"haber\"."
+  },
+  "r-qalb": {
+    "meaning": "kalp, yürek",
+    "translit": "kalb",
+    "note": "Türkçe \"kalp\"."
+  },
+  "r-aql": {
+    "meaning": "akıl, zekâ",
+    "translit": "akl",
+    "note": "Türkçe \"akıl\"."
+  },
+  "r-sabr": {
+    "meaning": "sabır",
+    "translit": "sabr",
+    "note": "Türkçe \"sabır\"."
+  },
+  "r-shukr": {
+    "meaning": "teşekkür, şükür",
+    "translit": "şükr",
+    "note": "Türkçe \"şükür\"; \"şükran\" teşekkür demektir."
+  },
+  "r-salam": {
+    "meaning": "selam, barış",
+    "translit": "selâm",
+    "note": "Türkçe \"selam\"."
+  },
+  "r-harf": {
+    "meaning": "harf",
+    "translit": "harf",
+    "note": "Türkçe \"harf\"."
+  },
+  "r-kalima": {
+    "meaning": "kelime, söz",
+    "translit": "kelime",
+    "note": "Türkçe \"kelime\"."
+  },
+  "r-qahwa": {
+    "meaning": "kahve",
+    "translit": "kahve",
+    "note": "Türkçe \"kahve\" bu kelimeden gelir."
+  },
+  "r-sabab": {
+    "meaning": "sebep",
+    "translit": "sebeb",
+    "note": "Türkçe \"sebep\"."
+  },
+  "r-hal": {
+    "meaning": "hâl, durum",
+    "translit": "hâl",
+    "note": "Türkçe \"hal\"; \"keyf el-hâl\" nasılsın."
+  },
+  "r-waqt": {
+    "meaning": "vakit, zaman",
+    "translit": "vakt",
+    "note": "Türkçe \"vakit\"."
+  },
+  "r-ada": {
+    "meaning": "âdet, alışkanlık",
+    "translit": "âde",
+    "note": "Türkçe \"âdet\"."
+  },
+  "r-nasib": {
+    "meaning": "nasip, pay",
+    "translit": "nasîb",
+    "note": "Türkçe \"nasip\"."
+  },
+  "r-dawa": {
+    "meaning": "davet",
+    "translit": "da've",
+    "note": "Türkçe \"davet\"."
+  },
+  "r-maydan": {
+    "meaning": "meydan",
+    "translit": "meydân",
+    "note": "Türkçe \"meydan\"."
+  },
+  "r-hukuma": {
+    "meaning": "hükümet",
+    "translit": "hükûme",
+    "note": "Türkçe \"hükümet\"."
+  },
+  "r-madina": {
+    "meaning": "şehir",
+    "translit": "medîne",
+    "note": "\"Medine\" tam olarak bu kelimedir (şehir)."
+  },
+  "r-mubarak": {
+    "meaning": "mübarek, kutlu",
+    "translit": "mübârek",
+    "note": "Türkçe \"mübarek\"; \"mabruk\" (tebrikler) ile aynı kök."
+  },
+  "r-safar": {
+    "meaning": "sefer, yolculuk",
+    "translit": "sefer",
+    "note": "Türkçe \"sefer\", \"seferber\"."
+  },
+  "r-darar": {
+    "meaning": "zarar",
+    "translit": "darar",
+    "note": "Türkçe \"zarar\"."
+  },
+  "r-umr": {
+    "meaning": "ömür, yaş",
+    "translit": "umr",
+    "note": "Türkçe \"ömür\"."
+  },
+  "r-saada": {
+    "meaning": "saadet, mutluluk",
+    "translit": "se'âde",
+    "note": "\"Saadetiniz\" gibi: Körfezde unvan olarak \"Sa'âdet\" (Ekselansları) kullanılır."
+  },
+  "r-haqiqa": {
+    "meaning": "hakikat, gerçek",
+    "translit": "hakîka",
+    "note": "Türkçe \"hakikat\"."
+  },
+  "r-qalam": {
+    "meaning": "kalem",
+    "translit": "kalem",
+    "note": "Türkçe \"kalem\"."
+  },
+  "r-daftar": {
+    "meaning": "defter",
+    "translit": "defter",
+    "note": "Türkçe \"defter\"."
+  },
+  "r-tabib": {
+    "meaning": "doktor, hekim",
+    "translit": "tabîb",
+    "note": "Türkçe \"tabip\"."
+  },
+  "r-muallim": {
+    "meaning": "öğretmen",
+    "translit": "muallim",
+    "note": "Türkçe \"muallim\"."
+  },
+  "r-shair": {
+    "meaning": "şair",
+    "translit": "şâir",
+    "note": "Türkçe \"şair\"."
+  },
+  "r-alam": {
+    "meaning": "âlem, dünya",
+    "translit": "âlem",
+    "note": "Türkçe \"âlem\"."
+  },
+  "r-karim": {
+    "meaning": "cömert, kerim",
+    "translit": "kerîm",
+    "note": "Türkçe \"kerim\"; \"Ramazan kerîm\" selamı da bu kökten."
+  },
+  "r-sultan": {
+    "meaning": "sultan",
+    "translit": "sultân",
+    "note": "Türkçe \"sultan\"; Umman'ın hükümdarı da \"sultan\" unvanı taşır."
+  },
+  "r-amir": {
+    "meaning": "emir, prens",
+    "translit": "emîr",
+    "note": "Türkçe \"emir\"; Körfezde \"şeyh\" ve \"emir\" unvanları yaygındır."
+  },
+  "r-wazir": {
+    "meaning": "vezir, bakan",
+    "translit": "vezîr",
+    "note": "Türkçe \"vezir\"."
+  },
+  "r-shaykh": {
+    "meaning": "şeyh",
+    "translit": "şeyh",
+    "note": "Türkçe \"şeyh\"; BAE'de hükümdar ailelerinin unvanı."
+  },
+  "r-mal": {
+    "meaning": "mal, para",
+    "translit": "mâl",
+    "note": "Türkçe \"mal\" ve \"mali\"."
+  },
+  "r-musafir": {
+    "meaning": "misafir, yolcu",
+    "translit": "müsâfir",
+    "note": "Türkçe \"misafir\" biraz anlam kaydırmış: yolcu → konuk."
+  },
+  "r-kabir": {
+    "meaning": "büyük",
+    "translit": "kebîr",
+    "note": "Türkçe \"kebir\"; \"Allahu ekber\" aynı kök."
+  },
+  "r-nur": {
+    "meaning": "ışık, nur",
+    "translit": "nûr",
+    "note": "Türkçe \"nur\"."
+  },
+  "r-abu-dhabi": {
+    "meaning": "Abu Dabi",
+    "translit": "Ebû Zabî",
+    "note": "\"Ebû\" baba demektir; \"zabî\" ceylan: \"ceylanın babası\"."
+  },
+  "r-dubay": {
+    "meaning": "Dubai",
+    "translit": "Dübey",
+    "note": "Ya üzerindeki şedde (ّ) çift y gibi okunur."
+  },
+  "r-matar": {
+    "meaning": "havalimanı",
+    "translit": "matâr"
+  },
+  "r-mustashfa": {
+    "meaning": "hastane",
+    "translit": "müstaşfâ",
+    "note": "Sondaki ى (elif maksûra) \"â\" okunur."
+  },
+  "r-saydaliyya": {
+    "meaning": "eczane",
+    "translit": "saydaliyye",
+    "note": "Eczane tabelalarında genellikle yeşil haç görürsün."
+  },
+  "r-shari": {
+    "meaning": "cadde, sokak",
+    "translit": "şâri'",
+    "note": "Yol tabelalarında adın önünde \"şâri'\" yazar."
+  },
+  "r-makhraj": {
+    "meaning": "çıkış (otoyol çıkışı)",
+    "translit": "mahrac",
+    "note": "Otoyolda \"çıkış numarası\" için kullanılır."
+  },
+  "r-dukhul": {
+    "meaning": "giriş",
+    "translit": "duhûl"
+  },
+  "r-khuruj": {
+    "meaning": "çıkış",
+    "translit": "huruc",
+    "note": "Binalarda yeşil \"çıkış\" levhası."
+  },
+  "r-mawqif": {
+    "meaning": "otopark, durak",
+    "translit": "mevkıf",
+    "note": "\"Mevkıf\" otopark ve otobüs durağı için de kullanılır."
+  },
+  "r-funduq": {
+    "meaning": "otel",
+    "translit": "funduk"
+  },
+  "r-maktab": {
+    "meaning": "ofis, masa",
+    "translit": "mektep",
+    "note": "\"Mektep\" ile aynı kök; Arapçada ofis demektir."
+  },
+  "r-suq": {
+    "meaning": "çarşı",
+    "translit": "sûk"
+  },
+  "r-kurnish": {
+    "meaning": "sahil yolu",
+    "translit": "kornîş",
+    "note": "Abu Dabi Kornişi şehrin meşhur sahil yolu."
+  },
+  "r-jamia": {
+    "meaning": "üniversite",
+    "translit": "câmia"
+  },
+  "r-bank": {
+    "meaning": "banka",
+    "translit": "bank"
+  },
+  "r-shurta": {
+    "meaning": "polis",
+    "translit": "şurta",
+    "note": "Polis aracında ve karakolda yazar."
+  },
+  "r-hafila": {
+    "meaning": "otobüs",
+    "translit": "hâfile"
+  },
+  "r-taksi": {
+    "meaning": "taksi",
+    "translit": "taksî",
+    "note": "Ödünç sözcük, okunuşu aynı."
+  },
+  "r-mamnu": {
+    "meaning": "yasak",
+    "translit": "memnû'",
+    "note": "Türkçe \"memnu\" (yasak) ile aynı kelime."
+  },
+  "r-tadkhin": {
+    "meaning": "sigara içme",
+    "translit": "tedhîn",
+    "note": "\"Memnu'l-tedhîn\" = sigara içilmez."
+  },
+  "r-mughlaq": {
+    "meaning": "kapalı",
+    "translit": "muglak",
+    "note": "Türkçe \"muğlak\" ile aynı kök."
+  },
+  "r-maftuh": {
+    "meaning": "açık",
+    "translit": "meftûh",
+    "note": "\"Fetih\", \"miftah\" ile aynı kök."
+  },
+  "r-sahb": {
+    "meaning": "çek (çekmek)",
+    "translit": "sahb",
+    "note": "Kapıdaki \"çek\" yazısı."
+  },
+  "r-daf": {
+    "meaning": "it (itmek), ödeme",
+    "translit": "def'",
+    "note": "Aynı kelime ödeme anlamına da gelir (دفع)."
+  },
+  "r-misad": {
+    "meaning": "asansör",
+    "translit": "mis'ad"
+  },
+  "r-madkhal": {
+    "meaning": "giriş kapısı",
+    "translit": "medhal"
+  },
+  "r-tawari": {
+    "meaning": "acil",
+    "translit": "tavârî'",
+    "note": "Hastane acil servisinde \"tavâri\" yazar."
+  },
+  "r-matam": {
+    "meaning": "restoran",
+    "translit": "mat'am",
+    "note": "\"Ta'âm\" (yemek) kökünden."
+  },
+  "r-maqha": {
+    "meaning": "kafe",
+    "translit": "makhâ",
+    "note": "Türkçe \"kahvehane\" ile aynı kök."
+  },
+  "r-hammam": {
+    "meaning": "tuvalet, hamam",
+    "translit": "hammâm",
+    "note": "Türkçe \"hamam\"; Arapçada tuvalet de olur."
+  },
+  "r-rijal": {
+    "meaning": "erkekler",
+    "translit": "ricâl",
+    "note": "Tuvalet kapısındaki yazı."
+  },
+  "r-nisa": {
+    "meaning": "kadınlar",
+    "translit": "nisâ'",
+    "note": "Tuvalet kapısındaki yazı."
+  },
+  "r-mahatta": {
+    "meaning": "istasyon, durak",
+    "translit": "mahatta",
+    "note": "Otobüs durağı: مَحَطَّة الحافلات."
+  },
+  "r-markaz": {
+    "meaning": "merkez",
+    "translit": "merkez",
+    "note": "Türkçe \"merkez\"; alışveriş merkezi de böyle yazılır."
+  },
+  "r-mathaf": {
+    "meaning": "müze",
+    "translit": "mathaf",
+    "note": "Louvre Abu Dabi gibi müzeler."
+  },
+  "r-jazira": {
+    "meaning": "ada",
+    "translit": "cezîre",
+    "note": "Yas ve Saadiyat adaları."
+  },
+  "r-shati": {
+    "meaning": "plaj, sahil",
+    "translit": "şâti'"
+  },
+  "r-bawwaba": {
+    "meaning": "kapı, giriş (gate)",
+    "translit": "bevvâbe",
+    "note": "Havalimanında uçuş kapısı."
+  },
+  "r-khasm": {
+    "meaning": "indirim",
+    "translit": "hasm",
+    "note": "Alışveriş merkezi vitrinlerinde."
+  },
+  "r-istiqbal": {
+    "meaning": "resepsiyon",
+    "translit": "istikbâl",
+    "note": "Türkçe \"istikbal\" ile aynı kök; otel ve ofis girişinde."
+  },
+  "r-sayyarat": {
+    "meaning": "arabalar",
+    "translit": "seyyârât",
+    "note": "\"Mevkıf sayyârât\" = araba parkı."
+  },
+  "r-dirham": {
+    "meaning": "dirhem (BAE para birimi)",
+    "translit": "dirhem",
+    "note": "Türkçe \"dirhem\" ağırlık birimi aynı kelime."
+  },
+  "r-shay": {
+    "meaning": "çay",
+    "translit": "şây",
+    "note": "Körfezde çay genellikle sütlü ve baharatlıdır (karak)."
+  },
+  "r-maa": {
+    "meaning": "su",
+    "translit": "mâ'"
+  },
+  "r-khubz": {
+    "meaning": "ekmek",
+    "translit": "hubz",
+    "note": "Körfezde \"hubz\" pide benzeri ince ekmektir."
+  },
+  "r-tamr": {
+    "meaning": "hurma",
+    "translit": "temr"
+  },
+  "r-ruzz": {
+    "meaning": "pirinç, pilav",
+    "translit": "ruz",
+    "note": "Körfezde kısaca \"rız\" (رز) denir."
+  },
+  "r-dajaj": {
+    "meaning": "tavuk",
+    "translit": "decâc"
+  },
+  "r-lahm": {
+    "meaning": "et",
+    "translit": "lahm",
+    "note": "\"Lahmacun\" (lahm + acun) bu kelimeden gelir."
+  },
+  "r-samak": {
+    "meaning": "balık",
+    "translit": "semek"
+  },
+  "r-asir": {
+    "meaning": "meyve suyu",
+    "translit": "asîr"
+  },
+  "r-halib": {
+    "meaning": "süt",
+    "translit": "halîb"
+  },
+  "r-sukkar": {
+    "meaning": "şeker",
+    "translit": "sükker",
+    "note": "Türkçe \"şeker\" ve \"sugar\" bu kelimeden gelir."
+  },
+  "r-milh": {
+    "meaning": "tuz",
+    "translit": "milh"
+  },
+  "r-jubn": {
+    "meaning": "peynir",
+    "translit": "cubn"
+  },
+  "r-bayd": {
+    "meaning": "yumurta",
+    "translit": "beyd"
+  },
+  "r-laymun": {
+    "meaning": "limon",
+    "translit": "leymûn",
+    "note": "Türkçe \"limon\" Arapçadan geldi."
+  },
+  "r-laban": {
+    "meaning": "ayran, süt",
+    "translit": "leben",
+    "note": "Körfezde \"laban\" ayran gibi tuzlu içecektir."
+  },
+  "r-hummus": {
+    "meaning": "nohut, humus",
+    "translit": "hummus",
+    "note": "Arapçada asıl anlamı nohuttur."
+  },
+  "r-mashrub": {
+    "meaning": "içecek",
+    "translit": "meşrûb",
+    "note": "\"Meşrubat\" kelimesi buradan."
+  },
+  "r-futur": {
+    "meaning": "kahvaltı",
+    "translit": "futûr",
+    "note": "Ramazanda iftar için de kullanılır."
+  },
+  "r-ghada": {
+    "meaning": "öğle yemeği",
+    "translit": "gadâ'"
+  },
+  "r-asha": {
+    "meaning": "akşam yemeği",
+    "translit": "aşâ'",
+    "note": "\"İşa\" (yatsı) ve \"akşam yemeği\" aynı kökten."
+  },
+  "r-qaima": {
+    "meaning": "liste, menü",
+    "translit": "kâ'ime"
+  },
+  "r-fatura": {
+    "meaning": "fatura, adisyon",
+    "translit": "fâtûra",
+    "note": "Türkçe \"fatura\"."
+  },
+  "r-kataba": {
+    "meaning": "yazdı",
+    "translit": "ketebe",
+    "note": "\"Kitap\" ile aynı kökten (k-t-b): yazmak. Hece hece: ke-te-be."
+  }
+}
