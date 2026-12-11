@@ -35,5 +35,6 @@ export const Stagger = {
  */
 export const Shake = {
   x: [0, -6, 6, -4, 4, 0],
-  transition: { type: "tween", duration: 0.4, ease: "easeInOut" } as const,
+  // Custom ease-in-out (the element moves while on screen): web-design MOTION-002/003.
+  transition: { type: "tween", duration: 0.4, ease: [0.45, 0, 0.55, 1] } as const,
 };

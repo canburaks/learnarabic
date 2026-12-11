@@ -21,7 +21,8 @@ gold as the highlight. Calm, airy, generous whitespace so Arabic glyphs can be l
 | `background`, `foreground`, `card`, `popover` | Surfaces & text (shadcn semantic tokens) |
 | `primary` | Gulf teal — primary actions, active nav, focus ring |
 | `secondary`, `muted`, `accent` | Quiet surfaces, chips, hover states |
-| `gold` | Achievements, highlights, trophy |
+| `gold` | Fills: achievements, highlights, the writing line, activity step segments |
+| `gold-ink` | Gold as ink: icons, diacritic marks, diagram strokes (≥ 3:1; in dark mode equal to `gold`) |
 | `success`, `destructive`, `warning` | Answer feedback (correct / wrong / caution) |
 
 ### 2.1 Positional-form colour code — the core learning aid
@@ -39,6 +40,26 @@ Class maps: `src/components/arabic/form-color.ts` (`FORM_TEXT_CLASS`, `FORM_BG_C
 `FORM_SOFT_BG_CLASS`, `FORM_BORDER_CLASS`). The learner can turn colouring off
 (`settings.shouldColorForms`); `LetterForm` respects it. **Activities must not colour a
 form while the learner is answering a question about its position.**
+
+### 2.2 Contrast floor (WCAG 1.4.3 / 1.4.11)
+
+Form colours, `accent-coral` and `success` also colour small text (diagram labels render at 10–14 px),
+so in light mode each is tuned to **≥ 4.5:1 on `--muted`** (diagram panels) and on the 8–10 %
+feedback tints over `card` (`bg-success/10`, `bg-destructive/8`, `bg-primary/10`). Measured on
+`--muted`: isolated 6.5, initial 4.7, medial 4.6, final 4.9, coral 4.8, success 4.9; on the tints:
+success 4.7, destructive 4.9, primary 5.7; `success-foreground` on `success` 5.3. `gold` stays light for fills; anything that
+draws *with* gold uses `gold-ink` (3.6 on `--muted`). Section accents are shared by both themes
+except `accent-coral`, which `.dark` restores to its brighter value. `--ring` is ≥ 3:1 on the page
+in both themes. Re-check any new colour pair with the web-design skill's `scripts/contrast.py`.
+
+### 2.3 Focus and selection
+
+- Plain links, cards and focusable regions get a solid 2 px `--ring` outline on `:focus-visible`
+  (zero-specificity base rule in `globals.css`); components that draw their own ring keep it.
+- The desktop nav marks the current page with **one shared pill** (`layoutId="main-nav-active"`)
+  that slides to the new item on navigation; reduced motion makes it jump.
+- On a section page the first unfinished lesson is marked "Up next" (filled number, primary
+  border, `aria-current="step"`); every row ends in a chevron.
 
 ### 2.2 Section accents
 
@@ -170,7 +191,7 @@ and as the home deck (`content/home/explainers.json`, text in `home → explaine
 | Class | Token |
 |---|---|
 | `dg-ln` / `-thin` / `-bold` (+ `dg-dash`) | `foreground` stroke, 4 / 2.5 / 6 units |
-| `dg-st-a` / `-b` / `-c` / `-muted` | `primary` / `accent-coral` / `gold` / `muted-foreground` |
+| `dg-st-a` / `-b` / `-c` / `-muted` | `primary` / `accent-coral` / `gold-ink` / `muted-foreground` |
 | `dg-fill-a` / `-b` / `-c` / `-soft` / `-paper` / `-ink` / `-panel` | `primary` / `accent-coral` / `gold` / 16 % `primary` / `card` / `foreground` / `muted` |
 | `dg-lbl` (+ `-sm` / `-lg` / `-a` / `-b` / `-muted` / `-plain` / `-on-a`) | UI sans, 40 / 32 / 52 units, uppercase |
 | `dg-hl` | `gold` at 75 % |

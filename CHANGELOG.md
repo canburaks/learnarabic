@@ -5,6 +5,21 @@ See [PLAN.md](docs/PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conve
 
 ## 2026-12-11
 
+### Coordinator — design pass (web-design skill)
+- **Contrast (WCAG 1.4.3 / 1.4.11):**
+  - In light mode the form colours, coral and success failed AA as small text. Diagram labels render at 10–14 px, and medial was 3.1:1. They are now ≥ 4.5:1 on diagram panels (initial 4.7, medial 4.6, final 4.9, coral 4.8, success 4.9). The four form hues stay distinct.
+  - Text on the correct/wrong feedback tints passes too: success 4.7 and destructive 4.9 (destructive is slightly darker). The "completed" badge (white on success) went from 3.5 to 5.3.
+  - Coral keeps its brighter value in dark mode, which now has its own override.
+- **Gold as ink:** `--gold` (1.95:1) painted the very diacritic a lesson teaches, plus sun icons, the trophy and diagram strokes. A new `gold-ink` token (3.6:1) handles anything drawn *with* gold; `gold` stays for fills and highlights.
+- **Focus:** plain links and focusable regions now get a solid 2 px ring on keyboard focus (before, only a faint 50 % outline). Lesson rows get the same ring as section cards.
+- **Section page:** the first unfinished lesson is marked "Sıradaki / Up next" (an inline badge, so the list does not shift after hydration), with a filled number and a primary border. The redundant empty circle on every row became a chevron.
+- **Lesson header:** removed the section badge, which repeated the back link's text.
+- **Header:** the active nav pill slides between items (one shared indicator, MOTION-009). The glass header is more opaque, so text scrolling under the logo leaves a much fainter smudge.
+- **Alphabet:** the result count opens the results under a divider instead of floating between the filters and the grid.
+- **Small print:** the Today review explanation, the "after review" note and the alphabet form-filter help are now `text-sm` (they were 12 px).
+- **Motion:** smooth scrolling only when reduced motion is off, in CSS and in the two JS scrolls (lesson step change, home card dots). The wrong-answer shake uses a custom ease-in-out curve (MOTION-002/003).
+- Documented in DESIGN.md §2 (gold-ink, contrast floor, focus and selection).
+
 ### Coordinator — UI/UX pass (desktop + mobile, light + dark)
 - **Why:** a screen-by-screen review of every page at 1280 px and 390 px turned up layout bugs on phones and friction in the lesson player.
 - **Bugs fixed:**

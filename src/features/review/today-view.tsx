@@ -115,7 +115,7 @@ export function TodayView({ sections }: { sections: Section[] }) {
           ) : (
             <p className="text-sm text-muted-foreground">{t("review.empty")}</p>
           )}
-          <p className="border-t pt-3 text-xs leading-relaxed text-muted-foreground">{t("review.how")}</p>
+          <p className="border-t pt-3 text-sm leading-relaxed text-pretty text-muted-foreground">{t("review.how")}</p>
         </section>
 
         {/* 2 — Then something new */}
@@ -135,7 +135,7 @@ export function TodayView({ sections }: { sections: Section[] }) {
                   number: next.number,
                 })}
               </p>
-              {dueCount > 0 && <p className="text-xs text-muted-foreground">{t("newLesson.afterReview")}</p>}
+              {dueCount > 0 && <p className="text-sm text-muted-foreground">{t("newLesson.afterReview")}</p>}
               <Button size="lg" variant={dueCount > 0 ? "outline" : "default"} className="self-start" asChild>
                 <Link href={Routes.lesson(next.sectionId, next.lessonId)}>
                   {t(next.hasStarted || hasMetItems ? "newLesson.continue" : "newLesson.start")}

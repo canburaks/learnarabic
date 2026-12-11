@@ -16,7 +16,7 @@ import { SunMoonRule } from "@/features/activities/shared/explain/sun-moon-rule"
 import { SunMoonBin, generateSunMoonSort } from "@/features/activities/sun-moon-sort/generate";
 
 const BIN_ICON = { [SunMoonBin.Sun]: SunIcon, [SunMoonBin.Moon]: MoonIcon } as const;
-const BIN_ICON_CLASS = { [SunMoonBin.Sun]: "text-gold", [SunMoonBin.Moon]: "text-accent-indigo" } as const;
+const BIN_ICON_CLASS = { [SunMoonBin.Sun]: "text-gold-ink", [SunMoonBin.Moon]: "text-accent-indigo" } as const;
 const BINS = [SunMoonBin.Sun, SunMoonBin.Moon] as const;
 
 export function SunMoonSortActivity({ params, activityKey, onComplete }: ActivityComponentProps<"sun-moon-sort">) {

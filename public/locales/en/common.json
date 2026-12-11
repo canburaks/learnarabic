@@ -49,7 +49,8 @@
   },
   "status": {
     "comingSoon": "Coming soon",
-    "loading": "Loading…"
+    "loading": "Loading…",
+    "upNext": "Up next"
   },
   "actions": {
     "listen": "Listen",

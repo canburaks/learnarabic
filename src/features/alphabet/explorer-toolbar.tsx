@@ -105,7 +105,7 @@ export function ExplorerToolbar({
             </ToggleGroupItem>
           ))}
         </ToggleGroup>
-        <p className="text-xs text-muted-foreground">{t("view.hint")}</p>
+        <p className="text-sm text-pretty text-muted-foreground">{t("view.hint")}</p>
       </div>
     </div>
   );

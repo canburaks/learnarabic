@@ -41,25 +41,28 @@
   --muted-foreground: oklch(0.5 0.02 260);
   --accent: oklch(0.93 0.05 85);
   --accent-foreground: oklch(0.3 0.05 70);
-  --destructive: oklch(0.58 0.21 27);
-  --success: oklch(0.6 0.14 155);
+  --destructive: oklch(0.54 0.2 27);
+  /* Light-mode ink tokens are tuned to ≥ 4.5:1 on --muted (WCAG 1.4.3): they colour small labels too. */
+  --success: oklch(0.5 0.14 155);
   --success-foreground: oklch(0.985 0.01 155);
   --warning: oklch(0.78 0.15 75);
   --border: oklch(0.9 0.015 85);
   --input: oklch(0.9 0.015 85);
   --ring: oklch(0.6 0.1 195);
   --gold: oklch(0.78 0.13 80);
+  /* Gold as ink (icons, marks, strokes): ≥ 3:1 on --muted (WCAG 1.4.11). --gold stays for fills and highlights. */
+  --gold-ink: oklch(0.6 0.14 70);
 
   /* Positional-form colour code (used EVERYWHERE a form is shown) */
   --form-isolated: oklch(0.45 0.04 260);
-  --form-initial: oklch(0.56 0.12 185);
-  --form-medial: oklch(0.66 0.15 65);
-  --form-final: oklch(0.58 0.18 20);
+  --form-initial: oklch(0.5 0.12 185);
+  --form-medial: oklch(0.54 0.16 65);
+  --form-final: oklch(0.54 0.18 20);
 
   /* Section accents */
   --accent-teal: oklch(0.58 0.1 190);
   --accent-sand: oklch(0.7 0.1 75);
-  --accent-coral: oklch(0.65 0.16 30);
+  --accent-coral: oklch(0.54 0.16 30);
   --accent-indigo: oklch(0.52 0.14 275);
   --accent-olive: oklch(0.6 0.1 125);
   --accent-plum: oklch(0.5 0.13 330);
@@ -113,6 +116,9 @@
   --input: oklch(1 0 0 / 14%);
   --ring: oklch(0.72 0.11 190);
   --gold: oklch(0.82 0.13 85);
+  --gold-ink: var(--gold);
+  /* Section accents are shared, except coral, which is darker in light mode for label contrast. */
+  --accent-coral: oklch(0.65 0.16 30);
 
   --form-isolated: oklch(0.78 0.03 260);
   --form-initial: oklch(0.74 0.12 185);
@@ -163,6 +169,7 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-gold: var(--gold);
+  --color-gold-ink: var(--gold-ink);
 
   --color-form-isolated: var(--form-isolated);
   --color-form-initial: var(--form-initial);
@@ -214,8 +221,19 @@
   * {
     @apply border-border outline-ring/50;
   }
-  html {
-    scroll-behavior: smooth;
+  /*
+   * Visible keyboard focus for anything without its own focus style (plain links, cards, focusable
+   * regions). Zero specificity, so components that draw a ring (shadcn, cards) keep theirs.
+   * --ring is ≥ 3:1 on the page in both themes (WCAG 1.4.11 / 2.4.7).
+   */
+  :where(a, summary, [tabindex]:not([tabindex="-1"])):focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
   }
   body {
     @apply bg-background font-sans text-foreground antialiased;
@@ -270,7 +288,7 @@
     stroke: var(--accent-coral);
   }
   .dg-st-c {
-    stroke: var(--gold);
+    stroke: var(--gold-ink);
   }
   .dg-st-muted {
     stroke: var(--muted-foreground);

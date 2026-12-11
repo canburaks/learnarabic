@@ -28,8 +28,9 @@ export function AlphabetExplorer() {
         onViewChange={setView}
       />
       {/* The form chips above already carry the colour key, so no second legend here. */}
-      <div className="flex justify-end">
-        <span aria-live="polite" className="text-sm text-muted-foreground">
+      {/* Result count opens the results, separated from the filters by a rule. */}
+      <div className="-mt-2 border-t pt-4">
+        <span aria-live="polite" className="text-sm font-medium text-muted-foreground tabular-nums">
           {t("explorer.count", { count: core.length + supplementary.length })}
         </span>
       </div>

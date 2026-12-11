@@ -31,7 +31,7 @@ export function ActivitySummary({
         initial={{ rotate: -20, scale: 0.6 }}
         animate={{ rotate: 0, scale: 1 }}
         transition={Spring.bouncy}
-        className="grid size-16 place-items-center rounded-full bg-gold/20 text-gold"
+        className="grid size-16 place-items-center rounded-full bg-gold/20 text-gold-ink"
       >
         <TrophyIcon className="size-8" />
       </motion.div>

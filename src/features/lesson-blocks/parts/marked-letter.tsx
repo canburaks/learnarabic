@@ -16,7 +16,7 @@ export function MarkedLetter({ base, mark, size = "display", className }: Marked
   return (
     <span lang={ARABIC_LANG} dir="rtl" className={cn("inline-block font-arabic", ArabicSize[size], className)}>
       <span>{base}</span>
-      <span className="text-gold">{mark}</span>
+      <span className="text-gold-ink">{mark}</span>
     </span>
   );
 }

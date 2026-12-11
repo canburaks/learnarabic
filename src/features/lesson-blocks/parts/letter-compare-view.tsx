@@ -172,7 +172,7 @@ function CompareGlyph({ aligned, viewBox, isDots, baseClass, fallback }: Compare
           <>
             <path d={parts.body} fill="currentColor" className="transition-opacity" opacity={0.4} />
             {parts.marks.map((m) => (
-              <path key={m.d} d={m.d} className="fill-gold stroke-gold" strokeWidth={OUTLINE_STROKE} />
+              <path key={m.d} d={m.d} className="fill-gold-ink stroke-gold-ink" strokeWidth={OUTLINE_STROKE} />
             ))}
           </>
         ) : (

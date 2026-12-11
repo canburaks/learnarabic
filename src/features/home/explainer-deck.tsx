@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "next-i18next/pages";
 import { Namespace } from "@/config/i18n";
-import { cn } from "@/lib/utils";
+import { cn, scrollBehavior } from "@/lib/utils";
 import { getHomeExplainers } from "@/lib/content/explainers";
 import { getDiagram } from "@/features/explainers/diagram-registry";
 import { ExplainerCard } from "@/features/explainers/explainer-card";
@@ -27,7 +27,7 @@ export function ExplainerDeck() {
   };
   const scrollToCard = (index: number) =>
     (listRef.current?.children[index] as HTMLElement | undefined)?.scrollIntoView({
-      behavior: "smooth",
+      behavior: scrollBehavior(),
       block: "nearest",
       inline: "start",
     });

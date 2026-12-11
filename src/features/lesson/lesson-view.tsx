@@ -18,8 +18,7 @@ import { StepProgress } from "@/features/lesson/player/step-progress";
 import { StepNav } from "@/features/lesson/player/step-nav";
 import { LessonRecap } from "@/features/lesson/player/lesson-recap";
 import { ActivityActiveContext } from "@/features/activities/shell/activity-active-context";
-import { ACCENT_CLASSES } from "@/lib/accents";
-import { cn } from "@/lib/utils";
+import { cn, scrollBehavior } from "@/lib/utils";
 
 /** Site header height (h-16): the anchor counts as scrolled past once it is under the header. */
 const STICKY_HEADER_PX = 64;
@@ -54,7 +53,6 @@ export function LessonView({ section, lesson, next, prev }: LessonViewProps) {
     () => ({ sectionId: section.id, lessonId: lesson.id, namespace: ns }),
     [section.id, lesson.id, ns],
   );
-  const accent = ACCENT_CLASSES[section.accent];
 
   const practiceSteps = steps.flatMap((s, i) => (s.kind === StepKind.Practice ? [{ step: s, index: i }] : []));
   const finished = practiceSteps.filter(({ step }) => results[step.id]);
@@ -101,7 +99,7 @@ export function LessonView({ section, lesson, next, prev }: LessonViewProps) {
     // Bring the new step's start into view when the learner has scrolled past it.
     const top = topRef.current;
     if (top && top.getBoundingClientRect().top < STICKY_HEADER_PX)
-      top.scrollIntoView({ behavior: "smooth", block: "start" });
+      top.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
   }, [current]);
 
   // Reaching the recap with every activity passed completes the lesson.
@@ -125,9 +123,6 @@ export function LessonView({ section, lesson, next, prev }: LessonViewProps) {
         </Link>
         {current === 0 && (
           <div className="flex flex-wrap items-center gap-2">
-            <Badge variant="secondary" className={cn(accent.softBg, accent.text)}>
-              {t(`curriculum:sections.${section.id}.title`)}
-            </Badge>
             <Badge variant="outline">
               <ClockIcon />
               {t("lesson:minutes", { count: lesson.minutes })}
