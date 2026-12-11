@@ -92,7 +92,8 @@
   },
   "footer": {
     "note": "An Arabic-script course designed for Turkish-speaking learners.",
-    "fonts": "Typefaces: Amiri & Noto Naskh Arabic (SIL OFL)"
+    "fonts": "Typefaces: Amiri & Noto Naskh Arabic (SIL OFL)",
+    "credit": "Crafted with ❤️ by Can Burak Sofyalıoğlu"
   },
   "notFound": {
     "glyph": "؟",

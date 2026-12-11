@@ -3,6 +3,11 @@
 All notable changes, newest first. Each entry: date, author role, what changed and why.
 See [PLAN.md](PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conventions.
 
+## 2026-12-11
+
+### Coordinator — Footer credit
+- Centred footer link "Crafted with ❤️ by Can Burak Sofyalıoğlu" (tr/en `common:footer.credit`) to https://webmeister.org; URL kept in `config/site.ts → SiteLinks`.
+
 ## 2026-12-10
 
 ### Coordinator — Phase 5: fine-grained handwriting animations
