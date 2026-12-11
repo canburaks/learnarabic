@@ -38,7 +38,7 @@ export function GlyphTraceView({ letter, positions }: GlyphTraceViewProps) {
       {tabs.map((p) => (
         <TabsContent key={p} value={p} className="grid gap-4 md:grid-cols-[auto_1fr] md:items-start">
           {hasStrokes(letter, p) ? (
-            <div className="w-full rounded-3xl border bg-card p-4 md:w-80">
+            <div className="w-full overflow-x-clip rounded-3xl border bg-card p-4 md:w-80">
               <StrokePlayer
                 letter={letter}
                 position={p}

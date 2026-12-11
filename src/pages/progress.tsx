@@ -39,7 +39,7 @@ export default function ProgressPage() {
                 </Button>
               </div>
             )}
-            <div className="grid gap-6 lg:grid-cols-[1fr_1.4fr]">
+            <div className="grid gap-6 lg:grid-cols-[1fr_1.4fr] lg:items-start">
               <StreakCard streak={queue.streak} />
               <MilestoneList milestones={queue.milestones} />
             </div>

@@ -27,7 +27,7 @@ export function LocaleSwitcher({ pageLocales }: PageLocalesProps) {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="ghost" size="sm" aria-label={t("locale.label")}>
+        <Button variant="ghost" size="sm" className="h-10 md:h-7" aria-label={t("locale.label")}>
           <LanguagesIcon />
           <span className="uppercase">{router.locale}</span>
         </Button>

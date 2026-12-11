@@ -19,13 +19,18 @@ export function StepNav({ canGoBack, hasNext, isSkippable, isLastBeforeRecap, on
   const { t } = useTranslation(Namespace.Lesson);
   const nextLabel = isSkippable ? t("player.skip") : t(isLastBeforeRecap ? "player.toRecap" : "player.continue");
   return (
-    <div className="sticky bottom-0 z-10 -mx-4 flex items-center gap-3 border-t bg-background/90 px-4 py-3 backdrop-blur supports-backdrop-filter:bg-background/70 sm:static sm:mx-0 sm:border-t-0 sm:bg-transparent sm:px-0 sm:py-0 sm:backdrop-blur-none">
-      <Button variant="ghost" onClick={onBack} disabled={!canGoBack}>
+    <div className="sticky bottom-0 z-10 -mx-4 flex items-center gap-3 border-t bg-background/90 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur supports-backdrop-filter:bg-background/70 sm:static sm:mx-0 sm:border-t-0 sm:bg-transparent sm:px-0 sm:py-0 sm:backdrop-blur-none">
+      <Button variant="ghost" className="h-11 sm:h-8" onClick={onBack} disabled={!canGoBack}>
         <ArrowLeftIcon />
         {t("player.back")}
       </Button>
       {hasNext && (
-        <Button className="ml-auto" variant={isSkippable ? "outline" : "default"} size="lg" onClick={onNext}>
+        <Button
+          className="ml-auto h-11 px-4 sm:h-9 sm:px-2.5"
+          variant={isSkippable ? "outline" : "default"}
+          size="lg"
+          onClick={onNext}
+        >
           {nextLabel}
           {isSkippable ? <SkipForwardIcon /> : <ArrowRightIcon />}
         </Button>

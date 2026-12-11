@@ -102,6 +102,7 @@
           "silent": "okunmaz"
         }
       }
-    }
+    },
+    "goTo": "Kart {{number}} / {{total}}"
   }
 }

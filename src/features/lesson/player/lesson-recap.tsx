@@ -5,6 +5,7 @@ import { Namespace } from "@/config/i18n";
 import { Routes } from "@/config/routes";
 import { Button } from "@/components/ui/button";
 import { RichParagraphs } from "@/features/lesson-blocks/block-frame";
+import { MixedText } from "@/components/arabic/mixed-text";
 import type { LessonRef } from "@/lib/content/curriculum";
 
 export interface PendingActivity {
@@ -57,7 +58,9 @@ export function LessonRecap({
               {goals.map((goal) => (
                 <li key={goal} className="flex gap-2 text-sm leading-relaxed">
                   <CheckIcon className="mt-0.5 size-4 shrink-0 text-success" />
-                  {goal}
+                  <span>
+                    <MixedText text={goal} />
+                  </span>
                 </li>
               ))}
             </ul>

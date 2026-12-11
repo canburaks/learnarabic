@@ -17,7 +17,10 @@ interface LetterPagerProps {
 export function LetterPager({ prev, next }: LetterPagerProps) {
   const { t } = useTranslation(Namespace.Alphabet);
   return (
-    <nav aria-label={t("letter.pagerLabel")} className="grid grid-cols-[1fr_auto_1fr] items-stretch gap-3">
+    <nav
+      aria-label={t("letter.pagerLabel")}
+      className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-stretch gap-3"
+    >
       {prev ? <PagerLink letter={prev} direction="prev" /> : <span />}
       <Button asChild variant="outline" className="h-auto self-center rounded-2xl px-4 py-3">
         <Link href={Routes.alphabet()}>
@@ -38,7 +41,7 @@ function PagerLink({ letter, direction }: { letter: Letter; direction: "prev" | 
     <Link
       href={Routes.letter(letter.id)}
       rel={direction}
-      className="flex items-center gap-3 rounded-2xl border bg-card p-3 transition-colors outline-none hover:border-primary/50 focus-visible:ring-4 focus-visible:ring-ring/50 data-[next=true]:flex-row-reverse data-[next=true]:text-end"
+      className="flex min-w-0 items-center gap-3 rounded-2xl border bg-card p-3 transition-colors outline-none hover:border-primary/50 focus-visible:ring-4 focus-visible:ring-ring/50 data-[next=true]:flex-row-reverse data-[next=true]:text-end"
       data-next={isNext}
     >
       {isNext ? <ArrowRightIcon className="size-4 shrink-0" /> : <ArrowLeftIcon className="size-4 shrink-0" />}

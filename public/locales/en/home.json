@@ -102,6 +102,7 @@
           "silent": "silent"
         }
       }
-    }
+    },
+    "goTo": "Card {{number}} of {{total}}"
   }
 }

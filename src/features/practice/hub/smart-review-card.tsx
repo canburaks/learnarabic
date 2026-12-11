@@ -1,4 +1,4 @@
-import { SparklesIcon } from "lucide-react";
+import { LockIcon, SparklesIcon } from "lucide-react";
 import { motion } from "motion/react";
 import { useTranslation } from "next-i18next/pages";
 import { Button } from "@/components/ui/button";
@@ -30,9 +30,17 @@ export function SmartReviewCard({ weakCount, onStart }: SmartReviewCardProps) {
           {isReady ? t("smartReview.description", { count: weakCount }) : t("smartReview.locked")}
         </p>
       </div>
-      <Button variant="secondary" size="lg" disabled={!isReady} onClick={onStart}>
-        {t("smartReview.start")}
-      </Button>
+      {isReady ? (
+        <Button variant="secondary" size="lg" onClick={onStart}>
+          {t("smartReview.start")}
+        </Button>
+      ) : (
+        // Locked: a readable status chip instead of a washed-out disabled button on the teal banner.
+        <span className="inline-flex items-center gap-2 self-start rounded-full border border-primary-foreground/25 px-4 py-2 text-sm font-medium text-primary-foreground/85 sm:self-auto">
+          <LockIcon className="size-4" />
+          {t("smartReview.start")}
+        </span>
+      )}
     </motion.div>
   );
 }

@@ -18,8 +18,9 @@ export function MainNav({
   const { pathname } = useRouter();
   return (
     <nav aria-label={t("nav.label")} className={cn("flex gap-1", orientation === "vertical" && "flex-col")}>
-      {MAIN_NAV.map(({ key, href }) => {
+      {MAIN_NAV.map(({ key, href, icon: Icon }) => {
         const isActive = isActivePath(pathname, href);
+        const isVertical = orientation === "vertical";
         return (
           <Link
             key={key}
@@ -27,12 +28,14 @@ export function MainNav({
             onClick={onNavigate}
             aria-current={isActive ? "page" : undefined}
             className={cn(
-              "rounded-lg px-3 py-2 text-sm font-medium transition-colors",
+              "rounded-lg font-medium transition-colors",
+              isVertical ? "flex items-center gap-3 px-3 py-3 text-base" : "px-3 py-2 text-sm",
               isActive
                 ? "bg-accent text-accent-foreground"
                 : "text-muted-foreground hover:bg-muted hover:text-foreground",
             )}
           >
+            {isVertical && <Icon className={cn("size-5", isActive ? "text-primary" : "text-muted-foreground")} />}
             {t(`nav.${key}`)}
           </Link>
         );

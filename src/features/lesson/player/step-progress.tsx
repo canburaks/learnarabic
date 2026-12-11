@@ -18,8 +18,10 @@ export function StepProgress({ steps, current, doneStepIds, stepLabel, onSelect 
   const { t } = useTranslation(Namespace.Lesson);
   return (
     <nav aria-label={t("player.outline")} className="flex flex-col gap-2">
-      <p className="text-xs font-medium text-muted-foreground tabular-nums">
-        {t("player.step", { current: current + 1, total: steps.length })}
+      <p className="flex min-w-0 items-baseline gap-1.5 text-xs font-medium text-muted-foreground">
+        <span className="shrink-0 tabular-nums">{t("player.step", { current: current + 1, total: steps.length })}</span>
+        <span aria-hidden="true">·</span>
+        <span className="truncate text-foreground/80">{stepLabel(steps[current])}</span>
       </p>
       <ol className="flex gap-1">
         {steps.map((step, i) => {
@@ -34,7 +36,7 @@ export function StepProgress({ steps, current, doneStepIds, stepLabel, onSelect 
                     onClick={() => onSelect(i)}
                     aria-label={stepLabel(step)}
                     aria-current={isCurrent ? "step" : undefined}
-                    className="group flex h-6 w-full cursor-pointer items-center rounded-full outline-none focus-visible:ring-4 focus-visible:ring-ring/50"
+                    className="group flex h-8 w-full cursor-pointer items-center rounded-full outline-none focus-visible:ring-4 focus-visible:ring-ring/50 sm:h-6"
                   >
                     <span
                       className={cn(

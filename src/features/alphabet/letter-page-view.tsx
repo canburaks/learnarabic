@@ -72,7 +72,7 @@ export function LetterPageView({ letter }: { letter: Letter }) {
               ))}
             </ToggleGroup>
           </div>
-          <LetterInfo letter={letter} headingAs="h2" />
+          <LetterInfo letter={letter} headingAs="h1" />
         </div>
       </header>
 
@@ -84,7 +84,7 @@ export function LetterPageView({ letter }: { letter: Letter }) {
       {hasStrokes(letter, position) && (
         <Section title={t("letter.writeTitle")} hint={t("letter.writeHint")}>
           <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] lg:items-start">
-            <div className="rounded-3xl border bg-card p-5">
+            <div className="min-w-0 overflow-x-clip rounded-3xl border bg-card p-5">
               <StrokePlayer
                 key={`${letter.id}-${position}`}
                 letter={letter}

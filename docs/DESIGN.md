@@ -111,7 +111,11 @@ inside fixed-size glyph boxes.
 - App primitives: `src/components/arabic/*`, `src/components/layout/*`, `src/components/common/*`.
 - Feature components live in `src/features/<feature>/` (micro-folders per feature).
 - Layout widths: `max-w-6xl` pages, `max-w-3xl` lessons/reading.
-- Interactive targets ≥ 40px; quiz choices ≥ 80px tall (`min-h-20`).
+- Interactive targets ≥ 40px (header controls `size-10` below `md`; `SpeakButton` adds an invisible
+  ≥ 44px hit area); quiz choices ≥ 80px tall (`min-h-20`).
+- Grid/flex children that hold fixed-width media (stroke player, pager) need `min-w-0`, or phones
+  zoom out the whole page. Sweep new pages at 390px.
+- Home explainer deck: swipeable scroll-snap row below `md` (next card peeks, dots), grid above.
 - Keyboard: number keys pick choices, Enter continues (see `ChoiceGrid`, `ActivityShell`).
 - Activity prompts sit in `PromptCard`; pass the question caption as its `label` prop (rendered
   in flow above the prompt) — never position captions absolutely, tall harakat overlap them.
@@ -129,7 +133,10 @@ Lessons are played step by step, never as one long scroll (pedagogy: CURRICULUM.
   goals as ticked can-dos, accuracy, jump buttons for skipped activities, next lesson).
   Reaching the recap with every activity passed completes the lesson automatically.
 - `StepNav`: Back / Continue ("Skip for now" on an unfinished activity), sticky at the bottom
-  on small screens. Visited steps stay mounted (`hidden`) so activity state survives; the
+  on small screens. Buttons are 44px tall on phones and respect `env(safe-area-inset-bottom)`.
+- After step 1 the lesson header is compact (title only); `StepProgress` is sticky under the site
+  header and names the current step. A separate scroll anchor brings each new step's start into view
+  after render. Visited steps stay mounted (`hidden`) so activity state survives; the
   active step enters with `animate-in fade-in slide-in-from-bottom-2` (off for reduced motion).
 - Each step is wrapped in `ActivityActiveContext` (`value = isCurrent`): activities read it via
   `useIsActivityActive()` and ignore window keyboard shortcuts while hidden. On a step change

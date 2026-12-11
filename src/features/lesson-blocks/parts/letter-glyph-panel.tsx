@@ -21,7 +21,10 @@ export function LetterGlyphPanel({ letter, position, className, isNoteHidden = f
   const isStroked = hasStrokes(letter, position);
   return (
     <figure
-      className={cn("bg-pattern-mashrabiya flex flex-col items-center gap-2 rounded-3xl border bg-card p-4", className)}
+      className={cn(
+        "bg-pattern-mashrabiya flex flex-col items-center gap-2 overflow-x-clip rounded-3xl border bg-card p-4",
+        className,
+      )}
     >
       {isStroked ? (
         <StrokePlayer key={`${letter.id}-${position}`} letter={letter} position={position} size={GLYPH_PANEL_SIZE} />

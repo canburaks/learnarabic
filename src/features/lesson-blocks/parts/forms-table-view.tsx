@@ -102,7 +102,7 @@ export function FormsTableView({ letters }: { letters: Letter[] }) {
 
       <aside
         aria-live="polite"
-        className="flex min-h-48 flex-col items-center justify-center gap-2 rounded-3xl border bg-card p-4 lg:w-60"
+        className="flex min-h-48 flex-col items-center justify-center gap-2 overflow-x-clip rounded-3xl border bg-card p-4 lg:w-60"
       >
         {active && hasActiveForm ? (
           <>

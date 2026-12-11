@@ -21,6 +21,9 @@ import { ActivityActiveContext } from "@/features/activities/shell/activity-acti
 import { ACCENT_CLASSES } from "@/lib/accents";
 import { cn } from "@/lib/utils";
 
+/** Site header height (h-16): the anchor counts as scrolled past once it is under the header. */
+const STICKY_HEADER_PX = 64;
+
 interface LessonViewProps {
   section: Section;
   lesson: Lesson;
@@ -80,8 +83,6 @@ export function LessonView({ section, lesson, next, prev }: LessonViewProps) {
       hasNavigated.current = true;
       setCurrent(target);
       setVisited((v) => (v.has(target) ? v : new Set(v).add(target)));
-      const top = topRef.current;
-      if (top && top.getBoundingClientRect().top < 0) top.scrollIntoView({ behavior: "smooth", block: "start" });
     },
     [steps.length],
   );
@@ -93,8 +94,14 @@ export function LessonView({ section, lesson, next, prev }: LessonViewProps) {
 
   // Move focus into the new step so keyboard shortcuts (and screen readers) start there,
   // instead of staying on the Continue button that now reads "Skip for now".
+  // Runs after render, so the scroll target reflects the compact header of later steps.
   useEffect(() => {
-    if (hasNavigated.current) stepRefs.current[current]?.focus({ preventScroll: true });
+    if (!hasNavigated.current) return;
+    stepRefs.current[current]?.focus({ preventScroll: true });
+    // Bring the new step's start into view when the learner has scrolled past it.
+    const top = topRef.current;
+    if (top && top.getBoundingClientRect().top < STICKY_HEADER_PX)
+      top.scrollIntoView({ behavior: "smooth", block: "start" });
   }, [current]);
 
   // Reaching the recap with every activity passed completes the lesson.
@@ -107,36 +114,46 @@ export function LessonView({ section, lesson, next, prev }: LessonViewProps) {
 
   return (
     <article className="mx-auto flex w-full max-w-3xl flex-col gap-8 px-4 py-10 sm:py-14">
-      <header className="flex flex-col gap-4">
+      {/* Full header on the first step; afterwards a compact one so activities fit on small screens. */}
+      <header className={cn("flex flex-col", current === 0 ? "gap-4" : "gap-2")}>
         <Link
           href={Routes.section(section.id)}
-          className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground"
+          className="inline-flex items-center gap-1.5 self-start text-sm text-muted-foreground hover:text-foreground"
         >
           <ArrowLeftIcon className="size-4" />
           {t(`curriculum:sections.${section.id}.title`)}
         </Link>
-        <div className="flex flex-wrap items-center gap-2">
-          <Badge variant="secondary" className={cn(accent.softBg, accent.text)}>
-            {t(`curriculum:sections.${section.id}.title`)}
-          </Badge>
-          <Badge variant="outline">
-            <ClockIcon />
-            {t("lesson:minutes", { count: lesson.minutes })}
-          </Badge>
-          {isDone && (
-            <Badge className="bg-success text-success-foreground">
-              <CheckIcon />
-              {t("lesson:completed")}
+        {current === 0 && (
+          <div className="flex flex-wrap items-center gap-2">
+            <Badge variant="secondary" className={cn(accent.softBg, accent.text)}>
+              {t(`curriculum:sections.${section.id}.title`)}
             </Badge>
+            <Badge variant="outline">
+              <ClockIcon />
+              {t("lesson:minutes", { count: lesson.minutes })}
+            </Badge>
+            {isDone && (
+              <Badge className="bg-success text-success-foreground">
+                <CheckIcon />
+                {t("lesson:completed")}
+              </Badge>
+            )}
+          </div>
+        )}
+        <h1
+          className={cn(
+            "font-bold tracking-tight text-balance",
+            current === 0 ? "text-3xl sm:text-4xl" : "text-xl sm:text-2xl",
           )}
-        </div>
-        <h1 className="text-3xl font-bold tracking-tight text-balance sm:text-4xl">
+        >
           {t(`${ns}:lessons.${lesson.id}.title`)}
         </h1>
-        <p className="text-lg text-muted-foreground">{t(`${ns}:lessons.${lesson.id}.summary`)}</p>
+        {current === 0 && <p className="text-lg text-muted-foreground">{t(`${ns}:lessons.${lesson.id}.summary`)}</p>}
       </header>
 
-      <div ref={topRef} className="scroll-mt-24">
+      {/* Scroll anchor for step changes (the sticky bar below never leaves the viewport). */}
+      <div ref={topRef} aria-hidden="true" className="-mb-8 scroll-mt-20" />
+      <div className="sticky top-16 z-30 -mx-4 -my-3 bg-background/85 px-4 py-3 backdrop-blur-md supports-[backdrop-filter]:bg-background/70">
         <StepProgress steps={steps} current={current} doneStepIds={doneStepIds} stepLabel={stepLabel} onSelect={goTo} />
       </div>
 

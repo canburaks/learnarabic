@@ -27,7 +27,7 @@ export function SettingsSheet() {
   return (
     <Sheet>
       <SheetTrigger asChild>
-        <Button variant="ghost" size="icon" aria-label={t("settings.open")}>
+        <Button variant="ghost" size="icon" className="size-10 md:size-8" aria-label={t("settings.open")}>
           <SlidersHorizontalIcon />
         </Button>
       </SheetTrigger>

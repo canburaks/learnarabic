@@ -17,7 +17,9 @@ export function LessonGoals({ goals }: { goals: string[] }) {
         {goals.map((goal) => (
           <li key={goal} className="flex gap-3 text-base leading-relaxed">
             <span className="mt-2.5 size-1.5 shrink-0 rounded-full bg-primary" />
-            <MixedText text={goal} />
+            <span>
+              <MixedText text={goal} />
+            </span>
           </li>
         ))}
       </ul>

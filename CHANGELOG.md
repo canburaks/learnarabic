@@ -5,6 +5,30 @@ See [PLAN.md](docs/PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conve
 
 ## 2026-12-11
 
+### Coordinator — UI/UX pass (desktop + mobile, light + dark)
+- **Why:** a screen-by-screen review of every page at 1280 px and 390 px turned up layout bugs on phones and friction in the lesson player.
+- **Bugs fixed:**
+  - Lesson goals that contain Arabic ("Be (ب) harfini…") broke into columns, because each text fragment was a separate flex item. The recap's ticked goals now isolate Arabic too.
+  - The letter page was wider than a phone screen, so the whole page zoomed out. The stroke-player card was a grid item without `min-w-0`, and the prev/next letter pager could not shrink for long names (ta marbūṭa, alif maqṣūra). Every page and every lesson's first step was swept at 390 px.
+  - The letter page had no `<h1>`; the letter name is now the page heading.
+- **Lesson player:**
+  - After the first step the header turns compact (title only), so answer choices are on screen without scrolling on phones.
+  - The step bar is sticky under the site header and names the current step ("Adım 4 / 9 · Be hangi biçimde?").
+  - Step segments are 32 px tall on touch.
+  - Back / Continue are 44 px on phones and respect the safe-area inset.
+  - After a step change the page scrolls to the new step's start (measured after render, below the sticky bar).
+- **Touch targets:**
+  - Header controls are 40 px on phones.
+  - Audio buttons get an invisible ≥ 44 px hit area.
+  - Stroke-player controls are ≥ 40 px on phones.
+- **Home:** on phones the explainer deck is a swipeable row (scroll-snap, the next card peeking, position dots that scroll to a card), which saves about 3,000 px of scrolling. Tablet and desktop keep the grid.
+- **Polish:**
+  - The mobile menu has icons, larger rows and an icon accent on the active item.
+  - Lesson prose uses `foreground/80` instead of the muted grey.
+  - The locked smart-review action is a readable lock chip instead of a washed-out disabled button.
+  - The progress page no longer stretches the streak card.
+  - The duplicate colour legend on the alphabet page is removed (the form chips carry the key).
+
 ### Coordinator + Agents (home, script/numbers, letter families, forms/vowels, sun-moon/reading/phrases) — Phase 8: explainer cards
 - **Why:** key rules were taught as paragraphs. The *card-content* method gives each rule one card: a diagram, a short title, one idea and a concrete everyday example. A learner can take the rule in at a glance and remember it by its picture (dual coding; CURRICULUM §2.3 example before rule).
 - **Contract (Coordinator):**

@@ -10,7 +10,7 @@ import { LetterSoundPanel } from "@/features/lesson-blocks/parts/letter-sound-pa
 interface LetterInfoProps {
   letter: Letter;
   /** Heading level element for the letter name. */
-  headingAs?: "h2" | "h3";
+  headingAs?: "h1" | "h2" | "h3";
   className?: string;
 }
 
@@ -23,7 +23,9 @@ export function LetterInfo({ letter, headingAs: Heading = "h3", className }: Let
   return (
     <div className={cn("flex min-w-0 flex-col gap-4", className)}>
       <div className="flex flex-wrap items-center gap-2">
-        <Heading className="text-2xl font-bold tracking-tight">{text.displayName}</Heading>
+        <Heading className={cn("font-bold tracking-tight", Heading === "h1" ? "text-3xl sm:text-4xl" : "text-2xl")}>
+          {text.displayName}
+        </Heading>
         <SpeakButton text={letter.char} />
       </div>
       <div className="flex flex-wrap gap-2">

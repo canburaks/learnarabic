@@ -12,7 +12,7 @@ export function MobileNav() {
   return (
     <Sheet open={isOpen} onOpenChange={setIsOpen}>
       <SheetTrigger asChild>
-        <Button variant="ghost" size="icon" className="md:hidden" aria-label={t("nav.open")}>
+        <Button variant="ghost" size="icon" className="size-10 md:hidden" aria-label={t("nav.open")}>
           <MenuIcon />
         </Button>
       </SheetTrigger>

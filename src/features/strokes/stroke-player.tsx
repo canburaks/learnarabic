@@ -263,7 +263,8 @@ export function StrokePlayer({
 
       {isFull && (
         <>
-          <div className="flex flex-wrap items-center gap-2">
+          {/* Touch screens: every player control at least 40px. */}
+          <div className="flex flex-wrap items-center gap-2 max-sm:[&_button]:min-h-10 max-sm:[&_button]:min-w-10">
             <Button
               type="button"
               size="sm"
@@ -336,7 +337,7 @@ export function StrokePlayer({
               aria-label={t("alphabet:strokes.scrub")}
             />
           )}
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted-foreground">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted-foreground max-sm:[&_button]:min-h-10">
             <ToggleGroup
               type="single"
               variant="outline"

@@ -3,7 +3,6 @@ import { useTranslation } from "next-i18next/pages";
 import { LetterPosition } from "@/types/content";
 import { Namespace } from "@/config/i18n";
 import { getCoreLetters, getSupplementaryLetters } from "@/lib/content/letters";
-import { FormLegend } from "@/features/home/form-legend";
 import { AlphabetFilter, matchesFilter } from "@/features/alphabet/alphabet-filters";
 import { DEFAULT_FAMILY_ID, ExplorerToolbar } from "@/features/alphabet/explorer-toolbar";
 import { LetterGrid } from "@/features/alphabet/letter-grid";
@@ -28,8 +27,8 @@ export function AlphabetExplorer() {
         view={view}
         onViewChange={setView}
       />
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <FormLegend />
+      {/* The form chips above already carry the colour key, so no second legend here. */}
+      <div className="flex justify-end">
         <span aria-live="polite" className="text-sm text-muted-foreground">
           {t("explorer.count", { count: core.length + supplementary.length })}
         </span>
