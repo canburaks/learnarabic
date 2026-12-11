@@ -32,11 +32,11 @@ export const maqsuraDots: DiagramDef = {
     <DiagramSvg>
       {CASES.map((c) => (
         <g key={c.word}>
-          <rect x={c.x} y="70" width="400" height="300" rx="28" className={c.boxClass} />
+          <rect x={c.x} y="70" width="400" height="320" rx="28" className={c.boxClass} />
           <text x={c.x + 200} y="120" textAnchor="middle" dy="0.35em" className={c.labelClass}>
             {label(c.label)}
           </text>
-          <SvgArabicText text={getWord(c.word)?.ar ?? ""} x={c.x + 200} y={255} size={150} />
+          <SvgArabicText text={getWord(c.word)?.ar ?? ""} x={c.x + 200} y={245} size={150} />
           <text x={c.x + 200} y="450" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-lg dg-lbl-plain">
             {label(c.sound)}
           </text>

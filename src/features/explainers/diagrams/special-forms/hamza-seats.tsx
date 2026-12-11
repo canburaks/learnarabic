@@ -27,13 +27,13 @@ export const hamzaSeats: DiagramDef = {
         const cx = x + BOX_W / 2;
         return (
           <g key={id}>
-            <path d={`M500 212 L${cx} 290`} className="dg-ln dg-dash dg-st-muted" />
-            <rect x={x} y="290" width={BOX_W} height="150" rx="24" className="dg-ln dg-fill-paper" />
-            <SvgArabicText text={char(id)} x={cx} y={375} size={130} />
+            <path d={`M500 212 L${cx} 275`} className="dg-ln dg-dash dg-st-muted" />
+            <rect x={x} y="275" width={BOX_W} height="185" rx="24" className="dg-ln dg-fill-paper" />
+            <SvgArabicText text={char(id)} x={cx} y={368} size={115} />
           </g>
         );
       })}
-      <text x="500" y="487" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-muted">
+      <text x="500" y="505" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-muted">
         {label("seats")}
       </text>
     </DiagramSvg>

@@ -5,6 +5,24 @@ See [PLAN.md](docs/PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conve
 
 ## 2026-12-11
 
+### Coordinator — Arabic letters overflowing their boxes
+- **Why:** in many diagrams, Arabic tails, dots and marks crossed the box outline. The diagram text was centred as if it were Latin, but Arabic ink reaches far below the baseline. In "Başta aynı, yalında farklı", the dots of ي, the very thing the card teaches, sat on the border.
+- **Diagrams:** resized boxes and re-centred words in 18 of the 45 diagrams (16 files) so every glyph has ~15 units of clearance from borders, labels, badges and the panel edge:
+  - home: reading direction, non-connectors, optional vowels, silent lam;
+  - nun/ya tails, hamza seats, seat ranking, alif maqsura dots;
+  - syllable blocks, article attach, lam sun/moon, ones then tens, two meanings;
+  - chain direction and chain break, plus the sun/moon fork.
+  - A script measured the ink of all 133 Arabic words against their boxes and labels; none cross now.
+- **Pages:** fixed-size letter boxes that broke with descenders or a larger Arabic size setting now grow with the glyph:
+  - the find-letter prompt box;
+  - the diacritic spotlight square and its letter cards (marked letters get `leading-[2]`);
+  - the letter page's form buttons, which clipped the dots of ي;
+  - the alphabet tile's hover row now has more bottom padding.
+  - Stress-tested at the largest Arabic size setting (1.6×). The alphabet tiles, word-builder tiles, glyph-trace tabs and letter pager now grow too, and the logo glyph keeps a fixed size.
+  - The marked-letter line height was being dropped by class merging (a line height placed before a font size); it now comes after.
+- **Gold vowel marks:** in the vowel lessons the highlighted mark (fatha, kasra, tanwin, shadda…) was drawn black. A combining mark is shaped into one glyph cluster with its letter, and browsers paint the cluster in one colour. `MarkedLetter` now draws the whole cluster in gold and lays the bare letter exactly over it in the normal ink, so only the mark shows gold (light and dark checked). Long-vowel letters (ا ي و) are separate glyphs and are still coloured directly.
+- DESIGN.md §6.3 now has the clearance rule for diagrams and the "no fixed-height letter boxes" rule for HTML.
+
 ### Coordinator — design pass (web-design skill)
 - **Contrast (WCAG 1.4.3 / 1.4.11):**
   - In light mode the form colours, coral and success failed AA as small text. Diagram labels render at 10–14 px, and medial was 3.1:1. They are now ≥ 4.5:1 on diagram panels (initial 4.7, medial 4.6, final 4.9, coral 4.8, success 4.9). The four form hues stay distinct.

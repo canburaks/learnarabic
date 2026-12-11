@@ -40,8 +40,8 @@ const lamRule = ({ wordId, label: key, lam, next, labelX, count, isSun }: LamRul
     labels: [key],
     Component: ({ label }) => (
       <DiagramSvg>
-        <rect x="150" y="60" width="700" height="325" rx="28" className="dg-ln dg-fill-paper" />
-        <SvgArabicText text={word} x={500} y={205} size={SIZE} />
+        <rect x="150" y="30" width="700" height="360" rx="28" className="dg-ln dg-fill-paper" />
+        <SvgArabicText text={word} x={500} y={221} size={SIZE} />
         {bracket(lam[0], lam[1], lamClass)}
         <text x={labelX} y="475" dy="0.35em" className={`dg-lbl dg-lbl-plain ${lamLabel}`}>
           {label(key)}

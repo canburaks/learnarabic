@@ -33,7 +33,7 @@ function DiacriticSpotlight({ diacritic, letters }: { diacritic: Diacritic; lett
   return (
     <div className="flex flex-col gap-5">
       <div className="grid gap-5 rounded-3xl border bg-card p-5 sm:grid-cols-[auto_1fr] sm:items-center">
-        <div className="bg-pattern-mashrabiya mx-auto flex size-36 items-center justify-center rounded-3xl bg-muted/40">
+        <div className="bg-pattern-mashrabiya mx-auto flex min-h-36 min-w-36 items-center justify-center rounded-3xl bg-muted/40 px-4">
           <MarkedLetter base={TATWEEL} mark={diacritic.mark} size="display" />
         </div>
         <div className="flex flex-col gap-2">

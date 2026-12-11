@@ -38,20 +38,20 @@ export const chainDirection: DiagramDef = {
       </text>
       {STEPS.map((s) => (
         <g key={s.n}>
-          <SvgArabicText text={s.char} x={s.x} y={175} size={150} />
-          <circle cx={s.x} cy={285} r="28" className="dg-fill-a" />
-          <text x={s.x} y="285" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-on-a">
+          <SvgArabicText text={s.char} x={s.x} y={148} size={150} />
+          <circle cx={s.x} cy={302} r="28" className="dg-fill-a" />
+          <text x={s.x} y="302" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-on-a">
             {s.n}
           </text>
         </g>
       ))}
-      <path d="M702 285 H548" className="dg-ln-bold dg-st-a" markerEnd="url(#arr-script-basics-chain-direction)" />
-      <path d="M462 285 H308" className="dg-ln-bold dg-st-a" markerEnd="url(#arr-script-basics-chain-direction)" />
+      <path d="M702 302 H548" className="dg-ln-bold dg-st-a" markerEnd="url(#arr-script-basics-chain-direction)" />
+      <path d="M462 302 H308" className="dg-ln-bold dg-st-a" markerEnd="url(#arr-script-basics-chain-direction)" />
       <path d="M200 350 H800" className="dg-ln-thin dg-dash dg-st-muted" />
-      <text x="500" y="395" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-a">
+      <text x="500" y="385" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-a">
         {label("joined")}
       </text>
-      <SvgArabicText text={WORD} x={500} y={470} size={150} />
+      <SvgArabicText text={WORD} x={500} y={455} size={150} />
     </DiagramSvg>
   ),
 };

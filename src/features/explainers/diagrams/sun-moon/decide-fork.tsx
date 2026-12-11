@@ -46,14 +46,14 @@ export const decideFork: DiagramDef = {
         className="dg-ln dg-st-muted"
         markerEnd="url(#arr-sun-moon-decide-fork)"
       />
-      <rect x="70" y="310" width="380" height="190" rx="26" className="dg-ln dg-st-c dg-fill-paper" />
-      <SvgArabicText text={SUN_WORD} x={260} y={375} size={110} />
-      <text x="260" y="474" textAnchor="middle" dy="0.35em" className="dg-lbl">
+      <rect x="70" y="305" width="380" height="205" rx="26" className="dg-ln dg-st-c dg-fill-paper" />
+      <SvgArabicText text={SUN_WORD} x={260} y={350} size={105} />
+      <text x="260" y="476" textAnchor="middle" dy="0.35em" className="dg-lbl">
         {label("sun")}
       </text>
-      <rect x="550" y="310" width="380" height="190" rx="26" className="dg-ln dg-st-a dg-fill-paper" />
-      <SvgArabicText text={MOON_WORD} x={740} y={375} size={110} />
-      <text x="740" y="474" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-a">
+      <rect x="550" y="305" width="380" height="205" rx="26" className="dg-ln dg-st-a dg-fill-paper" />
+      <SvgArabicText text={MOON_WORD} x={740} y={350} size={105} />
+      <text x="740" y="476" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-a">
         {label("moon")}
       </text>
     </DiagramSvg>

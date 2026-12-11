@@ -30,22 +30,22 @@ export const syllableBlocks: DiagramDef = {
           <path d="M1 1 L9 5 L1 9 Z" className="dg-fill-a" />
         </marker>
       </defs>
-      <SvgArabicText text={WORD} x={500} y={160} size={140} />
+      <SvgArabicText text={WORD} x={500} y={148} size={140} />
       {SYLLABLES.map((s, i) => (
         <g key={CENTERS[i]}>
           <rect
             x={CENTERS[i] - 120}
-            y="245"
+            y="232"
             width="240"
-            height="175"
+            height="195"
             rx="24"
             className={i === 0 ? "dg-ln-bold dg-st-a dg-fill-paper" : "dg-ln dg-fill-paper"}
           />
-          <SvgArabicText text={s} x={CENTERS[i]} y={335} size={120} />
-          <circle cx={CENTERS[i] + 100} cy="245" r="30" className="dg-fill-a" />
+          <SvgArabicText text={s} x={CENTERS[i]} y={337} size={120} />
+          <circle cx={CENTERS[i] + 100} cy="232" r="30" className="dg-fill-a" />
           <text
             x={CENTERS[i] + 100}
-            y="245"
+            y="232"
             textAnchor="middle"
             dy="0.35em"
             className="dg-lbl dg-lbl-sm dg-lbl-plain dg-lbl-on-a"

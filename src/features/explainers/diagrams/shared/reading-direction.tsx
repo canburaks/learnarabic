@@ -26,8 +26,8 @@ export const readingDirection: DiagramDef = {
           <path d="M1 1 L9 5 L1 9 Z" className="dg-fill-a" />
         </marker>
       </defs>
-      <rect x="250" y="70" width="500" height="260" rx="28" className="dg-ln dg-fill-paper" />
-      <SvgArabicText text={WORD} x={500} y={190} size={170} />
+      <rect x="250" y="40" width="500" height="335" rx="28" className="dg-ln dg-fill-paper" />
+      <SvgArabicText text={WORD} x={500} y={185} size={170} />
       <path d="M800 420 H220" className="dg-ln-bold dg-st-a" markerEnd="url(#arr-reading-direction)" />
       <circle cx="800" cy="420" r="12" className="dg-fill-a" />
       <text x="800" y="480" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-a">

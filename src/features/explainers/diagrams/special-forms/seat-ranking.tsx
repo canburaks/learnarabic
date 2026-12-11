@@ -18,16 +18,16 @@ export const seatRanking: DiagramDef = {
   labels: ["strongest", "weakest"],
   Component: ({ label }) => (
     <DiagramSvg>
-      <text x="220" y="125" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-a">
+      <text x="220" y="115" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-a">
         {label("strongest")}
       </text>
-      <text x="780" y="125" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-muted">
+      <text x="780" y="115" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-muted">
         {label("weakest")}
       </text>
       {ROWS.map((r) => (
         <g key={r.id}>
-          <rect x={r.cx - 115} y="165" width="230" height="220" rx="28" className={r.className} />
-          <SvgArabicText text={char(r.id)} x={r.cx} y={280} size={170} />
+          <rect x={r.cx - 115} y="150" width="230" height="250" rx="28" className={r.className} />
+          <SvgArabicText text={char(r.id)} x={r.cx} y={282} size={170} />
           <text x={r.cx} y="455" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-lg dg-lbl-plain">
             {r.vowel}
           </text>

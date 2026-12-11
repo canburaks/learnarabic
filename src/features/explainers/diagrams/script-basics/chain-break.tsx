@@ -26,7 +26,7 @@ export const chainBreak: DiagramDef = {
       {CHAINS.map((c) => (
         <g key={c.x1}>
           <rect x={c.x1} y="80" width={c.x2 - c.x1} height="190" rx="28" className="dg-ln dg-st-a dg-fill-paper" />
-          <SvgArabicText text={c.text} x={(c.x1 + c.x2) / 2} y={178} size={140} />
+          <SvgArabicText text={c.text} x={(c.x1 + c.x2) / 2} y={172} size={140} />
         </g>
       ))}
       <path d="M615 70 V350" className="dg-ln dg-st-b dg-dash" />

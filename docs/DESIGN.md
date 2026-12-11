@@ -186,6 +186,14 @@ and as the home deck (`content/home/explainers.json`, text in `home → explaine
   the area's `index.ts` and merged in `diagram-registry.ts`. Each declares the label keys it reads;
   labels are locale text (`…labels.<key>`), uppercased by CSS. Arabic only via `SvgArabicText`
   with strings from content loaders.
+- **Room for the ink.** `SvgArabicText` centres on (x, y) as if the text were Latin, but Arabic
+  dots, marks and tails (ي ر و م, kasra, shadda) reach far below the baseline and above the
+  letter. Size every box around the *ink*, not the font size: at least ~15 units of clearance on
+  every side, and the same from labels, badges and the viewBox edge. Check new diagrams in
+  `/dev/explainers` in both themes.
+- In HTML, never put a letter in a fixed-height box (`size-16`, `h-12`): Arabic size is a user
+  setting (`--arabic-scale` up to 1.6×). Use `min-h-*` / `min-w-*` so the box grows, and keep
+  the size's line height (marked letters use `leading-[2]`) instead of `leading-none`.
 - Colours come only from the `.dg-*` role classes in `globals.css` (light + dark):
 
 | Class | Token |

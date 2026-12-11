@@ -49,7 +49,7 @@ export function FormIdentifyActivity({ params, activityKey, onComplete }: Activi
       }
     >
       <div className="flex flex-col items-center gap-8">
-        <div className="grid min-h-48 w-full place-items-center rounded-3xl bg-muted/40">
+        <div className="grid min-h-48 w-full place-items-center rounded-3xl bg-muted/40 py-4">
           <LetterForm
             letter={q.letter}
             position={q.position}

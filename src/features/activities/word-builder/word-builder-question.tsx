@@ -108,7 +108,7 @@ export function WordBuilderQuestionView({ question, isAnswering, onSubmit }: Pro
               whileTap={{ scale: 0.92 }}
               transition={{ ...Spring.snappy, delay: i * 0.03 }}
               className={cn(
-                "grid size-16 place-items-center rounded-2xl border-2 bg-card text-center outline-none",
+                "grid min-h-16 min-w-16 place-items-center rounded-2xl border-2 bg-card px-2 text-center outline-none",
                 "hover:border-primary/60 hover:bg-primary/5 focus-visible:ring-4 focus-visible:ring-ring/50",
               )}
             >

@@ -49,7 +49,7 @@ function PagerLink({ letter, direction }: { letter: Letter; direction: "prev" | 
         <span className="text-xs text-muted-foreground">{t(isNext ? "letter.next" : "letter.prev")}</span>
         <span className="truncate text-sm font-semibold">{displayName}</span>
       </span>
-      <LetterForm letter={letter} position={LetterPosition.Isolated} size="lg" className="leading-none" />
+      <LetterForm letter={letter} position={LetterPosition.Isolated} size="lg" className="leading-[1.4]" />
     </Link>
   );
 }

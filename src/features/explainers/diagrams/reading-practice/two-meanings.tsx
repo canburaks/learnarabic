@@ -19,8 +19,8 @@ export const twoMeanings = (wordId: string): DiagramDef => {
             <path d="M1 1 L9 5 L1 9 Z" className="dg-fill-ink" />
           </marker>
         </defs>
-        <rect x="300" y="60" width="400" height="170" rx="28" className="dg-ln dg-fill-paper" />
-        <SvgArabicText text={word} x={500} y={145} size={140} />
+        <rect x="300" y="45" width="400" height="185" rx="28" className="dg-ln dg-fill-paper" />
+        <SvgArabicText text={word} x={500} y={120} size={140} />
         <path d="M440 232 C 400 285, 300 280, 270 320" className="dg-ln dg-st-a" markerEnd={`url(#${marker})`} />
         <path
           d="M560 232 C 600 285, 700 280, 730 320"

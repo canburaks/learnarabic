@@ -61,7 +61,7 @@ export function FindLetterQuestionView({ question, isAnswering, onSubmit }: Find
   return (
     <div className="flex flex-col items-center gap-6">
       <div className="flex items-center gap-4">
-        <div className="grid size-16 place-items-center rounded-2xl bg-muted/60">
+        <div className="grid min-h-16 min-w-16 place-items-center rounded-2xl bg-muted/60 px-3">
           <LetterForm letter={question.letter} position={LetterPosition.Isolated} size="xl" isColored={false} />
         </div>
         <span className="text-lg font-semibold">{t(`letters:${question.letter.id}.name`)}</span>

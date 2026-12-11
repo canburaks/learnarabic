@@ -64,10 +64,10 @@ export function LetterPageView({ letter }: { letter: Letter }) {
                 <ToggleGroupItem
                   key={p}
                   value={p}
-                  className="h-12 min-w-12 px-3"
+                  className="h-auto min-h-12 min-w-12 px-3 py-0.5"
                   aria-label={t("letter.formsSwitcherItem", { position: t(`common:positions.${p}`) })}
                 >
-                  <LetterForm letter={letter} position={p} size="lg" className="leading-none" />
+                  <LetterForm letter={letter} position={p} size="lg" />
                 </ToggleGroupItem>
               ))}
             </ToggleGroup>

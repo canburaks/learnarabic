@@ -28,9 +28,9 @@ export const breakAfter: DiagramDef = {
       <text x="290" y="330" textAnchor="middle" dy="0.35em" className="dg-lbl dg-lbl-b">
         {label("break")}
       </text>
-      <rect x="150" y="390" width="700" height="110" rx="28" className="dg-ln dg-fill-paper" />
+      <rect x="150" y="375" width="700" height="160" rx="28" className="dg-ln dg-fill-paper" />
       {NON_CONNECTORS.map((ch, i) => (
-        <SvgArabicText key={i} text={ch} x={775 - i * 115} y={438} size={120} className="dg-fill-b" />
+        <SvgArabicText key={i} text={ch} x={775 - i * 115} y={442} size={120} className="dg-fill-b" />
       ))}
     </DiagramSvg>
   ),

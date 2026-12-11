@@ -30,7 +30,7 @@ export function LetterTile({ letter, view }: LetterTileProps) {
       href={Routes.letter(letter.id)}
       aria-label={t("tile.open", { name: displayName })}
       className={cn(
-        "group relative flex h-44 flex-col items-center justify-center gap-1 overflow-hidden rounded-3xl border bg-card p-3 transition-[border-color,box-shadow,opacity] outline-none hover:border-primary/50 hover:shadow-lg focus-visible:ring-4 focus-visible:ring-ring/50",
+        "group relative flex h-full min-h-44 flex-col items-center justify-center gap-1 overflow-hidden rounded-3xl border bg-card p-3 transition-[border-color,box-shadow,opacity] outline-none hover:border-primary/50 hover:shadow-lg focus-visible:ring-4 focus-visible:ring-ring/50",
         isFallback && "border-dashed opacity-60 hover:opacity-100",
       )}
     >
@@ -40,7 +40,7 @@ export function LetterTile({ letter, view }: LetterTileProps) {
       <span className="text-xs text-muted-foreground italic">{letter.translit}</span>
       <span
         dir="rtl"
-        className="absolute inset-x-0 bottom-0 flex translate-y-full items-center justify-center gap-3 border-t bg-card/95 py-2 backdrop-blur-sm transition-transform duration-200 group-hover:translate-y-0 group-focus-visible:translate-y-0"
+        className="absolute inset-x-0 bottom-0 flex translate-y-full items-center justify-center gap-3 border-t bg-card/95 pt-1.5 pb-3 backdrop-blur-sm transition-transform duration-200 group-hover:translate-y-0 group-focus-visible:translate-y-0"
       >
         {getAvailablePositions(letter).map((p) => (
           <LetterForm key={p} letter={letter} position={p} size="base" className="leading-none" />

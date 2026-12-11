@@ -9,7 +9,8 @@ export function BrandMark() {
   return (
     <Link href={Routes.home()} className="group flex items-center gap-2.5" aria-label={t("brand.name")}>
       <span className="grid size-9 place-items-center rounded-xl bg-primary text-primary-foreground shadow-sm transition-transform group-hover:rotate-[-6deg]">
-        <ArabicText text={t("brand.glyph")} size="sm" className="leading-none" />
+        {/* Fixed size: the logo does not follow the learner's Arabic size setting. */}
+        <ArabicText text={t("brand.glyph")} size="sm" className="text-xl leading-none" />
       </span>
       <span className="flex flex-col leading-tight">
         <span className="font-semibold tracking-tight">{t("brand.name")}</span>

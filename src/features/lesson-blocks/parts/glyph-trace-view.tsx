@@ -29,8 +29,8 @@ export function GlyphTraceView({ letter, positions }: GlyphTraceViewProps) {
     <Tabs value={value} onValueChange={(v) => setValue(v as LetterPosition)} className="flex-col gap-4">
       <TabsList className="h-auto flex-wrap" aria-label={t("glyphTrace.tabs")}>
         {tabs.map((p) => (
-          <TabsTrigger key={p} value={p} className="gap-2 px-3 py-1.5">
-            <LetterForm letter={letter} position={p} size="sm" className="leading-none" />
+          <TabsTrigger key={p} value={p} className="h-auto gap-2 px-3 py-1.5">
+            <LetterForm letter={letter} position={p} size="sm" />
             <PositionBadge position={p} />
           </TabsTrigger>
         ))}
