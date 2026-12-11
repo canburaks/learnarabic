@@ -188,7 +188,6 @@
       "ar": "تمر",
       "voweled": "تَمْر",
       "tags": [
-        "uae",
         "food"
       ]
     },
@@ -204,9 +203,7 @@
       "id": "thawb",
       "ar": "ثوب",
       "voweled": "ثَوْب",
-      "tags": [
-        "uae"
-      ]
+      "tags": []
     },
     {
       "id": "khabar",
@@ -254,17 +251,14 @@
       "ar": "شيخ",
       "voweled": "شَيْخ",
       "tags": [
-        "turkish-cognate",
-        "uae"
+        "turkish-cognate"
       ]
     },
     {
       "id": "bakhur",
       "ar": "بخور",
       "voweled": "بَخُور",
-      "tags": [
-        "uae"
-      ]
+      "tags": []
     },
     {
       "id": "akh",
@@ -318,9 +312,7 @@
       "id": "dhahab",
       "ar": "ذهب",
       "voweled": "ذَهَب",
-      "tags": [
-        "uae"
-      ]
+      "tags": []
     },
     {
       "id": "dhikr",
@@ -684,7 +676,6 @@
       "voweled": "سُوق",
       "tags": [
         "turkish-cognate",
-        "uae",
         "place"
       ]
     },
@@ -823,8 +814,7 @@
       "voweled": "شَاي",
       "tags": [
         "everyday",
-        "food",
-        "uae"
+        "food"
       ]
     },
     {
@@ -881,7 +871,6 @@
       "ar": "مطعم",
       "voweled": "مَطْعَم",
       "tags": [
-        "uae",
         "food",
         "place"
       ]
@@ -900,7 +889,6 @@
       "ar": "مطار",
       "voweled": "مَطَار",
       "tags": [
-        "uae",
         "sign",
         "place"
       ]
@@ -910,7 +898,6 @@
       "ar": "بنك",
       "voweled": "بَنْك",
       "tags": [
-        "uae",
         "work"
       ]
     },
@@ -919,43 +906,21 @@
       "ar": "درهم",
       "voweled": "دِرْهَم",
       "tags": [
-        "turkish-cognate",
-        "uae"
-      ]
-    },
-    {
-      "id": "dubai",
-      "ar": "دبي",
-      "voweled": "دُبَيّ",
-      "tags": [
-        "uae",
-        "place"
+        "turkish-cognate"
       ]
     },
     {
       "id": "zaby",
       "ar": "ظبي",
       "voweled": "ظَبْي",
-      "tags": [
-        "uae"
-      ]
+      "tags": []
     },
     {
       "id": "abu",
       "ar": "أبو",
       "voweled": "أَبُو",
       "tags": [
-        "turkish-cognate",
-        "uae"
-      ]
-    },
-    {
-      "id": "imarat",
-      "ar": "إمارات",
-      "voweled": "إِمَارَات",
-      "tags": [
-        "uae",
-        "place"
+        "turkish-cognate"
       ]
     },
     {
@@ -964,8 +929,7 @@
       "voweled": "قَهْوَة",
       "tags": [
         "turkish-cognate",
-        "food",
-        "uae"
+        "food"
       ]
     },
     {
@@ -974,7 +938,6 @@
       "voweled": "مَاء",
       "tags": [
         "food",
-        "uae",
         "everyday"
       ]
     },
@@ -1107,7 +1070,6 @@
       "ar": "مستشفى",
       "voweled": "مُسْتَشْفَى",
       "tags": [
-        "uae",
         "sign",
         "place"
       ]
@@ -1149,7 +1111,6 @@
       "ar": "شاطئ",
       "voweled": "شَاطِئ",
       "tags": [
-        "uae",
         "place"
       ]
     },
@@ -1299,7 +1260,6 @@
       "ar": "غرفة",
       "voweled": "غُرْفَة",
       "tags": [
-        "uae",
         "place"
       ]
     },
@@ -1381,8 +1341,7 @@
       "ar": "شكرا",
       "voweled": "شُكْرًا",
       "tags": [
-        "everyday",
-        "uae"
+        "everyday"
       ]
     },
     {
@@ -1399,8 +1358,7 @@
       "ar": "أهلا",
       "voweled": "أَهْلًا",
       "tags": [
-        "everyday",
-        "uae"
+        "everyday"
       ]
     },
     {

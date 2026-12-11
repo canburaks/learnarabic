@@ -12,7 +12,7 @@
   "marhaba": {
     "meaning": "Hello",
     "translit": "marḥaban",
-    "usage": "Same word as Turkish \"merhaba\"; informal and safe everywhere."
+    "usage": "Informal and safe everywhere; the reply is often marḥabtayn."
   },
   "marhabtayn": {
     "meaning": "Hello back (\"twice hello\")",
@@ -66,7 +66,7 @@
   "shakhbarak": {
     "meaning": "What's your news? (Gulf)",
     "translit": "shakhbārak",
-    "usage": "Friendly, among acquaintances. Not confirmed for Emirati speech; shlōnak or shʿlōmak are the safer choices."
+    "usage": "Friendly, among acquaintances. Not used everywhere in the Gulf; shlōnak or shʿlōmak are the safer choices."
   },
   "zayn-alhamdulillah": {
     "meaning": "Good, thank God",
@@ -96,11 +96,6 @@
     "meaning": "Where are you from?",
     "translit": "min ayna anta"
   },
-  "ana-min-turkiya": {
-    "meaning": "I'm from Turkey",
-    "translit": "ana min Turkiyā",
-    "usage": "Turks are generally met with warm interest in the UAE."
-  },
   "atakallam-qalilan": {
     "meaning": "I speak a little Arabic",
     "translit": "atakallamu l-ʿarabiyya qalīlan",
@@ -109,7 +104,7 @@
   "hal-tatakallam-inglizi": {
     "meaning": "Do you speak English?",
     "translit": "hal tatakallamu l-inglīziyya",
-    "usage": "In Abu Dhabi English usually works almost everywhere."
+    "usage": "Useful anywhere; in big cities and tourist areas English is widely spoken."
   },
   "al-jaw-har": {
     "meaning": "It is hot",
@@ -206,7 +201,7 @@
   "tamam": {
     "meaning": "Okay, perfect",
     "translit": "tamām",
-    "usage": "Source of Turkish \"tamam\"."
+    "usage": "Everyday \"okay, all good\"; also a common answer to \"how are you?\"."
   },
   "indi-ijtima": {
     "meaning": "I have a meeting",
@@ -261,7 +256,7 @@
   "dughri": {
     "meaning": "Straight (Gulf, from Turkish)",
     "translit": "dughrī",
-    "usage": "Gulf Arabic borrowed it from Turkish \"doğru\"."
+    "usage": "A Gulf loanword (originally Turkish); MSA says mustaqīm."
   },
   "ayna-al-matar": {
     "meaning": "Where is the airport?",
@@ -286,7 +281,7 @@
   "shaghghil-addad": {
     "meaning": "Turn on the meter",
     "translit": "shaghghili l-ʿaddād",
-    "usage": "UAE taxis have meters."
+    "usage": "Ask before the ride starts if the meter is off."
   },
   "hal-huwa-qarib": {
     "meaning": "Is it close?",
@@ -320,7 +315,7 @@
   "abghi-hadha": {
     "meaning": "I want this (Gulf; Saudi/Kuwaiti flavour)",
     "translit": "abghī hādhā",
-    "usage": "أبغى is heard more in Saudi, Kuwaiti and Qatari speech; in the Emirates أبا (abā hādhā) is the common form. The register stays Gulf."
+    "usage": "أبغى is heard across much of the Gulf; some areas prefer أبا (abā hādhā). The register stays Gulf."
   },
   "bas-ashuf": {
     "meaning": "Just looking",
@@ -335,7 +330,7 @@
   "naqdan": {
     "meaning": "Cash",
     "translit": "naqdan",
-    "usage": "Same root as Turkish \"nakit\"."
+    "usage": "Say it at the till to pay in cash."
   },
   "uridu-qahwa": {
     "meaning": "I would like coffee",
@@ -371,7 +366,7 @@
   "ladhidh": {
     "meaning": "Delicious",
     "translit": "ladhīdh",
-    "usage": "From the same root as Turkish \"lezzet\"."
+    "usage": "Compliment the cook: \"ladhīdh!\"."
   },
   "indi-hasasiyya": {
     "meaning": "I have an allergy",
@@ -404,22 +399,22 @@
   "ittasil-isaaf": {
     "meaning": "Call an ambulance",
     "translit": "ittaṣil bi-l-isʿāf",
-    "usage": "UAE ambulance: 998."
+    "usage": "Emergency numbers differ by country; learn the local ones when you arrive."
   },
   "ittasil-shurta": {
     "meaning": "Call the police",
     "translit": "ittaṣil bi-sh-shurṭa",
-    "usage": "UAE police: 999."
+    "usage": "Emergency numbers differ by country; learn the local ones when you arrive."
   },
   "hariq": {
     "meaning": "Fire",
     "translit": "ḥarīq",
-    "usage": "UAE fire brigade: 997."
+    "usage": "Shout it to warn people, then call the local fire service."
   },
   "khatar": {
     "meaning": "Danger",
     "translit": "khaṭar",
-    "usage": "Same root as Turkish \"hatar\"."
+    "usage": "Seen on warning signs."
   },
   "ana-maridh": {
     "meaning": "I'm ill",
@@ -429,7 +424,7 @@
   "indi-alam": {
     "meaning": "I'm in pain",
     "translit": "ʿindī alam",
-    "usage": "Same word as Turkish \"elem\"."
+    "usage": "Use it to tell a doctor you are in pain."
   },
   "daa-hatifi": {
     "meaning": "I lost my phone",
@@ -443,51 +438,56 @@
   "shalomak": {
     "meaning": "What's up? (Gulf)",
     "translit": "shʿlōmak",
-    "usage": "A casual \"how's it going?\". Usually answered with al-ḥamdu lillāh or zayn. The form comes from Dubai and northern-Emirates data and awaits an Abu Dhabi review."
+    "usage": "A casual \"how's it going?\". Usually answered with al-ḥamdu lillāh or zayn. Gulf forms differ a little from country to country; if a local speaker says it differently, follow them."
   },
   "ana-zayn": {
     "meaning": "I'm fine (Gulf)",
     "translit": "ana zayn",
-    "usage": "A short answer to \"how are you?\". The form comes from Dubai and northern-Emirates data and awaits an Abu Dhabi review."
+    "usage": "A short answer to \"how are you?\". Gulf forms differ a little from country to country; if a local speaker says it differently, follow them."
   },
   "aba-hadha": {
     "meaning": "I want this (Gulf)",
     "translit": "abā hādhā",
-    "usage": "Gulf \"I want\": أبا. The MSA counterpart is أُرِيد (urīdu). The form comes from Dubai and northern-Emirates data and awaits an Abu Dhabi review."
+    "usage": "Gulf \"I want\": أبا. The MSA counterpart is أُرِيد (urīdu). Gulf forms differ a little from country to country; if a local speaker says it differently, follow them."
   },
   "aba-qahwa": {
     "meaning": "I want coffee (Gulf)",
     "translit": "abā gahwa",
-    "usage": "قهوة is said \"gahwa\" in the Gulf: ق is usually g. The form comes from Dubai and northern-Emirates data and awaits an Abu Dhabi review."
+    "usage": "قهوة is said \"gahwa\" in the Gulf: ق is usually g. Gulf forms differ a little from country to country; if a local speaker says it differently, follow them."
   },
   "wayn-al-hammam": {
     "meaning": "Where is the restroom? (Gulf)",
     "translit": "wēn al-ḥammām",
-    "usage": "Gulf \"where\": وين. The MSA counterpart is أَيْنَ (ayna). The form comes from Dubai and northern-Emirates data and awaits an Abu Dhabi review."
+    "usage": "Gulf \"where\": وين. The MSA counterpart is أَيْنَ (ayna). Gulf forms differ a little from country to country; if a local speaker says it differently, follow them."
   },
   "wayn-al-matar": {
     "meaning": "Where is the airport? (Gulf)",
     "translit": "wēn al-maṭār",
-    "usage": "Gulf \"where\": وين. The MSA counterpart is أَيْنَ. The form comes from Dubai and northern-Emirates data and awaits an Abu Dhabi review."
+    "usage": "Gulf \"where\": وين. The MSA counterpart is أَيْنَ. Gulf forms differ a little from country to country; if a local speaker says it differently, follow them."
   },
   "wayn-al-mustashfa": {
     "meaning": "Where is the hospital? (Gulf)",
     "translit": "wēn al-mustashfā",
-    "usage": "Gulf \"where\": وين. The MSA counterpart is أَيْنَ. English \"hospital\" is also understood. The form comes from Dubai and northern-Emirates data and awaits an Abu Dhabi review."
+    "usage": "Gulf \"where\": وين. The MSA counterpart is أَيْنَ. English \"hospital\" is also widely understood. Gulf forms differ a little from country to country; if a local speaker says it differently, follow them."
   },
   "shu-hadha": {
     "meaning": "What is this? (Gulf)",
     "translit": "shū hādhā",
-    "usage": "Gulf \"what\": شو. The MSA counterpart is مَاذَا (mādhā). The form comes from Dubai and northern-Emirates data and awaits an Abu Dhabi review."
+    "usage": "Gulf \"what\": شو. The MSA counterpart is مَاذَا (mādhā). Gulf forms differ a little from country to country; if a local speaker says it differently, follow them."
   },
   "alhin": {
     "meaning": "Now (Gulf)",
     "translit": "il-ḥīn",
-    "usage": "Gulf \"now\": الحين. The MSA counterpart is الآن (al-ān). The form comes from Dubai and northern-Emirates data and awaits an Abu Dhabi review."
+    "usage": "Gulf \"now\": الحين. The MSA counterpart is الآن (al-ān). Gulf forms differ a little from country to country; if a local speaker says it differently, follow them."
   },
   "wayed-ghali": {
     "meaning": "Very expensive (Gulf)",
     "translit": "wāyid ghālī",
-    "usage": "وايد means \"very\"; it takes the place of MSA جدا. The form comes from Dubai and northern-Emirates data and awaits an Abu Dhabi review."
+    "usage": "وايد means \"very\"; it takes the place of MSA جدا. Gulf forms differ a little from country to country; if a local speaker says it differently, follow them."
+  },
+  "ana-min-britaniya": {
+    "meaning": "I'm from the UK",
+    "translit": "ana min Brīṭāniyā",
+    "usage": "Swap in your own country: Amrīkā (the US), Kanadā, Usturāliyā, al-Hind, Īrlandā. It is one of the first questions people ask, and they are glad to hear you try it in Arabic."
   }
 }

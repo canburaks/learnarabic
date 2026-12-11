@@ -15,14 +15,14 @@ const ICONS: Record<MilestoneId, LucideIcon> = {
 
 const PERCENT = 100;
 
-/** Can-do milestones, reached only through *learned* items (LEARNING-STRATEGY.md §3). */
+/** Can-do milestones, reached only through *learned* items (docs/LEARNING-STRATEGY.md §3). */
 export function MilestoneList({ milestones, className }: { milestones: MilestoneProgress[]; className?: string }) {
   const { t } = useTranslation(Namespace.Progress);
   return (
-    <section className={cn("bg-card flex flex-col gap-4 rounded-3xl border p-5 sm:p-6", className)}>
+    <section className={cn("flex flex-col gap-4 rounded-3xl border bg-card p-5 sm:p-6", className)}>
       <div className="flex flex-col gap-1">
         <h2 className="font-semibold">{t("milestones.title")}</h2>
-        <p className="text-muted-foreground text-sm">{t("milestones.description")}</p>
+        <p className="text-sm text-muted-foreground">{t("milestones.description")}</p>
       </div>
       <ul className="flex flex-col gap-4">
         {milestones.map(({ id, learned, total }) => {
@@ -34,7 +34,9 @@ export function MilestoneList({ milestones, className }: { milestones: Milestone
               <div className="flex flex-1 flex-col gap-1.5">
                 <div className="flex items-baseline justify-between gap-3">
                   <span className="text-sm font-medium">{t(`milestones.items.${id}`)}</span>
-                  <span className="text-muted-foreground text-xs tabular-nums">{t("milestones.count", { learned, total })}</span>
+                  <span className="text-xs text-muted-foreground tabular-nums">
+                    {t("milestones.count", { learned, total })}
+                  </span>
                 </div>
                 <Progress value={total > 0 ? (learned / total) * PERCENT : 0} className="h-1.5" />
               </div>
@@ -42,7 +44,7 @@ export function MilestoneList({ milestones, className }: { milestones: Milestone
           );
         })}
       </ul>
-      <p className="text-muted-foreground text-xs">{t("milestones.note")}</p>
+      <p className="text-xs text-muted-foreground">{t("milestones.note")}</p>
     </section>
   );
 }

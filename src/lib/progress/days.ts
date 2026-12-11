@@ -9,7 +9,7 @@ export const localDay = (ts: number = Date.now()): string => {
 };
 
 /** Midnight (local) at the start of the day containing `ts`. */
-export const startOfLocalDay = (ts: number): number => {
+const startOfLocalDay = (ts: number): number => {
   const d = new Date(ts);
   d.setHours(0, 0, 0, 0);
   return d.getTime();

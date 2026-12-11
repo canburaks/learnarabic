@@ -38,12 +38,12 @@ function PagerLink({ letter, direction }: { letter: Letter; direction: "prev" | 
     <Link
       href={Routes.letter(letter.id)}
       rel={direction}
-      className="bg-card hover:border-primary/50 focus-visible:ring-ring/50 flex items-center gap-3 rounded-2xl border p-3 outline-none transition-colors focus-visible:ring-4 data-[next=true]:flex-row-reverse data-[next=true]:text-end"
+      className="flex items-center gap-3 rounded-2xl border bg-card p-3 transition-colors outline-none hover:border-primary/50 focus-visible:ring-4 focus-visible:ring-ring/50 data-[next=true]:flex-row-reverse data-[next=true]:text-end"
       data-next={isNext}
     >
       {isNext ? <ArrowRightIcon className="size-4 shrink-0" /> : <ArrowLeftIcon className="size-4 shrink-0" />}
       <span className="flex min-w-0 flex-1 flex-col">
-        <span className="text-muted-foreground text-xs">{t(isNext ? "letter.next" : "letter.prev")}</span>
+        <span className="text-xs text-muted-foreground">{t(isNext ? "letter.next" : "letter.prev")}</span>
         <span className="truncate text-sm font-semibold">{displayName}</span>
       </span>
       <LetterForm letter={letter} position={LetterPosition.Isolated} size="lg" className="leading-none" />

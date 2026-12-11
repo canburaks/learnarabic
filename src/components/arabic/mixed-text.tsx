@@ -2,8 +2,7 @@ import { Fragment } from "react";
 import { ARABIC_LANG } from "@/config/i18n";
 
 /** Arabic runs (letters, marks, and spaces between Arabic words). */
-const ARABIC_RUN =
-  /[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]+(?:\s+[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]+)*/g;
+const ARABIC_RUN = /[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]+(?:\s+[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]+)*/g;
 
 /**
  * Renders Turkish/English prose that contains Arabic words: each Arabic run is

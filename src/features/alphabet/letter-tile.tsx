@@ -30,19 +30,17 @@ export function LetterTile({ letter, view }: LetterTileProps) {
       href={Routes.letter(letter.id)}
       aria-label={t("tile.open", { name: displayName })}
       className={cn(
-        "group bg-card hover:border-primary/50 focus-visible:ring-ring/50 relative flex h-44 flex-col items-center justify-center gap-1 overflow-hidden rounded-3xl border p-3 outline-none transition-[border-color,box-shadow,opacity] hover:shadow-lg focus-visible:ring-4",
+        "group relative flex h-44 flex-col items-center justify-center gap-1 overflow-hidden rounded-3xl border bg-card p-3 transition-[border-color,box-shadow,opacity] outline-none hover:border-primary/50 hover:shadow-lg focus-visible:ring-4 focus-visible:ring-ring/50",
         isFallback && "border-dashed opacity-60 hover:opacity-100",
       )}
     >
-      {letter.isCore && (
-        <SunMoon aria-hidden className="text-muted-foreground/60 absolute start-3 top-3 size-3.5" />
-      )}
+      {letter.isCore && <SunMoon aria-hidden className="absolute start-3 top-3 size-3.5 text-muted-foreground/60" />}
       <LetterForm letter={letter} position={position} size="xl" className="leading-normal" />
       <span className="text-sm font-semibold">{displayName}</span>
-      <span className="text-muted-foreground text-xs italic">{letter.translit}</span>
+      <span className="text-xs text-muted-foreground italic">{letter.translit}</span>
       <span
         dir="rtl"
-        className="bg-card/95 absolute inset-x-0 bottom-0 flex translate-y-full items-center justify-center gap-3 border-t py-2 backdrop-blur-sm transition-transform duration-200 group-hover:translate-y-0 group-focus-visible:translate-y-0"
+        className="absolute inset-x-0 bottom-0 flex translate-y-full items-center justify-center gap-3 border-t bg-card/95 py-2 backdrop-blur-sm transition-transform duration-200 group-hover:translate-y-0 group-focus-visible:translate-y-0"
       >
         {getAvailablePositions(letter).map((p) => (
           <LetterForm key={p} letter={letter} position={p} size="base" className="leading-none" />

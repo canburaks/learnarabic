@@ -14,7 +14,11 @@ import { LetterContrast, LetterReinforce } from "@/features/activities/shared/ex
 import { getLetter } from "@/lib/content/letters";
 import { generateLetterRecognize } from "@/features/activities/letter-recognize/generate";
 
-export function LetterRecognizeActivity({ params, activityKey, onComplete }: ActivityComponentProps<"letter-recognize">) {
+export function LetterRecognizeActivity({
+  params,
+  activityKey,
+  onComplete,
+}: ActivityComponentProps<"letter-recognize">) {
   const { t } = useTranslation(Namespace.Activities);
   const session = useActivitySession({
     activityKey,
@@ -50,7 +54,11 @@ export function LetterRecognizeActivity({ params, activityKey, onComplete }: Act
             selectedId={session.selectedAnswer}
             correctId={q.letter.id}
             onSelect={(id) => session.submit(id === q.letter.id, id)}
-            choices={q.choiceIds.map((id) => ({ id, content: t(`letters:${id}.name`), label: t(`letters:${id}.name`) }))}
+            choices={q.choiceIds.map((id) => ({
+              id,
+              content: t(`letters:${id}.name`),
+              label: t(`letters:${id}.name`),
+            }))}
           />
         </div>
       </div>

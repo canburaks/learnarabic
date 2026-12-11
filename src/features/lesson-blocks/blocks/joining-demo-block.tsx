@@ -7,5 +7,9 @@ import { JoiningDemoView } from "@/features/lesson-blocks/parts/joining-demo-vie
 export function JoiningDemoBlock({ block, context }: BlockComponentProps<"joining-demo">) {
   const { title, body } = useBlockText(context, block.id);
   const word = getWord(block.params.wordId);
-  return <BlockFrame title={title} body={body}>{word && <JoiningDemoView key={word.id} word={word} />}</BlockFrame>;
+  return (
+    <BlockFrame title={title} body={body}>
+      {word && <JoiningDemoView key={word.id} word={word} />}
+    </BlockFrame>
+  );
 }

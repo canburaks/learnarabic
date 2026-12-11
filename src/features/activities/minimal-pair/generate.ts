@@ -26,7 +26,12 @@ export const generateMinimalPair = (
   rounds: number = LearningConfig.defaultRounds,
 ): MinimalPairQuestion[] => {
   const pairs = getMinimalPairs(pairIds).filter((p) => p.rows.length > 0);
-  return pickSequence(pairs, rounds, (p) => p.id, (p) => itemKey(ItemKind.Contrast, p.id)).map((pair, i) => ({
+  return pickSequence(
+    pairs,
+    rounds,
+    (p) => p.id,
+    (p) => itemKey(ItemKind.Contrast, p.id),
+  ).map((pair, i) => ({
     id: `${i}-${pair.id}`,
     itemKey: itemKey(ItemKind.Contrast, pair.id),
     pair,

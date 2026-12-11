@@ -4,14 +4,11 @@
       "title": "Right to left, joined up",
       "summary": "Which way Arabic runs, how letters link together and how words are separated.",
       "goals": "You will know that Arabic is written and read from right to left.\nYou will see how letters link like a chain to form a word.\nYou will be able to spot lām (ل) inside words.",
-      "recap": "Arabic runs right to left and the letters link like a chain. Trap: your eye will start on the left out of habit; always start with the rightmost letter. Memory hook: the pen leaves the right edge and walks left, just like Ottoman Turkish.",
+      "recap": "Arabic runs right to left and the letters link like a chain. Trap: your eye will start on the left out of habit; always begin with the rightmost letter. Memory hook: the pen leaves the right edge and walks left.",
       "blocks": {
         "intro": {
           "title": "Start the pen on the right",
-          "body": "Arabic is written and read from right to left. You start at the right edge of the line and your eye and pen move left. Even the books run backwards: the first page of an Arabic book is where a Western book ends.\n\nThe script is cursive. Even in print the letters link into one connected chain, and a chain is a word. Words are separated by spaces. There are no capital letters.\n\nBecause letters connect, each one changes shape depending on its place in the word. We cover that in the next lesson."
-        },
-        "tip-turkish": {
-          "body": "Ottoman Turkish used the same script in the same direction: Turkish written in Arabic letters ran from right to left until the 1928 alphabet reform. In this course you are reawakening an old habit."
+          "body": "Arabic is written and read from right to left. You start at the right edge of the line and your eye and pen move left. Even the books run backwards: the first page of an Arabic book is where an English book ends.\n\nThe script is cursive. Think of joined-up handwriting: Arabic is always written like that, even in print, so the letters link into one connected chain, and a chain is a word. Words are separated by spaces. There are no capital letters.\n\nBecause letters connect, each one changes shape depending on its place in the word. We cover that in the next lesson."
         },
         "demo-qalam": {
           "title": "Three letters, one word",
@@ -46,8 +43,8 @@
         "ba-spotlight": {
           "title": "A close look at bā' (ب)"
         },
-        "turkish-note": {
-          "body": "Elders who know Ottoman Turkish already recognise these letters: the word \"kitap\" comes from Arabic كتاب (kitāb). In this course we will use hundreds of words shared with Turkish."
+        "forms-en": {
+          "body": "You already do a mild version of this in English: the capital A and the small a, or the printed and handwritten g, are one letter in different shapes. Arabic is stricter: you do not choose the shape, its position in the word does."
         },
         "practice": {
           "title": "Which form is this bā'?"
@@ -123,8 +120,8 @@
           "title": "Five letters, one body",
           "body": "Count the dots and note their position: one below (bā'), two above (tā'), three above (thā'), one above (nūn), two below (yā')."
         },
-        "tip-turkish": {
-          "body": "Think of the dot on an i or the cross on a t: a tiny mark decides what you read. In Arabic that mark is the dot. Misreading a dot turns the word into a different word."
+        "dots-en": {
+          "body": "In English the dot on an i or a j is a detail you can leave out and still be understood. In Arabic the dots are part of the letter: without them ب ت ث ن ي collapse into one shape, so every dot matters."
         },
         "quiz-recognize": {
           "title": "Your turn"
@@ -143,56 +140,53 @@
     },
     "first-vowels": {
       "title": "The first vowel marks",
-      "summary": "Sound out letters with üstün, esre and ötre (fatha, kasra, damma): بَ بِ بُ.",
-      "goals": "You will recognise the üstün, esre and ötre marks (fatha, kasra, damma).\nYou will be able to sound out a syllable such as بَ بِ بُ.\nYou will learn that ا و ي lengthen a vowel and hear بَ versus بَا.",
-      "recap": "Three short vowel marks: üstün a, esre i, ötre u. Trap: the esre sits below the letter, üstün and ötre above it; do not mix them up. Memory hook: ا و ي lengthen the vowel (â, î, û). Ear: a short vowel lasts one beat, a long one two; Turkish has no such contrast, Arabic uses it to change meaning.",
+      "summary": "Sound out letters with fatḥa, kasra and ḍamma: بَ بِ بُ.",
+      "goals": "You will recognise the fatḥa, kasra and ḍamma marks.\nYou will be able to sound out a syllable such as بَ بِ بُ.\nYou will learn that ا و ي lengthen a vowel and hear بَ versus بَا.",
+      "recap": "Three short vowel marks: fatḥa a, kasra i, ḍamma u. Trap: the kasra sits below the letter, fatḥa and ḍamma above it; do not mix them up. Memory hook: ا و ي lengthen the vowel (ā, ī, ū). Ear: a short vowel lasts one beat, a long one two, and the difference changes the meaning of a word.",
       "blocks": {
         "intro": {
           "title": "Letters are consonants, marks add sound",
-          "body": "You have seen small strokes above and below the words. These are marks that show the short vowels (harakāt in Arabic). Arabic letters are basically consonants; these marks supply the a, i, u sounds.\n\nThere are three, and anyone who knows Ottoman Turkish knows their names: üstün (Arabic fatha), esre (kasra) and ötre (damma). In this lesson you will sound out all three on ب ت ن."
+          "body": "You have seen small strokes above and below the words. These are marks that show the short vowels (harakāt in Arabic). Arabic letters are basically consonants; these marks supply the a, i, u sounds.\n\nThere are three: fatḥa (a), kasra (i) and ḍamma (u). In this lesson you will sound out all three on ب ت ن."
         },
         "spot-fatha": {
-          "title": "Üstün (fatha) — َ",
-          "body": "A small slanted stroke above the letter. It adds a short a (sometimes e) after the letter: بَ = ba, تَ = ta, نَ = na."
+          "title": "Fatḥa — َ",
+          "body": "A small slanted stroke above the letter. It adds a short a, somewhere between the a of \"cat\" and the u of \"cut\": بَ = ba, تَ = ta, نَ = na."
         },
         "spot-kasra": {
-          "title": "Esre (kasra) — ِ",
-          "body": "A slanted stroke below the letter. It gives a short i: بِ = bi, تِ = ti, نِ = ni."
+          "title": "Kasra — ِ",
+          "body": "A slanted stroke below the letter. It gives a short i, as in \"bit\": بِ = bi, تِ = ti, نِ = ni."
         },
         "quiz-two": {
-          "title": "Üstün or esre?"
+          "title": "Fatḥa or kasra?"
         },
         "spot-damma": {
-          "title": "Ötre (damma) — ُ",
-          "body": "A small curl above the letter that looks like a tiny و. It gives a short u (between u and o): بُ = bu, تُ = tu, نُ = nu."
-        },
-        "tip-turkish": {
-          "body": "Anyone who learned the elif-be primer in a Turkish Quran school already knows these: \"elif üstün e, be üstün be\"; esre gives i, ötre gives u. The same three marks, with the same names, are used here."
+          "title": "Ḍamma — ُ",
+          "body": "A small curl above the letter that looks like a tiny و. It gives a short u, as in \"put\" or the oo of \"book\" (not \"boot\"): بُ = bu, تُ = tu, نُ = nu."
         },
         "long-vowels": {
           "title": "The lengthening letters: ا و ي",
-          "body": "The mark shows a short vowel; a letter carries a long one. An ا after üstün reads â, a ي after esre reads î, a و after ötre reads û: بَا = bâ, بِي = bî, بُو = bû. Like the circumflex vowels in Turkish: kâtip, dîn, nûr.\n\nYou will study long vowels in depth in the Vowel marks section; for now just know that these three letters stretch the sound."
+          "body": "The mark shows a short vowel; a letter carries a long one. An ا after a fatḥa reads ā, a ي after a kasra reads ī, a و after a ḍamma reads ū: بَا = bā, بِي = bī, بُو = bū.\n\nSay ā like the a of \"father\" held a little longer, ī like the ee of \"see\" and ū like the oo of \"moon\". You will study long vowels in depth in the Vowel marks section; for now just know that these three letters stretch the sound."
+        },
+        "length-en": {
+          "title": "Short vs long vowels",
+          "body": "Length is new for English ears. English \"bit\" and \"beat\" differ in vowel quality as well as length; in Arabic the quality stays the same and only the length changes: one beat is short, two beats is long. Train your ear with the exercise below; if there is no audio, decide from the marks."
+        },
+        "quiz-length": {
+          "title": "Short or long?"
         },
         "tip-signs": {
           "body": "On signs, in newspapers and in messages these marks are usually left out; you meet them in textbooks, the Quran and children's books. This course shows words with the marks so you can read all of them; with time you will get used to reading without them."
         },
         "quiz-all": {
           "title": "Read the syllable"
-        },
-        "tip-length": {
-          "title": "Short vs long vowels",
-          "body": "Turkish has no length contrast like this; Arabic does, and it changes meaning: one beat is short, two beats is long. Use the exercise below to train your ear; if there is no audio, decide from the marks."
-        },
-        "quiz-length": {
-          "title": "Short or long?"
         }
       }
     },
     "first-words": {
       "title": "First words",
       "summary": "Read short Arabic words with the letters and vowel marks you have learned.",
-      "goals": "You will read short words from start to finish with the letters you know.\nYou will apply üstün, esre and ötre inside words.\nYou will spot familiar words such as kitap, kalem, nur.",
-      "recap": "Reading order: start on the right, recognise the letter and its dots, read the vowel mark, blend the sounds. Trap: where the chain breaks, the next letter starts in its isolated form. Memory hook: shared words (kitap, kalem, nur) are your bridge into Arabic.",
+      "goals": "You will read short words from start to finish with the letters you know.\nYou will apply fatḥa, kasra and ḍamma inside words.\nYou will read words such as bāb (door), bayt (house) and nūr (light) aloud.",
+      "recap": "Reading order: start on the right, recognise the letter and its dots, read the vowel mark, blend the sounds. Trap: where the chain breaks, the next letter starts in its isolated form. Memory hook: letter, dots, vowel, blend, then move one step left.",
       "blocks": {
         "intro": {
           "title": "We start reading",
@@ -203,7 +197,7 @@
           "body": "Recognise each letter and its mark, then blend the sounds."
         },
         "tip-method": {
-          "body": "Reading method: (1) start on the right, (2) recognise the letter's form and dots, (3) read the üstün, esre or ötre, (4) mark where the chain breaks, (5) blend the sounds. These five steps fit every word."
+          "body": "Reading method: (1) start on the right, (2) recognise the letter's form and dots, (3) read the fatḥa, kasra or ḍamma, (4) mark where the chain breaks, (5) blend the sounds. These five steps fit every word."
         },
         "quiz-build": {
           "title": "Build the words"
@@ -211,9 +205,6 @@
         "words": {
           "title": "Let your eye get used to them",
           "body": "Look at the words and see their meanings. Listen to the ones you like."
-        },
-        "tip-turkish": {
-          "body": "Many words in this list live on in Turkish: kitap, kalem, ders, nur, beyit, dâr (as in Darülfünun). Recognising them makes reading much easier."
         },
         "quiz-listen": {
           "title": "Pick what you hear"

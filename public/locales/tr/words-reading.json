@@ -50,12 +50,12 @@
   "r-ath-thalj": {
     "meaning": "kar",
     "translit": "es-selc",
-    "note": "Abu Dabi'de nadir görülür ama Ski Dubai'de bulabilirsin."
+    "note": "Sıcak iklimlerde nadirdir, ama içecek ve dondurma menülerinde görürsün."
   },
   "r-adh-dhahab": {
     "meaning": "altın",
     "translit": "ez-zeheb",
-    "note": "Dubai'nin altın çarşısı (Gold Souk) ünlüdür."
+    "note": "Arap dünyasında altın çarşıları (Gold Souk) ünlüdür."
   },
   "r-an-nur": {
     "meaning": "ışık",
@@ -75,11 +75,6 @@
   "r-ash-shay": {
     "meaning": "çay",
     "translit": "eş-şây"
-  },
-  "r-ash-shariqa": {
-    "meaning": "Şarika (emirlik)",
-    "translit": "eş-Şâriqa",
-    "note": "Birleşik Arap Emirlikleri'nin üçüncü büyük şehri."
   },
   "r-al-qamar": {
     "meaning": "ay",
@@ -170,14 +165,13 @@
     "translit": "el-gurfe"
   },
   "r-al-ain": {
-    "meaning": "Ayn (şehir)",
+    "meaning": "göz; pınar",
     "translit": "el-Ayn",
-    "note": "Abu Dabi'nin vahalarıyla ünlü iç bölge şehri; \"ayn\" göz, pınar demektir."
+    "note": "\"Ayn\" hem göz hem pınar demektir; yer adlarında da geçer."
   },
-  "r-al-emarat": {
-    "meaning": "Emirlikler",
-    "translit": "el-İmârât",
-    "note": "\"Emir\" (أمير) kökünden: emirlikler."
+  "r-al-ard": {
+    "meaning": "yer, dünya",
+    "translit": "el-arz"
   },
   "r-madrasa": {
     "meaning": "okul",
@@ -387,7 +381,7 @@
   "r-shaykh": {
     "meaning": "şeyh",
     "translit": "şeyh",
-    "note": "Türkçe \"şeyh\"; BAE'de hükümdar ailelerinin unvanı."
+    "note": "Türkçe \"şeyh\"; yaşlılar, âlimler ve hükümdar aileleri için unvan."
   },
   "r-mal": {
     "meaning": "mal, para",
@@ -408,16 +402,6 @@
     "meaning": "ışık, nur",
     "translit": "nûr",
     "note": "Türkçe \"nur\"."
-  },
-  "r-abu-dhabi": {
-    "meaning": "Abu Dabi",
-    "translit": "Ebû Zabî",
-    "note": "\"Ebû\" baba demektir; \"zabî\" ceylan: \"ceylanın babası\"."
-  },
-  "r-dubay": {
-    "meaning": "Dubai",
-    "translit": "Dübey",
-    "note": "Ya üzerindeki şedde (ّ) çift y gibi okunur."
   },
   "r-matar": {
     "meaning": "havalimanı",
@@ -473,7 +457,7 @@
   "r-kurnish": {
     "meaning": "sahil yolu",
     "translit": "kornîş",
-    "note": "Abu Dabi Kornişi şehrin meşhur sahil yolu."
+    "note": "Sahil yolu; pek çok Arap sahil şehrinde bir korniş vardır."
   },
   "r-jamia": {
     "meaning": "üniversite",
@@ -578,12 +562,12 @@
   "r-mathaf": {
     "meaning": "müze",
     "translit": "mathaf",
-    "note": "Louvre Abu Dabi gibi müzeler."
+    "note": "Müze tabelalarında bu kelime yazar."
   },
   "r-jazira": {
     "meaning": "ada",
     "translit": "cezîre",
-    "note": "Yas ve Saadiyat adaları."
+    "note": "Ada adları bununla başlar: جزيرة + ad. Türkçedeki \"Cezire\" de buradan."
   },
   "r-shati": {
     "meaning": "plaj, sahil",
@@ -610,14 +594,14 @@
     "note": "\"Mevkıf sayyârât\" = araba parkı."
   },
   "r-dirham": {
-    "meaning": "dirhem (BAE para birimi)",
+    "meaning": "dirhem (para birimi)",
     "translit": "dirhem",
     "note": "Türkçe \"dirhem\" ağırlık birimi aynı kelime."
   },
   "r-shay": {
     "meaning": "çay",
     "translit": "şây",
-    "note": "Körfezde çay genellikle sütlü ve baharatlıdır (karak)."
+    "note": "Körfezde çay çoğunlukla sütlü ve baharatlıdır (karak)."
   },
   "r-maa": {
     "meaning": "su",

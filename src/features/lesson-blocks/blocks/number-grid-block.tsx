@@ -35,7 +35,8 @@ export function NumberGridBlock({ block, context }: BlockComponentProps<"number-
   );
 }
 
-const FACE = "absolute inset-0 flex flex-col items-center justify-center gap-1 rounded-2xl border p-3 [backface-visibility:hidden]";
+const FACE =
+  "absolute inset-0 flex flex-col items-center justify-center gap-1 rounded-2xl border p-3 [backface-visibility:hidden]";
 
 /** Flip card: Eastern + Western digit on the front, number word on the back. */
 function NumberCard({ item }: { item: NumberItem }) {
@@ -58,19 +59,23 @@ function NumberCard({ item }: { item: NumberItem }) {
         onClick={() => setIsPinned((v) => !v)}
         animate={{ rotateY: isFlipped ? 180 : 0 }}
         transition={Spring.gentle}
-        className="focus-visible:ring-ring/50 absolute inset-0 rounded-2xl outline-none [transform-style:preserve-3d] focus-visible:ring-4"
+        className="absolute inset-0 rounded-2xl outline-none [transform-style:preserve-3d] focus-visible:ring-4 focus-visible:ring-ring/50"
       >
         <span className={cn(FACE, "bg-card")}>
           <ArabicText text={item.digits} size="display" className="leading-none" />
-          <span className="text-muted-foreground text-lg font-semibold tabular-nums">{item.value}</span>
+          <span className="text-lg font-semibold text-muted-foreground tabular-nums">{item.value}</span>
         </span>
-        <span className={cn(FACE, "bg-primary/8 border-primary/30 [transform:rotateY(180deg)]")}>
+        <span className={cn(FACE, "[transform:rotateY(180deg)] border-primary/30 bg-primary/8")}>
           <ArabicText text={item.word} size="lg" respectHarakatSetting className="leading-tight" />
           {name && <span className="text-sm font-semibold">{name}</span>}
-          {note && <span className="text-muted-foreground line-clamp-2 text-xs">{note}</span>}
+          {note && <span className="line-clamp-2 text-xs text-muted-foreground">{note}</span>}
         </span>
       </motion.button>
-      <SpeakButton text={item.word} size="icon-sm" className={cn("absolute end-1 top-1 z-10", !isFlipped && "opacity-0 focus-visible:opacity-100")} />
+      <SpeakButton
+        text={item.word}
+        size="icon-sm"
+        className={cn("absolute end-1 top-1 z-10", !isFlipped && "opacity-0 focus-visible:opacity-100")}
+      />
     </div>
   );
 }

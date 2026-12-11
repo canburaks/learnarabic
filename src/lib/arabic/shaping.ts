@@ -82,10 +82,8 @@ export const analyzeText = (text: string): ShapedLetter[] => {
   return draft.map((u, i) => {
     const prev = draft[i - 1];
     const next = draft[i + 1];
-    const joinsPrev =
-      u.isLetter && Boolean(prev?.isLetter) && canJoinNext(prev!.joining) && canJoinPrev(u.joining);
-    const joinsNext =
-      u.isLetter && Boolean(next?.isLetter) && canJoinNext(u.joining) && canJoinPrev(next!.joining);
+    const joinsPrev = u.isLetter && Boolean(prev?.isLetter) && canJoinNext(prev!.joining) && canJoinPrev(u.joining);
+    const joinsNext = u.isLetter && Boolean(next?.isLetter) && canJoinNext(u.joining) && canJoinPrev(next!.joining);
     const startsLamAlif = u.base === LAM && Boolean(next) && ALIF_VARIANTS.has(next!.base);
     const endsLamAlif = ALIF_VARIANTS.has(u.base) && prev?.base === LAM;
     return {
@@ -127,10 +125,6 @@ export const contextualForm = (char: string, position: LetterPosition, marks = "
       return core;
   }
 };
-
-/** Contextual rendering for one analysed unit, preserving its joins. */
-export const renderShaped = (u: ShapedLetter): string =>
-  contextualForm(u.base, u.position, u.marks);
 
 /**
  * Presentation-form code point character for a letter form (Unicode FE70–FEFF).

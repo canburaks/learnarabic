@@ -9,7 +9,7 @@ export function StreakCard({ streak, className }: { streak: StreakInfo; classNam
   const { t } = useTranslation(Namespace.Progress);
   const goalDots = Array.from({ length: streak.weeklyGoal }, (_, i) => i < streak.weekDays);
   return (
-    <div className={cn("bg-card flex flex-col gap-3 rounded-3xl border p-5", className)}>
+    <div className={cn("flex flex-col gap-3 rounded-3xl border bg-card p-5", className)}>
       <div className="flex items-center gap-2">
         <FlameIcon className={cn("size-5", streak.current > 0 ? "text-primary" : "text-muted-foreground")} />
         <h2 className="font-semibold">{t("streak.title")}</h2>
@@ -21,11 +21,11 @@ export function StreakCard({ streak, className }: { streak: StreakInfo; classNam
             <span key={i} className={cn("size-2.5 rounded-full", isDone ? "bg-primary" : "bg-muted")} />
           ))}
         </div>
-        <span className="text-muted-foreground text-sm">
+        <span className="text-sm text-muted-foreground">
           {t("streak.week", { done: Math.min(streak.weekDays, streak.weeklyGoal), goal: streak.weeklyGoal })}
         </span>
       </div>
-      <p className="text-muted-foreground text-xs">{t("streak.grace")}</p>
+      <p className="text-xs text-muted-foreground">{t("streak.grace")}</p>
     </div>
   );
 }

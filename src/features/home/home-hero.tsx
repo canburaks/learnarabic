@@ -30,9 +30,9 @@ export function HomeHero({ sections }: { sections: Section[] }) {
           transition={{ duration: Duration.slow, ease: Ease.standard }}
           className="flex flex-col gap-6"
         >
-          <span className="text-primary text-sm font-semibold tracking-wide uppercase">{t("hero.eyebrow")}</span>
+          <span className="text-sm font-semibold tracking-wide text-primary uppercase">{t("hero.eyebrow")}</span>
           <h1 className="text-4xl font-bold tracking-tight text-balance sm:text-5xl lg:text-6xl">{t("hero.title")}</h1>
-          <p className="text-muted-foreground max-w-xl text-lg text-pretty">{t("hero.subtitle")}</p>
+          <p className="max-w-xl text-lg text-pretty text-muted-foreground">{t("hero.subtitle")}</p>
           <div className="flex flex-wrap gap-3">
             <Button size="lg" asChild className="h-11 px-5">
               <Link href={primaryHref}>
@@ -48,11 +48,14 @@ export function HomeHero({ sections }: { sections: Section[] }) {
             </Button>
           </div>
           {hasStarted && queue.stats.due > 0 ? (
-            <p className="text-muted-foreground -mt-3 text-sm">{t("hero.todayHint", { count: queue.stats.due })}</p>
+            <p className="-mt-3 text-sm text-muted-foreground">{t("hero.todayHint", { count: queue.stats.due })}</p>
           ) : (
             next?.hasStarted && (
-              <p className="text-muted-foreground -mt-3 text-sm">
-                {t("hero.continueHint", { section: t(`curriculum:sections.${next.sectionId}.title`), number: next.number })}
+              <p className="-mt-3 text-sm text-muted-foreground">
+                {t("hero.continueHint", {
+                  section: t(`curriculum:sections.${next.sectionId}.title`),
+                  number: next.number,
+                })}
               </p>
             )
           )}

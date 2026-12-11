@@ -14,14 +14,16 @@ import { EmptyActivity } from "@/features/activities/shared/empty-activity";
 import type { ActivityComponentProps } from "@/features/activities/types";
 import { PhraseRule } from "@/features/activities/shared/explain/phrase-rule";
 import { PhraseMatchMode, generatePhraseMatch } from "@/features/activities/phrase-match/generate";
+import { useAudience } from "@/hooks/use-audience";
 
 export function PhraseMatchActivity({ params, activityKey, onComplete }: ActivityComponentProps<"phrase-match">) {
   const { t } = useTranslation(Namespace.Activities);
   const shouldShowTransliteration = useSettingsStore((s) => s.shouldShowTransliteration);
+  const audience = useAudience();
   const session = useActivitySession({
     activityKey,
     onComplete,
-    generate: () => generatePhraseMatch(params.phraseIds, params.rounds, params.difficulty),
+    generate: () => generatePhraseMatch(params.phraseIds, params.rounds, params.difficulty, audience),
   });
   const q = session.current;
   if (!session.isReady) return <ActivitySkeleton />;
@@ -32,9 +34,7 @@ export function PhraseMatchActivity({ params, activityKey, onComplete }: Activit
     <ActivityShell
       type={ActivityType.PhraseMatch}
       session={session}
-      feedback={
-        <PhraseRule answer={q.answer} chosen={q.choices.find((c) => c.id === session.selectedAnswer)} />
-      }
+      feedback={<PhraseRule answer={q.answer} chosen={q.choices.find((c) => c.id === session.selectedAnswer)} />}
     >
       <div className="flex flex-col items-center gap-8">
         <PromptCard label={t(isReply ? "phraseMatch.askReply" : "phraseMatch.askMeaning")}>
@@ -44,7 +44,7 @@ export function PhraseMatchActivity({ params, activityKey, onComplete }: Activit
               <SpeakButton text={q.phrase.voweled} />
             </div>
             {shouldShowTransliteration && (
-              <span className="text-muted-foreground text-sm italic">{t(`phrases:${q.phrase.id}.translit`)}</span>
+              <span className="text-sm text-muted-foreground italic">{t(`phrases:${q.phrase.id}.translit`)}</span>
             )}
             {isReply && <span className="text-sm">{t(`phrases:${q.phrase.id}.meaning`)}</span>}
             <RegisterBadge register={q.phrase.register} />

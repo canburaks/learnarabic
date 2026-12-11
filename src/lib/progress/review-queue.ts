@@ -1,13 +1,21 @@
 import { ItemKind, Register, WordTag, PhraseCategory } from "@/types/content";
 import { getCoreLetters, getLetter } from "@/lib/content/letters";
-import { getAllDiacritics, getAllNumbers, getAllPhrases, getDiacritic, getNumber, getPhrase } from "@/lib/content/glossary";
+import {
+  getAllDiacritics,
+  getAllNumbers,
+  getAllPhrases,
+  getDiacritic,
+  getNumber,
+  getPhrase,
+} from "@/lib/content/glossary";
 import { getAllWords, getWord } from "@/lib/content/words";
-import { getFalseFriend, getLoan, getMinimalPair } from "@/lib/content/bridges";
+import { getMinimalPair, isFalseFriendFor, isLoanFor } from "@/lib/content/bridges";
 import { isDue, isLearned, type MasteryRecord, overdueRatio } from "@/lib/progress/scheduler";
 import { itemKey } from "@/lib/progress/item-keys";
+import type { Locale } from "@/config/i18n";
 
 /**
- * The Today queue (LEARNING-STRATEGY.md → P2). Mastery keys can carry a variant
+ * The Today queue (docs/LEARNING-STRATEGY.md → P2). Mastery keys can carry a variant
  * ("letter:ba:initial"); a reviewable item is the identity "kind:id", except
  * unvoweled sign reading ("word:x:unvoweled"), which is a separate skill.
  */
@@ -28,24 +36,27 @@ export interface ReviewItem {
   isLearned: boolean;
 }
 
-const EXISTS: Record<ItemKind, (id: string) => boolean> = {
+/** Does this item exist for the learner's audience? (Loans / false friends are per locale.) */
+const existsFor = (locale: Locale): Record<ItemKind, (id: string) => boolean> => ({
   [ItemKind.Letter]: (id) => Boolean(getLetter(id)),
   [ItemKind.Word]: (id) => Boolean(getWord(id)),
   [ItemKind.Phrase]: (id) => Boolean(getPhrase(id)),
   [ItemKind.Number]: (id) => Boolean(getNumber(id)),
   [ItemKind.Diacritic]: (id) => Boolean(getDiacritic(id)),
   [ItemKind.Contrast]: (id) => Boolean(getMinimalPair(id)),
-  [ItemKind.Loan]: (id) => Boolean(getLoan(id)),
-  [ItemKind.FalseFriend]: (id) => Boolean(getFalseFriend(id)),
-};
-const isKind = (value: string): value is ItemKind => value in EXISTS;
+  [ItemKind.Loan]: (id) => isLoanFor(id, locale),
+  [ItemKind.FalseFriend]: (id) => isFalseFriendFor(id, locale),
+});
+const KINDS = new Set<string>(Object.values(ItemKind));
+const isKind = (value: string): value is ItemKind => KINDS.has(value);
 
-/** All reviewable items the learner has met, one per identity. */
-export const collectReviewItems = (mastery: Record<string, MasteryRecord>): ReviewItem[] => {
+/** All reviewable items the learner has met (for this locale's audience), one per identity. */
+export const collectReviewItems = (mastery: Record<string, MasteryRecord>, locale: Locale): ReviewItem[] => {
+  const exists = existsFor(locale);
   const byIdentity = new Map<string, ReviewItem>();
   for (const [key, record] of Object.entries(mastery)) {
     const [kind, id, variant] = key.split(":");
-    if (!isKind(kind) || !id || !EXISTS[kind](id) || record.attempts === 0) continue;
+    if (!isKind(kind) || !id || !exists[kind](id) || record.attempts === 0) continue;
     const identity = variant && SEPARATE_VARIANTS.has(variant) ? `${kind}:${id}:${variant}` : `${kind}:${id}`;
     const known = byIdentity.get(identity);
     if (!known) {
@@ -91,7 +102,7 @@ export const queueStats = (items: ReviewItem[], now: number): QueueStats => {
   return { seen: items.length, learned, learning: items.length - learned, due, nextDueAt };
 };
 
-/* ── Can-do milestones (LEARNING-STRATEGY.md §3) ── */
+/* ── Can-do milestones (docs/LEARNING-STRATEGY.md §3) ── */
 
 export const MilestoneId = {
   Letters: "letters",
@@ -102,7 +113,12 @@ export const MilestoneId = {
 } as const;
 export type MilestoneId = (typeof MilestoneId)[keyof typeof MilestoneId];
 
-const SURVIVAL_CATEGORIES = new Set<string>([PhraseCategory.Greeting, PhraseCategory.Courtesy, PhraseCategory.Directions, PhraseCategory.Shopping]);
+const SURVIVAL_CATEGORIES = new Set<string>([
+  PhraseCategory.Greeting,
+  PhraseCategory.Courtesy,
+  PhraseCategory.Directions,
+  PhraseCategory.Shopping,
+]);
 
 /** Identities that make up each milestone (computed from content, so new content counts automatically). */
 const MILESTONE_IDENTITIES: Record<MilestoneId, () => string[]> = {
@@ -119,7 +135,7 @@ const MILESTONE_IDENTITIES: Record<MilestoneId, () => string[]> = {
       .map((p) => itemKey(ItemKind.Phrase, p.id)),
 };
 
-export const MILESTONE_ORDER: readonly MilestoneId[] = Object.values(MilestoneId);
+const MILESTONE_ORDER: readonly MilestoneId[] = Object.values(MilestoneId);
 
 export interface MilestoneProgress {
   id: MilestoneId;

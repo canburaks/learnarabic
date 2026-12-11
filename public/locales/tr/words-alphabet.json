@@ -121,7 +121,7 @@
   "thawb": {
     "meaning": "elbise, uzun giysi",
     "translit": "sevb",
-    "note": "Körfez'de erkeklerin beyaz uzun giysisi \"kandura\" adıyla bilinir."
+    "note": "Körfezde erkeklerin giydiği beyaz uzun giysi; bazı ülkelerde \"kandura\" da denir."
   },
   "khabar": {
     "meaning": "haber",
@@ -150,7 +150,7 @@
   "shaykh": {
     "meaning": "şeyh",
     "translit": "şeyh",
-    "note": "BAE'de emirliklerin yöneticileri \"Şeyh\" unvanını taşır."
+    "note": "Yaşlılar, din âlimleri ve hükümdar ailelerinin üyeleri için kullanılan unvan."
   },
   "bakhur": {
     "meaning": "buhur, tütsü",
@@ -189,7 +189,7 @@
   "dhahab": {
     "meaning": "altın",
     "translit": "zeheb",
-    "note": "Dubai'nin ünlü altın çarşısı bu sözcükle tanıtılır."
+    "note": "Altın çarşıları bu sözcükle tanıtılır."
   },
   "dhikr": {
     "meaning": "zikir, anma",
@@ -410,7 +410,7 @@
   "suq": {
     "meaning": "çarşı, pazar",
     "translit": "sûk",
-    "note": "Dubai ve Abu Dabi'de \"sûk\" geleneksel çarşıdır."
+    "note": "\"Sûk\" Arap şehirlerindeki geleneksel çarşıdır."
   },
   "tariq": {
     "meaning": "yol",
@@ -545,28 +545,19 @@
     "translit": "bank"
   },
   "dirham": {
-    "meaning": "dirhem (BAE para birimi)",
+    "meaning": "dirhem (para birimi)",
     "translit": "dirhem",
     "note": "Türkçede \"dirhem\" eski bir ağırlık ölçüsüdür de."
-  },
-  "dubai": {
-    "meaning": "Dubai",
-    "translit": "dubeyy"
   },
   "zaby": {
     "meaning": "ceylan",
     "translit": "zabî",
-    "note": "\"Abu Dabi\" (أبو ظبي) = \"ceylanın babası\"."
+    "note": "Ceylan, Arap şiirinin klasik imgelerindendir."
   },
   "abu": {
     "meaning": "baba (…'ın babası)",
     "translit": "ebû",
     "note": "\"Ebû\" Osmanlıcada kunyelerde geçer (Ebû Bekir)."
-  },
-  "imarat": {
-    "meaning": "emirlikler",
-    "translit": "emârât",
-    "note": "الإمارات = BAE'nin Arapça adındaki sözcük."
   },
   "qahwa": {
     "meaning": "kahve",
@@ -680,12 +671,12 @@
   "shati": {
     "meaning": "sahil, plaj",
     "translit": "şâtı",
-    "note": "Abu Dabi tabelalarında plajlar için görürsün."
+    "note": "Tabelalarda plajlar için görürsün."
   },
   "hayaa": {
     "meaning": "heyet, kurum",
     "translit": "hey'e",
-    "note": "Türkçedeki \"heyet\" buradan gelir; BAE'de kurum adlarında geçer."
+    "note": "Türkçedeki \"heyet\" buradan gelir; kurum adlarında geçer."
   },
   "aimma": {
     "meaning": "imamlar",

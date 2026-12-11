@@ -25,7 +25,7 @@ const SessionState = {
 type SessionState = (typeof SessionState)[keyof typeof SessionState];
 
 /**
- * The daily entry point (LEARNING-STRATEGY.md → P2): due reviews first, then
+ * The daily entry point (docs/LEARNING-STRATEGY.md → P2): due reviews first, then
  * one new lesson; streak and can-do milestones alongside.
  */
 export function TodayView({ sections }: { sections: Section[] }) {
@@ -77,22 +77,26 @@ export function TodayView({ sections }: { sections: Section[] }) {
     <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
       <div className="flex flex-col gap-6">
         {/* 1 — Review first */}
-        <section className="bg-card flex flex-col gap-4 rounded-3xl border p-5 sm:p-6">
+        <section className="flex flex-col gap-4 rounded-3xl border bg-card p-5 sm:p-6">
           <div className="flex items-center gap-2">
-            <RotateCcwIcon className="text-primary size-5" />
+            <RotateCcwIcon className="size-5 text-primary" />
             <h2 className="text-lg font-semibold">{t("review.title")}</h2>
-            <span className="text-muted-foreground ml-auto text-xs font-semibold tracking-wide uppercase">{t("review.stepLabel")}</span>
+            <span className="ml-auto text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+              {t("review.stepLabel")}
+            </span>
           </div>
           {session === SessionState.Finished && (
-            <p className="bg-success/10 text-foreground flex items-center gap-2 rounded-2xl p-3 text-sm">
-              <PartyPopperIcon className="text-success size-4 shrink-0" />
+            <p className="flex items-center gap-2 rounded-2xl bg-success/10 p-3 text-sm text-foreground">
+              <PartyPopperIcon className="size-4 shrink-0 text-success" />
               {reviewedCount > 0 ? t("review.done", { count: reviewedCount }) : t("review.paused")}
             </p>
           )}
           {dueCount > 0 ? (
             <>
               <p className="text-3xl font-bold tabular-nums">{t("review.dueCount", { count: dueCount })}</p>
-              <p className="text-muted-foreground text-sm">{t("review.dueHint", { cap: ReviewConfig.dailyReviewCap })}</p>
+              <p className="text-sm text-muted-foreground">
+                {t("review.dueHint", { cap: ReviewConfig.dailyReviewCap })}
+              </p>
               <Button size="lg" className="self-start" onClick={startReview}>
                 {t("review.start")}
                 <ArrowRightIcon />
@@ -102,31 +106,36 @@ export function TodayView({ sections }: { sections: Section[] }) {
             <div className="flex flex-col gap-2">
               <p className="text-lg font-medium">{t("review.caughtUp")}</p>
               {nextDueLabel && (
-                <p className="text-muted-foreground flex items-center gap-2 text-sm">
+                <p className="flex items-center gap-2 text-sm text-muted-foreground">
                   <CalendarClockIcon className="size-4" />
                   {t("review.nextDue", { when: nextDueLabel })}
                 </p>
               )}
             </div>
           ) : (
-            <p className="text-muted-foreground text-sm">{t("review.empty")}</p>
+            <p className="text-sm text-muted-foreground">{t("review.empty")}</p>
           )}
-          <p className="text-muted-foreground border-t pt-3 text-xs leading-relaxed">{t("review.how")}</p>
+          <p className="border-t pt-3 text-xs leading-relaxed text-muted-foreground">{t("review.how")}</p>
         </section>
 
         {/* 2 — Then something new */}
-        <section className="bg-card flex flex-col gap-4 rounded-3xl border p-5 sm:p-6">
+        <section className="flex flex-col gap-4 rounded-3xl border bg-card p-5 sm:p-6">
           <div className="flex items-center gap-2">
-            <BookOpenCheckIcon className="text-primary size-5" />
+            <BookOpenCheckIcon className="size-5 text-primary" />
             <h2 className="text-lg font-semibold">{t("newLesson.title")}</h2>
-            <span className="text-muted-foreground ml-auto text-xs font-semibold tracking-wide uppercase">{t("newLesson.stepLabel")}</span>
+            <span className="ml-auto text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+              {t("newLesson.stepLabel")}
+            </span>
           </div>
           {next ? (
             <>
-              <p className="text-muted-foreground text-sm">
-                {t("newLesson.hint", { section: t(`curriculum:sections.${next.sectionId}.title`), number: next.number })}
+              <p className="text-sm text-muted-foreground">
+                {t("newLesson.hint", {
+                  section: t(`curriculum:sections.${next.sectionId}.title`),
+                  number: next.number,
+                })}
               </p>
-              {dueCount > 0 && <p className="text-muted-foreground text-xs">{t("newLesson.afterReview")}</p>}
+              {dueCount > 0 && <p className="text-xs text-muted-foreground">{t("newLesson.afterReview")}</p>}
               <Button size="lg" variant={dueCount > 0 ? "outline" : "default"} className="self-start" asChild>
                 <Link href={Routes.lesson(next.sectionId, next.lessonId)}>
                   {t(next.hasStarted || hasMetItems ? "newLesson.continue" : "newLesson.start")}
@@ -135,7 +144,7 @@ export function TodayView({ sections }: { sections: Section[] }) {
               </Button>
             </>
           ) : (
-            <p className="text-muted-foreground text-sm">{t("newLesson.allDone")}</p>
+            <p className="text-sm text-muted-foreground">{t("newLesson.allDone")}</p>
           )}
         </section>
       </div>
@@ -143,9 +152,9 @@ export function TodayView({ sections }: { sections: Section[] }) {
       <aside className="flex flex-col gap-6">
         <div className="grid grid-cols-3 gap-3">
           {(["learned", "learning", "due"] as const).map((key) => (
-            <div key={key} className="bg-card flex flex-col gap-1 rounded-2xl border p-3 text-center">
+            <div key={key} className="flex flex-col gap-1 rounded-2xl border bg-card p-3 text-center">
               <span className="text-2xl font-bold tabular-nums">{queue.stats[key]}</span>
-              <span className="text-muted-foreground text-xs">{t(`stats.${key}`)}</span>
+              <span className="text-xs text-muted-foreground">{t(`stats.${key}`)}</span>
             </div>
           ))}
         </div>

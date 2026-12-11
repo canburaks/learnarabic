@@ -8,15 +8,14 @@
     "next": "Sonraki ders"
   },
   "footer": {
-    "pending": "Dersi tamamlamak için alıştırmaları bitir ({{done}}/{{total}}).",
     "ready": "Harika! Başarın %{{percent}}. Dersi tamamlayabilirsin.",
     "retry": "Başarın %{{percent}}. Geçmek için alıştırmaları tekrar dene."
   },
   "tip": {
     "info": "Bilgi",
-    "turkish": "Türkçe konuşanlar için",
-    "uae": "BAE'de",
-    "warning": "Dikkat"
+    "everyday": "Günlük hayatta",
+    "warning": "Dikkat",
+    "bridge": "Türkçe konuşanlar için"
   },
   "player": {
     "step": "Adım {{current}} / {{total}}",

@@ -34,15 +34,22 @@ export function FormIdentifyActivity({ params, activityKey, onComplete }: Activi
       session={session}
       feedback={
         <div className="flex flex-col gap-2">
-          <span className="text-muted-foreground text-sm">
-            {t("forms.isPosition", { letter: t(`letters:${q.letter.id}.name`), position: t(`positions.${q.position}`) })}
+          <span className="text-sm text-muted-foreground">
+            {t("forms.isPosition", {
+              letter: t(`letters:${q.letter.id}.name`),
+              position: t(`positions.${q.position}`),
+            })}
           </span>
-          <PositionRule letter={q.letter} position={q.position} chosen={(session.selectedAnswer as LetterPosition | null) ?? undefined} />
+          <PositionRule
+            letter={q.letter}
+            position={q.position}
+            chosen={(session.selectedAnswer as LetterPosition | null) ?? undefined}
+          />
         </div>
       }
     >
       <div className="flex flex-col items-center gap-8">
-        <div className="bg-muted/40 grid min-h-48 w-full place-items-center rounded-3xl">
+        <div className="grid min-h-48 w-full place-items-center rounded-3xl bg-muted/40">
           <LetterForm
             letter={q.letter}
             position={q.position}

@@ -46,7 +46,9 @@ export const prepareStrokes = (strokes: readonly LetterStroke[]): PreparedStroke
   strokes.map((stroke) => ({ stroke, line: toPolyline(samplePath(stroke.d)) }));
 
 const drawDuration = ({ stroke, line }: PreparedStroke) =>
-  stroke.kind === StrokeKind.Dot ? PlaybackConfig.dotDraw : Math.max(PlaybackConfig.minDraw, line.length / PlaybackConfig.inkSpeed);
+  stroke.kind === StrokeKind.Dot
+    ? PlaybackConfig.dotDraw
+    : Math.max(PlaybackConfig.minDraw, line.length / PlaybackConfig.inkSpeed);
 
 /** Builds the whole pen choreography: approach, draw, lift, travel, land … leave. */
 export const buildTimeline = (strokes: PreparedStroke[]): StrokeTimeline => {

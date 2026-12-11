@@ -1,6 +1,5 @@
 /**
  * Activity registry: ActivityType → component.
- * OWNER: activities agent (see PLAN.md). Replace PendingActivity entries.
  */
 import { ActivityType } from "@/types/content";
 import type { ActivityRegistry } from "@/features/activities/types";

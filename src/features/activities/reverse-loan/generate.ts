@@ -12,12 +12,12 @@ import type { QuestionBase } from "@/features/activities/types";
 export interface ReverseLoanQuestion extends QuestionBase {
   loan: Loan;
   letter: Letter;
-  /** Letters Turkish merged into the highlighted sound (correct one included), shuffled. */
+  /** Letters the learner's language merged into the highlighted sound (correct one included), shuffled. */
   choices: Letter[];
 }
 
 const buildChoices = (loan: Loan, letter: Letter): Letter[] => {
-  const group = getSoundGroup(loan.sound)
+  const group = getSoundGroup(loan.audience, loan.sound)
     .map(getLetter)
     .filter((l): l is Letter => Boolean(l));
   const choices = group.some((l) => l.id === letter.id) ? group : [letter, ...group];
@@ -32,8 +32,19 @@ export const generateReverseLoan = (
   rounds: number = LearningConfig.defaultRounds,
 ): ReverseLoanQuestion[] => {
   const loans = getLoans(loanIds).filter((l) => getLetter(l.letterId));
-  return pickSequence(loans, rounds, (l) => l.id, (l) => itemKey(ItemKind.Loan, l.id)).map((loan, i) => {
+  return pickSequence(
+    loans,
+    rounds,
+    (l) => l.id,
+    (l) => itemKey(ItemKind.Loan, l.id),
+  ).map((loan, i) => {
     const letter = getLetter(loan.letterId) as Letter;
-    return { id: `${i}-${loan.id}`, itemKey: itemKey(ItemKind.Loan, loan.id), loan, letter, choices: buildChoices(loan, letter) };
+    return {
+      id: `${i}-${loan.id}`,
+      itemKey: itemKey(ItemKind.Loan, loan.id),
+      loan,
+      letter,
+      choices: buildChoices(loan, letter),
+    };
   });
 };

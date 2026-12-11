@@ -42,7 +42,7 @@ export function TraceActivity({ params, activityKey, onComplete }: ActivityCompo
       feedback={
         coverage !== null && (
           <div className="flex flex-col gap-2">
-            <span className="text-muted-foreground text-sm">
+            <span className="text-sm text-muted-foreground">
               {t("trace.coverage", { percent: Math.round(coverage * ActivityConfig.percentBase) })}
             </span>
             <TraceReminder letter={q.letter} position={q.position} isCorrect={session.lastAnswerCorrect === true} />
@@ -51,7 +51,7 @@ export function TraceActivity({ params, activityKey, onComplete }: ActivityCompo
       }
     >
       <div className="flex flex-col items-center gap-4">
-        <p className="text-muted-foreground text-sm">
+        <p className="text-sm text-muted-foreground">
           {t("trace.ask", { letter: t(`letters:${q.letter.id}.name`), position: t(`common:positions.${q.position}`) })}
         </p>
         <PromptCard className="min-h-72">

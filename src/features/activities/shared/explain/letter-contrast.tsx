@@ -18,9 +18,15 @@ function LetterCell({ letter, position }: { letter: Letter; position: LetterPosi
   const dotsOf = useDotsLabel();
   return (
     <>
-      <LetterForm letter={letter} position={formFor(letter, position)} size="lg" isColored={false} className="leading-none" />
+      <LetterForm
+        letter={letter}
+        position={formFor(letter, position)}
+        size="lg"
+        isColored={false}
+        className="leading-none"
+      />
       <span className="text-sm font-semibold">{nameOf(letter)}</span>
-      <span className="text-muted-foreground text-xs">{dotsOf(letter)}</span>
+      <span className="text-xs text-muted-foreground">{dotsOf(letter)}</span>
     </>
   );
 }
@@ -52,7 +58,9 @@ export function LetterContrast({ correct, chosen, position = Pos.Isolated, corre
         correct={<LetterCell letter={correct} position={position} />}
       />
       <ExplainLine>{t(diff.isSameSkeleton ? "contrast.sameSkeleton" : "contrast.differentSkeleton")}</ExplainLine>
-      {diff.isSameSkeleton && diff.isDotCountDifferent && <ExplainLine>{t("contrast.dotCount", dotParams)}</ExplainLine>}
+      {diff.isSameSkeleton && diff.isDotCountDifferent && (
+        <ExplainLine>{t("contrast.dotCount", dotParams)}</ExplainLine>
+      )}
       {diff.isSameSkeleton && !diff.isDotCountDifferent && diff.isDotPositionDifferent && (
         <ExplainLine>{t("contrast.dotPosition", dotParams)}</ExplainLine>
       )}

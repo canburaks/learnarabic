@@ -36,7 +36,11 @@ export function SunMoonSortActivity({ params, activityKey, onComplete }: Activit
       type={ActivityType.SunMoonSort}
       session={session}
       feedback={
-        <SunMoonRule letter={q.letter} answer={q.answer} chosen={(session.selectedAnswer as SunMoonBin | null) ?? undefined} />
+        <SunMoonRule
+          letter={q.letter}
+          answer={q.answer}
+          chosen={(session.selectedAnswer as SunMoonBin | null) ?? undefined}
+        />
       }
     >
       <div className="flex flex-col items-center gap-8">
@@ -67,7 +71,7 @@ export function SunMoonSortActivity({ params, activityKey, onComplete }: Activit
                   <>
                     <Icon className={`size-8 ${BIN_ICON_CLASS[bin]}`} />
                     <span className="text-lg font-semibold">{t(`sunMoon.${bin}`)}</span>
-                    <span className="text-muted-foreground text-xs">{t(`sunMoon.${bin}Hint`)}</span>
+                    <span className="text-xs text-muted-foreground">{t(`sunMoon.${bin}Hint`)}</span>
                   </>
                 ),
               };

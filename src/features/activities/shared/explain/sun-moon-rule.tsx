@@ -34,7 +34,7 @@ export function SunMoonRule({ letter, answer, chosen }: SunMoonRuleProps) {
         </ExplainLine>
       )}
       <ExplainLine className="flex flex-wrap items-center gap-2">
-        <Icon className={isSun ? "text-gold size-4" : "text-accent-indigo size-4"} />
+        <Icon className={isSun ? "size-4 text-gold" : "size-4 text-accent-indigo"} />
         <ArabicText text={DEFINITE_ARTICLE + letter.char} size="base" />
         <span aria-hidden>→</span>
         <ArabicText text={isSun ? letter.char + SHADDA : DEFINITE_ARTICLE + letter.char} size="base" />
@@ -43,7 +43,12 @@ export function SunMoonRule({ letter, answer, chosen }: SunMoonRuleProps) {
       {isSun && chosen && chosen !== answer && (
         <ExplainLine className="flex flex-wrap items-center gap-x-2">
           <span>{t("sunMoon.sunLetters")}:</span>
-          <ArabicText text={sunLetters().map((l) => l.char).join(" ")} size="base" />
+          <ArabicText
+            text={sunLetters()
+              .map((l) => l.char)
+              .join(" ")}
+            size="base"
+          />
         </ExplainLine>
       )}
     </ExplainNote>

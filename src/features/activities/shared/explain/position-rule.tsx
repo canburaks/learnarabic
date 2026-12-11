@@ -48,7 +48,11 @@ export function PositionRule({ letter, position, previous, chosen }: PositionRul
       )}
       {wrongChosen && (
         <ExplainLine>
-          {t("position.mismatch", { letter: nameOf(letter), correct: tc(`positions.${position}`), chosen: tc(`positions.${wrongChosen}`) })}
+          {t("position.mismatch", {
+            letter: nameOf(letter),
+            correct: tc(`positions.${position}`),
+            chosen: tc(`positions.${wrongChosen}`),
+          })}
         </ExplainLine>
       )}
       <ExplainLine>{t(`position.rule.${position}`)}</ExplainLine>

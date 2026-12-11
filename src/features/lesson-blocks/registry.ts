@@ -1,6 +1,5 @@
 /**
  * Lesson block registry: BlockType → component.
- * OWNER: explorer/blocks agent (see PLAN.md).
  */
 import type { BlockRegistry } from "@/features/lesson-blocks/types";
 import { BlockType } from "@/types/content";

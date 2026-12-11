@@ -35,7 +35,12 @@ export const generateFalseFriend = (
   rounds: number = LearningConfig.defaultRounds,
 ): FalseFriendQuestion[] => {
   const friends = getFalseFriends(friendIds);
-  return pickSequence(friends, rounds, (f) => f.id, (f) => itemKey(ItemKind.FalseFriend, f.id)).map((friend, i) => {
+  return pickSequence(
+    friends,
+    rounds,
+    (f) => f.id,
+    (f) => itemKey(ItemKind.FalseFriend, f.id),
+  ).map((friend, i) => {
     const others = sample(
       friends.filter((f) => f.id !== friend.id),
       ActivityConfig.normalChoices,

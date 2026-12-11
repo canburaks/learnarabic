@@ -2,7 +2,7 @@
 
 The **single source of truth for style is `src/styles/globals.css`**. Motion timings live in
 `src/config/motion.ts`. This document explains both; when either changes, update this file
-in the same change (and add a CHANGELOGS.md entry).
+in the same change (and add a CHANGELOG.md entry).
 
 ## 1. Direction
 

@@ -28,15 +28,35 @@ function PenShape({ isShadow = false }: { isShadow?: boolean }) {
       {/* hand mass holding the pen (shows where the hand sits and what it covers) */}
       <ellipse cx={L * 0.5} cy={0} rx={L * 0.42} ry={L * 0.26} className="fill-foreground/7" />
       {/* barrel */}
-      <rect x={L * 0.42} y={-half} width={L * 0.58} height={W} rx={half * 0.6} className="fill-card stroke-muted-foreground" />
+      <rect
+        x={L * 0.42}
+        y={-half}
+        width={L * 0.58}
+        height={W}
+        rx={half * 0.6}
+        className="fill-card stroke-muted-foreground"
+      />
       {/* grip, where the fingers hold */}
       <rect x={L * 0.2} y={-half} width={L * 0.26} height={W} rx={half * 0.5} className="fill-primary stroke-primary" />
       {/* cone */}
-      <path d={`M${L * 0.08} ${-half * 0.45} L${L * 0.2} ${-half} L${L * 0.2} ${half} L${L * 0.08} ${half * 0.45} Z`} className="fill-muted stroke-muted-foreground" />
+      <path
+        d={`M${L * 0.08} ${-half * 0.45} L${L * 0.2} ${-half} L${L * 0.2} ${half} L${L * 0.08} ${half * 0.45} Z`}
+        className="fill-muted stroke-muted-foreground"
+      />
       {/* tip */}
-      <path d={`M0 0 L${L * 0.08} ${-half * 0.45} L${L * 0.08} ${half * 0.45} Z`} className="fill-foreground stroke-foreground" />
+      <path
+        d={`M0 0 L${L * 0.08} ${-half * 0.45} L${L * 0.08} ${half * 0.45} Z`}
+        className="fill-foreground stroke-foreground"
+      />
       {/* end cap */}
-      <rect x={L * 0.93} y={-half} width={L * 0.07} height={W} rx={half * 0.4} className="fill-primary stroke-primary" />
+      <rect
+        x={L * 0.93}
+        y={-half}
+        width={L * 0.07}
+        height={W}
+        rx={half * 0.4}
+        className="fill-primary stroke-primary"
+      />
     </g>
   );
 }
@@ -49,7 +69,10 @@ export function StrokePen({ x, y, height, angle, opacity = 1 }: StrokePenProps) 
   const rise = liftOffset * height;
   return (
     <g pointerEvents="none" aria-hidden opacity={opacity}>
-      <g transform={`translate(${x + rise * 0.7} ${y + rise * 0.9}) rotate(${angle})`} opacity={0.12 + 0.06 * (1 - height)}>
+      <g
+        transform={`translate(${x + rise * 0.7} ${y + rise * 0.9}) rotate(${angle})`}
+        opacity={0.12 + 0.06 * (1 - height)}
+      >
         <PenShape isShadow />
       </g>
       <g transform={`translate(${x} ${y - rise}) rotate(${angle}) scale(${1 + 0.05 * height})`}>

@@ -19,6 +19,7 @@ import type { ActivityComponentProps } from "@/features/activities/types";
 import { type ListenItem } from "@/features/activities/listen-pick/items";
 import { ListenFeedback } from "@/features/activities/shared/explain/listen-feedback";
 import { generateListenPick } from "@/features/activities/listen-pick/generate";
+import { useAudience } from "@/hooks/use-audience";
 
 const CHOICE_SIZE: Record<ItemKind, ArabicSize> = {
   [ItemKind.Letter]: "xl",
@@ -39,12 +40,13 @@ function ItemHint({ item }: { item: ListenItem }) {
 export function ListenPickActivity({ params, activityKey, onComplete }: ActivityComponentProps<"listen-pick">) {
   const { t } = useTranslation(Namespace.Activities);
   const { canPlay, play } = useAudio();
+  const audience = useAudience();
   /** Id of the question whose transliteration hint the learner revealed. */
   const [hintQuestionId, setHintQuestionId] = useState<string | null>(null);
   const session = useActivitySession({
     activityKey,
     onComplete,
-    generate: () => generateListenPick(params.itemKind, params.itemIds, params.rounds, params.difficulty),
+    generate: () => generateListenPick(params.itemKind, params.itemIds, params.rounds, params.difficulty, audience),
   });
   const q = session.current;
   const isAnswering = session.phase === SessionPhase.Answering;
@@ -70,9 +72,11 @@ export function ListenPickActivity({ params, activityKey, onComplete }: Activity
       session={session}
       feedback={
         <div className="flex flex-col gap-2">
-          <span className="text-muted-foreground flex flex-wrap items-center gap-x-2 text-sm">
+          <span className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
             <ArabicText text={q.target.arabic} size="sm" respectHarakatSetting />
-            <span className="text-foreground font-semibold">{q.target.hintKey ? t(q.target.hintKey) : q.target.hintText}</span>
+            <span className="font-semibold text-foreground">
+              {q.target.hintKey ? t(q.target.hintKey) : q.target.hintText}
+            </span>
           </span>
           <ListenFeedback target={q.target} chosen={q.choices.find((c) => c.id === session.selectedAnswer)} />
         </div>
@@ -83,7 +87,11 @@ export function ListenPickActivity({ params, activityKey, onComplete }: Activity
           <div className="flex flex-col items-center gap-4">
             {isAudioMode && (
               <motion.div whileTap={{ scale: 0.94 }} transition={Spring.snappy}>
-                <Button size="lg" className="h-16 rounded-full px-8 text-base" onClick={() => play(q.target.speakText, { shouldVary: true })}>
+                <Button
+                  size="lg"
+                  className="h-16 rounded-full px-8 text-base"
+                  onClick={() => play(q.target.speakText, { shouldVary: true })}
+                >
                   <Volume2Icon className="size-6" />
                   {t("listenPick.play")}
                 </Button>

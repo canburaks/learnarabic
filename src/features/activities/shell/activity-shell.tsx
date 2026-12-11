@@ -28,7 +28,13 @@ interface ActivityShellProps<Q extends QuestionBase> {
 }
 
 /** Frame shared by all quiz activities: header, progress, animated question, feedback, summary. */
-export function ActivityShell<Q extends QuestionBase>({ type, session, children, feedback, className }: ActivityShellProps<Q>) {
+export function ActivityShell<Q extends QuestionBase>({
+  type,
+  session,
+  children,
+  feedback,
+  className,
+}: ActivityShellProps<Q>) {
   const { t } = useTranslation(Namespace.Activities);
   const { phase, index, total, lastAnswerCorrect, next } = session;
 
@@ -50,14 +56,14 @@ export function ActivityShell<Q extends QuestionBase>({ type, session, children,
           <div className="flex items-baseline justify-between gap-4">
             <h3 className="text-lg font-semibold">{t(`types.${type}.title`)}</h3>
             {phase !== SessionPhase.Summary && (
-              <span className="text-muted-foreground text-sm tabular-nums">
+              <span className="text-sm text-muted-foreground tabular-nums">
                 {t("progress.counter", { current: index + 1, total })}
               </span>
             )}
           </div>
           {phase !== SessionPhase.Summary && (
             <>
-              <p className="text-muted-foreground text-sm">{t(`types.${type}.instruction`)}</p>
+              <p className="text-sm text-muted-foreground">{t(`types.${type}.instruction`)}</p>
               <Progress value={progressValue} className="h-1.5" />
             </>
           )}
@@ -94,9 +100,9 @@ export function ActivityShell<Q extends QuestionBase>({ type, session, children,
             >
               <div className="flex flex-1 items-start gap-3">
                 {lastAnswerCorrect ? (
-                  <CheckCircle2Icon className="text-success mt-0.5 size-5 shrink-0" />
+                  <CheckCircle2Icon className="mt-0.5 size-5 shrink-0 text-success" />
                 ) : (
-                  <XCircleIcon className="text-destructive mt-0.5 size-5 shrink-0" />
+                  <XCircleIcon className="mt-0.5 size-5 shrink-0 text-destructive" />
                 )}
                 <div className="flex flex-col gap-1">
                   <span className="font-semibold">

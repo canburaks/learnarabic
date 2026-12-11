@@ -2,33 +2,30 @@
   "lessons": {
     "short-vowels": {
       "title": "Short vowels in depth",
-      "summary": "Fatha, kasra, damma: how vowels colour next to thick letters, syllable drills and guessing unwritten vowels.",
-      "goals": "You will notice that the fatha sounds different next to thick and thin letters.\nYou will read a three-letter word syllable by syllable.\nYou will guess a familiar word written without vowel marks.",
-      "recap": "Fatha, kasra and damma are read AFTER the letter; next to thick letters (ص ض ط ظ ق) the \"a\" turns darker.\nTrap: in unvowelled text one skeleton can be several words, so check the context.\nHook: read the consonant skeleton first, then look for a word you know.",
+      "summary": "Fatḥa, kasra, ḍamma: how vowels colour next to thick letters, syllable drills and guessing unwritten vowels.",
+      "goals": "You will notice that the fatḥa sounds different next to thick and thin letters.\nYou will read a three-letter word syllable by syllable.\nYou will guess a familiar word written without vowel marks.",
+      "recap": "Fatḥa, kasra and ḍamma are read AFTER the letter; next to thick letters (ص ض ط ظ ق) the \"a\" turns darker.\nTrap: in unvowelled text one skeleton can be several words, so check the context.\nHook: read the consonant skeleton first, then look for a word you know.",
       "blocks": {
         "intro": {
           "title": "You already know these three marks",
-          "body": "In Script Basics you met the three short vowels: fatha (a), kasra (i) and damma (u). In Arabic they are called harakāt, the vowel marks. This lesson helps you use them better: how the sound shifts next to thick letters, how to break a word into syllables, and what to do when vowels are not written.\n\nQuick reminder: the vowel mark is read AFTER the letter. بَ = b + a = \"ba\"."
+          "body": "In Script Basics you met the three short vowels: fatḥa (a), kasra (i) and ḍamma (u). In Arabic they are called harakāt, the vowel marks. This lesson helps you use them better: how the sound shifts next to thick letters, how to break a word into syllables, and what to do when vowels are not written.\n\nQuick reminder: the vowel mark is read AFTER the letter. بَ = b + a = \"ba\"."
         },
         "sp-fatha": {
-          "title": "Fatha (üstün): thin and thick letters"
+          "title": "Fatḥa: thin and thick letters"
         },
-        "tr-note": {
-          "body": "Turkish already has a similar front/back contrast: \"kal\" and \"kel\", \"sal\" and \"sel\". In Arabic it is the neighbouring letter, not the vowel mark, that sets the colour. Rule of thumb: after ص ض ط ظ ق say the fatha as a dark a (ṣabāḥ, maṭār), elsewhere lighter. The exact shade varies by dialect."
+        "colour": {
+          "title": "Same fatḥa, two sounds",
+          "body": "First look at two words: كَتَبَ (kataba, \"he wrote\") and صَبَاح (ṣabāḥ, \"morning\"). Both have a fatḥa but it does not sound the same. Next to ك and ت the a is light, like the a of \"cat\"; next to ص it is dark and thick, nearer the a of \"father\".\n\nThe thick (emphatic) letters are: ص ض ط ظ ق. The difference is not written; recognising the letter is enough. The exact shade varies by dialect."
         },
         "match": {
           "title": "Match the syllables"
         },
-        "listen": {
-          "title": "Listen and choose"
-        },
-        "colour": {
-          "title": "Same fatha, two sounds",
-          "body": "First look at two words: كَتَبَ (kataba, \"he wrote\") and صَبَاح (ṣabāḥ, \"morning\"). Both have a fatha but it does not sound the same. Next to ك and ت the \"a\" is light, close to \"e\"; next to ص it is dark and thick.\n\nThe thick (emphatic) letters are: ص ض ط ظ ق. The difference is not written; recognising the letter is enough."
-        },
         "syllables": {
           "title": "Syllable by syllable: consonant + vowel",
-          "body": "كَتَبَ = ka-ta-ba: three consonants, three fathas, three syllables. مَلِك = ma-lik: the last letter carries no mark, so the word ends on a consonant. The secret of fast reading: recognise the letter, check its mark, close the syllable, move on."
+          "body": "كَتَبَ = ka-ta-ba: three consonants, three fatḥas, three syllables. مَلِك = ma-lik: the last letter carries no mark, so the word ends on a consonant. The secret of fast reading: recognise the letter, check its mark, close the syllable, move on."
+        },
+        "reduce-en": {
+          "body": "English habit to drop: in unstressed syllables English shrinks the vowel to a lazy \"uh\" (about, banana). Arabic keeps every short vowel clear: ka-ta-ba, not \"kuh-tuh-buh\". Give each syllable its own vowel, evenly."
         },
         "bare": {
           "title": "When the marks are not written",
@@ -36,6 +33,9 @@
         },
         "guess": {
           "body": "To guess the vowels of an unvowelled word: 1) Read the consonant skeleton first (k-t-b). 2) Match it to a word you know (kitāb, kataba). 3) Check the context: sign or menu? One skeleton can be several words: كتب means \"he wrote\" (kataba) or \"books\" (kutub). That is why you learn common words first."
+        },
+        "listen": {
+          "title": "Listen and choose"
         },
         "build": {
           "title": "Build the word"
@@ -46,11 +46,14 @@
       "title": "Long vowels: ا و ي",
       "summary": "Three letters stretch a short vowel into ā, ū and ī.",
       "goals": "You will tell short and long vowels apart in writing.\nYou will say when alif, waw and ya are long vowels.\nYou will read the long vowel in words like كِتَاب.",
-      "recap": "Fatha + alif = ā, damma + waw = ū, kasra + ya = ī.\nTrap: waw and ya that carry their own vowel are consonants (walad, yawm).\nHook: kitāb = ki-TĀB; a long vowel doubles the length of the syllable.",
+      "recap": "Fatḥa + alif = ā, ḍamma + waw = ū, kasra + ya = ī.\nTrap: waw and ya that carry their own vowel are consonants (walad, yawm).\nHook: kitāb = ki-TĀB; a long vowel doubles the length of the syllable and does not glide.",
       "blocks": {
         "intro": {
           "title": "كِتَاب: what is the alif doing?",
-          "body": "In كِتَاب (kitāb) there is an alif after ت and it gives the sound ā. Alif (ا), waw (و) and ya (ي) lengthen a short vowel when they sit beside its mark.\n\nRule: fatha + alif = ā, damma + waw = ū, kasra + ya = ī. These are the same sounds Turkish writes with a circumflex: â, û, î."
+          "body": "In كِتَاب (kitāb) there is an alif after ت and it gives the sound ā. Alif (ا), waw (و) and ya (ي) lengthen a short vowel when they sit beside its mark.\n\nRule: fatḥa + alif = ā, ḍamma + waw = ū, kasra + ya = ī. Say ā like the a of \"father\", ī like the ee of \"see\" and ū like the oo of \"moon\", each held for two beats."
+        },
+        "anatomy": {
+          "title": "See the words first"
         },
         "sp-long-a": {
           "title": "Long ā"
@@ -64,23 +67,9 @@
         "consonant": {
           "body": "و and ي are also consonants: in وَلَد (walad) it is w, in يَوْم (yawm) it is y. If the letter has its own vowel or a sukūn (ْ) it is a consonant; if it agrees with the vowel of the letter before it, it is a long vowel."
         },
-        "anatomy": {
-          "title": "See the words first"
-        },
-        "words": {
-          "title": "Words with long vowels"
-        },
-        "match": {
-          "title": "Short or long?"
-        },
-        "listen": {
-          "title": "Listen and pick"
-        },
-        "build": {
-          "title": "Build the word"
-        },
-        "no-length": {
-          "body": "Turkish does not use vowel length to tell words apart; Arabic does. كَتَبَ (kataba, \"he wrote\") and كَاتَبَ (kātaba, \"he corresponded with\") differ only in length. You need to train your ear for long vowels; practise with the pairs below."
+        "glide-en": {
+          "title": "Long vowels, English ears",
+          "body": "Two English habits to drop. First, English long vowels glide: \"see\" drifts towards a y, \"go\" towards a w. Arabic ī and ū stay steady. Second, ي is never \"eye\" or \"ay\": as a vowel it is always ee. Length alone separates كَتَبَ (kataba, \"he wrote\") from كَاتَبَ (kātaba, \"he corresponded with\"), so train your ear with the pairs below."
         },
         "length-a": {
           "title": "Short a or long ā?"
@@ -90,45 +79,58 @@
         },
         "length-u": {
           "title": "Short u or long ū?"
+        },
+        "match": {
+          "title": "Short or long?"
+        },
+        "words": {
+          "title": "Words with long vowels"
+        },
+        "listen": {
+          "title": "Listen and pick"
+        },
+        "build": {
+          "title": "Build the word"
         }
       }
     },
     "sukun-and-shadda": {
       "title": "Sukūn and shadda",
       "summary": "A letter with no vowel and a doubled letter: two tiny marks, a lot of work.",
-      "goals": "You will spot a sukūn and close the syllable (قَلْب = qalb).\nYou will read a shadda letter twice (مُعَلِّم = mu-al-lim).\nYou will predict doubling in unvowelled writing like دبي.",
-      "recap": "Sukūn (ْ) means \"no vowel\", shadda (ّ) means \"letter twice\".\nTrap: shadda counts the letter twice, but it is written only once.\nHook: Turkish \"hakkı\", \"mektep\", \"muallim\" double the same way.",
+      "goals": "You will spot a sukūn and close the syllable (قَلْب = qalb).\nYou will read a shadda letter twice (مُعَلِّم = mu-ʿal-lim).\nYou will predict doubling in unvowelled writing like صيدلية.",
+      "recap": "Sukūn (ْ) means \"no vowel\", shadda (ّ) means \"letter twice\".\nTrap: shadda counts the letter twice, but it is written only once.\nHook: hold the doubled consonant, like the k-k of \"book-keeper\".",
       "blocks": {
         "intro": {
           "title": "No vowel, or twice",
-          "body": "First look at two words: قَلْب (qalb, heart) and مُعَلِّم (mu-al-lim, teacher). The first has a small circle over ل, the second a tiny \"w\" shape.\n\nSukūn (ْ), called cezm in Turkish, is a small circle: \"no vowel after this letter\". That lets two consonants sit together: قَلْب = qalb.\n\nShadda (ّ) is a small w above a letter: the letter is pronounced twice. First the silent half, then the half with the vowel: مُعَلِّم = mu-al-lim."
+          "body": "First look at two words: قَلْب (qalb, heart) and مُعَلِّم (mu-ʿal-lim, teacher). The first has a small circle over ل, the second a tiny \"w\" shape.\n\nSukūn (ْ) is a small circle: \"no vowel after this letter\". That lets two consonants sit together: قَلْب = qalb.\n\nShadda (ّ) is a small w above a letter: the letter is pronounced twice. First the silent half, then the half with the vowel: مُعَلِّم = mu-ʿal-lim."
         },
         "sp-sukun": {
-          "title": "Sukūn (cezm)"
+          "title": "Sukūn"
         },
         "sp-shadda": {
           "title": "Shadda"
         },
-        "tr-note": {
-          "body": "You already know doubled consonants from Turkish: hak-kı, mual-lim. In Arabic every \"kk\" or \"ll\" is shown with a shadda."
+        "shadda-en": {
+          "title": "Hold the consonant",
+          "body": "English spells double letters (ladder, summer) but says one short consonant. The place you do hold a doubled sound is across a word boundary: \"book-keeper\", \"night-time\", \"ten names\". Do the same inside an Arabic word: in muʿallim the l is held for two beats before the vowel is released. Not holding it changes the word."
         },
-        "anatomy": {
-          "title": "Sukun and shadda at work"
-        },
-        "words": {
-          "title": "Words with shadda"
-        },
-        "uae": {
-          "body": "Signs in Abu Dhabi read دبي: no shadda and no vowels, yet it is pronounced \"Dubayy\". Even when the shadda is missing, you should know which words are doubled: sayyāra (car), ḥammām (restroom)."
+        "gemination": {
+          "title": "Single or doubled? (shadda)"
         },
         "match": {
           "title": "Which mark?"
         },
+        "anatomy": {
+          "title": "Sukūn and shadda at work"
+        },
+        "words": {
+          "title": "Words with shadda"
+        },
+        "everyday": {
+          "body": "Signs usually read صيدلية: no shadda and no vowels, yet it is pronounced \"ṣaydaliyya\". Even when the shadda is missing, you should know which words are doubled: sayyāra (car), ḥammām (restroom)."
+        },
         "listen": {
           "title": "Listen and pick"
-        },
-        "gemination": {
-          "title": "Single or doubled? (shadda)"
         }
       }
     },
@@ -136,32 +138,32 @@
       "title": "Tanwīn: -an, -in, -un",
       "summary": "The doubled mark at the end of a word marks indefiniteness and adverbs.",
       "goals": "You will see a doubled mark at a word end and read -an, -in or -un.\nYou will read first tanwīn phrases like شُكْرًا and أَهْلًا.\nYou will recognise the alif even when the tanwīn mark disappears.",
-      "recap": "Tanwīn is a doubled mark at the end of a word: -an, -in, -un.\nTrap: tanwīn gives an n sound but no letter n is written.\nHook: aslen, tamamen, mutlaka; Turkish -en/-an adverbs come from tanwīn.",
+      "recap": "Tanwīn is a doubled mark at the end of a word: -an, -in, -un.\nTrap: tanwīn gives an n sound but no letter n is written.\nHook: shukran, ahlan, afwan: all end in -an.",
       "blocks": {
         "intro": {
           "title": "A double mark, a final n",
-          "body": "The word you will hear most is shukran (شُكْرًا, thank you): it ends in a double mark and an alif. That double mark is called tanwīn.\n\nTanwīn doubles the vowel mark on the last letter: ً (-an), ٍ (-in), ٌ (-un). You read it as a short vowel + n. It usually means indefiniteness: \"a house\", \"a book\".\n\nThe fatha tanwīn is mostly written with an alif (ـًا) and makes adverbs: شُكْرًا (shukran), أَهْلًا (ahlan, welcome)."
+          "body": "The word you will hear most is shukran (شُكْرًا, thank you): it ends in a double mark and an alif. That double mark is called tanwīn.\n\nTanwīn doubles the vowel mark on the last letter: ً (-an), ٍ (-in), ٌ (-un). You read it as a short vowel + n. It usually means indefiniteness: \"a house\", \"a book\".\n\nThe fatḥa tanwīn is mostly written with an alif (ـًا) and makes adverbs: شُكْرًا (shukran), أَهْلًا (ahlan, welcome)."
         },
         "sp-tf": {
-          "title": "Fatha tanwīn"
+          "title": "Fatḥa tanwīn"
         },
         "sp-tk": {
           "title": "Kasra tanwīn"
         },
         "sp-td": {
-          "title": "Damma tanwīn"
+          "title": "Ḍamma tanwīn"
         },
-        "tr-note": {
-          "body": "Many Turkish adverbs ending in -en/-an (aslen, tamamen, mutlaka, mesela) are Arabic accusative tanwin forms: أَصْلًا = aslan (originally), تَمَامًا = tamāman (completely)."
-        },
-        "uae": {
-          "body": "The tanwin words you will hear every day: شُكْرًا, عَفْوًا, مَرْحَبًا, أَهْلًا وَسَهْلًا. All end in -an. In everyday writing the mark disappears and only the alif remains: شكرا."
-        },
-        "phrases": {
-          "title": "First phrases with tanwin"
+        "tanwin-en": {
+          "body": "The -an ending does a job English gives to -ly: ṭabʿan (طبعًا, \"naturally\"), aṣlan (أصلًا, \"originally\"), tamāman (تمامًا, \"completely\"). Once you spot the -an you will recognise a whole family of adverbs."
         },
         "match": {
-          "title": "Spot the tanwin"
+          "title": "Spot the tanwīn"
+        },
+        "phrases": {
+          "title": "First phrases with tanwīn"
+        },
+        "everyday": {
+          "body": "The tanwīn words you will hear every day: شُكْرًا, عَفْوًا, مَرْحَبًا, أَهْلًا وَسَهْلًا. All end in -an. In everyday writing the mark disappears and only the alif remains: شكرا."
         },
         "listen": {
           "title": "Listen and pick"
@@ -187,18 +189,18 @@
         "join": {
           "title": "Letters joining up"
         },
-        "words": {
-          "title": "On your desk",
-          "body": "You will recognise many of these from Turkish: kalem, defter, mektep, medrese, kelime."
-        },
         "build": {
           "title": "Build the word"
         },
-        "match": {
-          "title": "Every mark"
+        "words": {
+          "title": "On your desk",
+          "body": "Words for the desk: qalam (pen), daftar (notebook), maktab (office), madrasa (school), kalima (word). Madrasa is already an English word too."
         },
         "listen": {
           "title": "Listen and pick"
+        },
+        "match": {
+          "title": "Every mark"
         }
       }
     }

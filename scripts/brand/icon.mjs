@@ -30,7 +30,9 @@ function oklch(l, c, hDeg) {
   ];
   const enc = (x) => {
     const v = x <= 0.0031308 ? 12.92 * x : 1.055 * x ** (1 / 2.4) - 0.055;
-    return Math.round(Math.min(1, Math.max(0, v)) * 255).toString(16).padStart(2, "0");
+    return Math.round(Math.min(1, Math.max(0, v)) * 255)
+      .toString(16)
+      .padStart(2, "0");
   };
   return `#${lin.map(enc).join("")}`;
 }
@@ -69,7 +71,7 @@ function svg({ rounded = true, pattern = true, small = false } = {}) {
   const { transform, lineY } = small ? layout(392, 0) : layout(312, 22);
   const dots = [];
   if (pattern) {
-    // Mashrabiya dot lattice (DESIGN.md §1), faint, fading toward the bottom.
+    // Mashrabiya dot lattice (docs/DESIGN.md §1), faint, fading toward the bottom.
     for (let y = 40; y < SIZE; y += 40)
       for (let x = (y / 40) % 2 ? 40 : 20; x < SIZE; x += 40)
         dots.push(`<circle cx="${x}" cy="${y}" r="3.2" opacity="${(0.13 * (1 - y / SIZE)).toFixed(3)}"/>`);

@@ -32,8 +32,8 @@ function DiacriticSpotlight({ diacritic, letters }: { diacritic: Diacritic; lett
 
   return (
     <div className="flex flex-col gap-5">
-      <div className="bg-card grid gap-5 rounded-3xl border p-5 sm:grid-cols-[auto_1fr] sm:items-center">
-        <div className="bg-pattern-mashrabiya bg-muted/40 mx-auto flex size-36 items-center justify-center rounded-3xl">
+      <div className="grid gap-5 rounded-3xl border bg-card p-5 sm:grid-cols-[auto_1fr] sm:items-center">
+        <div className="bg-pattern-mashrabiya mx-auto flex size-36 items-center justify-center rounded-3xl bg-muted/40">
           <MarkedLetter base={TATWEEL} mark={diacritic.mark} size="display" />
         </div>
         <div className="flex flex-col gap-2">
@@ -43,11 +43,13 @@ function DiacriticSpotlight({ diacritic, letters }: { diacritic: Diacritic; lett
             <SpeakButton text={diacritic.sample} />
           </div>
           {text.description && <p className="text-base leading-relaxed">{text.description}</p>}
-          {text.turkishHint && <p className="text-muted-foreground text-sm">{text.turkishHint}</p>}
+          {text.bridgeHint && <p className="text-sm text-muted-foreground">{text.bridgeHint}</p>}
         </div>
       </div>
 
-      <h4 className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">{t("diacritic.onLetters")}</h4>
+      <h4 className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+        {t("diacritic.onLetters")}
+      </h4>
       <ul dir="rtl" className="grid grid-cols-[repeat(auto-fit,minmax(7.5rem,1fr))] gap-3">
         {letters.map((letter, index) => (
           <motion.li
@@ -57,11 +59,11 @@ function DiacriticSpotlight({ diacritic, letters }: { diacritic: Diacritic; lett
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ ...Spring.gentle, delay: index * Stagger.base }}
-            className="bg-card flex flex-col items-center gap-1 rounded-2xl border p-3"
+            className="flex flex-col items-center gap-1 rounded-2xl border bg-card p-3"
           >
             <MarkedLetter base={letter.char} mark={diacritic.mark} />
             <span className="text-sm font-semibold">{nameOf(letter)}</span>
-            <span className="text-muted-foreground text-xs italic">{`${letter.translit}${diacritic.sound}`}</span>
+            <span className="text-xs text-muted-foreground italic">{`${letter.translit}${diacritic.sound}`}</span>
             <SpeakButton text={letter.char + diacritic.mark} size="icon-sm" />
           </motion.li>
         ))}

@@ -14,7 +14,9 @@ export function LetterSoundPanel({ letter }: { letter: Letter }) {
   const text = useLetterText(letter);
   const hasDots = letter.dots.count > 0 && letter.dots.position !== DotPosition.None;
   const rows: { key: string; label: string; value: string }[] = [
-    ...(text.articulation ? [{ key: "articulation", label: t("spotlight.articulation"), value: text.articulation }] : []),
+    ...(text.articulation
+      ? [{ key: "articulation", label: t("spotlight.articulation"), value: text.articulation }]
+      : []),
     ...(text.hiddenIn ? [{ key: "hiddenIn", label: t("spotlight.hiddenIn"), value: text.hiddenIn }] : []),
     {
       key: "dots",
@@ -23,12 +25,12 @@ export function LetterSoundPanel({ letter }: { letter: Letter }) {
     },
   ];
   return (
-    <section className="bg-muted/40 flex flex-col gap-3 rounded-2xl p-4" aria-label={t("spotlight.soundPanel")}>
+    <section className="flex flex-col gap-3 rounded-2xl bg-muted/40 p-4" aria-label={t("spotlight.soundPanel")}>
       <h4 className="text-sm font-semibold">{t("spotlight.soundPanel")}</h4>
       <dl className="flex flex-col gap-2">
         {rows.map((row) => (
           <div key={row.key} className="flex flex-col gap-0.5">
-            <dt className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">{row.label}</dt>
+            <dt className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">{row.label}</dt>
             <dd className="text-base leading-relaxed">{row.value}</dd>
           </div>
         ))}

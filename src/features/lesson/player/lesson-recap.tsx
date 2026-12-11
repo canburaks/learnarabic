@@ -27,23 +27,36 @@ interface LessonRecapProps {
 }
 
 /** Final step: what you learned, how you did, and where to go next. */
-export function LessonRecap({ recap, goals, isDone, canComplete, hasPassed, percent, pending, next, onComplete, onJump }: LessonRecapProps) {
+export function LessonRecap({
+  recap,
+  goals,
+  isDone,
+  canComplete,
+  hasPassed,
+  percent,
+  pending,
+  next,
+  onComplete,
+  onJump,
+}: LessonRecapProps) {
   const { t } = useTranslation(Namespace.Lesson);
   return (
     <section className="flex flex-col gap-6">
-      <div className="bg-card flex flex-col gap-4 rounded-3xl border p-5 sm:p-6">
+      <div className="flex flex-col gap-4 rounded-3xl border bg-card p-5 sm:p-6">
         <h2 className="flex items-center gap-2 text-xl font-semibold tracking-tight sm:text-2xl">
-          <NotebookPenIcon className="text-primary size-5" />
+          <NotebookPenIcon className="size-5 text-primary" />
           {t("player.recapTitle")}
         </h2>
         {recap && <RichParagraphs text={recap} />}
         {goals.length > 0 && (
           <div className="flex flex-col gap-2">
-            <p className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">{t("player.checkGoals")}</p>
+            <p className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+              {t("player.checkGoals")}
+            </p>
             <ul className="flex flex-col gap-1.5">
               {goals.map((goal) => (
                 <li key={goal} className="flex gap-2 text-sm leading-relaxed">
-                  <CheckIcon className="text-success mt-0.5 size-4 shrink-0" />
+                  <CheckIcon className="mt-0.5 size-4 shrink-0 text-success" />
                   {goal}
                 </li>
               ))}
@@ -52,8 +65,8 @@ export function LessonRecap({ recap, goals, isDone, canComplete, hasPassed, perc
         )}
       </div>
 
-      <div className="bg-muted/40 flex flex-col gap-4 rounded-3xl border p-5 sm:p-6">
-        <p className="text-muted-foreground text-sm">
+      <div className="flex flex-col gap-4 rounded-3xl border bg-muted/40 p-5 sm:p-6">
+        <p className="text-sm text-muted-foreground">
           {isDone
             ? t("player.doneMessage")
             : canComplete
@@ -61,10 +74,10 @@ export function LessonRecap({ recap, goals, isDone, canComplete, hasPassed, perc
               : t("player.pendingMessage")}
         </p>
         {canComplete && (
-          <p className="bg-card flex flex-wrap items-center gap-2 rounded-2xl border p-3 text-sm">
-            <CalendarClockIcon className="text-primary size-4 shrink-0" />
+          <p className="flex flex-wrap items-center gap-2 rounded-2xl border bg-card p-3 text-sm">
+            <CalendarClockIcon className="size-4 shrink-0 text-primary" />
             <span className="flex-1">{t("player.reviewNote")}</span>
-            <Link href={Routes.today()} className="text-primary font-medium underline-offset-4 hover:underline">
+            <Link href={Routes.today()} className="font-medium text-primary underline-offset-4 hover:underline">
               {t("player.reviewAction")}
             </Link>
           </p>

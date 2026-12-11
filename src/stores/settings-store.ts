@@ -40,7 +40,7 @@ export type BooleanSettingKey = {
   [K in keyof SettingsState]: SettingsState[K] extends boolean ? K : never;
 }[keyof SettingsState];
 
-export const DEFAULT_SETTINGS: SettingsState = {
+const DEFAULT_SETTINGS: SettingsState = {
   shouldShowTransliteration: true,
   shouldShowHarakat: true,
   isSoundEnabled: true,

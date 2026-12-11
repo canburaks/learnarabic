@@ -18,7 +18,8 @@ export const useNextLesson = (sections: Section[]): NextLesson | undefined => {
   const hasStarted = Object.keys(lessons).length > 0;
   for (const section of sections) {
     const index = section.lessons.findIndex((l) => !lessons[lessonKey(section.id, l.id)]);
-    if (index >= 0) return { sectionId: section.id, lessonId: section.lessons[index].id, number: index + 1, hasStarted };
+    if (index >= 0)
+      return { sectionId: section.id, lessonId: section.lessons[index].id, number: index + 1, hasStarted };
   }
   return undefined;
 };

@@ -2,7 +2,7 @@
   "page": {
     "eyebrow": "Curriculum",
     "title": "All lessons",
-    "description": "Eight sections, from how the script works to phrases you will use in Abu Dhabi."
+    "description": "Eight sections, from how the script works to phrases you can use from day one."
   },
   "sections": {
     "script-basics": {
@@ -31,7 +31,7 @@
     },
     "reading-practice": {
       "title": "Reading practice",
-      "description": "Words Turkish shares with Arabic, and Abu Dhabi signs."
+      "description": "English words that come from Arabic, signs, places and menus."
     },
     "survival-phrases": {
       "title": "Everyday phrases",

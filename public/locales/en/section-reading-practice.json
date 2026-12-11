@@ -1,77 +1,101 @@
 {
   "lessons": {
-    "turkish-cognates": {
-      "title": "Turkish cognates",
-      "summary": "Spot Arabic words that entered Turkish: kalp, sabır, hesap…",
-      "goals": "You will recognise at least 10 Arabic words that entered Turkish.\nYou will read a word by predicting the letter forms.\nYou will find ق inside words.",
-      "recap": "Recognising the spelling is half of knowing the word.\nTrap: meanings can drift (musāfir \"traveller\", misafir \"guest\").\nHook: qalb, ṣabr, qalam; these are yours from day one.",
+    "words-you-already-know": {
+      "title": "Words you already know",
+      "summary": "Mall, bus, café, pizza: English words in Arabic letters. You can read these today.",
+      "goals": "You will read at least 20 English words written in Arabic letters, such as مول and بيتزا.\nYou will know which letters stand in for p, v, g, e and o.\nYou will read common shop, menu and petrol-station signs without a dictionary.",
+      "recap": "Arabic spells foreign words by sound: p becomes ب, v becomes ف, and e and o lean on ي and و.\nTrap: the spelling follows how Arabic speakers say the word, so \"bus\" is باص with a long ā.\nHook: say the sign out loud; if it sounds like English, it is.",
       "blocks": {
         "intro": {
-          "title": "You already know half of it",
-          "body": "Turkish borrowed hundreds of Arabic words. Once you can read their spelling, reading becomes both easy and fun: كِتَاب = kitap, قَلْب = kalp, صَبْر = sabır.\n\nNote that vowels often shifted (qalb → kalp) and some sounds softened (ع dropped, ص became s). The skeleton still matches."
+          "title": "You can already read these",
+          "body": "Walk through any shopping centre in an Arabic-speaking city and half the signs are English words in Arabic letters: مول (mall), كافيه (café), سوبرماركت (supermarket). You know the meaning; your only job is to decode the letters.\n\nThat makes this the friendliest practice there is: your own English checks every answer."
         },
         "wl1": {
-          "title": "First group"
+          "title": "Signs and places"
         },
         "anatomy": {
-          "title": "Three words, letter by letter"
+          "title": "How Arabic spells p, v and g"
         },
-        "tr-note": {
-          "body": "Meanings can drift: Arabic مُسَافِر means \"traveller\" while Turkish \"misafir\" means \"guest\". Don't rely on a Turkish word when speaking to an Arab, but recognising it in print is a great head start."
-        },
-        "wl2": {
-          "title": "Second group"
+        "sounds": {
+          "body": "Arabic has no p, no v and no hard g, and no letters for e or o. So p is written ب (b), v is written ف (f), g is written ج or غ, and e and o lean on the long vowels ي and و: بيتزا is \"pizza\", مترو is \"metro\". Spellings differ from sign to sign; that is normal."
         },
         "build": {
           "title": "Build the word"
         },
-        "find-qaf": {
-          "title": "Find the qaf"
+        "wl2": {
+          "title": "Menu words"
         },
-        "position": {
-          "title": "Which form?"
+        "wl3": {
+          "title": "Everyday tech"
+        },
+        "read-signs": {
+          "title": "Read the signs without vowels"
         },
         "listen": {
           "title": "Listen and pick"
         }
       }
     },
-    "false-friends": {
-      "title": "False friends",
-      "summary": "Same word in Turkish and Arabic, different meaning: misafir, mektep, şarap…",
-      "goals": "You will know that an Arabic-origin Turkish word can mean something else in Arabic.\nYou will give the real Arabic meaning of the most common traps (misafir, mektep, şarap, ceset).\nYou will recognise Arabic plurals that Turkish uses as singulars (eşya, talebe).",
-      "recap": "Recognising the spelling is not enough: the meaning may have drifted.\nTrap: مسافر is \"traveller\", مكتب \"office\", شراب \"drink\", جسد \"body\".\nHook: when in doubt, check the Arabic meaning in a dictionary.",
+    "english-from-arabic": {
+      "title": "English words from Arabic",
+      "summary": "Coffee, sofa, sugar, algebra: find the Arabic letter hiding in each.",
+      "goals": "You will name at least 8 everyday English words that came from Arabic.\nYou will tell which Arabic letter hides behind the k, s, h or t of such a word.\nYou will see why English spells different Arabic sounds with one letter.",
+      "recap": "English merged several Arabic sounds into one letter: k covers ك and ق, s covers س and ص.\nTrap: Arabic keeps these sounds apart, so the letters are not interchangeable.\nHook: coffee starts with ق, sofa with ص, sugar with س.",
       "blocks": {
         "intro": {
-          "title": "A familiar face, a different person",
-          "body": "In the previous lesson you recognised Arabic words that entered Turkish. But roughly a quarter of them changed meaning in Turkish. Same spelling, different meaning: these are called false friends.\n\nSay \"misafir\" to an Arabic speaker and you have said \"traveller\". Mistake \"mektep\" for an office and you walk through the wrong door. This lesson covers the most common traps."
+          "title": "Arabic is already in your English",
+          "body": "Coffee, sugar, sofa, cotton, algebra, hummus: English borrowed hundreds of words from Arabic, usually through Italian, Spanish or French. The surprise is that English spelled several different Arabic letters the same way.\n\nIn this lesson you work backwards: from the English sound to the Arabic letter that actually sits behind it."
         },
-        "habit": {
-          "body": "Habit: do not carry the Turkish meaning over to Arabic at once. Recognise the spelling first, then ask \"does this really mean that in Arabic?\" A quick dictionary check closes the trap."
+        "merge": {
+          "body": "English cannot tell ق from ك (both became k), ص from س (both became s), ح from ه (both became h) or ط from ت (both became t). Arabic keeps each pair apart, and learning to hear the difference is the point of the next lessons."
         },
-        "ff1": {
-          "title": "Which is the real meaning?"
+        "ra1": {
+          "title": "k and s: ق ك and ص س"
         },
-        "plurals": {
-          "body": "Some Turkish words are really Arabic plurals: eşya (أَشْيَاء, \"things\"), talebe (طَلَبَة, \"students\"), evrak (أَوْرَاق, \"papers\"). Turkish uses them as singulars; in Arabic you need to learn the singular separately."
+        "cites": {
+          "body": "Each word here has a documented Arabic source (dictionary etymologies). The Arabic form shown is the source word, written with its vowel marks."
         },
-        "ff2": {
-          "title": "A few more traps"
+        "ra2": {
+          "title": "h, g and the throat sounds"
+        },
+        "ra3": {
+          "title": "t, d and z: ط ض ظ and friends"
         },
         "listen": {
           "title": "Listen and pick"
         }
       }
     },
-    "abu-dhabi-signs": {
-      "title": "Abu Dhabi signs",
+    "words-that-drifted": {
+      "title": "Words that drifted",
+      "summary": "Safari, magazine, admiral: same root as the English word, different meaning in Arabic.",
+      "goals": "You will give the Arabic meaning of safar, makhzan, amīr and kuḥl.\nYou will see how an English word can keep a trace of its Arabic source and still mean something else.",
+      "recap": "A word that travelled into English often changed its meaning on the way.\nTrap: safari (a trip to see animals) is not Arabic safar (any journey).\nHook: magazine started as a storehouse, admiral as a commander.",
+      "blocks": {
+        "intro": {
+          "title": "Same root, new meaning",
+          "body": "English kept the sound of many Arabic words but changed the meaning. Seeing the Arabic spelling reveals the original: a safari began as a journey, a magazine as a storehouse, an admiral as a commander.\n\nIt is a small hazard, not a big one: just remember that the Arabic word keeps its older meaning."
+        },
+        "ff1": {
+          "title": "What does the Arabic word mean?"
+        },
+        "habit": {
+          "body": "Habit: when an Arabic word looks like an English one, ask \"is this the same meaning?\" before you trust it. A quick dictionary check closes the trap."
+        },
+        "listen": {
+          "title": "Listen and pick"
+        }
+      }
+    },
+    "street-signs": {
+      "title": "Street signs",
       "summary": "Airport, hospital, exit, parking: the signs you will meet daily.",
       "goals": "You will read airport, hospital, exit and parking signs.\nYou will recognise warning signs (forbidden, closed, open).\nYou will find م inside words.",
       "recap": "Signs are short, unvowelled and usually bilingual.\nTrap: دفع means \"push\" on a door, \"payment\" at a till.\nHook: read the skeleton first, then the context.",
       "blocks": {
         "intro": {
           "title": "Reading signs",
-          "body": "Signs in Abu Dhabi are almost always bilingual Arabic and English. The Arabic is unvowelled and short. With what you have learned so far you can read these words.\n\nWhen reading a sign: recognise the letters, guess the vowels from context, then check against the English line. Getting it wrong is fine: it is training."
+          "body": "Signs in many Arab cities are bilingual, Arabic and English. The Arabic is unvowelled and short. With what you have learned so far you can read these words.\n\nWhen reading a sign: recognise the letters, guess the vowels from context, then check against the English line. Getting it wrong is fine: it is training."
         },
         "wl1": {
           "title": "Road and building signs"
@@ -79,7 +103,7 @@
         "anatomy": {
           "title": "Three signs, letter by letter"
         },
-        "uae": {
+        "everyday": {
           "body": "Airport is \"مَطَار\"; a motorway exit is \"مَخْرَج\" (followed by a number: مخرج ١٢). Parking is \"مَوْقِف\"; \"مَوْقِف سَيَّارَات\" means car park."
         },
         "wl2": {
@@ -107,26 +131,26 @@
     },
     "places-in-the-city": {
       "title": "Places in the city",
-      "summary": "Read Abu Dhabi, Dubai, hotel, office, souk and corniche.",
-      "goals": "You will recognise Abu Dhabi and Dubai in writing.\nYou will read place names like hotel, office, bank and market.\nYou will find ج inside words.",
-      "recap": "City and place names keep appearing on signs.\nTrap: waw does not join the next letter, so أبوظبي shows a gap.\nHook: Abu Dhabi = \"father of the gazelle\".",
+      "summary": "Read city, hotel, office, pharmacy, souk and corniche.",
+      "goals": "You will read the word for city and other places in writing.\nYou will read place names like hotel, office, bank and market.\nYou will find ج inside words.",
+      "recap": "Place words keep appearing on signs.\nTrap: some letters never join the next one, so a word can show gaps.\nHook: madīna = city, as in Medina.",
       "blocks": {
         "intro": {
           "title": "A map of the city",
-          "body": "City and place names are everywhere on signs. In this lesson you learn how Abu Dhabi (أبوظبي) and Dubai (دبي) are written, plus everyday places such as hotel, office, souk, university and bank."
+          "body": "Place words are everywhere on signs. In this lesson you learn how city (مدينة) and pharmacy (صيدلية) are written, plus everyday places such as hotel, office, souk, university and bank."
         },
         "wl1": {
           "title": "Places"
         },
         "join": {
-          "title": "How Abu Dhabi is written",
-          "body": "Waw (و) never joins to the next letter, which is why أبوظبي has a visible break in the middle."
+          "title": "How مدينة is written",
+          "body": "Dāl (د) never joins to the next letter, which is why مدينة has a visible break after the د."
         },
         "anatomy": {
           "title": "Three words, letter by letter"
         },
-        "uae": {
-          "body": "Abu Dhabi means \"father of the gazelle\": abū = father, ẓabī = gazelle. Public transport in Abu Dhabi is by bus (حَافِلَة) and taxi (تَاكْسِي); there is no metro."
+        "everyday": {
+          "body": "Many Arab cities share the same place words: a corniche (كورنيش) is a seafront promenade, a souk (سوق) is a traditional market. Public transport signs show bus (حَافِلَة), taxi (تَاكْسِي) and, in some cities, metro (مترو)."
         },
         "wl2": {
           "title": "Transport and sights"
@@ -156,7 +180,7 @@
       "blocks": {
         "intro": {
           "title": "Reading the menu",
-          "body": "Menus in Abu Dhabi are usually bilingual, but being able to read the Arabic side lets you discover local flavours. In this lesson you learn drinks, main dishes and meal names."
+          "body": "Menus in many places are bilingual, but being able to read the Arabic side lets you discover local flavours. In this lesson you learn drinks, main dishes and meal names."
         },
         "wl1": {
           "title": "Drinks"
@@ -164,8 +188,8 @@
         "wl2": {
           "title": "Foods"
         },
-        "uae": {
-          "body": "Gulf coffee (\"gahwa\") is cardamom-flavoured, served in small cups with dates (تَمْر). Shaking the cup says \"enough\". Tea (شَاي) is often milky and spiced (karak). Pork and alcohol are only found in designated places; look for \"حَلَال\" (halal)."
+        "everyday": {
+          "body": "Arabic coffee (\"qahwa\", \"gahwa\" in the Gulf) is often cardamom-flavoured, served in small cups with dates (تَمْر). Tea (شَاي) comes in many styles, from plain black to milky and spiced. On packaging and menus, look for \"حَلَال\" (halal)."
         },
         "anatomy": {
           "title": "Three words, letter by letter"
@@ -198,7 +222,7 @@
       "blocks": {
         "intro": {
           "title": "Time to let go of the vowel marks",
-          "body": "So far most words had vowel marks. On signs and menus in Abu Dhabi they are not written. Here you read words as they appear on a sign, without marks.\n\nIn the first rounds you get some help; later rounds give less. The check is built into the signs themselves: most are bilingual, with an English line under the Arabic."
+          "body": "So far most words had vowel marks. On real signs and menus they are not written. Here you read words as they appear on a sign, without marks.\n\nIn the first rounds you get some help; later rounds give less. The check is built into the signs themselves: many are bilingual, with an English line under the Arabic."
         },
         "fade": {
           "body": "Three steps: recognise the letters and their joining shapes (the skeleton), look at the context (airport? door?), and finally check against the English line. A wrong guess is fine; that is where the learning happens."

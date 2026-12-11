@@ -5,8 +5,9 @@ import { isDue, isLearned, strengthOf } from "@/lib/progress/scheduler";
 import { getLetter } from "@/lib/content/letters";
 import { getDiacritic, getNumber, getPhrase } from "@/lib/content/glossary";
 import { getWord } from "@/lib/content/words";
-import { getFalseFriend, getLoan, getMinimalPair } from "@/lib/content/bridges";
+import { getMinimalPair, isFalseFriendFor, isLoanFor } from "@/lib/content/bridges";
 import { PracticeConfig } from "@/features/practice/constants";
+import type { Locale } from "@/config/i18n";
 
 export interface WeakItem {
   kind: ItemKind;
@@ -17,18 +18,20 @@ export interface WeakItem {
   weakness: number;
 }
 
-const EXISTS: Record<ItemKind, (id: string) => boolean> = {
+/** Does this item exist for the learner's audience? (Loans / false friends are per locale.) */
+const existsFor = (locale: Locale): Record<ItemKind, (id: string) => boolean> => ({
   [Kind.Letter]: (id) => Boolean(getLetter(id)),
   [Kind.Word]: (id) => Boolean(getWord(id)),
   [Kind.Phrase]: (id) => Boolean(getPhrase(id)),
   [Kind.Number]: (id) => Boolean(getNumber(id)),
   [Kind.Diacritic]: (id) => Boolean(getDiacritic(id)),
   [Kind.Contrast]: (id) => Boolean(getMinimalPair(id)),
-  [Kind.Loan]: (id) => Boolean(getLoan(id)),
-  [Kind.FalseFriend]: (id) => Boolean(getFalseFriend(id)),
-};
+  [Kind.Loan]: (id) => isLoanFor(id, locale),
+  [Kind.FalseFriend]: (id) => isFalseFriendFor(id, locale),
+});
 
-const isKind = (value: string): value is ItemKind => value in EXISTS;
+const KINDS = new Set<string>(Object.values(Kind));
+const isKind = (value: string): value is ItemKind => KINDS.has(value);
 
 const weaknessOf = (r: MasteryRecord): number => {
   const missRatio = r.attempts > 0 ? 1 - r.correct / r.attempts : 0;
@@ -36,11 +39,12 @@ const weaknessOf = (r: MasteryRecord): number => {
 };
 
 /** The learner's weakest items from the mastery store, strongest need first, per kind capped. */
-export const collectWeakItems = (mastery: Record<string, MasteryRecord>): WeakItem[] => {
+export const collectWeakItems = (mastery: Record<string, MasteryRecord>, locale: Locale): WeakItem[] => {
+  const exists = existsFor(locale);
   const byItem = new Map<string, WeakItem>();
   for (const [key, record] of Object.entries(mastery)) {
     const [kind, id, variant] = key.split(":");
-    if (!isKind(kind) || !id || !EXISTS[kind](id)) continue;
+    if (!isKind(kind) || !id || !exists[kind](id)) continue;
     if (record.attempts === 0 || (isLearned(record) && !isDue(record))) continue;
     const identity = `${kind}:${id}`;
     const weakness = weaknessOf(record);

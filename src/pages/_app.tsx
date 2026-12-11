@@ -7,12 +7,12 @@ import "@/styles/globals.css";
 import type { AppProps } from "next/app";
 import { appWithTranslation } from "next-i18next/pages";
 import { AppProviders } from "@/components/providers/app-providers";
-import { SiteLayout } from "@/components/layout/site-layout";
+import { SiteLayout, type PageLocalesProps } from "@/components/layout/site-layout";
 
 function App({ Component, pageProps }: AppProps) {
   return (
     <AppProviders>
-      <SiteLayout>
+      <SiteLayout pageLocales={(pageProps as PageLocalesProps).pageLocales}>
         <Component {...pageProps} />
       </SiteLayout>
     </AppProviders>

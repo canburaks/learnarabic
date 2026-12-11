@@ -36,8 +36,11 @@ export function ActivityCard({ type, bestAccuracy, isAvailable, index }: Activit
       whileHover={{ y: -3 }}
       className="h-full"
     >
-      <Link href={Routes.practiceActivity(type)} className="focus-visible:ring-ring/50 block h-full rounded-3xl outline-none focus-visible:ring-4">
-        <Card className="hover:shadow-lg h-full transition-shadow">
+      <Link
+        href={Routes.practiceActivity(type)}
+        className="block h-full rounded-3xl outline-none focus-visible:ring-4 focus-visible:ring-ring/50"
+      >
+        <Card className="h-full transition-shadow hover:shadow-lg">
           <CardContent className="flex h-full flex-col gap-4">
             <div className="flex items-start justify-between gap-3">
               <span className={cn("grid size-12 place-items-center rounded-2xl", accent.softBg, accent.text)}>
@@ -55,7 +58,7 @@ export function ActivityCard({ type, bestAccuracy, isAvailable, index }: Activit
             </div>
             <div className="flex flex-1 flex-col gap-1">
               <h3 className="font-semibold">{t(`activities:types.${type}.title`)}</h3>
-              <p className="text-muted-foreground text-sm text-pretty">{t(`activities:types.${type}.description`)}</p>
+              <p className="text-sm text-pretty text-muted-foreground">{t(`activities:types.${type}.description`)}</p>
             </div>
           </CardContent>
         </Card>

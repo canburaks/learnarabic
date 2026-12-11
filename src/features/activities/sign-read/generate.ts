@@ -35,6 +35,12 @@ export const generateSignRead = (
     id: `${i}-${word.id}`,
     itemKey: key(word),
     word,
-    choices: shuffle([word, ...sample(words.filter((w) => w.id !== word.id && !isSameSign(w, word)), wanted - 1)]),
+    choices: shuffle([
+      word,
+      ...sample(
+        words.filter((w) => w.id !== word.id && !isSameSign(w, word)),
+        wanted - 1,
+      ),
+    ]),
   }));
 };

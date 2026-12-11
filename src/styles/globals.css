@@ -1,5 +1,5 @@
 /*
- * Single source of truth for visual style. Documented in DESIGN.md — keep in sync.
+ * Single source of truth for visual style. Documented in docs/DESIGN.md — keep in sync.
  * shadcn/ui reads the semantic tokens below; app code uses Tailwind utilities
  * generated from @theme (e.g. bg-form-initial, font-arabic, text-arabic-xl).
  */
@@ -200,8 +200,13 @@
 
   --animate-float: float 6s ease-in-out infinite;
   @keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-6px); }
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
   }
 }
 
@@ -213,7 +218,7 @@
     scroll-behavior: smooth;
   }
   body {
-    @apply bg-background text-foreground font-sans antialiased;
+    @apply bg-background font-sans text-foreground antialiased;
     font-feature-settings: "ss01", "cv11";
   }
   /* Any Arabic run gets the Arabic font even without a utility class. */

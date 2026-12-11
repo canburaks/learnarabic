@@ -17,8 +17,8 @@
         "lookalike": {
           "body": "Don't mix them up: ٥ (five) is a round circle, while ٠ (zero) is just a dot. ٧ (seven) looks like a V and ٨ (eight) like an upside-down V."
         },
-        "uae": {
-          "body": "In the UAE you will see both systems: price tags mostly show 1 2 3, while licence plates, official papers and some signs show ١ ٢ ٣, often side by side. Learning to read both is a daily-life advantage."
+        "everyday": {
+          "body": "Across the Arab world you will see both systems: price tags often show 1 2 3, while licence plates, official papers and some signs show ١ ٢ ٣, often side by side. Learning to read both pays off every day."
         },
         "match": {
           "title": "Match the digits"
@@ -31,8 +31,8 @@
     "one-to-ten": {
       "title": "One to ten",
       "summary": "Say and read the counting numbers: وَاحِد, اِثْنَان, ثَلَاثَة…",
-      "goals": "You will say the numbers 1–10.\nYou will recognise their written words.\nYou will use numbers for time and dirhams.",
-      "recap": "1 wāḥid, 2 ithnān, 3 thalātha … 10 ʿashara.\nTrap: 3–10 take the opposite gender; the masculine form is enough for now.\nHook: sıfır comes from ṣifr.",
+      "goals": "You will say the numbers 1–10.\nYou will recognise their written words.\nYou will use numbers for time and prices.",
+      "recap": "1 wāḥid, 2 ithnān, 3 thalātha … 10 ʿashara.\nTrap: 3–10 take the opposite gender; the masculine form is enough for now.\nHook: \"zero\" and \"cipher\" both come from ṣifr (صفر).",
       "blocks": {
         "intro": {
           "title": "Ten words, a lifetime of use",
@@ -41,12 +41,12 @@
         "grid": {
           "title": "One – ten"
         },
-        "tr-note": {
-          "body": "Arabic numbers are alive in Turkish: \"sıfır\" (zero, from ṣifr), \"elf\" (thousand), \"mie\" (hundred), \"aşere\" (ten, as in aşere-i mübeşşere) and \"hamse\" (a set of five poems)."
+        "numbers-en": {
+          "body": "English owes Arabic more than you might expect: \"zero\" and \"cipher\" both come from ṣifr (صفر), and the digits 0–9 reached Europe through Arabic-speaking scholars, which is why we call them \"Arabic numerals\"."
         },
         "two": {
           "title": "Where you'll need them",
-          "body": "Time (ساعة) and dirhams (درهم) are where you will count the most."
+          "body": "Time (ساعة) and money are where you will count the most."
         },
         "match1": {
           "title": "Match"
@@ -67,7 +67,7 @@
       "blocks": {
         "intro": {
           "title": "Numbers built from parts",
-          "body": "11–19: ones + ʿashar: \"ثَلَاثَةَ عَشَر\" = three-ten = 13. Tens end in -ūn: عِشْرُون (20), ثَلَاثُون (30), أَرْبَعُون (40)…\n\nFor 21–99 you say the ones first, then \"and\" and the tens: \"five and twenty\" = 25 (خَمْسَةٌ وَعِشْرُون), just like German."
+          "body": "11–19: ones + ʿashar: \"ثَلَاثَةَ عَشَر\" = three-ten = 13. Tens end in -ūn: عِشْرُون (20), ثَلَاثُون (30), أَرْبَعُون (40)…\n\nFor 21–99 you say the ones first, then \"and\" and the tens: \"five and twenty\" = 25 (خَمْسَةٌ وَعِشْرُون), like the old English \"four and twenty blackbirds\" or German."
         },
         "teens": {
           "title": "Eleven – twenty"
@@ -75,15 +75,15 @@
         "tens": {
           "title": "The tens"
         },
-        "hundreds": {
-          "title": "Hundreds and a thousand",
-          "body": "The word for hundred is often spelled مائة or مئة."
-        },
         "tip": {
           "body": "In speech the tens end in -īn: عِشْرِين (ʿishrīn). In writing the vowels are usually omitted; what matters is recognising the skeleton of the word."
         },
         "match": {
           "title": "Match"
+        },
+        "hundreds": {
+          "title": "Hundreds and a thousand",
+          "body": "The word for hundred is often spelled مائة or مئة."
         },
         "match2": {
           "title": "Big numbers"
@@ -94,14 +94,14 @@
       }
     },
     "prices-and-phones": {
-      "title": "Dirhams and prices",
-      "summary": "Read dirham prices, ask the price, recognise a discount.",
-      "goals": "You will read dirham prices.\nYou will ask \"bikam?\" (how much?).\nYou will recognise discount and price tags.",
-      "recap": "In AED prices the number reads left to right; the currency is the dirham.\nTrap: tags show both 25 and ٢٥.\nHook: bikam hādhā = how much is this.",
+      "title": "Prices and phone numbers",
+      "summary": "Read prices, ask what something costs, recognise a discount.",
+      "goals": "You will read prices on tags.\nYou will ask \"bikam?\" (how much?).\nYou will recognise discount and price tags.",
+      "recap": "In a price the number reads left to right, then the currency word.\nTrap: tags show both 25 and ٢٥.\nHook: bikam hādhā = how much is this.",
       "blocks": {
         "intro": {
           "title": "Read the price tag",
-          "body": "The currency of the UAE is the درهم (dirham), abbreviated AED; the small unit is the فلس (fils), 100 fils = 1 dirham. On tags you see \"٢٥ درهم\" or \"AED 25\". In this lesson you read prices and learn to ask."
+          "body": "Currency names on Arabic price tags include the درهم (dirham), the ريال (riyal), the دينار (dinar) and the جنيه (pound). On a tag you see \"٢٥ درهم\" or \"25\" next to the currency's Latin abbreviation. In this lesson you read prices and learn to ask."
         },
         "dirham": {
           "title": "Money and discounts"
@@ -122,9 +122,9 @@
     },
     "phones-and-plates": {
       "title": "Phone numbers and number plates",
-      "summary": "Numbers read digit by digit: phones, plates and emergency numbers.",
-      "goals": "You will read a phone number digit by digit.\nYou will recognise the Eastern digits on a number plate.\nYou will instantly recognise 999, 998 and 997.",
-      "recap": "Phones and plates are read digit by digit, not as a number.\nTrap: do not mix up numbers starting +971 and 05x.\nHook: ٩٩٩ police, ٩٩٨ ambulance, ٩٩٧ fire.",
+      "summary": "Numbers read digit by digit: phone numbers, plates and short emergency numbers.",
+      "goals": "You will read a phone number digit by digit.\nYou will recognise the Eastern digits on a number plate.\nYou will recognise three-digit numbers in Eastern digits at a glance.",
+      "recap": "Phones and plates are read digit by digit, not as a number.\nTrap: the same number can appear in Eastern (٠٥٠) and Western (050) digits.\nHook: read ٩٩٩ as nine-nine-nine, never nine hundred ninety-nine.",
       "blocks": {
         "intro": {
           "title": "Not a number, a digit string",
@@ -134,10 +134,10 @@
           "title": "Zero to nine again"
         },
         "phones": {
-          "body": "UAE phone numbers start with +971; mobile numbers with 05x (050, 052, 054, 055, 056). Emergency numbers: police ٩٩٩, ambulance ٩٩٨, fire ٩٩٧. Memorise these three."
+          "body": "Phone numbers are read digit by digit and are often grouped in twos or threes. A number may be printed in Eastern digits (٠٥٠) on one sign and Western digits (050) on the next: practise reading both."
         },
         "plates": {
-          "body": "Abu Dhabi plates carry the emirate name (أبوظبي), a code and a number; the number is often written in both Western and Eastern digits. Practise reading the Eastern digits you see on plates."
+          "body": "Licence plates in many Arab countries carry Arabic writing, a code and a number, often in both Western and Eastern digits. Practise reading the Eastern digits you see on plates."
         },
         "match": {
           "title": "Match the digits fast"

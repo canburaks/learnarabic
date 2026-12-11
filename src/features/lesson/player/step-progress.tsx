@@ -18,7 +18,7 @@ export function StepProgress({ steps, current, doneStepIds, stepLabel, onSelect 
   const { t } = useTranslation(Namespace.Lesson);
   return (
     <nav aria-label={t("player.outline")} className="flex flex-col gap-2">
-      <p className="text-muted-foreground text-xs font-medium tabular-nums">
+      <p className="text-xs font-medium text-muted-foreground tabular-nums">
         {t("player.step", { current: current + 1, total: steps.length })}
       </p>
       <ol className="flex gap-1">
@@ -34,12 +34,16 @@ export function StepProgress({ steps, current, doneStepIds, stepLabel, onSelect 
                     onClick={() => onSelect(i)}
                     aria-label={stepLabel(step)}
                     aria-current={isCurrent ? "step" : undefined}
-                    className="focus-visible:ring-ring/50 group flex h-6 w-full cursor-pointer items-center rounded-full outline-none focus-visible:ring-4"
+                    className="group flex h-6 w-full cursor-pointer items-center rounded-full outline-none focus-visible:ring-4 focus-visible:ring-ring/50"
                   >
                     <span
                       className={cn(
                         "h-1.5 w-full rounded-full transition-colors",
-                        isCurrent ? "bg-primary" : isPast ? "bg-primary/40" : "bg-muted group-hover:bg-muted-foreground/30",
+                        isCurrent
+                          ? "bg-primary"
+                          : isPast
+                            ? "bg-primary/40"
+                            : "bg-muted group-hover:bg-muted-foreground/30",
                         step.kind === StepKind.Practice && !isCurrent && !isPast && "bg-gold/40",
                       )}
                     />

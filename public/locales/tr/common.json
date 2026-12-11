@@ -7,7 +7,7 @@
   "meta": {
     "defaultTitle": "Harf Harf · Arapça harfleri öğren",
     "titleTemplate": "{{title}} · Harf Harf",
-    "defaultDescription": "Arapça harfleri, dört biçimini ve okuma pratiğini etkileşimli derslerle öğren. Abu Dabi'ye taşınanlar için hazırlandı."
+    "defaultDescription": "Arapça harfleri, dört biçimini ve okuma pratiğini etkileşimli derslerle öğren."
   },
   "nav": {
     "label": "Ana menü",
@@ -53,9 +53,7 @@
   },
   "actions": {
     "listen": "Dinle",
-    "replay": "Tekrar oynat",
-    "close": "Kapat",
-    "showMore": "Daha fazla göster"
+    "replay": "Tekrar oynat"
   },
   "settings": {
     "open": "Ayarlar",
@@ -93,7 +91,12 @@
   "footer": {
     "note": "Türkçe konuşan öğrenenler için hazırlanmış Arapça yazı kursu.",
     "fonts": "Yazı tipleri: Amiri & Noto Naskh Arabic (SIL OFL)",
-    "credit": "Crafted with ❤️ by Can Burak Sofyalıoğlu"
+    "credit": "Crafted with ❤️ by Can Burak Sofyalıoğlu",
+    "social": {
+      "label": "Sosyal bağlantılar",
+      "x": "X'te takip et",
+      "github": "GitHub'da kaynak kod"
+    }
   },
   "notFound": {
     "glyph": "؟",

@@ -8,7 +8,7 @@
  */
 import type { Font } from "opentype.js";
 
-export const GLYPH_FONT_URL = "/fonts/amiri-arabic-400.woff";
+const GLYPH_FONT_URL = "/fonts/amiri-arabic-400.woff";
 
 let fontPromise: Promise<Font> | null = null;
 

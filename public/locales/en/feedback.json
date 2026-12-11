@@ -36,7 +36,6 @@
     "missed": "You missed some {{letter}} letters; look at the green marks."
   },
   "wordBuilder": {
-    "yours": "Yours",
     "wrongLetter": "Letter {{n}} from the right should be {{correct}}; you picked {{chosen}}.",
     "tooShort": "The word has {{total}} letters; you picked {{count}}.",
     "tooLong": "The word has {{total}} letters; you picked {{count}}, which is too many.",
@@ -54,14 +53,14 @@
     "bothDiffer": "Both the letter and the mark differ.",
     "shortLong": "A short vowel takes one beat, a long vowel (ā, ī, ū) takes two.",
     "rule": {
-      "fatha": "Fatha (üstün): short \"a\" sound.",
-      "kasra": "Kasra (esre): short \"i\" sound.",
-      "damma": "Damma (ötre): short \"u\" sound.",
-      "sukun": "Sukun (cezm): no vowel, the letter ends silently.",
-      "shadda": "Shadda (şedde): the letter is doubled.",
-      "tanwin-fath": "Fathatan (üstün tenvini): \"-an\" at the end of a word.",
-      "tanwin-kasr": "Kasratan (esre tenvini): \"-in\" at the end of a word.",
-      "tanwin-damm": "Dammatan (ötre tenvini): \"-un\" at the end of a word.",
+      "fatha": "Fatḥa: short \"a\" sound.",
+      "kasra": "Kasra: short \"i\" sound.",
+      "damma": "Ḍamma: short \"u\" sound.",
+      "sukun": "Sukūn: no vowel, the letter ends silently.",
+      "shadda": "Shadda: the letter is doubled; hold it a moment longer.",
+      "tanwin-fath": "Fatḥatān: \"-an\" at the end of a word.",
+      "tanwin-kasr": "Kasratān: \"-in\" at the end of a word.",
+      "tanwin-damm": "Ḍammatān: \"-un\" at the end of a word.",
       "madda": "Madda: hamza plus a long ā together.",
       "dagger-alif": "Dagger alif: an unwritten long ā.",
       "long-a": "Alif lengthening: long ā, two beats.",
@@ -77,7 +76,7 @@
   "phrase": {
     "register": {
       "msa": "Modern Standard Arabic: used in writing and formal situations, understood everywhere.",
-      "gulf": "Gulf Arabic: what you hear in everyday speech in the UAE.",
+      "gulf": "Gulf Arabic: what you hear in everyday speech around the Arabian Gulf.",
       "both": "Said the same way in Standard and Gulf Arabic."
     },
     "differentRegister": "Careful: the phrase you picked is from a different register."

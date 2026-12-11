@@ -36,7 +36,6 @@
     "missed": "Bazı {{letter}} harflerini bulamadın; yeşil işaretli yerlere bak."
   },
   "wordBuilder": {
-    "yours": "Kurduğun",
     "wrongLetter": "Sağdan {{n}}. harf {{correct}} olmalıydı; sen {{chosen}} seçtin.",
     "tooShort": "Kelime {{total}} harfli; sen {{count}} harf seçtin.",
     "tooLong": "Kelime {{total}} harfli; sen {{count}} harf seçtin, fazlası var.",
@@ -77,7 +76,7 @@
   "phrase": {
     "register": {
       "msa": "Standart Arapça: yazıda ve resmî durumlarda kullanılır, her yerde anlaşılır.",
-      "gulf": "Körfez Arapçası: BAE'de günlük konuşmada duyarsın.",
+      "gulf": "Körfez Arapçası: Arap Körfezi çevresinde günlük konuşmada duyarsın.",
       "both": "Hem standart hem Körfez Arapçasında aynı söylenir."
     },
     "differentRegister": "Dikkat: seçtiğin ifade başka bir kayıttan."

@@ -68,7 +68,7 @@ shows the direction.
 - `kind`: `body` (the letter; a delayed stem is still `body` + `isDelayed`), `mark` (a separate
   sign such as the small zigzag inside isolated ك). `dot` is generated, never written by hand.
 
-## Order rules (from reports/Arabic handwriting letter distinctions.md)
+## Order rules (from docs/research/reports/Arabic handwriting letter distinctions.md)
 
 - Write right to left. Draw the body first, then lift the pen, then add the dots.
 - **Isolated and initial** forms start where a writer starts the letter (usually its top or

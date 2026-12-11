@@ -1,8 +1,8 @@
 # LEARNING-STRATEGY.md — how Harf Harf makes Arabic stick
 
 Version 3 (2026-12-10). Derived from
-[reports/Arabic learning and teaching methods.md](reports/Arabic%20learning%20and%20teaching%20methods.md)
-and its notes in `research_notes/`. CURRICULUM.md turns this into lesson rules; PLAN.md tracks
+[research/reports/Arabic learning and teaching methods.md](research/reports/Arabic%20learning%20and%20teaching%20methods.md)
+and its notes in `research/notes/`. CURRICULUM.md turns this into lesson rules; PLAN.md tracks
 the work. **No study tests these methods on adult Turkish speakers learning Arabic script** —
 every rule below is an inference from adjacent evidence, labelled by strength. We make no
 efficacy claims in the UI until Harf Harf collects its own data.
@@ -65,7 +65,13 @@ because it is sensible.
   training). Activities stay completable with no audio.
 - Real Gulf + MSA recordings are **blocked on the owner** (budget, licence, speaker).
 
-### P6 — Turkish bridges, both ways [moderate]
+### P6 — Learner-language bridges, both ways [moderate]
+
+Each locale is a separate audience (AGENTS.md §5): `tr` = Turkish speakers, `en` = English
+speakers. Content is location-neutral for both (no single city or country as the setting). Shared
+lessons carry audience-specific text; audience-only lessons/blocks are tagged `audiences`.
+
+**P6a — Turkish bridges (tr)**
 - Cognates are the head start: ~6,500 Arabic-origin Turkish words. The `reverse-loan` activity
   asks which Arabic letter hides behind a Turkish sound (zabıta → ض, sabır → ص, hayat → ح,
   kalem → ق), using the groups Turkish collapsed: z = ز ذ ض ظ · s = س ص ث · h = ه ح خ ·
@@ -76,16 +82,30 @@ because it is sensible.
   never "o/ü". Quran-course learners: reading transfers, pronunciation needs re-tuning.
 - Short vs long vowels get an early listening drill (Turkish has no length contrast).
 
+**P6b — English bridges (en)** — English has far fewer Arabic loans than Turkish, so the head
+start is different:
+- **English words written in Arabic letters** (مول mall, تاكسي taxi, كافيه café, بنك bank …)
+  are everywhere on signs and menus in Arab cities: the learner decodes a word they already know (the
+  meaning check is built in) and learns how Arabic spells p, v, g, e, o. Shared lesson, useful
+  to Turkish speakers too.
+- **Arabic loans in English** (coffee ← قهوة, sofa ← صفّة, zero/cipher ← صفر, algebra ← الجبر,
+  magazine ← مخازن …) drive the `reverse-loan` activity with English sound groups. Only
+  etymologies with a cited source; contested ones (average, hazard, racket) are left out.
+- **Meaning drift** (safar ≠ safari) is a minor hazard for English speakers: one short set at most.
+- Sound work: th-sounds ث ذ are an advantage (fewer drills), while h/ḥ, k/q, the throat letters,
+  emphatics, vowel length and gemination are the English speaker's hard contrasts.
+
 ### P7 — Read the real city, speak its variety [moderate / extrapolation]
 - Vowel fade: voweled while learning, then **sign reading** (`sign-read` activity) with
   unvoweled words; the English line of a bilingual sign is the built-in answer key.
 - Both digit systems (٠–٩ and 0–9).
 - Variety policy: script and signs = MSA; spoken target = Gulf, shown beside MSA, with a Gulf
   sound card (ق ≈ g by default; ك → ch, ج → y optional). Only research-verified Gulf forms
-  (أبا, وين, شو, الحين, وايد, شلونك, شعلومك, زين) are added; the data is Dubai/northern —
-  an Emirati (Abu Dhabi) review is **blocked on the owner**.
-- Framing: Arabic in Abu Dhabi is courtesy, orientation and inclusion — English covers most
-  services. No "you need this to survive" copy.
+  (أبا, وين, شو, الحين, وايد, شلونك, شعلومك, زين) are added. The research data came from
+  Dubai/northern-Emirates sources; learner copy says only that Gulf forms vary by country and to
+  follow a local speaker. A native Gulf-speaker review is **blocked on the owner**.
+- Framing: a few words of Arabic are courtesy, orientation and inclusion — English often
+  covers services in big cities. No "you need this to survive" copy.
 
 ### Motivation [moderate / weak]
 - Reward retrieval, not time on app: milestones are can-do statements reached through learned
@@ -108,7 +128,7 @@ Code: `config/milestones.ts`; progress is computed from learned items only.
   (Quran-course vs not).
 
 ## 5. Open — needs the owner
-- Recorded native audio (Emirati + MSA speakers, release form) or vendor TTS (Azure ar-AE
+- Recorded native audio (Gulf + MSA speakers, release form) or vendor TTS (Azure ar-AE
   Fatima/Hamdan, Polly Hala) — cost and licence decision.
-- Emirati native-speaker review of every Gulf row; Holes (2010) / Leung et al. (2020) checks.
-- Field photo audit of Abu Dhabi signs, menus, price tags (voweled? digits? dialect?).
+- Gulf native-speaker review of every Gulf row; Holes (2010) / Leung et al. (2020) checks.
+- Field photo audit of real signs, menus, price tags (voweled? digits? dialect?).

@@ -8,6 +8,7 @@ import { pickSequence } from "@/features/activities/generators/sequence";
 import { choiceCountFor, isEasy, resolveDifficulty } from "@/features/activities/shared/difficulty";
 import { type ListenItem, listenPoolFor, resolveListenItem } from "@/features/activities/listen-pick/items";
 import type { QuestionBase } from "@/features/activities/types";
+import type { Locale } from "@/config/i18n";
 
 export interface ListenPickQuestion extends QuestionBase {
   target: ListenItem;
@@ -18,11 +19,12 @@ export const generateListenPick = (
   kind: ItemKind,
   itemIds: string[],
   rounds: number = LearningConfig.defaultRounds,
-  difficulty?: Difficulty,
+  difficulty: Difficulty | undefined,
+  locale: Locale,
 ): ListenPickQuestion[] => {
   const items = itemIds.map((id) => resolveListenItem(kind, id)).filter((i): i is ListenItem => Boolean(i));
   // Choices are Arabic strings: ids and spellings must both be unique.
-  const pool = [...new Map(listenPoolFor(kind).map((i) => [i.arabic, i])).values()];
+  const pool = [...new Map(listenPoolFor(kind, locale).map((i) => [i.arabic, i])).values()];
   if (items.length === 0 || pool.length < 2) return [];
   const level = resolveDifficulty(difficulty);
   const wanted = Math.min(choiceCountFor(level), pool.length);
@@ -42,6 +44,9 @@ export const generateListenPick = (
     id: `${idx}-${target.id}`,
     itemKey: itemKey(kind, target.id),
     target,
-    choices: shuffle([target, ...pickDistractors(target, pool, wanted - 1, isSimilar, (a, b) => a.id === b.id || a.arabic === b.arabic)]),
+    choices: shuffle([
+      target,
+      ...pickDistractors(target, pool, wanted - 1, isSimilar, (a, b) => a.id === b.id || a.arabic === b.arabic),
+    ]),
   }));
 };

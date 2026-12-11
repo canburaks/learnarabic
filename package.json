@@ -1,6 +1,13 @@
 {
   "name": "learnarabic",
   "version": "0.1.0",
+  "description": "Interactive course for reading and writing the Arabic script, for Turkish and English speakers.",
+  "author": "Can Burak Sofyalıoğlu (https://webmeister.org)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/canburaks/learnarabic.git"
+  },
+  "homepage": "https://github.com/canburaks/learnarabic#readme",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -10,7 +17,9 @@
     "typecheck": "tsc --noEmit -p tsconfig.check.json",
     "validate:content": "tsx scripts/validate-content.ts",
     "validate:strict": "tsx scripts/validate-content.ts --strict",
-    "check": "pnpm typecheck && pnpm lint && pnpm validate:content"
+    "check": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm validate:content",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^5.3.0",
@@ -42,9 +51,14 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
+    "prettier": "^3.10.2",
+    "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.15",
     "typescript": "^5"
   },
-  "packageManager": "pnpm@12.3.4"
+  "packageManager": "pnpm@12.3.4",
+  "engines": {
+    "node": ">=20.9.0"
+  }
 }

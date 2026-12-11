@@ -29,7 +29,7 @@ export default function ProgressPage() {
           <div className="flex flex-col gap-12">
             <ProgressStats />
             {queue.stats.due > 0 && (
-              <div className="bg-primary/5 flex flex-wrap items-center gap-3 rounded-3xl border p-4">
+              <div className="flex flex-wrap items-center gap-3 rounded-3xl border bg-primary/5 p-4">
                 <span className="text-sm font-medium">{t("dueBanner", { count: queue.stats.due })}</span>
                 <Button size="sm" className="ml-auto" asChild>
                   <Link href={Routes.today()}>
@@ -46,7 +46,7 @@ export default function ProgressPage() {
             <StageBreakdown items={queue.items} now={queue.now} />
             <section className="flex flex-col gap-4">
               <h2 className="text-xl font-semibold">{t("mastery.title")}</h2>
-              <p className="text-muted-foreground text-sm">{t("mastery.description")}</p>
+              <p className="text-sm text-muted-foreground">{t("mastery.description")}</p>
               <LetterMasteryGrid />
             </section>
             <div>

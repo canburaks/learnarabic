@@ -8,4 +8,3 @@ export const MAIN_NAV = [
   { key: "practice", href: Routes.practice() },
   { key: "progress", href: Routes.progress() },
 ] as const;
-export type MainNavKey = (typeof MAIN_NAV)[number]["key"];

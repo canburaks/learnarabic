@@ -33,9 +33,7 @@
     "gulf": "Körfez",
     "both": "Her ikisi"
   },
-  "letterRecognize": {
-    "isLetter": "Bu harf: {{letter}}."
-  },
+  "letterRecognize": {},
   "findLetter": {
     "found": "{{found}} / {{total}} bulundu",
     "reveal": "{{letter}} harfi bu kelimede {{count}} kez geçiyor."
@@ -164,7 +162,7 @@
     "sign-read": {
       "title": "Tabelayı oku",
       "instruction": "Harekesiz yazılmış tabelayı oku, anlamını seç.",
-      "description": "Abu Dhabi'de gerçekten göreceğin gibi harekesiz sözcükleri oku."
+      "description": "Harekesiz sözcükleri gerçek tabelalarda göreceğin gibi oku."
     }
   },
   "minimalPair": {
@@ -188,7 +186,7 @@
   },
   "reverseLoan": {
     "ask": "Türkçe \"{{sound}}\" sesinin ardında hangi Arapça harf var?",
-    "source": "Türkçe \"{{turkish}}\" Arapça sözcükten geldi; işaretli ses {{letter}} harfi.",
+    "source": "Türkçe \"{{word}}\" Arapça sözcükten geldi; işaretli ses {{letter}} harfi.",
     "merged": "Türkçe {{chosen}} ve {{correct}} harflerini tek bir \"{{sound}}\" sesine çevirdi; Arapçada bunlar ayrı sesler.",
     "sounds": {
       "z": "z",
@@ -197,13 +195,14 @@
       "t": "t",
       "k": "k",
       "d": "d",
-      "glottal": "a / e (gırtlak sesi)"
+      "glottal": "a / e (gırtlak sesi)",
+      "g": "g"
     }
   },
   "falseFriend": {
     "ask": "Bu sözcük Arapçada ne demek?",
-    "lookalike": "Türkçede \"{{turkish}}\" = {{turkishMeaning}}",
-    "compare": "Türkçede \"{{turkish}}\" {{turkishMeaning}} demek; Arapçada bu sözcük {{arabicMeaning}} demek.",
+    "lookalike": "Türkçede \"{{word}}\" = {{lookalikeMeaning}}",
+    "compare": "Türkçede \"{{word}}\" {{lookalikeMeaning}} demek; Arapçada bu sözcük {{arabicMeaning}} demek.",
     "trapPicked": "Türkçedeki anlamı seçtin; tuzak tam da bu."
   },
   "signRead": {

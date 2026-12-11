@@ -107,8 +107,8 @@
     "sun-moon-practice": {
       "title": "Güneş mi, ay mı? Alıştırma",
       "summary": "Kelimeleri sıralayarak güneş ve ay harflerini pekiştir.",
-      "goals": "ال'den sonraki harfe bakıp güneş mi ay mı diyeceksin.\nAbu Dabi yer adlarındaki ال'yi doğru okuyacaksın.\nBilmediğin bir kelimede karar vermeyi alışkanlık edineceksin.",
-      "recap": "Karar sorusu: ال'den sonra hangi harf var?\nTuzak: hızlı okurken lâm'ı hep okuma eğilimi.\nAklında tut: Şarika'da lâm yok, Ayn'da var.",
+      "goals": "ال'den sonraki harfe bakıp güneş mi ay mı diyeceksin.\nGünlük kelimelerdeki ال'yi doğru okuyacaksın.\nBilmediğin bir kelimede karar vermeyi alışkanlık edineceksin.",
+      "recap": "Karar sorusu: ال'den sonra hangi harf var?\nTuzak: hızlı okurken lâm'ı hep okuma eğilimi.\nAklında tut: eş-şây'da lâm yok, el-ayn'da var.",
       "blocks": {
         "intro": {
           "title": "Karar ver: yutulur mu, okunur mu?",
@@ -123,8 +123,8 @@
         "sort2": {
           "title": "Sıralama 2"
         },
-        "uae": {
-          "body": "BAE'de gördüğün yer adları: الشارقة (eş-Şâriqa, güneş harfi ش), العين (el-Ayn, ay harfi ع), الإمارات (el-İmârât, ay harfi ا). Okurken ال'den sonrasına dikkat et: Şarika'da lâm duyulmaz, Ayn'da duyulur."
+        "everyday": {
+          "body": "Üç günlük kelime: الشاي (eş-şây, çay; güneş harfi ش), العين (el-ayn, göz; ay harfi ع), الأرض (el-arz, yer; ay harfi ء). Okurken ال'den sonrasına dikkat et: eş-şây'da lâm duyulmaz, el-ayn'da duyulur."
         },
         "places": {
           "title": "Üç yer adı"

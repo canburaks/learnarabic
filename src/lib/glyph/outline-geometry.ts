@@ -24,8 +24,6 @@ export interface OutlineParts {
 
 /** Marks smaller than this fraction of the body area count as dots. */
 const MARK_AREA_RATIO = 0.18;
-/** A dot is roughly square: width/height within [1/limit, limit]. */
-const DOT_ASPECT_LIMIT = 2.2;
 
 const NUMBER = /-?\d*\.?\d+(?:e-?\d+)?/gi;
 
@@ -45,7 +43,7 @@ export const unionBoxes = (boxes: readonly Box[]): Box => {
 };
 
 /** Control-point bounds of a sub-path (good enough for classification). */
-export const subpathBox = (d: string): Box => {
+const subpathBox = (d: string): Box => {
   const nums = (d.match(NUMBER) ?? []).map(Number);
   const xs: number[] = [];
   const ys: number[] = [];
@@ -58,8 +56,11 @@ export const subpathBox = (d: string): Box => {
   return { x: x1, y: y1, width: Math.max(...xs) - x1, height: Math.max(...ys) - y1 };
 };
 
-export const splitSubpaths = (d: string): string[] =>
-  d.split(/(?=M)/).map((s) => s.trim()).filter(Boolean);
+const splitSubpaths = (d: string): string[] =>
+  d
+    .split(/(?=M)/)
+    .map((s) => s.trim())
+    .filter(Boolean);
 
 /** Splits an outline into its stroke body and detached marks (dots, hamza). */
 export const splitOutline = (d: string): OutlineParts => {
@@ -70,27 +71,4 @@ export const splitOutline = (d: string): OutlineParts => {
   const marks = parts.filter((p) => p !== body && area(p.box) < bodyArea * MARK_AREA_RATIO);
   const bodyPaths = parts.filter((p) => p === body || !marks.includes(p)).map((p) => p.d);
   return { body: bodyPaths.join(""), marks };
-};
-
-export const isDotLike = (mark: OutlineMark): boolean => {
-  const ratio = mark.box.width / Math.max(mark.box.height, 1);
-  return ratio <= DOT_ASPECT_LIMIT && ratio >= 1 / DOT_ASPECT_LIMIT;
-};
-
-export type DotSide = "above" | "below";
-
-export interface DotSummary {
-  count: number;
-  side: DotSide;
-}
-
-/** Counts dot-like marks and whether they sit above or below the body. */
-export const summariseDots = (d: string): DotSummary | null => {
-  const { body, marks } = splitOutline(d);
-  const dots = marks.filter(isDotLike);
-  if (dots.length === 0) return null;
-  const bodyBox = subpathBox(body);
-  const bodyCentre = bodyBox.y + bodyBox.height / 2;
-  const dotCentre = dots.reduce((sum, m) => sum + m.box.y + m.box.height / 2, 0) / dots.length;
-  return { count: dots.length, side: dotCentre < bodyCentre ? "above" : "below" };
 };

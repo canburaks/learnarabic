@@ -40,7 +40,7 @@ export function WordExample({ word, letter, position, className }: WordExamplePr
       </div>
       {meaning && <span className="text-sm font-medium">{meaning}</span>}
       {shouldShowTransliteration && translit && (
-        <span className="text-muted-foreground text-xs italic">{translit}</span>
+        <span className="text-xs text-muted-foreground italic">{translit}</span>
       )}
     </div>
   );

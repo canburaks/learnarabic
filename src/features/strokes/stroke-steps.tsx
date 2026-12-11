@@ -23,7 +23,7 @@ export function StrokeSteps({ texts, kinds, current, onSelect }: StrokeStepsProp
             onClick={() => onSelect(i)}
             aria-current={i === current ? "step" : undefined}
             className={cn(
-              "hover:bg-muted flex w-full items-start gap-3 rounded-xl border px-3 py-2 text-start text-sm transition-colors",
+              "flex w-full items-start gap-3 rounded-xl border px-3 py-2 text-start text-sm transition-colors hover:bg-muted",
               i === current ? "border-primary bg-primary/5" : "border-transparent",
             )}
           >
@@ -36,7 +36,9 @@ export function StrokeSteps({ texts, kinds, current, onSelect }: StrokeStepsProp
               {i + 1}
             </span>
             <span className="flex flex-col gap-0.5">
-              <span className="text-muted-foreground text-xs font-medium tracking-wide uppercase">{t(`strokes.kind.${kinds[i]}`)}</span>
+              <span className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
+                {t(`strokes.kind.${kinds[i]}`)}
+              </span>
               <span className="leading-relaxed">{text}</span>
             </span>
           </button>
@@ -45,4 +47,3 @@ export function StrokeSteps({ texts, kinds, current, onSelect }: StrokeStepsProp
     </ol>
   );
 }
-

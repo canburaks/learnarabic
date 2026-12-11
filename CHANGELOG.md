@@ -1,9 +1,33 @@
-# CHANGELOGS
+# Changelog
 
 All notable changes, newest first. Each entry: date, author role, what changed and why.
-See [PLAN.md](PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conventions.
+See [PLAN.md](docs/PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conventions.
 
 ## 2026-12-11
+
+### Coordinator — Prettier
+- Added Prettier 3 with `prettier-plugin-tailwindcss` (class sorting): `.prettierrc.json` (120 columns, double quotes, semicolons, trailing commas), `.prettierignore`, scripts `format` / `format:check`; `pnpm check` now includes the format check.
+- Formatted all TypeScript, JavaScript, CSS and config files. Not formatted: script-generated data (`src/content`, `public/locales`, stroke plans), shadcn-generated `src/components/ui`, and Markdown.
+
+### Coordinator — Codebase cleanup
+- **Dead code removed:** unused files (`hooks/use-speech.ts`, `activities/shell/pending-activity.tsx`, shadcn `breadcrumb`, `navigation-menu`, `scroll-area`), unused helpers (`requireWord`, `hasClips`, `itemStage`/`ItemStage`, `summariseDots`/`isDotLike`, `containsArabic`/`isArabicChar`, `renderShaped`, `isConnectingCluster`, three unused store selectors, `MainNavKey`) and five unused translation keys. Module-internal constants and helpers are no longer exported.
+- **Layout:** `CURRICULUM`, `DESIGN`, `LEARNING-STRATEGY` and `PLAN` moved to `docs/`; research reports and notes to `docs/research/`; `CHANGELOGS.md` → `CHANGELOG.md`. All links and code comments updated; AGENTS.md §4 now matches the real tree.
+- **Hygiene:** stale "OWNER: … agent" headers removed; theme colour moved to `config/site.ts`; `.editorconfig` added; `package.json` gains description, author, repository, homepage and `engines` (Node ≥ 20.9); README rewritten.
+
+### Coordinator — Footer social links
+- X (x.com/cbsofyalioglu) and GitHub (github.com/canburaks/learnarabic) icon links centred under the footer credit; inline brand SVGs in `components/common/brand-icons.tsx` (lucide has no brand icons), URLs in `config/site.ts`, accessible labels in `common.footer.social` (tr + en).
+
+### Coordinator — Phase 7: location-neutral content
+- **Why:** the course was written around relocating to Abu Dhabi; it should serve any learner of the Arabic script.
+- Home eyebrow, meta description, footer, curriculum and all section/word/phrase copy (tr + en) no longer mention Abu Dhabi, the UAE, Dubai, AED, +971, UAE emergency numbers, plates or landmarks; examples are drawn from the wider Arab world. Gulf Arabic stays as the spoken example (MSA vs Gulf badges unchanged); learner notes now say Gulf forms vary by country instead of citing Dubai/Abu Dhabi data.
+- Data: `WordTag.Uae` removed; tip variant `uae` → `everyday` (compass icon, "In everyday life" / "Günlük hayatta"); words أبوظبي, دبي, الشارقة, الإمارات removed (r-, alphabet) and replaced in lessons by مدينة, صيدلية and the new الأرض; العين now means "the eye; the spring". Lesson `abu-dhabi-signs` → `street-signs`; progress store v3 renames saved lesson/activity keys. The prices lesson teaches several currency names (dirham, riyal, dinar, pound).
+- Docs: README, AGENTS, CURRICULUM, LEARNING-STRATEGY and PLAN (Phase 7) updated.
+
+### Coordinator + Agents A–D — Phase 6: two audiences (Turkish and English speakers)
+- **Why:** the English locale was a translation of a course written for Turkish speakers. Each locale is now its own audience: `tr` = Turkish speakers, `en` = English speakers living in or moving to the UAE (LEARNING-STRATEGY P6a/P6b, CURRICULUM §2.6b, AGENTS §5).
+- **Contract (Coordinator):** `audiences?: Locale[]` on lessons, blocks and phrases; curriculum loaders take a locale and `getStaticPaths` builds only the lessons an audience sees; renames `turkishHint` → `bridgeHint`, tip variant `turkish` → `bridge` (label per locale), `Loan.turkish` → `word`, `FalseFriend.turkish` → `lookalike` (+ `lookalikeMeaning`); `audience` on loans and false friends, `soundGroups` per audience; `WordTag.EnglishCognate` (cognate badge only for the matching audience); `useAudience()` hook. Today queue, smart review, practice, listen pools and lesson counts filter by audience, so tr progress never surfaces tr-only items on /en. Validator: audience-aware key parity (optional fields may differ), audience subsets, a block for every audience, bridge activities and limited phrases only in matching blocks.
+- **Turkish (unchanged text, now gated):** 32 Turkish tips, the `turkish-cognates` and `false-friends` lessons, the `quiz-loans` blocks and the "I'm from Turkey" phrase are `tr` only.
+- **English content:** letters (bridgeHint for English speakers, genuine anchors only: th-sounds, loch-kh, flap-r; English words of Arabic origin in `hiddenIn`), diacritics (standard English names), contrasts (Agent A); 38 English words in Arabic letters (new `international` collection) in a shared lesson *Words you already know* (tr + en), 33 English loans with English sound groups, 5 meaning-drift false friends, en-only lessons *English words from Arabic* and *Words that drifted* (Agent B); seven sections rewritten for English speakers with 24 en-only bridge tips (vowel glide, schwa, shadda, h/ḥ, k/q …) and en minimal-pair selection without zay/dhal drills (Agent C); word notes, phrases, numbers, tagline, footer and UI copy (Agent D); en loan quizzes in 11 letter-family lessons and "I'm from the UK" for English learners (Coordinator). The locale switcher sends learners from an audience-only lesson to its section page in the other locale (`pageLocales` page prop) instead of a 404.
 
 ### Coordinator — Site icon
 - New icon set: the Amiri ح (first letter of حرف) in desert-paper cream on a Gulf-teal tile with a gold writing line and a faint mashrabiya lattice; favicon sizes use a larger letter without the line. `public/icon.svg`, `favicon.ico` (16/32/48), `apple-touch-icon.png`, `icon-192/512.png`, `site.webmanifest`, linked in `_document.tsx` with `theme-color`. Generated by `scripts/brand/icon.mjs` (glyph from the font, colours from the OKLCH tokens).
@@ -119,4 +143,4 @@ See [PLAN.md](PLAN.md) for task status and [AGENTS.md](AGENTS.md) for convention
 - Lesson renderer with block/activity registries; activity shell + adaptive question picking; reference activity `form-identify`; blocks `intro`, `tip`.
 - Glyph outline loader (opentype.js + Amiri WOFF) and `GlyphStroke`/`TracePad` placeholders.
 - Content validator (`pnpm validate:content`) checking locale parity, example-word positions, ids and vowel stripping.
-- Docs: AGENTS.md, PLAN.md, DESIGN.md, CHANGELOGS.md.
+- Docs: AGENTS.md, PLAN.md, DESIGN.md, CHANGELOG.md.

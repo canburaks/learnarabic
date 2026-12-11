@@ -33,7 +33,9 @@ export function DiacriticRule({ target, chosen }: { target: Syllable; chosen?: S
         : "diacritic.bothDiffer";
   return (
     <ExplainNote>
-      {wrong && <ChosenVsCorrect chosen={<SyllableCell syllable={wrong} />} correct={<SyllableCell syllable={target} />} />}
+      {wrong && (
+        <ChosenVsCorrect chosen={<SyllableCell syllable={wrong} />} correct={<SyllableCell syllable={target} />} />
+      )}
       {diffKey && <ExplainLine>{t(diffKey)}</ExplainLine>}
       <ExplainLine>{t(`diacritic.rule.${target.diacritic.id}`)}</ExplainLine>
       {wrong && wrong.diacritic.id !== target.diacritic.id && (

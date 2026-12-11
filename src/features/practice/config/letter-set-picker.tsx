@@ -30,7 +30,7 @@ export function LetterSetPicker({ letterIds, onChange }: LetterSetPickerProps) {
         <Button type="button" variant="outline" size="sm" onClick={() => onFamiliesChange([])}>
           {t("config.letters.none")}
         </Button>
-        <span className="text-muted-foreground text-sm tabular-nums">
+        <span className="text-sm text-muted-foreground tabular-nums">
           {t("config.letters.count", { count: letterIds.length })}
         </span>
       </div>
@@ -46,7 +46,7 @@ export function LetterSetPicker({ letterIds, onChange }: LetterSetPickerProps) {
           <ToggleGroupItem
             key={g.family}
             value={g.family}
-            className="data-[state=on]:bg-primary data-[state=on]:text-primary-foreground min-h-12 min-w-12 px-3"
+            className="min-h-12 min-w-12 px-3 data-[state=on]:bg-primary data-[state=on]:text-primary-foreground"
           >
             <ArabicText text={g.letters.map((l) => l.char).join(" ")} size="base" />
           </ToggleGroupItem>

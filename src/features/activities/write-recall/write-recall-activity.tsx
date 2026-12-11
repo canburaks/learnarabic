@@ -51,10 +51,15 @@ export function WriteRecallActivity({ params, activityKey, onComplete }: Activit
           <LetterForm letter={q.letter} position={q.position} size="xl" />
           <div className="flex flex-col text-sm">
             <span className="font-semibold">
-              {t("writeRecall.model", { letter: t(`letters:${q.letter.id}.name`), position: t(`common:positions.${q.position}`) })}
+              {t("writeRecall.model", {
+                letter: t(`letters:${q.letter.id}.name`),
+                position: t(`common:positions.${q.position}`),
+              })}
             </span>
             <span className="text-muted-foreground">{t("writeRecall.coverage", { percent })}</span>
-            {isRatedGood && isLowCoverage && <span className="text-muted-foreground">{t("writeRecall.lowCoverageNote")}</span>}
+            {isRatedGood && isLowCoverage && (
+              <span className="text-muted-foreground">{t("writeRecall.lowCoverageNote")}</span>
+            )}
             {!isRatedGood && <span className="text-muted-foreground">{t("writeRecall.notYetNote")}</span>}
           </div>
         </div>
@@ -63,9 +68,12 @@ export function WriteRecallActivity({ params, activityKey, onComplete }: Activit
       <div className="flex flex-col items-center gap-4">
         <div className="flex flex-col items-center gap-1 text-center">
           <p className="text-lg font-semibold">
-            {t("writeRecall.ask", { letter: t(`letters:${q.letter.id}.name`), position: t(`common:positions.${q.position}`) })}
+            {t("writeRecall.ask", {
+              letter: t(`letters:${q.letter.id}.name`),
+              position: t(`common:positions.${q.position}`),
+            })}
           </p>
-          <p className="text-muted-foreground max-w-md text-sm text-balance">{t(`letters:${q.letter.id}.sound`)}</p>
+          <p className="max-w-md text-sm text-balance text-muted-foreground">{t(`letters:${q.letter.id}.sound`)}</p>
         </div>
         <PromptCard className="min-h-72">
           <TracePad
@@ -79,7 +87,7 @@ export function WriteRecallActivity({ params, activityKey, onComplete }: Activit
         </PromptCard>
         {isAnswering && coverage !== null && (
           <div className="flex flex-col items-center gap-2">
-            <p className="text-muted-foreground text-sm">{t("writeRecall.selfRate")}</p>
+            <p className="text-sm text-muted-foreground">{t("writeRecall.selfRate")}</p>
             <div className="flex gap-3">
               <Button type="button" onClick={() => session.submit(true, RATING_GOT_IT)}>
                 <CheckIcon />

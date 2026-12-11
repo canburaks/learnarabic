@@ -75,10 +75,10 @@
           }
         },
         {
-          "id": "tip-uae",
+          "id": "tip-everyday",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {
@@ -269,8 +269,21 @@
         {
           "id": "tip-turkish",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "marbuta-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -393,8 +406,21 @@
         {
           "id": "tip-turkish",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "maqsura-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -500,8 +526,11 @@
         {
           "id": "tip-turkish",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
           }
         },
         {
@@ -524,6 +553,16 @@
           "type": "letter-spotlight",
           "params": {
             "letterId": "alif-madda"
+          }
+        },
+        {
+          "id": "madda-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {

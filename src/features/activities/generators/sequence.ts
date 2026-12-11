@@ -13,7 +13,7 @@ const REPEAT_DECAY = 0.3;
  * (when the pool allows), and `isRelated` items (e.g. confusable letters) are boosted
  * right after each other so look-alikes are practised mixed, not in blocks.
  */
-export const pickSequence = <T,>(
+export const pickSequence = <T>(
   items: readonly T[],
   rounds: number,
   identity: (item: T) => string,

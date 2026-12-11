@@ -2,93 +2,143 @@
   "friends": [
     {
       "id": "musafir",
+      "audience": "tr",
       "ar": "مسافر",
       "voweled": "مُسَافِر",
-      "turkish": "misafir"
+      "lookalike": "misafir"
     },
     {
       "id": "maktab",
+      "audience": "tr",
       "ar": "مكتب",
       "voweled": "مَكْتَب",
-      "turkish": "mektep"
+      "lookalike": "mektep"
     },
     {
       "id": "sharab",
+      "audience": "tr",
       "ar": "شراب",
       "voweled": "شَرَاب",
-      "turkish": "şarap"
+      "lookalike": "şarap"
     },
     {
       "id": "jasad",
+      "audience": "tr",
       "ar": "جسد",
       "voweled": "جَسَد",
-      "turkish": "ceset"
+      "lookalike": "ceset"
     },
     {
       "id": "hayran",
+      "audience": "tr",
       "ar": "حيران",
       "voweled": "حَيْرَان",
-      "turkish": "hayran"
+      "lookalike": "hayran"
     },
     {
       "id": "hirs",
+      "audience": "tr",
       "ar": "حرص",
       "voweled": "حِرْص",
-      "turkish": "hırs"
+      "lookalike": "hırs"
     },
     {
       "id": "masum",
+      "audience": "tr",
       "ar": "معصوم",
       "voweled": "مَعْصُوم",
-      "turkish": "masum"
+      "lookalike": "masum"
     },
     {
       "id": "falak",
+      "audience": "tr",
       "ar": "فلك",
       "voweled": "فَلَك",
-      "turkish": "felek"
+      "lookalike": "felek"
     },
     {
       "id": "takdim",
+      "audience": "tr",
       "ar": "تقديم",
       "voweled": "تَقْدِيم",
-      "turkish": "takdim"
+      "lookalike": "takdim"
     },
     {
       "id": "ikhbar",
+      "audience": "tr",
       "ar": "إخبار",
       "voweled": "إِخْبَار",
-      "turkish": "ihbar"
+      "lookalike": "ihbar"
     },
     {
       "id": "farz",
+      "audience": "tr",
       "ar": "فرض",
       "voweled": "فَرْض",
-      "turkish": "farz"
+      "lookalike": "farz"
     },
     {
       "id": "farah",
+      "audience": "tr",
       "ar": "فرح",
       "voweled": "فَرَح",
-      "turkish": "ferah"
+      "lookalike": "ferah"
     },
     {
       "id": "muwazzaf",
+      "audience": "tr",
       "ar": "موظف",
       "voweled": "مُوَظَّف",
-      "turkish": "muvazzaf"
+      "lookalike": "muvazzaf"
     },
     {
       "id": "ashya",
+      "audience": "tr",
       "ar": "أشياء",
       "voweled": "أَشْيَاء",
-      "turkish": "eşya"
+      "lookalike": "eşya"
     },
     {
       "id": "talaba",
+      "audience": "tr",
       "ar": "طلبة",
       "voweled": "طَلَبَة",
-      "turkish": "talebe"
+      "lookalike": "talebe"
+    },
+    {
+      "id": "en-safari",
+      "audience": "en",
+      "ar": "سفر",
+      "voweled": "سَفَر",
+      "lookalike": "safari"
+    },
+    {
+      "id": "en-magazine",
+      "audience": "en",
+      "ar": "مخزن",
+      "voweled": "مَخْزَن",
+      "lookalike": "magazine"
+    },
+    {
+      "id": "en-admiral",
+      "audience": "en",
+      "ar": "أمير",
+      "voweled": "أَمِير",
+      "lookalike": "admiral"
+    },
+    {
+      "id": "en-alcohol",
+      "audience": "en",
+      "ar": "الكحل",
+      "voweled": "اَلْكُحْل",
+      "lookalike": "alcohol"
+    },
+    {
+      "id": "en-tariff",
+      "audience": "en",
+      "ar": "تعريف",
+      "voweled": "تَعْرِيف",
+      "lookalike": "tariff"
     }
   ]
 }

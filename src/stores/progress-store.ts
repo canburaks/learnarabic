@@ -4,8 +4,6 @@ import { StorageKey } from "@/stores/storage-keys";
 import { localDay } from "@/lib/progress/days";
 import {
   applyAnswer,
-  isDue,
-  isLearned,
   type LegacyMasteryRecord,
   type MasteryRecord,
   migrateLegacyRecord,
@@ -55,8 +53,19 @@ export const accuracyOf = ({ correct, total }: ActivityResult) => (total > 0 ? c
 
 const INITIAL: ProgressState = { mastery: {}, activities: {}, lessons: {}, studyDays: [] };
 
-/** v1 stored Leitner boxes; v2 stores spaced-review records. */
-const STORE_VERSION = 2;
+/** v1 stored Leitner boxes; v2 stores spaced-review records; v3 renamed lessons (see RENAMED_LESSONS). */
+const STORE_VERSION = 3;
+
+/** Lesson ids renamed after release: old id → new id (lesson and activity keys contain the id). */
+const RENAMED_LESSONS: Record<string, string> = { "abu-dhabi-signs": "street-signs" };
+
+const renameKeys = <T>(record: Record<string, T>): Record<string, T> =>
+  Object.fromEntries(
+    Object.entries(record).map(([key, value]) => [
+      Object.entries(RENAMED_LESSONS).reduce((k, [from, to]) => k.replace(from, to), key),
+      value,
+    ]),
+  );
 
 const migrate = (persisted: unknown, version: number): ProgressState => {
   const state = { ...INITIAL, ...(persisted as Partial<ProgressState>) };
@@ -66,6 +75,10 @@ const migrate = (persisted: unknown, version: number): ProgressState => {
     state.mastery = Object.fromEntries(
       Object.entries(legacy).map(([key, record], i) => [key, migrateLegacyRecord(record, i, now)]),
     );
+  }
+  if (version < 3) {
+    state.lessons = renameKeys(state.lessons ?? {});
+    state.activities = renameKeys(state.activities ?? {});
   }
   return state;
 };
@@ -120,7 +133,4 @@ export const useProgressStore = create<ProgressState & ProgressActions>()(
 );
 
 /* ── Selectors ── */
-export const selectMasteryRecord = (key: string) => (s: ProgressState) => s.mastery[key];
-export const selectIsItemLearned = (key: string) => (s: ProgressState) => isLearned(s.mastery[key]);
-export const selectIsItemDue = (key: string, now: number) => (s: ProgressState) => isDue(s.mastery[key], now);
 export const selectIsLessonDone = (key: string) => (s: ProgressState) => Boolean(s.lessons[key]);

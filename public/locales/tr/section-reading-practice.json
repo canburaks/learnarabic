@@ -1,5 +1,41 @@
 {
   "lessons": {
+    "words-you-already-know": {
+      "title": "Zaten bildiğin kelimeler",
+      "summary": "Mol (AVM), kafe, pizza, internet: Arap harfleriyle yazılmış uluslararası kelimeler. Çoğunu zaten tanıyorsun.",
+      "goals": "Arap harfleriyle yazılmış en az 20 uluslararası kelimeyi okuyacaksın: مول, بيتزا gibi.\np, v, g, e ve o seslerinin hangi harflerle yazıldığını bileceksin.\nSık görülen dükkân, menü ve benzin istasyonu tabelalarını sözlüksüz okuyacaksın.",
+      "recap": "Arapça yabancı kelimeleri sese göre yazar: p yerine ب, v yerine ف; e ve o için ي ve و kullanılır.\nTuzak: yazılış Arapçadaki söyleyişi izler; \"otobüs\" yerine باص (bâs) yazılır.\nAklında tut: tabelayı yüksek sesle oku; tanıdık geliyorsa doğrudur.",
+      "blocks": {
+        "intro": {
+          "title": "Çoğunu zaten biliyorsun",
+          "body": "Türkçede de kullandığımız taksi, market, kafe, süpermarket, sinema, metro gibi kelimeler Arap şehirlerindeki tabelalarda Arap harfleriyle yazılır: كافيه (kafe), سوبرماركت (süpermarket). Anlamını biliyorsun; tek işin harfleri çözmek.\n\nBu yüzden en rahat okuma alıştırmasıdır: cevabı kendi bildiğin kelime doğrular."
+        },
+        "wl1": {
+          "title": "Tabelalar ve mekânlar"
+        },
+        "anatomy": {
+          "title": "Arapça p, v ve g'yi nasıl yazar?"
+        },
+        "sounds": {
+          "body": "Arapçada p, v ve sert g yok; e ve o için de ayrı harf yok. Bu yüzden p yerine ب (b), v yerine ف (f), g yerine ج ya da غ yazılır; e ve o için uzun ünlüler ي ve و kullanılır: بيتزا \"pizza\", مترو \"metro\" demektir. Yazılış tabeladan tabelaya değişebilir; bu normaldir."
+        },
+        "build": {
+          "title": "Kelimeyi kur"
+        },
+        "wl2": {
+          "title": "Menü kelimeleri"
+        },
+        "wl3": {
+          "title": "Günlük teknoloji"
+        },
+        "read-signs": {
+          "title": "Tabelaları ünlüsüz oku"
+        },
+        "listen": {
+          "title": "Dinle ve seç"
+        }
+      }
+    },
     "turkish-cognates": {
       "title": "Türkçeden tanıdık kelimeler",
       "summary": "Türkçeye geçen Arapça kelimeleri yazıdan tanı: kalp, sabır, hesap…",
@@ -63,15 +99,15 @@
         }
       }
     },
-    "abu-dhabi-signs": {
-      "title": "Abu Dabi tabelaları",
+    "street-signs": {
+      "title": "Sokak tabelaları",
       "summary": "Havalimanı, hastane, çıkış, otopark: günlük hayatta karşılaşacağın tabelalar.",
       "goals": "Havalimanı, hastane, çıkış ve otopark tabelalarını okuyacaksın.\nUyarı tabelalarını (yasak, kapalı, açık) tanıyacaksın.\nم'yi kelime içinde bulacaksın.",
       "recap": "Tabelalar kısa, harekesiz ve çoğu zaman iki dillidir.\nTuzak: دفع kapıda \"it\", kasada \"ödeme\" demektir.\nAklında tut: önce iskeleti, sonra bağlamı oku.",
       "blocks": {
         "intro": {
           "title": "Tabela okumak",
-          "body": "Abu Dabi'de tabelalar neredeyse her zaman iki dillidir: Arapça ve İngilizce. Arapça kısım harekesizdir ve kısa tutulur. Şimdiye kadar öğrendiklerinle bu kelimeleri okuyabilirsin.\n\nBir tabela okurken: harfleri tanı, ünlüleri bağlamdan tahmin et, sonra İngilizce karşılığıyla doğrula. Yanılırsan sorun yok: bu bir antrenman."
+          "body": "Pek çok Arap şehrinde tabelalar iki dillidir: Arapça ve İngilizce. Arapça kısım harekesizdir ve kısa tutulur. Şimdiye kadar öğrendiklerinle bu kelimeleri okuyabilirsin.\n\nBir tabela okurken: harfleri tanı, ünlüleri bağlamdan tahmin et, sonra İngilizce karşılığıyla doğrula. Yanılırsan sorun yok: bu bir antrenman."
         },
         "wl1": {
           "title": "Yol ve bina tabelaları"
@@ -79,7 +115,7 @@
         "anatomy": {
           "title": "Üç tabela, harf harf"
         },
-        "uae": {
+        "everyday": {
           "body": "Havalimanı \"مَطَار\", otoyol çıkışı \"مَخْرَج\" (çıkış numarasıyla birlikte: مخرج ١٢). Otopark \"مَوْقِف\"; \"مَوْقِف سَيَّارَات\" araba parkı demektir."
         },
         "wl2": {
@@ -107,26 +143,26 @@
     },
     "places-in-the-city": {
       "title": "Şehirdeki yerler",
-      "summary": "Abu Dabi, Dubai, otel, ofis, çarşı, kornişi oku.",
-      "goals": "Abu Dabi ve Dubai'yi yazıdan tanıyacaksın.\nOtel, ofis, banka, çarşı gibi yer adlarını okuyacaksın.\nج'yi kelime içinde bulacaksın.",
-      "recap": "Şehir ve yer adları tabelalarda hep karşına çıkar.\nTuzak: vav kendinden sonrakine bağlanmaz, أبوظبي'de boşluk görünür.\nAklında tut: Abu Dabi = \"ceylanın babası\".",
+      "summary": "Şehir, otel, ofis, eczane, çarşı ve kornişi oku.",
+      "goals": "\"Şehir\" kelimesini ve başka yer adlarını yazıdan tanıyacaksın.\nOtel, ofis, banka, çarşı gibi yer adlarını okuyacaksın.\nج'yi kelime içinde bulacaksın.",
+      "recap": "Yer adları tabelalarda hep karşına çıkar.\nTuzak: bazı harfler kendinden sonrakine bağlanmaz, kelimede boşluk görünür.\nAklında tut: medîne = şehir (Medine).",
       "blocks": {
         "intro": {
           "title": "Şehrin haritası",
-          "body": "Şehir adları ve yer adları tabelalarda hep karşına çıkar. Bu derste Abu Dabi'nin (أبوظبي) ve Dubai'nin (دبي) yazılışını, ayrıca otel, ofis, çarşı, üniversite ve banka gibi günlük yerleri öğreneceksin."
+          "body": "Yer adları tabelalarda hep karşına çıkar. Bu derste şehir (مدينة) ve eczane (صيدلية) kelimelerinin yazılışını, ayrıca otel, ofis, çarşı, üniversite ve banka gibi günlük yerleri öğreneceksin."
         },
         "wl1": {
           "title": "Yerler"
         },
         "join": {
-          "title": "Abu Dabi nasıl yazılır?",
-          "body": "Vav (و) kendinden sonraki harfe bağlanmaz: bu yüzden أبوظبي'de bir boşluk gibi görünen kesinti vardır."
+          "title": "مدينة nasıl yazılır?",
+          "body": "Dal (د) kendinden sonraki harfe bağlanmaz: bu yüzden مدينة'de د'den sonra bir kesinti görünür."
         },
         "anatomy": {
           "title": "Üç kelime, harf harf"
         },
-        "uae": {
-          "body": "Abu Dabi'nin adı \"ceylanın babası\" demektir: ebû = baba, zabî = ceylan. Rivayete göre şehir adını bir ceylan avından alır. Toplu taşımada Abu Dabi'de metro yok: otobüs (حَافِلَة) ve taksi (تَاكْسِي) kullanırsın."
+        "everyday": {
+          "body": "Arap şehirleri aynı yer kelimelerini paylaşır: korniş (كورنيش) sahil yoludur, sûk (سوق) geleneksel çarşıdır. Toplu taşıma tabelalarında otobüs (حَافِلَة), taksi (تَاكْسِي) ve bazı şehirlerde metro (مترو) görürsün."
         },
         "wl2": {
           "title": "Ulaşım ve gezi"
@@ -156,7 +192,7 @@
       "blocks": {
         "intro": {
           "title": "Menüyü okumak",
-          "body": "Abu Dabi'de restoran ve kafe menüleri genellikle iki dillidir, ama Arapça menü okuyabilmek sana yerel lezzetleri keşfettirir. Bu derste içecek, ana yemek ve öğün adlarını öğreneceksin."
+          "body": "Restoran ve kafe menüleri çoğu yerde iki dillidir, ama Arapça menü okuyabilmek sana yerel lezzetleri keşfettirir. Bu derste içecek, ana yemek ve öğün adlarını öğreneceksin."
         },
         "wl1": {
           "title": "İçecekler"
@@ -164,8 +200,8 @@
         "wl2": {
           "title": "Yiyecekler"
         },
-        "uae": {
-          "body": "Körfezde kahve (\"gahwa\") kardamomludur ve küçük fincanda, hurmayla (تَمْر) ikram edilir. Fincanı sallayarak \"yeter\" demen gelenektir. Çay (شَاي) çoğunlukla sütlü ve baharatlıdır (karak). Domuz eti ve alkol yalnızca özel yerlerde bulunur; \"حَلَال\" (helal) yazısını arayabilirsin."
+        "everyday": {
+          "body": "Arap kahvesi (\"kahve\", Körfezde \"gahwa\") çoğunlukla kakuleli olur ve küçük fincanda, hurmayla (تَمْر) ikram edilir. Çay (شَاي) sade siyahından sütlü ve baharatlısına kadar pek çok çeşittir. Ambalaj ve menülerde \"حَلَال\" (helal) yazısını arayabilirsin."
         },
         "anatomy": {
           "title": "Üç kelime, harf harf"
@@ -198,7 +234,7 @@
       "blocks": {
         "intro": {
           "title": "Harekeleri bırakma zamanı",
-          "body": "Şimdiye kadar çoğu sözcüğü harekeli gördün. Abu Dabi'deki tabelalarda ve menülerde harekeler yazılmaz. Burada kelimeleri tabelada göründüğü gibi, harekesiz okuyacaksın.\n\nİlk turlarda yardım görürsün; sonraki turlarda yardım azalır. Cevabı kontrol etmenin yolu da tabelaların kendisinde: çoğu iki dilli, Arapçanın yanında İngilizce satır var."
+          "body": "Şimdiye kadar çoğu sözcüğü harekeli gördün. Gerçek tabelalarda ve menülerde harekeler yazılmaz. Burada kelimeleri tabelada göründüğü gibi, harekesiz okuyacaksın.\n\nİlk turlarda yardım görürsün; sonraki turlarda yardım azalır. Cevabı kontrol etmenin yolu da tabelaların kendisinde: çoğu iki dilli, Arapçanın yanında İngilizce satır var."
         },
         "fade": {
           "body": "Üç adım: önce harfleri ve bitişme biçimlerini tanı (iskelet), sonra bağlama bak (havalimanında mısın, kapıda mı?), son olarak İngilizce satırla kontrol et. Yanıldıysan sorun değil; asıl öğrenme orada olur."

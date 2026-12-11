@@ -20,14 +20,14 @@
   },
   "spotlight": {
     "sound": "Sound",
-    "turkishHint": "For Turkish speakers",
+    "bridgeHint": "For English speakers",
     "tip": "Tip",
     "mnemonic": "To remember it",
     "noExample": "No example word for this form yet.",
     "sunLetter": "Sun letter",
     "soundPanel": "Place the sound",
     "articulation": "How it is made",
-    "hiddenIn": "Hidden in these Turkish words",
+    "hiddenIn": "Hidden in these English words",
     "dots": "Dots"
   },
   "compare": {
@@ -88,15 +88,15 @@
   },
   "words": {
     "tags": {
-      "turkish-cognate": "Turkish cognate",
-      "uae": "UAE",
+      "turkish-cognate": "Loanword",
       "sun-article": "Sun letter",
       "moon-article": "Moon letter",
       "everyday": "Everyday",
       "sign": "Sign",
       "food": "Food",
       "work": "Work",
-      "place": "Place"
+      "place": "Place",
+      "english-cognate": "In English too"
     }
   },
   "filters": {

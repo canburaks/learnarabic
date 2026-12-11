@@ -3,7 +3,12 @@ import { useTranslation } from "next-i18next/pages";
 import { StrokeKind } from "@/types/content";
 import { Namespace } from "@/config/i18n";
 import { boundsOf } from "@/lib/glyph/stroke-path";
-import { describeStroke, isBelowLine, type MoveDirection, type StrokeDescription } from "@/features/strokes/stroke-narration";
+import {
+  describeStroke,
+  isBelowLine,
+  type MoveDirection,
+  type StrokeDescription,
+} from "@/features/strokes/stroke-narration";
 import type { PreparedStroke } from "@/features/strokes/stroke-timeline";
 
 type Translate = (key: string, options?: Record<string, unknown>) => string;
@@ -16,7 +21,12 @@ export const narrateStrokes = (strokes: PreparedStroke[], t: Translate): string[
   const dotIndex = (i: number) => strokes.slice(0, i + 1).filter((s) => s.stroke.kind === StrokeKind.Dot).length;
   const list = (moves: MoveDirection[]) => moves.map((m) => t(`strokes.move.${m}`)).join(t("strokes.movesJoin"));
   const describe = (d: StrokeDescription) => {
-    const parts = [t("strokes.start", { vertical: t(`strokes.vertical.${d.start.vertical}`), horizontal: t(`strokes.horizontal.${d.start.horizontal}`) })];
+    const parts = [
+      t("strokes.start", {
+        vertical: t(`strokes.vertical.${d.start.vertical}`),
+        horizontal: t(`strokes.horizontal.${d.start.horizontal}`),
+      }),
+    ];
     if (d.before.length) parts.push(t("strokes.moves", { list: list(d.before) }));
     if (d.loop) parts.push(t("strokes.loop", { turn: t(`strokes.turn.${d.loop}`) }));
     if (d.after.length) parts.push(t("strokes.moves", { list: list(d.after) }));

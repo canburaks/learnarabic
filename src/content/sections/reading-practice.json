@@ -2,7 +2,149 @@
   "id": "reading-practice",
   "lessons": [
     {
+      "id": "words-you-already-know",
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "wl1",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "i-mall",
+              "i-bus",
+              "i-supermarket",
+              "i-cafe",
+              "i-gym",
+              "i-salon",
+              "i-metro",
+              "i-cinema"
+            ]
+          }
+        },
+        {
+          "id": "anatomy",
+          "type": "word-anatomy",
+          "params": {
+            "wordIds": [
+              "i-pizza",
+              "i-burger",
+              "i-villa"
+            ]
+          }
+        },
+        {
+          "id": "sounds",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "build",
+          "type": "activity",
+          "params": {
+            "activity": "word-builder",
+            "params": {
+              "wordIds": [
+                "i-mall",
+                "i-bus",
+                "i-gym",
+                "i-cafe",
+                "i-cake",
+                "i-metro"
+              ],
+              "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "wl2",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "i-burger",
+              "i-pizza",
+              "i-chocolate",
+              "i-cappuccino",
+              "i-latte",
+              "i-sandwich",
+              "i-ice-cream",
+              "i-pasta"
+            ]
+          }
+        },
+        {
+          "id": "wl3",
+          "type": "word-list",
+          "params": {
+            "wordIds": [
+              "i-computer",
+              "i-internet",
+              "i-mobile",
+              "i-telephone",
+              "i-television",
+              "i-camera",
+              "i-radio",
+              "i-email"
+            ]
+          }
+        },
+        {
+          "id": "read-signs",
+          "type": "activity",
+          "params": {
+            "activity": "sign-read",
+            "params": {
+              "wordIds": [
+                "i-mall",
+                "i-bus",
+                "i-supermarket",
+                "i-cafe",
+                "i-gym",
+                "i-salon",
+                "i-metro",
+                "i-cinema",
+                "i-petrol",
+                "i-market",
+                "i-buffet",
+                "i-diesel"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "word",
+              "itemIds": [
+                "i-pizza",
+                "i-burger",
+                "i-chocolate",
+                "i-computer",
+                "i-mobile",
+                "i-sandwich",
+                "i-visa",
+                "i-doctor"
+              ],
+              "rounds": 8
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "turkish-cognates",
+      "audiences": [
+        "tr"
+      ],
       "blocks": [
         {
           "id": "intro",
@@ -74,7 +216,7 @@
           "id": "tr-note",
           "type": "tip",
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
           }
         },
         {
@@ -109,8 +251,7 @@
                 "r-qalam",
                 "r-haqiqa",
                 "r-qahwa",
-                "r-al-qamar",
-                "r-ash-shariqa"
+                "r-al-qamar"
               ],
               "rounds": 6
             }
@@ -141,6 +282,9 @@
     },
     {
       "id": "false-friends",
+      "audiences": [
+        "tr"
+      ],
       "blocks": [
         {
           "id": "intro",
@@ -177,7 +321,7 @@
           "id": "plurals",
           "type": "tip",
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
           }
         },
         {
@@ -224,7 +368,179 @@
       ]
     },
     {
-      "id": "abu-dhabi-signs",
+      "id": "english-from-arabic",
+      "audiences": [
+        "en"
+      ],
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "merge",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "ra1",
+          "type": "activity",
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "en-coffee",
+                "en-carat",
+                "en-cotton",
+                "en-alkali",
+                "en-sumac",
+                "en-kohl",
+                "en-kebab",
+                "en-kismet",
+                "en-sofa",
+                "en-cipher",
+                "en-sugar",
+                "en-sultan"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "cites",
+          "type": "tip",
+          "params": {
+            "variant": "info"
+          }
+        },
+        {
+          "id": "ra2",
+          "type": "activity",
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "en-henna",
+                "en-alcohol",
+                "en-harem",
+                "en-hummus",
+                "en-hegira",
+                "en-gazelle",
+                "en-ghoul",
+                "en-algebra",
+                "en-arab",
+                "en-amber",
+                "en-eid"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "ra3",
+          "type": "activity",
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "en-tariff",
+                "en-mattress",
+                "en-talc",
+                "en-tahini",
+                "en-carat-t",
+                "en-dinar",
+                "en-dirham",
+                "en-ramadan",
+                "en-magazine",
+                "en-gazelle-z"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "loan",
+              "itemIds": [
+                "en-coffee",
+                "en-sofa",
+                "en-sugar",
+                "en-henna",
+                "en-dirham",
+                "en-ramadan",
+                "en-algebra",
+                "en-gazelle"
+              ],
+              "rounds": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "words-that-drifted",
+      "audiences": [
+        "en"
+      ],
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "params": {}
+        },
+        {
+          "id": "ff1",
+          "type": "activity",
+          "params": {
+            "activity": "false-friend",
+            "params": {
+              "friendIds": [
+                "en-safari",
+                "en-magazine",
+                "en-admiral",
+                "en-alcohol",
+                "en-tariff"
+              ],
+              "rounds": 5
+            }
+          }
+        },
+        {
+          "id": "habit",
+          "type": "tip",
+          "params": {
+            "variant": "warning"
+          }
+        },
+        {
+          "id": "listen",
+          "type": "activity",
+          "params": {
+            "activity": "listen-pick",
+            "params": {
+              "itemKind": "false-friend",
+              "itemIds": [
+                "en-safari",
+                "en-magazine",
+                "en-admiral",
+                "en-alcohol",
+                "en-tariff"
+              ],
+              "rounds": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "street-signs",
       "blocks": [
         {
           "id": "intro",
@@ -259,10 +575,10 @@
           }
         },
         {
-          "id": "uae",
+          "id": "everyday",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {
@@ -401,8 +717,8 @@
           "type": "word-list",
           "params": {
             "wordIds": [
-              "r-abu-dhabi",
-              "r-dubay",
+              "r-madina",
+              "r-saydaliyya",
               "r-funduq",
               "r-maktab",
               "r-suq",
@@ -416,7 +732,7 @@
           "id": "join",
           "type": "joining-demo",
           "params": {
-            "wordId": "r-abu-dhabi"
+            "wordId": "r-madina"
           }
         },
         {
@@ -424,17 +740,17 @@
           "type": "word-anatomy",
           "params": {
             "wordIds": [
-              "r-abu-dhabi",
+              "r-madina",
               "r-kurnish",
               "r-funduq"
             ]
           }
         },
         {
-          "id": "uae",
+          "id": "everyday",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {
@@ -445,8 +761,8 @@
             "params": {
               "itemKind": "word",
               "itemIds": [
-                "r-abu-dhabi",
-                "r-dubay",
+                "r-madina",
+                "r-saydaliyya",
                 "r-funduq",
                 "r-maktab",
                 "r-suq",
@@ -481,8 +797,8 @@
             "activity": "position-predict",
             "params": {
               "wordIds": [
-                "r-abu-dhabi",
-                "r-dubay",
+                "r-madina",
+                "r-saydaliyya",
                 "r-kurnish",
                 "r-markaz",
                 "r-mathaf",
@@ -534,8 +850,8 @@
             "activity": "sign-read",
             "params": {
               "wordIds": [
-                "r-abu-dhabi",
-                "r-dubay",
+                "r-mustashfa",
+                "r-saydaliyya",
                 "r-funduq",
                 "r-kurnish",
                 "r-bank",
@@ -591,10 +907,10 @@
           }
         },
         {
-          "id": "uae",
+          "id": "everyday",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {

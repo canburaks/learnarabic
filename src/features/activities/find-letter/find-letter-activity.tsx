@@ -27,10 +27,14 @@ export function FindLetterActivity({ params, activityKey, onComplete }: Activity
       session={session}
       feedback={
         <div className="flex flex-col gap-2">
-          <span className="text-muted-foreground text-sm">
+          <span className="text-sm text-muted-foreground">
             {t("findLetter.reveal", { letter: t(`letters:${q.letter.id}.name`), count: q.targetIndexes.length })}
           </span>
-          <FindLetterFeedback question={q} wrongIndexes={session.selectedAnswer} isCorrect={session.lastAnswerCorrect === true} />
+          <FindLetterFeedback
+            question={q}
+            wrongIndexes={session.selectedAnswer}
+            isCorrect={session.lastAnswerCorrect === true}
+          />
         </div>
       }
     >

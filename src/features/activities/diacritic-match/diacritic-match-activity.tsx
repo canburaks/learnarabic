@@ -32,10 +32,10 @@ export function DiacriticMatchActivity({ params, activityKey, onComplete }: Acti
       session={session}
       feedback={
         <div className="flex flex-col gap-2">
-          <span className="text-muted-foreground flex flex-wrap items-center gap-x-2 text-sm">
+          <span className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">
             <ArabicText text={q.target.text} size="base" />
             <span>=</span>
-            <span className="text-foreground font-semibold">{q.target.sound}</span>
+            <span className="font-semibold text-foreground">{q.target.sound}</span>
             <span>({t(`diacritics:${q.target.diacritic.id}.name`)})</span>
           </span>
           <DiacriticRule target={q.target} chosen={q.choices.find((c) => c.id === session.selectedAnswer)} />

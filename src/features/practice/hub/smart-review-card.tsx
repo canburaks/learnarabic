@@ -19,14 +19,14 @@ export function SmartReviewCard({ weakCount, onStart }: SmartReviewCardProps) {
       initial={{ opacity: 0, y: 12 }}
       animate={{ opacity: 1, y: 0 }}
       transition={Spring.gentle}
-      className="bg-primary text-primary-foreground bg-pattern-mashrabiya relative flex flex-col gap-4 overflow-hidden rounded-3xl p-6 sm:flex-row sm:items-center sm:p-8"
+      className="bg-pattern-mashrabiya relative flex flex-col gap-4 overflow-hidden rounded-3xl bg-primary p-6 text-primary-foreground sm:flex-row sm:items-center sm:p-8"
     >
-      <span className="bg-primary-foreground/15 grid size-14 shrink-0 place-items-center rounded-2xl">
+      <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-primary-foreground/15">
         <SparklesIcon className="size-7" />
       </span>
       <div className="flex flex-1 flex-col gap-1">
         <h2 className="text-xl font-bold">{t("smartReview.title")}</h2>
-        <p className="text-primary-foreground/80 text-sm">
+        <p className="text-sm text-primary-foreground/80">
           {isReady ? t("smartReview.description", { count: weakCount }) : t("smartReview.locked")}
         </p>
       </div>

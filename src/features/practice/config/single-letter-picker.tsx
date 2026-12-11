@@ -30,7 +30,7 @@ export function SingleLetterPicker({ letterId, onChange, disabledIds }: SingleLe
           value={l.id}
           disabled={disabledIds?.has(l.id)}
           aria-label={t(`letters:${l.id}.name`)}
-          className="data-[state=on]:bg-primary data-[state=on]:text-primary-foreground min-h-12 min-w-12 px-3"
+          className="min-h-12 min-w-12 px-3 data-[state=on]:bg-primary data-[state=on]:text-primary-foreground"
         >
           <ArabicText text={l.char} size="base" />
         </ToggleGroupItem>

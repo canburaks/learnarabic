@@ -2,12 +2,12 @@
   "brand": {
     "name": "Harf Harf",
     "glyph": "ح",
-    "tagline": "Arabic script for Turkish speakers"
+    "tagline": "Arabic script for English speakers"
   },
   "meta": {
     "defaultTitle": "Harf Harf · Learn the Arabic letters",
     "titleTemplate": "{{title}} · Harf Harf",
-    "defaultDescription": "Learn the Arabic letters, their four forms and reading through interactive lessons. Built for people moving to Abu Dhabi."
+    "defaultDescription": "Learn the Arabic letters, their four forms and reading through interactive lessons."
   },
   "nav": {
     "label": "Main menu",
@@ -53,9 +53,7 @@
   },
   "actions": {
     "listen": "Listen",
-    "replay": "Replay",
-    "close": "Close",
-    "showMore": "Show more"
+    "replay": "Replay"
   },
   "settings": {
     "open": "Settings",
@@ -91,9 +89,14 @@
     "reset": "Reset to defaults"
   },
   "footer": {
-    "note": "An Arabic-script course designed for Turkish-speaking learners.",
+    "note": "An Arabic-script course designed for English-speaking learners.",
     "fonts": "Typefaces: Amiri & Noto Naskh Arabic (SIL OFL)",
-    "credit": "Crafted with ❤️ by Can Burak Sofyalıoğlu"
+    "credit": "Crafted with ❤️ by Can Burak Sofyalıoğlu",
+    "social": {
+      "label": "Social links",
+      "x": "Follow on X",
+      "github": "Source code on GitHub"
+    }
   },
   "notFound": {
     "glyph": "؟",

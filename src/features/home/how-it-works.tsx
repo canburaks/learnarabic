@@ -21,11 +21,11 @@ export function HowItWorks() {
           <motion.li
             key={key}
             variants={{ hidden: { opacity: 0, y: 16 }, visible: { opacity: 1, y: 0 } }}
-            className="bg-card flex flex-col gap-3 rounded-3xl border p-6"
+            className="flex flex-col gap-3 rounded-3xl border bg-card p-6"
           >
-            <span className="text-primary text-sm font-bold tabular-nums">{String(i + 1).padStart(2, "0")}</span>
+            <span className="text-sm font-bold text-primary tabular-nums">{String(i + 1).padStart(2, "0")}</span>
             <h3 className="text-lg font-semibold">{t(`how.steps.${key}.title`)}</h3>
-            <p className="text-muted-foreground text-sm leading-relaxed">{t(`how.steps.${key}.body`)}</p>
+            <p className="text-sm leading-relaxed text-muted-foreground">{t(`how.steps.${key}.body`)}</p>
           </motion.li>
         ))}
       </motion.ol>

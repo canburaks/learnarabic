@@ -1,25 +1,14 @@
 import { useTranslation } from "next-i18next/pages";
 import { SlidersHorizontalIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import {
-  Sheet,
-  SheetContent,
-  SheetDescription,
-  SheetHeader,
-  SheetTitle,
-  SheetTrigger,
-} from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Switch } from "@/components/ui/switch";
 import { Slider } from "@/components/ui/slider";
 import { Separator } from "@/components/ui/separator";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { Namespace } from "@/config/i18n";
 import { ArabicFontScale } from "@/config/learning";
-import {
-  ArabicFont,
-  type BooleanSettingKey,
-  useSettingsStore,
-} from "@/stores/settings-store";
+import { ArabicFont, type BooleanSettingKey, useSettingsStore } from "@/stores/settings-store";
 import { ArabicText } from "@/components/arabic/arabic-text";
 
 const BOOLEAN_SETTINGS: readonly BooleanSettingKey[] = [
@@ -52,7 +41,7 @@ export function SettingsSheet() {
             <label key={key} className="flex items-start justify-between gap-4">
               <span className="flex flex-col gap-0.5">
                 <span className="text-sm font-medium">{t(`settings.${key}.label`)}</span>
-                <span className="text-muted-foreground text-xs">{t(`settings.${key}.hint`)}</span>
+                <span className="text-xs text-muted-foreground">{t(`settings.${key}.hint`)}</span>
               </span>
               <Switch checked={settings[key]} onCheckedChange={() => settings.toggle(key)} />
             </label>
@@ -82,7 +71,7 @@ export function SettingsSheet() {
               value={[settings.arabicFontScale]}
               onValueChange={([v]) => settings.setSetting("arabicFontScale", v)}
             />
-            <div className="bg-muted/50 rounded-lg p-4 text-center">
+            <div className="rounded-lg bg-muted/50 p-4 text-center">
               <ArabicText text={t(SAMPLE_KEY)} size="lg" respectHarakatSetting />
             </div>
           </div>

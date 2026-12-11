@@ -13,7 +13,7 @@ const rank = (voice: SpeechSynthesisVoice) => {
 const arabicVoices = (voices: SpeechSynthesisVoice[]) =>
   voices.filter((v) => Number.isFinite(rank(v))).sort((a, b) => rank(a) - rank(b));
 
-const pickRandom = <T,>(items: readonly T[]): T => items[Math.floor(Math.random() * items.length)];
+const pickRandom = <T>(items: readonly T[]): T => items[Math.floor(Math.random() * items.length)];
 
 export interface PlayOptions {
   /**
@@ -43,7 +43,10 @@ export const useAudio = () => {
   }, []);
 
   const canSpeak = isSoundEnabled && voices.length > 0;
-  const canPlay = useCallback((text: string) => isSoundEnabled && (getClips(text).length > 0 || voices.length > 0), [isSoundEnabled, voices]);
+  const canPlay = useCallback(
+    (text: string) => isSoundEnabled && (getClips(text).length > 0 || voices.length > 0),
+    [isSoundEnabled, voices],
+  );
   /** Distinct speakers available for this text (clips if any, else synthetic voices). */
   const speakerCount = useCallback((text: string) => getClips(text).length || voices.length, [voices]);
 

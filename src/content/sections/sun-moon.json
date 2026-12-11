@@ -22,8 +22,11 @@
         {
           "id": "tr-note",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
           }
         },
         {
@@ -43,6 +46,16 @@
               "r-al-kitab",
               "r-as-suq"
             ]
+          }
+        },
+        {
+          "id": "signs-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "everyday"
           }
         },
         {
@@ -150,8 +163,21 @@
         {
           "id": "tr-note",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "assim-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -165,7 +191,6 @@
                 "r-ash-shams",
                 "r-ash-shari",
                 "r-ash-shay",
-                "r-ash-shariqa",
                 "r-shukr",
                 "r-shair",
                 "r-shaykh",
@@ -387,17 +412,17 @@
           "type": "word-list",
           "params": {
             "wordIds": [
-              "r-ash-shariqa",
+              "r-ash-shay",
               "r-al-ain",
-              "r-al-emarat"
+              "r-al-ard"
             ]
           }
         },
         {
-          "id": "uae",
+          "id": "everyday",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {
@@ -437,12 +462,12 @@
             "params": {
               "itemKind": "word",
               "itemIds": [
-                "r-ash-shariqa",
-                "r-al-ain",
-                "r-al-emarat",
                 "r-ash-shay",
+                "r-al-ain",
+                "r-al-ard",
                 "r-al-halib",
-                "r-az-zayt"
+                "r-az-zayt",
+                "r-ash-shams"
               ],
               "rounds": 6
             }

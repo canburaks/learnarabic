@@ -35,7 +35,13 @@ const decoyLetters = (targetLetters: Letter[], count: number): Letter[] => {
   const confusable = new Set(targetLetters.flatMap((l) => getConfusableLetters(l).map((c) => c.id)));
   const pool = getCoreLetters().filter((l) => !used.has(l.id));
   const similar = pool.filter((l) => confusable.has(l.id));
-  return [...sample(similar, count), ...sample(pool.filter((l) => !confusable.has(l.id)), count)].slice(0, count);
+  return [
+    ...sample(similar, count),
+    ...sample(
+      pool.filter((l) => !confusable.has(l.id)),
+      count,
+    ),
+  ].slice(0, count);
 };
 
 const shuffleAwayFromOrder = (tiles: BuilderTile[], target: string[]): BuilderTile[] => {
@@ -54,7 +60,10 @@ export const generateWordBuilder = (
   const level = resolveDifficulty(difficulty);
   const candidates = getWords(wordIds)
     .map((word) => ({ word, units: analyzeLetters(word.ar).filter((u) => u.letter) }))
-    .filter(({ units }) => units.length >= ActivityConfig.minBuilderLetters && units.length <= ActivityConfig.maxBuilderLetters);
+    .filter(
+      ({ units }) =>
+        units.length >= ActivityConfig.minBuilderLetters && units.length <= ActivityConfig.maxBuilderLetters,
+    );
 
   return pickSequence(
     candidates,

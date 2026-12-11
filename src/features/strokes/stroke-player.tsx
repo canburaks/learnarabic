@@ -17,7 +17,14 @@ import { Handedness, useSettingsStore } from "@/stores/settings-store";
 import { useHydrated } from "@/hooks/use-hydrated";
 import { useGlyphOutline } from "@/features/glyph/use-glyph-outline";
 import { DrawingConfig, PlaybackConfig } from "@/features/strokes/stroke-config";
-import { buildTimeline, PenPhase, penStateAt, prepareStrokes, strokeAt, strokeStartTime } from "@/features/strokes/stroke-timeline";
+import {
+  buildTimeline,
+  PenPhase,
+  penStateAt,
+  prepareStrokes,
+  strokeAt,
+  strokeStartTime,
+} from "@/features/strokes/stroke-timeline";
 import { useStrokePlayback } from "@/features/strokes/use-stroke-playback";
 import { useStrokeText } from "@/features/strokes/use-stroke-text";
 import { StrokePen } from "@/features/strokes/stroke-pen";
@@ -44,14 +51,21 @@ export interface StrokePlayerProps {
 const SELECTED_CLASS = "data-[state=on]:border-primary data-[state=on]:bg-primary/15 data-[state=on]:text-foreground";
 
 /** Whether a letter form has authored stroke data. */
-export const hasStrokes = (letter: Letter, position: LetterPosition): boolean => Boolean(getLetterStrokes(letter.id, position));
+export const hasStrokes = (letter: Letter, position: LetterPosition): boolean =>
+  Boolean(getLetterStrokes(letter.id, position));
 
 /**
  * Animated handwriting: a pen draws each stroke of the letter in its typical
  * order, lifts between strokes (rises, shadow separates, travels without ink)
  * and lands on the next numbered start point.
  */
-export function StrokePlayer({ letter, position, variant = StrokePlayerVariant.Compact, size = "16rem", className }: StrokePlayerProps) {
+export function StrokePlayer({
+  letter,
+  position,
+  variant = StrokePlayerVariant.Compact,
+  size = "16rem",
+  className,
+}: StrokePlayerProps) {
   const { t } = useTranslation([Namespace.Alphabet, Namespace.Common]);
   const markerId = useId();
   const isHydrated = useHydrated();
@@ -113,7 +127,8 @@ export function StrokePlayer({ letter, position, variant = StrokePlayerVariant.C
     playback.play();
   };
 
-  const phaseText = isStatic || (!isPlaying && time === 0) ? null : t(`alphabet:strokes.phase.${isDone ? PenPhase.Leave : pen.phase}`);
+  const phaseText =
+    isStatic || (!isPlaying && time === 0) ? null : t(`alphabet:strokes.phase.${isDone ? PenPhase.Leave : pen.phase}`);
 
   return (
     <div className={cn("flex flex-col gap-3", className)}>
@@ -125,7 +140,15 @@ export function StrokePlayer({ letter, position, variant = StrokePlayerVariant.C
           className={cn("w-full overflow-visible", colorClass)}
         >
           <defs>
-            <marker id={markerId} viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto">
+            <marker
+              id={markerId}
+              viewBox="0 0 10 10"
+              refX="6"
+              refY="5"
+              markerWidth="3.2"
+              markerHeight="3.2"
+              orient="auto"
+            >
               <path d="M0,0 L10,5 L0,10 z" className="fill-foreground/70" />
             </marker>
           </defs>
@@ -200,13 +223,29 @@ export function StrokePlayer({ letter, position, variant = StrokePlayerVariant.C
             return (
               <g key={`start-${i}`} aria-hidden>
                 <circle cx={x} cy={y} r={r} className={isActive ? "fill-primary" : "fill-foreground/75"} />
-                <text x={x} y={y} dy="0.35em" textAnchor="middle" fontSize={r * 1.25} fontWeight={700} className="fill-background">
+                <text
+                  x={x}
+                  y={y}
+                  dy="0.35em"
+                  textAnchor="middle"
+                  fontSize={r * 1.25}
+                  fontWeight={700}
+                  className="fill-background"
+                >
                   {i + 1}
                 </text>
               </g>
             );
           })}
-          {!isStatic && isHydrated && <StrokePen x={pen.x} y={pen.y} height={pen.height} angle={angle} opacity={isDone ? 0 : pen.phase === PenPhase.Leave ? 1 - pen.height : 1} />}
+          {!isStatic && isHydrated && (
+            <StrokePen
+              x={pen.x}
+              y={pen.y}
+              height={pen.height}
+              angle={angle}
+              opacity={isDone ? 0 : pen.phase === PenPhase.Leave ? 1 - pen.height : 1}
+            />
+          )}
         </svg>
         {!isFull && (
           <Button
@@ -225,14 +264,32 @@ export function StrokePlayer({ letter, position, variant = StrokePlayerVariant.C
       {isFull && (
         <>
           <div className="flex flex-wrap items-center gap-2">
-            <Button type="button" size="sm" onClick={togglePlay} aria-label={isPlaying ? t("alphabet:strokes.pause") : t("alphabet:strokes.play")}>
+            <Button
+              type="button"
+              size="sm"
+              onClick={togglePlay}
+              aria-label={isPlaying ? t("alphabet:strokes.pause") : t("alphabet:strokes.play")}
+            >
               {isPlaying ? <PauseIcon /> : <PlayIcon />}
               {isPlaying ? t("alphabet:strokes.pause") : t("alphabet:strokes.play")}
             </Button>
-            <Button type="button" size="icon-sm" variant="outline" onClick={restart} aria-label={t("alphabet:strokes.restart")}>
+            <Button
+              type="button"
+              size="icon-sm"
+              variant="outline"
+              onClick={restart}
+              aria-label={t("alphabet:strokes.restart")}
+            >
               <RotateCcwIcon />
             </Button>
-            <Button type="button" size="icon-sm" variant="outline" onClick={() => seekStroke(current - 1)} disabled={current <= 0} aria-label={t("alphabet:strokes.prevStroke")}>
+            <Button
+              type="button"
+              size="icon-sm"
+              variant="outline"
+              onClick={() => seekStroke(current - 1)}
+              disabled={current <= 0}
+              aria-label={t("alphabet:strokes.prevStroke")}
+            >
               <SkipBackIcon />
             </Button>
             <Button
@@ -240,7 +297,11 @@ export function StrokePlayer({ letter, position, variant = StrokePlayerVariant.C
               size="icon-sm"
               variant="outline"
               onClick={() => seekStroke(isOverview && (!isStatic || staticStep === null) ? 0 : current + 1)}
-              disabled={isStatic ? staticStep !== null && staticStep >= strokes.length - 1 : !isOverview && current >= strokes.length - 1}
+              disabled={
+                isStatic
+                  ? staticStep !== null && staticStep >= strokes.length - 1
+                  : !isOverview && current >= strokes.length - 1
+              }
               aria-label={t("alphabet:strokes.nextStroke")}
             >
               <SkipForwardIcon />
@@ -275,7 +336,7 @@ export function StrokePlayer({ letter, position, variant = StrokePlayerVariant.C
               aria-label={t("alphabet:strokes.scrub")}
             />
           )}
-          <div className="text-muted-foreground flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted-foreground">
             <ToggleGroup
               type="single"
               variant="outline"
@@ -300,10 +361,17 @@ export function StrokePlayer({ letter, position, variant = StrokePlayerVariant.C
           <p className="text-sm font-medium">{isStatic ? t("alphabet:strokes.reducedMotion") : phaseText}</p>
           {/* Screen readers hear each stroke once, not every pen phase. */}
           <p className="sr-only" aria-live="polite">
-            {(isStatic ? staticStep === null : isOverview) ? "" : t("alphabet:strokes.stepAnnounce", { n: current + 1, total: strokes.length, text: texts[current] })}
+            {(isStatic ? staticStep === null : isOverview)
+              ? ""
+              : t("alphabet:strokes.stepAnnounce", { n: current + 1, total: strokes.length, text: texts[current] })}
           </p>
-          <StrokeSteps texts={texts} kinds={strokes.map((s) => s.stroke.kind)} current={(isStatic ? staticStep === null : isOverview) ? -1 : current} onSelect={seekStroke} />
-          <p className="text-muted-foreground text-xs text-balance">
+          <StrokeSteps
+            texts={texts}
+            kinds={strokes.map((s) => s.stroke.kind)}
+            current={(isStatic ? staticStep === null : isOverview) ? -1 : current}
+            onSelect={seekStroke}
+          />
+          <p className="text-xs text-balance text-muted-foreground">
             {t("alphabet:strokes.honesty")} {t(`alphabet:strokes.source.${data.source}`)}
           </p>
         </>

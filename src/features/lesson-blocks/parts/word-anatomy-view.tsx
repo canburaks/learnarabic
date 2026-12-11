@@ -35,15 +35,23 @@ export function WordAnatomyView({ word }: { word: WordEntry }) {
   const clusters = toRenderClusters(analyzeText(source));
 
   return (
-    <div className="bg-card flex flex-col gap-4 rounded-3xl border p-4 sm:p-6">
+    <div className="flex flex-col gap-4 rounded-3xl border bg-card p-4 sm:p-6">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="flex flex-col gap-0.5">
           {meaning && <span className="text-lg font-semibold">{meaning}</span>}
-          {shouldShowTransliteration && translit && <span className="text-muted-foreground text-sm italic">{translit}</span>}
+          {shouldShowTransliteration && translit && (
+            <span className="text-sm text-muted-foreground italic">{translit}</span>
+          )}
         </div>
         <div className="flex items-center gap-1">
           <SpeakButton text={word.voweled} />
-          <Button type="button" variant="outline" size="sm" aria-pressed={isExploded} onClick={() => setIsExploded((v) => !v)}>
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            aria-pressed={isExploded}
+            onClick={() => setIsExploded((v) => !v)}
+          >
             {isExploded ? <ShrinkIcon /> : <ExpandIcon />}
             {isExploded ? t("anatomy.join") : t("anatomy.explode")}
           </Button>
@@ -63,10 +71,18 @@ export function WordAnatomyView({ word }: { word: WordEntry }) {
           const position = clusterPosition(cluster);
           const label = letter ? nameOf(letter) : first.base;
           return (
-            <motion.div key={first.index} layout="position" transition={Spring.gentle} className="flex flex-col items-center">
+            <motion.div
+              key={first.index}
+              layout="position"
+              transition={Spring.gentle}
+              className="flex flex-col items-center"
+            >
               <Tooltip>
                 <TooltipTrigger asChild>
-                  <button type="button" className="focus-visible:ring-ring/50 rounded-lg outline-none focus-visible:ring-4">
+                  <button
+                    type="button"
+                    className="rounded-lg outline-none focus-visible:ring-4 focus-visible:ring-ring/50"
+                  >
                     <ArabicText
                       text={renderCluster(cluster)}
                       size="xl"
@@ -74,7 +90,9 @@ export function WordAnatomyView({ word }: { word: WordEntry }) {
                     />
                   </button>
                 </TooltipTrigger>
-                <TooltipContent>{t("anatomy.letterPosition", { name: label, position: t(`common:positions.${position}`) })}</TooltipContent>
+                <TooltipContent>
+                  {t("anatomy.letterPosition", { name: label, position: t(`common:positions.${position}`) })}
+                </TooltipContent>
               </Tooltip>
               <AnimatePresence initial={false}>
                 {isExploded && (

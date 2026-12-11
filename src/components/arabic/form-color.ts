@@ -1,7 +1,7 @@
 import type { LetterPosition } from "@/types/content";
 import { LetterPosition as Pos } from "@/types/content";
 
-/** Positional-form colour code (DESIGN.md → "Form colour code"). */
+/** Positional-form colour code (docs/DESIGN.md → "Form colour code"). */
 export const FORM_TEXT_CLASS: Record<LetterPosition, string> = {
   [Pos.Isolated]: "text-form-isolated",
   [Pos.Initial]: "text-form-initial",

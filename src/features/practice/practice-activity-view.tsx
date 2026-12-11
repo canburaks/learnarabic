@@ -12,13 +12,15 @@ import { buildPracticeSpec } from "@/features/practice/lib/build-spec";
 import { createDefaultSelection } from "@/features/practice/lib/default-selection";
 import { PracticeConfigPanel } from "@/features/practice/config/practice-config-panel";
 import { ActivityRunner } from "@/features/practice/runner/activity-runner";
+import { useAudience } from "@/hooks/use-audience";
 
 /** Configuration panel → running activity for one practice type. */
 export function PracticeActivityView({ type }: { type: ActivityType }) {
   const { t } = useTranslation([Namespace.Practice, Namespace.Activities]);
   const [selection, setSelection] = useState(createDefaultSelection);
+  const audience = useAudience();
   const [runId, setRunId] = useState<number | null>(null);
-  const spec = useMemo(() => buildPracticeSpec(type, selection), [type, selection]);
+  const spec = useMemo(() => buildPracticeSpec(type, selection, audience), [type, selection, audience]);
   // The run keeps its own snapshot so tweaking the panel never alters a running session.
   const [runSpec, setRunSpec] = useState(spec);
   const isRunning = runId !== null && runSpec !== null;
@@ -30,7 +32,10 @@ export function PracticeActivityView({ type }: { type: ActivityType }) {
 
   return (
     <div className="flex flex-col gap-6">
-      <Link href={Routes.practice()} className="text-muted-foreground hover:text-foreground inline-flex items-center gap-1.5 self-start text-sm">
+      <Link
+        href={Routes.practice()}
+        className="inline-flex items-center gap-1.5 self-start text-sm text-muted-foreground hover:text-foreground"
+      >
         <ArrowLeftIcon className="size-4" />
         {t("practice:page.title")}
       </Link>
@@ -47,7 +52,13 @@ export function PracticeActivityView({ type }: { type: ActivityType }) {
           <ActivityRunner key={runId} spec={runSpec} activityKey={practiceActivityKey(type)} />
         </div>
       ) : (
-        <PracticeConfigPanel type={type} selection={selection} onChange={setSelection} isStartable={spec !== null} onStart={start} />
+        <PracticeConfigPanel
+          type={type}
+          selection={selection}
+          onChange={setSelection}
+          isStartable={spec !== null}
+          onStart={start}
+        />
       )}
     </div>
   );

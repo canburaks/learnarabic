@@ -1,6 +1,6 @@
 {
   "hero": {
-    "eyebrow": "Getting ready for Abu Dhabi",
+    "eyebrow": "Arabic, letter by letter",
     "title": "Learn the Arabic letters in all four forms, step by step.",
     "subtitle": "Every letter changes shape depending on where it sits in a word. Here you see each form colour-coded, spot it inside real words, learn to hear it apart and write it yourself. Everything you learn comes back just as you would start to forget it.",
     "ctaSecondary": "Explore the alphabet",
@@ -16,11 +16,11 @@
     "steps": {
       "see": {
         "title": "Learn",
-        "body": "Each lesson brings a few new letters or one rule: the four forms colour-coded, look-alikes side by side, and words you already know from Turkish."
+        "body": "Each lesson brings a few new letters or one rule: the four forms colour-coded, look-alikes side by side, and English words you already know that came from Arabic."
       },
       "compare": {
         "title": "Tell apart and write",
-        "body": "First recognise, then write from memory. Hear the letters Turkish merged into one sound (س/ص, ت/ط, ه/ح/خ); when you miss, you see exactly what was different."
+        "body": "First recognise, then write from memory. Hear the letters English merges into one sound (س/ص, ت/ط, ه/ح/خ); when you miss, you see exactly what was different."
       },
       "practice": {
         "title": "Review",

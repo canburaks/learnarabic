@@ -61,7 +61,7 @@ export function FindLetterQuestionView({ question, isAnswering, onSubmit }: Find
   return (
     <div className="flex flex-col items-center gap-6">
       <div className="flex items-center gap-4">
-        <div className="bg-muted/60 grid size-16 place-items-center rounded-2xl">
+        <div className="grid size-16 place-items-center rounded-2xl bg-muted/60">
           <LetterForm letter={question.letter} position={LetterPosition.Isolated} size="xl" isColored={false} />
         </div>
         <span className="text-lg font-semibold">{t(`letters:${question.letter.id}.name`)}</span>
@@ -75,7 +75,7 @@ export function FindLetterQuestionView({ question, isAnswering, onSubmit }: Find
           clusterClassName={(cluster) => {
             const index = cluster[0].index;
             const isTarget = targets.has(index);
-            if (!isAnswering) return cn("px-0.5", isTarget ? "bg-success/20 rounded-lg" : "opacity-60");
+            if (!isAnswering) return cn("px-0.5", isTarget ? "rounded-lg bg-success/20" : "opacity-60");
             if (found.has(index)) return "bg-success/25 rounded-lg px-0.5";
             if (wrong.has(index)) return "bg-destructive/15 rounded-lg px-0.5";
             return "px-0.5 hover:bg-primary/10";
@@ -95,7 +95,7 @@ export function FindLetterQuestionView({ question, isAnswering, onSubmit }: Find
       </PromptCard>
 
       <div className="flex items-center gap-3">
-        <span className="text-muted-foreground text-sm tabular-nums" aria-live="polite">
+        <span className="text-sm text-muted-foreground tabular-nums" aria-live="polite">
           {t("findLetter.found", { found: found.size, total: targets.size })}
         </span>
         {isAnswering && (

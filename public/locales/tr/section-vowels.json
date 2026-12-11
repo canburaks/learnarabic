@@ -96,7 +96,7 @@
     "sukun-and-shadda": {
       "title": "Cezm ve şedde",
       "summary": "Ünlüsüz harf ve ikiz harf: iki küçük işaret, çok iş.",
-      "goals": "Cezmi görüp heceyi kapatacaksın (قَلْب = kalb).\nŞeddeli harfi iki kez okuyacaksın (مُعَلِّم = muallim).\nدبي gibi harekesiz bir yazıda ikizleşmeyi tahmin edeceksin.",
+      "goals": "Cezmi görüp heceyi kapatacaksın (قَلْب = kalb).\nŞeddeli harfi iki kez okuyacaksın (مُعَلِّم = muallim).\nصيدلية gibi harekesiz bir yazıda ikizleşmeyi tahmin edeceksin.",
       "recap": "Cezm (ْ) \"ünlü yok\", şedde (ّ) \"harf iki kez\" demektir.\nTuzak: şeddede harf iki kere sayılır, ama iki ayrı harf yazılmaz.\nAklında tut: Türkçede \"hakkı\", \"mektep\", \"muallim\" aynı ikilemeyi yapıyor.",
       "blocks": {
         "intro": {
@@ -118,8 +118,8 @@
         "words": {
           "title": "Şeddeli kelimeler"
         },
-        "uae": {
-          "body": "Abu Dabi'de gördüğün tabelada دبي yazar: şedde ve ünlüler yazılmaz, ama \"Dubayy\" diye okunur. Şeddeyi görmesen de bazı kelimelerde ikizleştiğini bilmelisin: sayyâra (araba), hammâm (tuvalet)."
+        "everyday": {
+          "body": "Tabelada genellikle صيدلية yazar: şedde ve ünlüler yazılmaz, ama \"saydaliyye\" diye okunur. Şeddeyi görmesen de bazı kelimelerde ikizleştiğini bilmelisin: seyyâre (araba), hammâm (tuvalet)."
         },
         "match": {
           "title": "Hangi işaret?"
@@ -154,7 +154,7 @@
         "tr-note": {
           "body": "Türkçedeki \"aslen, tamamen, mutlaka, mesela, nihayet\" gibi -en/-an ile biten zarflar Arapçadaki fetha tenvininden gelir: أَصْلًا = aslen, تَمَامًا = tamamen."
         },
-        "uae": {
+        "everyday": {
           "body": "Günlük hayatta en çok duyacağın tenvinli sözler: شُكْرًا, عَفْوًا, مَرْحَبًا, أَهْلًا وَسَهْلًا. Hepsi -an ile biter. Yazıda tenvin işareti çoğu zaman kaybolur, alif kalır: شكرا."
         },
         "phrases": {

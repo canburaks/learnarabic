@@ -1,7 +1,7 @@
 # PLAN.md — Harf Harf build plan
 
 Tick a box (`- [x]`) as soon as its task is finished and verified. Unticked = still missing.
-Every finished task also gets a line in [CHANGELOGS.md](CHANGELOGS.md). Conventions: [AGENTS.md](AGENTS.md).
+Every finished task also gets a line in [CHANGELOG.md](../CHANGELOG.md). Conventions: [AGENTS.md](../AGENTS.md).
 
 ## Curriculum map
 
@@ -13,7 +13,7 @@ Every finished task also gets a line in [CHANGELOGS.md](CHANGELOGS.md). Conventi
 | 4 | Harakat & long vowels (`vowels`) | Agent B | fatha/kasra/damma · long vowels · sukun & shadda · tanwin · reading syllables |
 | 5 | Sun & moon letters (`sun-moon`) | Agent B | the article ال · sun letters · moon letters · practice |
 | 6 | Numbers (`numbers`) | Agent B | digits ٠–٩ · 1–10 words · 11–100 · prices · phones & plates |
-| 7 | Reading practice (`reading-practice`) | Agent B | Turkish cognates · Abu Dhabi signs · places · food & menus |
+| 7 | Reading practice (`reading-practice`) | Agent B | Turkish cognates · street signs · places · food & menus |
 | 8 | Everyday phrases (`survival-phrases`) | Agent B | greetings · courtesy · at work · shopping & taxi · restaurant · emergencies (MSA vs Gulf) |
 
 ## Ownership (parallel agents — never edit paths you do not own)
@@ -45,7 +45,7 @@ Every finished task also gets a line in [CHANGELOGS.md](CHANGELOGS.md). Conventi
 - [x] Activity shell (`useActivitySession`, `ActivityShell`, `ChoiceGrid`, summary) + adaptive/random generators
 - [x] Reference activity `form-identify`; reference blocks `intro`, `tip`
 - [x] Content validator `pnpm validate:content` (locale parity, example-word positions, ids, strip checks)
-- [x] AGENTS.md, PLAN.md, CHANGELOGS.md, DESIGN.md
+- [x] AGENTS.md, PLAN.md, CHANGELOG.md, DESIGN.md
 
 ## Phase 1 — Parallel work
 
@@ -168,12 +168,14 @@ Ownership for this phase (Phase 1 table still applies otherwise):
 - [ ] Check loans + `hiddenIn` against TDK etymology (written from memory; least certain: zeka, tayyare, zarf, kâtip, hilâl, darbe; hatır, cümle, lütuf, yevmiye)
 - [ ] Native review of the Turkish wording in `feedback.json` (new elaborated-feedback strings)
 - [ ] Review unsourced Gulf rows: `marhabtayn`, `mashkur`, `dughri`, `ala-tul`, `bas-ashuf`, `mumkin-tiid`, `mumkin-khasm`, `ma-fi-mushkila`, `shakhbarak`; doubtful false friends `takdim`, `farz`
-- [ ] Recorded native audio (Emirati + MSA) or vendor TTS decision (cost, licence)
-- [ ] Emirati (Abu Dhabi) review of every Gulf row; Holes / Leung et al. checks
-- [ ] Field photo audit of Abu Dhabi signs, menus, price tags
+- [ ] Recorded native audio (Gulf + MSA) or vendor TTS decision (cost, licence)
+- [ ] Native Gulf-speaker review of every Gulf row; Holes / Leung et al. checks
+- [ ] Field photo audit of real signs, menus, price tags
+- [ ] Check every English loan etymology against OED / Etymonline (Agent B could only reach Wiktionary; doubtful: carat, kebab, kismet, dirham, dinar — loans via or from other languages) and common spellings of the international words (برجر/برغر, سندويتش, كابتشينو)
+- [ ] Native English-speaker review of the `en` copy (written by agents)
 - [ ] Teacher review (or recording) of the stroke data: order and direction of every form, especially the `authored` ones (ع head, ص/ض, ف/ق, و, ي loops; joined ه); then set `reviewStatus: "teacher-reviewed"`
 
-## Phase 5 — Handwriting strokes (see reports/Arabic handwriting letter distinctions.md)
+## Phase 5 — Handwriting strokes (see research/reports/Arabic handwriting letter distinctions.md)
 
 - [x] Stroke data contract (`LetterStroke`, `LetterStrokes`, `StrokeKind/Source/Review`) + loader `lib/content/strokes.ts`; validator checks dot counts, path inside the glyph, coverage of every core form
 - [x] Authoring tools `scripts/strokes/` (skeleton + waypoint plans → centrelines, check sheets, narration dump; README)
@@ -185,6 +187,49 @@ Ownership for this phase (Phase 1 table still applies otherwise):
 - [ ] Word-level joining animation (letters linked in one word, dots after the word)
 - [ ] Narration: describe loops entered from a join (medial/final ف ق ع) and teeth "up and back down"
 - [ ] Qalam / broad-nib mode (angle-driven thick-thin) — only after a teacher review
+
+## Phase 7 — Location-neutral content
+
+The course was framed around relocating to Abu Dhabi. All copy is now location-neutral; Gulf
+Arabic stays as the spoken-register example (MSA vs Gulf badges unchanged).
+
+- [x] Remove Abu Dhabi / UAE / Dubai framing from home, meta, footer, curriculum and every section (tr + en)
+- [x] Drop the `uae` word tag; tip variant `uae` → `everyday` ("In everyday life" / "Günlük hayatta")
+- [x] Replace place-name words (أبوظبي, دبي, الشارقة, الإمارات) with general ones (مدينة, صيدلية, الأرض); العين = "the eye; the spring"
+- [x] Lesson `abu-dhabi-signs` → `street-signs` (progress store v3 migrates saved keys)
+- [x] UAE-only facts (emergency numbers, +971, AED, plates, metro) rewritten as general guidance
+
+## Phase 6 — Two audiences: Turkish and English speakers (see LEARNING-STRATEGY P6, CURRICULUM §2.6b)
+
+English text was a translation of the Turkish-speaker course. Each locale now serves its own
+learners; persona for `en`: English speakers (location-neutral since Phase 7).
+
+### Contracts (Coordinator) — done
+- [x] `audiences?: Locale[]` on lessons and blocks; curriculum loaders take a locale; `getStaticPaths` builds only visible lessons
+- [x] Renames: `turkishHint` → `bridgeHint` (letters, diacritics), tip variant `turkish` → `bridge` (label per locale), `Loan.turkish` → `word`, `FalseFriend.turkish` → `lookalike` (+ `lookalikeMeaning`); `audience` on loans and false friends; `soundGroups` per audience; `WordTag.EnglishCognate`
+- [x] Today queue, smart review, practice and progress counts filter loans / false friends / lessons by audience
+- [x] Validator: audience-aware key parity (optional fields may differ), block ⊆ lesson audiences, every lesson has blocks for each of its audiences, bridge activities match their audience
+- [x] Turkish-only content gated `audiences: ["tr"]`: 32 Turkish tips, `turkish-cognates` and `false-friends` lessons, `quiz-loans` blocks
+
+### Agent A — en letters, diacritics, contrasts
+- [x] `en/letters.json`: bridgeHint, sound, articulation, tip for English speakers; hiddenIn = English words of Arabic origin (cited) or removed
+- [x] `en/diacritics.json`, `en/contrasts.json` for English speakers; propose the en minimal-pair selection
+
+### Agent B — English bridges data + reading practice
+- [x] English-in-Arabic word collection (UAE spellings) and its shared lesson (tr + en text)
+- [x] English loans (`audience: "en"`, English sound groups) with cited etymologies; optional meaning-drift set
+- [x] en-only reading-practice lessons (English loans, meaning drift)
+
+### Agent C — en copy for the other seven sections
+- [x] Rewrite `en/section-*.json` for English speakers; add `audiences: ["en"]` bridge tips where English has a real angle
+
+### Agent D — en words, phrases, numbers, UI copy
+- [x] `en/words-*.json` notes, `en/phrases.json`, `en/numbers.json`, activities/feedback/home/common/meta (tagline)
+
+### Integration (Coordinator)
+- [x] Phrases can carry `audiences` and `replyIdByAudience` ("Where are you from?" → Turkey for tr, the UK for en)
+- [x] en `quiz-loans` blocks per letter family from Agent B's loans; en minimal-pair selection
+- [x] Build, both locales in the browser (home, letter page, gated lesson, en reverse-loan, Today with tr progress)
 
 ## Later / ideas (not scheduled)
 

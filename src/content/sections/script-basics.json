@@ -12,8 +12,11 @@
         {
           "id": "tip-turkish",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
           }
         },
         {
@@ -90,8 +93,21 @@
         {
           "id": "turkish-note",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "forms-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -274,8 +290,21 @@
         {
           "id": "tip-turkish",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "dots-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -399,8 +428,11 @@
         {
           "id": "tip-turkish",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
           }
         },
         {
@@ -411,8 +443,21 @@
         {
           "id": "tip-length",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "length-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -432,7 +477,7 @@
           "id": "tip-signs",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {
@@ -523,8 +568,11 @@
         {
           "id": "tip-turkish",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
           }
         },
         {

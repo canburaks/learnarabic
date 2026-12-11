@@ -17,8 +17,8 @@
         "lookalike": {
           "body": "Karıştırma: ٥ (beş) yuvarlak bir daire, ٠ (sıfır) ise sadece bir nokta. ٧ (yedi) bir V, ٨ (sekiz) ters V gibidir."
         },
-        "uae": {
-          "body": "BAE'de her iki sistemi de görürsün: fiyat etiketlerinde çoğunlukla 1 2 3, plaka, resmî belge ve bazı tabelalarda ise ١ ٢ ٣ — çoğu zaman yan yana. İkisini de okumayı öğrenmek günlük hayatta işine yarar."
+        "everyday": {
+          "body": "Arap dünyasında her iki sistemi de görürsün: fiyat etiketlerinde çoğunlukla 1 2 3, plaka, resmî belge ve bazı tabelalarda ise ١ ٢ ٣ — çoğu zaman yan yana. İkisini de okumayı öğrenmek günlük hayatta işine yarar."
         },
         "match": {
           "title": "Rakamları eşleştir"
@@ -31,7 +31,7 @@
     "one-to-ten": {
       "title": "Birden ona",
       "summary": "Sayma sayılarını söyle ve oku: وَاحِد, اِثْنَان, ثَلَاثَة…",
-      "goals": "1–10 arası sayıları söyleyeceksin.\nArapça yazılışı kelime olarak tanıyacaksın.\nSaat ve dirhemde sayıları kullanacaksın.",
+      "goals": "1–10 arası sayıları söyleyeceksin.\nArapça yazılışı kelime olarak tanıyacaksın.\nSaat ve fiyatlarda sayıları kullanacaksın.",
       "recap": "1 wâhid, 2 ithnân, 3 selâse … 10 aşara.\nTuzak: 3–10 arası sayılar ters cinsiyet alır, şimdilik eril biçim yeterli.\nAklında tut: sıfır, sıfr; Türkçeye girmiş.",
       "blocks": {
         "intro": {
@@ -46,7 +46,7 @@
         },
         "two": {
           "title": "Sayılar nerede lazım?",
-          "body": "Saat (ساعة) ve dirhem (درهم) en sık sayı kullandığın yerler."
+          "body": "Saat (ساعة) ve para, en sık sayı kullandığın yerlerdir."
         },
         "match1": {
           "title": "Eşleştir"
@@ -94,14 +94,14 @@
       }
     },
     "prices-and-phones": {
-      "title": "Dirhem ve fiyatlar",
-      "summary": "Dirhem fiyatlarını oku, fiyat sor, indirimi tanı.",
-      "goals": "Dirhem fiyatlarını okuyacaksın.\n\"Bikam?\" (kaç para?) diye soracaksın.\nİndirim ve fiyat etiketlerini tanıyacaksın.",
-      "recap": "AED fiyatlarında sayı soldan sağa okunur, para birimi dirhem.\nTuzak: etiketlerde hem 25 hem ٢٥ görürsün.\nAklında tut: bikam hâza = bu kaç para.",
+      "title": "Fiyatlar ve telefon numaraları",
+      "summary": "Fiyatları oku, fiyat sor, indirimi tanı.",
+      "goals": "Etiketlerdeki fiyatları okuyacaksın.\n\"Bikam?\" (kaç para?) diye soracaksın.\nİndirim ve fiyat etiketlerini tanıyacaksın.",
+      "recap": "Fiyatta sayı soldan sağa okunur, ardından para birimi gelir.\nTuzak: etiketlerde hem 25 hem ٢٥ görürsün.\nAklında tut: bikam hâza = bu kaç para.",
       "blocks": {
         "intro": {
           "title": "Fiyat etiketini oku",
-          "body": "BAE'nin para birimi درهم (dirhem) ve kısaltması AED'dir; küçük birimi فلس (fils), 100 fils = 1 dirhem. Etiketlerde \"٢٥ درهم\" ya da \"AED 25\" görürsün. Bu derste fiyatları okuyup sormayı öğrenirsin."
+          "body": "Arapça etiketlerde geçen para birimleri arasında درهم (dirhem), ريال (riyal), دينار (dinar) ve جنيه (cüneyh, lira) vardır. Etikette \"٢٥ درهم\" ya da para biriminin Latin kısaltmasının yanında \"25\" görürsün. Bu derste fiyatları okuyup sormayı öğrenirsin."
         },
         "dirham": {
           "title": "Para ve indirim"
@@ -123,8 +123,8 @@
     "phones-and-plates": {
       "title": "Telefon numaraları ve plakalar",
       "summary": "Rakam rakam okunan numaralar: telefon, plaka ve acil numaralar.",
-      "goals": "Telefon numarasını rakam rakam okuyacaksın.\nPlakadaki Doğu rakamlarını tanıyacaksın.\n999, 998 ve 997'yi hemen tanıyacaksın.",
-      "recap": "Telefon ve plaka sayı gibi değil, rakam rakam okunur.\nTuzak: +971 ve 05x ile başlayan numaraları karıştırma.\nAklında tut: ٩٩٩ polis, ٩٩٨ ambulans, ٩٩٧ itfaiye.",
+      "goals": "Telefon numarasını rakam rakam okuyacaksın.\nPlakadaki Doğu rakamlarını tanıyacaksın.\nDoğu rakamlarıyla yazılmış üç haneli numaraları bir bakışta tanıyacaksın.",
+      "recap": "Telefon ve plaka sayı gibi değil, rakam rakam okunur.\nTuzak: aynı numara Doğu (٠٥٠) ve Batı (050) rakamlarıyla yazılabilir.\nAklında tut: ٩٩٩'u dokuz-dokuz-dokuz diye oku, dokuz yüz doksan dokuz diye değil.",
       "blocks": {
         "intro": {
           "title": "Sayı değil, rakam dizisi",
@@ -134,10 +134,10 @@
           "title": "Sıfırdan dokuza tekrar"
         },
         "phones": {
-          "body": "BAE telefon numaraları +971 ile başlar; cep numaraları 05x ile (050, 052, 054, 055, 056). Acil numaralar: polis ٩٩٩, ambulans ٩٩٨, itfaiye ٩٩٧. Bu üç sayıyı ezberle."
+          "body": "Telefon numaraları rakam rakam okunur ve çoğu zaman ikişer ya da üçer gruplanır. Bir numara bir tabelada Doğu rakamlarıyla (٠٥٠), ötekinde Batı rakamlarıyla (050) yazılabilir: ikisini de okumayı çalış."
         },
         "plates": {
-          "body": "Abu Dabi plakalarında emirlik adı (أبوظبي) ve bir kod ile numara bulunur; numara çoğunlukla hem Batı hem Doğu rakamlarıyla yazılır. Plakada gördüğün Doğu rakamlarını okumayı alıştırma yap."
+          "body": "Pek çok Arap ülkesinde plakalarda Arapça yazı, bir kod ve bir numara bulunur; numara çoğunlukla hem Batı hem Doğu rakamlarıyla yazılır. Plakada gördüğün Doğu rakamlarını okumayı alıştırma yap."
         },
         "match": {
           "title": "Rakamları hızlı eşleştir"

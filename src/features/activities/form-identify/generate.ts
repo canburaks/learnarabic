@@ -13,7 +13,10 @@ export interface FormIdentifyQuestion extends QuestionBase {
   choices: LetterPosition[];
 }
 
-export const generateFormIdentify = (letterIds: string[], rounds: number = LearningConfig.defaultRounds): FormIdentifyQuestion[] => {
+export const generateFormIdentify = (
+  letterIds: string[],
+  rounds: number = LearningConfig.defaultRounds,
+): FormIdentifyQuestion[] => {
   const letters = letterIds.map(getLetter).filter((l): l is Letter => Boolean(l));
   const pairs = letters.flatMap((letter) => getAvailablePositions(letter).map((position) => ({ letter, position })));
   if (pairs.length === 0) return [];
@@ -41,4 +44,3 @@ export const generateFormIdentify = (letterIds: string[], rounds: number = Learn
   }
   return questions;
 };
-

@@ -127,7 +127,9 @@ const movesOf = (points: Point[]): MoveDirection[] => {
     const [mx, my] = r.pts[Math.floor(r.pts.length / 2)];
     return prev.pts.some(([x, y]) => Math.hypot(x - mx, y - my) < NarrationConfig.retraceDistance);
   };
-  return runs.slice(0, NarrationConfig.maxMoves).map((r, i, all) => (i > 0 && isRetrace(r, all[i - 1]) ? MoveDirection.Back : DIRECTIONS[r.dir]));
+  return runs
+    .slice(0, NarrationConfig.maxMoves)
+    .map((r, i, all) => (i > 0 && isRetrace(r, all[i - 1]) ? MoveDirection.Back : DIRECTIONS[r.dir]));
 };
 
 /** Signed polygon area (shoelace). */

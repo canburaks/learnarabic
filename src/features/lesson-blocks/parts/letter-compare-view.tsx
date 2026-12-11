@@ -25,7 +25,14 @@ const CompareMode = {
 type CompareMode = (typeof CompareMode)[keyof typeof CompareMode];
 
 /** Distinct hues for overlaid outlines (section accents, not the form colours). */
-const OVERLAY_CLASSES = ["text-accent-teal", "text-accent-coral", "text-accent-indigo", "text-accent-gold", "text-accent-plum", "text-accent-olive"] as const;
+const OVERLAY_CLASSES = [
+  "text-accent-teal",
+  "text-accent-coral",
+  "text-accent-indigo",
+  "text-accent-gold",
+  "text-accent-plum",
+  "text-accent-olive",
+] as const;
 
 const OVERLAY_FILL_OPACITY = 0.28;
 const OUTLINE_STROKE = 7;
@@ -64,10 +71,15 @@ export function LetterCompareView({ letters, className }: { letters: Letter[]; c
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: Duration.base }}
-            className="bg-card flex flex-col items-center gap-3 rounded-3xl border p-4"
+            className="flex flex-col items-center gap-3 rounded-3xl border bg-card p-4"
           >
             {frame ? (
-              <svg viewBox={frame.viewBox} className="h-56 w-full max-w-md overflow-visible" role="img" aria-label={t("compare.overlayLabel")}>
+              <svg
+                viewBox={frame.viewBox}
+                className="h-56 w-full max-w-md overflow-visible"
+                role="img"
+                aria-label={t("compare.overlayLabel")}
+              >
                 {frame.outlines.map((o, i) =>
                   o ? (
                     <path
@@ -114,9 +126,15 @@ export function LetterCompareView({ letters, className }: { letters: Letter[]; c
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ ...Spring.gentle, delay: index * Stagger.base }}
-                  className="bg-card flex flex-col items-center gap-2 rounded-2xl border p-3"
+                  className="flex flex-col items-center gap-2 rounded-2xl border bg-card p-3"
                 >
-                  <CompareGlyph aligned={aligned} viewBox={frame?.viewBox} isDots={mode === CompareMode.Dots} baseClass={baseClass} fallback={<LetterForm letter={letter} position={LetterPosition.Isolated} size="display" />} />
+                  <CompareGlyph
+                    aligned={aligned}
+                    viewBox={frame?.viewBox}
+                    isDots={mode === CompareMode.Dots}
+                    baseClass={baseClass}
+                    fallback={<LetterForm letter={letter} position={LetterPosition.Isolated} size="display" />}
+                  />
                   <span className="font-semibold">{nameOf(letter)}</span>
                   <DotChip letter={letter} />
                   <ul dir="rtl" className="flex flex-wrap justify-center gap-x-3 border-t pt-2">

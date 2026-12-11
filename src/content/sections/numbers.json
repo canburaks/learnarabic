@@ -35,10 +35,10 @@
           }
         },
         {
-          "id": "uae",
+          "id": "everyday",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {
@@ -117,8 +117,21 @@
         {
           "id": "tr-note",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "numbers-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -457,14 +470,14 @@
           "id": "phones",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {
           "id": "plates",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {

@@ -7,7 +7,15 @@ import { PositionRule } from "@/features/activities/shared/explain/position-rule
 import { useDotsLabel } from "@/features/activities/shared/explain/use-dots-label";
 
 /** After tracing: dots reminder; on a miss, also the joining rule of the form that was drawn. */
-export function TraceReminder({ letter, position, isCorrect }: { letter: Letter; position: LetterPosition; isCorrect: boolean }) {
+export function TraceReminder({
+  letter,
+  position,
+  isCorrect,
+}: {
+  letter: Letter;
+  position: LetterPosition;
+  isCorrect: boolean;
+}) {
   const { t } = useTranslation(Namespace.Feedback);
   const { t: tc } = useTranslation(Namespace.Common);
   const nameOf = useLetterName();

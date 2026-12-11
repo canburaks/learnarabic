@@ -33,8 +33,21 @@
         {
           "id": "tip",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "tha-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -117,6 +130,9 @@
         {
           "id": "quiz-loans",
           "type": "activity",
+          "audiences": [
+            "tr"
+          ],
           "params": {
             "activity": "reverse-loan",
             "params": {
@@ -171,8 +187,21 @@
         {
           "id": "tip",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "ya-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -311,8 +340,21 @@
         {
           "id": "tip",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "h-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -412,6 +454,9 @@
         {
           "id": "quiz-loans",
           "type": "activity",
+          "audiences": [
+            "tr"
+          ],
           "params": {
             "activity": "reverse-loan",
             "params": {
@@ -422,6 +467,27 @@
                 "hayir"
               ],
               "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-loans-en",
+          "type": "activity",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "en-henna",
+                "en-alcohol",
+                "en-harem",
+                "en-hummus",
+                "en-algebra",
+                "en-tariff"
+              ],
+              "rounds": 5
             }
           }
         },
@@ -466,8 +532,21 @@
         {
           "id": "tip",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "dhal-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -559,6 +638,9 @@
         {
           "id": "quiz-loans",
           "type": "activity",
+          "audiences": [
+            "tr"
+          ],
           "params": {
             "activity": "reverse-loan",
             "params": {
@@ -569,6 +651,27 @@
                 "zeka"
               ],
               "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-loans-en",
+          "type": "activity",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "en-dinar",
+                "en-dirham",
+                "en-henna",
+                "en-alcohol",
+                "en-harem",
+                "en-hummus"
+              ],
+              "rounds": 5
             }
           }
         },
@@ -603,6 +706,16 @@
           }
         },
         {
+          "id": "ra-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
+          }
+        },
+        {
           "id": "spot-zay",
           "type": "letter-spotlight",
           "params": {
@@ -619,8 +732,11 @@
         {
           "id": "tip",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
           }
         },
         {
@@ -652,6 +768,9 @@
         {
           "id": "quiz-sounds",
           "type": "activity",
+          "audiences": [
+            "tr"
+          ],
           "params": {
             "activity": "minimal-pair",
             "params": {
@@ -725,6 +844,27 @@
           }
         },
         {
+          "id": "quiz-loans-en",
+          "type": "activity",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "en-magazine",
+                "en-gazelle-z",
+                "en-henna",
+                "en-alcohol",
+                "en-harem",
+                "en-hummus"
+              ],
+              "rounds": 5
+            }
+          }
+        },
+        {
           "id": "quiz-recall",
           "type": "activity",
           "params": {
@@ -765,8 +905,11 @@
         {
           "id": "tip",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
           }
         },
         {
@@ -855,6 +998,27 @@
           }
         },
         {
+          "id": "quiz-loans-en",
+          "type": "activity",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "en-sugar",
+                "en-sultan",
+                "en-henna",
+                "en-alcohol",
+                "en-harem",
+                "en-hummus"
+              ],
+              "rounds": 5
+            }
+          }
+        },
+        {
           "id": "quiz-recall",
           "type": "activity",
           "params": {
@@ -894,8 +1058,21 @@
         {
           "id": "tip",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "sofa-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -1002,6 +1179,9 @@
         {
           "id": "quiz-loans",
           "type": "activity",
+          "audiences": [
+            "tr"
+          ],
           "params": {
             "activity": "reverse-loan",
             "params": {
@@ -1016,6 +1196,27 @@
                 "darbe"
               ],
               "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "quiz-loans-en",
+          "type": "activity",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "en-sofa",
+                "en-cipher",
+                "en-ramadan",
+                "en-sugar",
+                "en-sultan",
+                "en-henna"
+              ],
+              "rounds": 5
             }
           }
         },
@@ -1059,8 +1260,11 @@
         {
           "id": "tip",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
           }
         },
         {
@@ -1091,12 +1295,32 @@
         {
           "id": "quiz-sounds",
           "type": "activity",
+          "audiences": [
+            "tr"
+          ],
           "params": {
             "activity": "minimal-pair",
             "params": {
               "pairIds": [
                 "ta-tta",
                 "dhal-zza",
+                "zay-zza"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "quiz-sounds-en",
+          "type": "activity",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "activity": "minimal-pair",
+            "params": {
+              "pairIds": [
+                "ta-tta",
                 "zay-zza"
               ],
               "rounds": 8
@@ -1168,6 +1392,9 @@
         {
           "id": "quiz-loans",
           "type": "activity",
+          "audiences": [
+            "tr"
+          ],
           "params": {
             "activity": "reverse-loan",
             "params": {
@@ -1181,6 +1408,27 @@
                 "zaman"
               ],
               "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "quiz-loans-en",
+          "type": "activity",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "en-mattress",
+                "en-talc",
+                "en-tahini",
+                "en-carat-t",
+                "en-sofa",
+                "en-cipher"
+              ],
+              "rounds": 5
             }
           }
         },
@@ -1224,8 +1472,21 @@
         {
           "id": "tip",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "ayn-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -1332,6 +1593,9 @@
         {
           "id": "quiz-loans",
           "type": "activity",
+          "audiences": [
+            "tr"
+          ],
           "params": {
             "activity": "reverse-loan",
             "params": {
@@ -1343,6 +1607,27 @@
                 "gurbet"
               ],
               "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-loans-en",
+          "type": "activity",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "en-arab",
+                "en-amber",
+                "en-eid",
+                "en-gazelle",
+                "en-ghoul",
+                "en-sofa"
+              ],
+              "rounds": 5
             }
           }
         },
@@ -1386,8 +1671,21 @@
         {
           "id": "tip",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "qaf-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -1479,6 +1777,9 @@
         {
           "id": "quiz-loans",
           "type": "activity",
+          "audiences": [
+            "tr"
+          ],
           "params": {
             "activity": "reverse-loan",
             "params": {
@@ -1486,6 +1787,27 @@
                 "kalem",
                 "kader",
                 "kalp"
+              ],
+              "rounds": 5
+            }
+          }
+        },
+        {
+          "id": "quiz-loans-en",
+          "type": "activity",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "en-coffee",
+                "en-carat",
+                "en-cotton",
+                "en-alkali",
+                "en-sumac",
+                "en-kismet"
               ],
               "rounds": 5
             }
@@ -1531,8 +1853,21 @@
         {
           "id": "tip",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "lam-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -1638,6 +1973,9 @@
         {
           "id": "quiz-loans",
           "type": "activity",
+          "audiences": [
+            "tr"
+          ],
           "params": {
             "activity": "reverse-loan",
             "params": {
@@ -1648,6 +1986,27 @@
                 "kader"
               ],
               "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-loans-en",
+          "type": "activity",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "en-kohl",
+                "en-kebab",
+                "en-coffee",
+                "en-carat",
+                "en-cotton",
+                "en-alkali"
+              ],
+              "rounds": 5
             }
           }
         },
@@ -1799,6 +2158,9 @@
         {
           "id": "quiz-loans",
           "type": "activity",
+          "audiences": [
+            "tr"
+          ],
           "params": {
             "activity": "reverse-loan",
             "params": {
@@ -1809,6 +2171,27 @@
                 "haber"
               ],
               "rounds": 6
+            }
+          }
+        },
+        {
+          "id": "quiz-loans-en",
+          "type": "activity",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "activity": "reverse-loan",
+            "params": {
+              "loanIds": [
+                "en-hegira",
+                "en-coffee",
+                "en-carat",
+                "en-cotton",
+                "en-alkali",
+                "en-sumac"
+              ],
+              "rounds": 5
             }
           }
         },

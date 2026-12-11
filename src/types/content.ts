@@ -1,3 +1,5 @@
+import type { Locale } from "@/config/i18n";
+
 /**
  * Content model — THE contract between JSON content (src/content/**) and code.
  *
@@ -86,14 +88,17 @@ export interface Letter {
 
 /**
  * `letters` namespace shape (per letter id):
- * { name, sound, turkishHint, tip, mnemonic?, articulation?, hiddenIn? }
+ * { name, sound, bridgeHint, tip, mnemonic?, articulation?, hiddenIn? }
+ * Text is written for the audience of each locale (tr = Turkish speakers, en = English speakers).
+ * - bridgeHint: how the letter relates to the learner's own language (Turkish / English).
  * - articulation: where/how the sound is made (required for the hard letters ض ط ظ ص ع ح خ غ ق).
- * - hiddenIn: Turkish words of Arabic origin that contain this letter (comma-separated), e.g. "sabır, sahip".
+ * - hiddenIn: words of Arabic origin in the learner's language that contain this letter
+ *   (comma-separated), e.g. tr "sabır, sahip", en "sofa, zero". Optional per locale.
  */
 export interface LetterLocale {
   name: string;
   sound: string;
-  turkishHint: string;
+  bridgeHint: string;
   tip: string;
   mnemonic?: string;
   articulation?: string;
@@ -105,12 +110,16 @@ export interface LetterLocale {
 export const WordCollection = {
   Alphabet: "alphabet",
   Reading: "reading",
+  /** Words from English (and other languages) written in Arabic letters, as on UAE signs: مول, تاكسي. */
+  International: "international",
 } as const;
 export type WordCollection = (typeof WordCollection)[keyof typeof WordCollection];
 
 export const WordTag = {
+  /** Shares its origin with a Turkish word (badge shown to Turkish speakers only). */
   TurkishCognate: "turkish-cognate",
-  Uae: "uae",
+  /** Shares its origin with an English word, or is an English word in Arabic letters (badge for English speakers only). */
+  EnglishCognate: "english-cognate",
   SunArticle: "sun-article",
   MoonArticle: "moon-article",
   Everyday: "everyday",
@@ -177,7 +186,7 @@ export interface Diacritic {
   /** A sample syllable showing the mark on ب, e.g. "بَ". */
   sample: string;
 }
-/** `diacritics` namespace: { name, description, turkishHint } per id. */
+/** `diacritics` namespace: { name, description, bridgeHint } per id (bridgeHint: learner's-language tip). */
 
 /* ──────────────────────────────── Numbers ─────────────────────────────────── */
 
@@ -220,6 +229,10 @@ export interface Phrase {
   category: PhraseCategory;
   /** Optional id of the expected reply phrase (e.g. greeting → answer). */
   replyId?: string;
+  /** Per-audience reply overriding `replyId` (e.g. "Where are you from?" → Turkey for tr, the UK for en). */
+  replyIdByAudience?: Partial<Record<Locale, string>>;
+  /** Locales whose learners see this phrase (absent = every audience). */
+  audiences?: Locale[];
 }
 /** `phrases` namespace: { meaning, translit, usage? } per id. */
 
@@ -227,7 +240,7 @@ export interface Phrase {
 
 /** What a minimal pair contrasts. */
 export const ContrastKind = {
-  /** Two consonants Turkish speakers merge (س/ص, ت/ط …). */
+  /** Two consonants learners merge (Turkish and English speakers both merge س/ص, ك/ق …). */
   Letter: "letter",
   /** Short vs long vowel (بَ / بَا). */
   Length: "length",
@@ -250,44 +263,52 @@ export interface MinimalPair {
   rows: [string, string][];
 }
 
-/* ───────────────────────────── Turkish bridges ────────────────────────────── */
+/* ──────────────────────── Learner-language bridges ───────────────────────── */
 
 /**
- * A Turkish word of Arabic origin (src/content/loans.json). The `sound` group
- * says which Turkish sound the Arabic letter collapsed into; lures come from the
- * same group (soundGroups in loans.json).
+ * A word in the learner's language that came from Arabic (src/content/loans.json),
+ * e.g. tr "zabıta" ← ضابطة, en "sofa" ← صفّة. `audience` says whose language it is.
+ * The `sound` group says which sound of that language the Arabic letter collapsed
+ * into; lures come from the same group (soundGroups[audience] in loans.json).
  */
 export interface Loan {
+  /** Globally unique (progress keys are shared across locales). */
   id: string;
-  /** The Turkish word as written in Turkish, e.g. "zabıta". */
-  turkish: string;
-  /** Character range [start, end) in `turkish` of the sound to explain. */
+  /** The learner's language this word belongs to (tr = Turkish, en = English). */
+  audience: Locale;
+  /** The word as written in that language, e.g. "zabıta", "sofa". */
+  word: string;
+  /** Character range [start, end) in `word` of the sound to explain. */
   highlight: [number, number];
   /** Arabic source word, unvoweled and voweled (voweled must strip to ar). */
   ar: string;
   voweled: string;
   /** The Arabic letter behind the highlighted sound. */
   letterId: string;
-  /** Key of soundGroups in loans.json (z, s, h, t, k, d, glottal …). */
+  /** Key of soundGroups[audience] in loans.json (z, s, h, t, k, d, glottal …). */
   sound: string;
 }
 
 export interface LoansFile {
-  /** Turkish sound → Arabic letter ids that Turkish merged into it. */
-  soundGroups: Record<string, string[]>;
+  /** Per audience: a sound of the learner's language → Arabic letter ids merged into it. */
+  soundGroups: Record<Locale, Record<string, string[]>>;
   loans: Loan[];
 }
 
 /**
- * A Turkish–Arabic false friend (src/content/false-friends.json).
- * Text: `false-friends` namespace → <id>: { arabicMeaning, turkishMeaning, note? }.
+ * An Arabic word with a misleading look-alike in the learner's language
+ * (src/content/false-friends.json), e.g. tr "misafir" vs مسافر "traveller".
+ * Text: `false-friends` namespace → <id>: { arabicMeaning, lookalikeMeaning, note? },
+ * written only in the locale of `audience`.
  */
 export interface FalseFriend {
+  /** Globally unique (progress keys are shared across locales). */
   id: string;
+  audience: Locale;
   ar: string;
   voweled: string;
-  /** The Turkish look-alike, e.g. "misafir". */
-  turkish: string;
+  /** The look-alike word in the learner's language, e.g. "misafir". */
+  lookalike: string;
 }
 
 /* ──────────────────────────── Lesson blocks ───────────────────────────────── */
@@ -295,7 +316,7 @@ export interface FalseFriend {
 export const BlockType = {
   /** Heading + paragraph(s). Text: blocks.<id>.title / .body */
   Intro: "intro",
-  /** Highlighted callout (tips, Turkish-speaker notes). Text: blocks.<id>.body */
+  /** Highlighted callout (tips, learner-language notes). Text: blocks.<id>.body */
   Tip: "tip",
   /** One letter in depth: 4 forms, sound, examples, animations. */
   LetterSpotlight: "letter-spotlight",
@@ -349,9 +370,9 @@ export const ActivityType = {
   MinimalPair: "minimal-pair",
   /** Draw a letter form from memory on a blank pad → reveal the model → self-check. */
   WriteRecall: "write-recall",
-  /** Turkish loanword → which Arabic letter hides behind the highlighted sound. */
+  /** Learner-language loanword → which Arabic letter hides behind the highlighted sound. */
   ReverseLoan: "reverse-loan",
-  /** Arabic word with a Turkish look-alike → pick its real Arabic meaning. */
+  /** Arabic word with a learner-language look-alike → pick its real Arabic meaning. */
   FalseFriend: "false-friend",
   /** Unvoweled word as on a sign → pick its meaning; reveal voweled form and English line. */
   SignRead: "sign-read",
@@ -366,7 +387,7 @@ export const ItemKind = {
   Diacritic: "diacritic",
   /** A minimal-pair set (id from minimal-pairs.json). */
   Contrast: "contrast",
-  /** A Turkish loan (id from loans.json). */
+  /** A learner-language loan (id from loans.json). */
   Loan: "loan",
   /** A false friend (id from false-friends.json). */
   FalseFriend: "false-friend",
@@ -410,7 +431,8 @@ export type ActivitySpec = {
 
 export interface BlockParamsMap {
   [BlockType.Intro]: Record<string, never>;
-  [BlockType.Tip]: { variant?: "info" | "turkish" | "uae" | "warning" };
+  /** bridge = a note about the learner's own language (gate it with `audiences`). */
+  [BlockType.Tip]: { variant?: "info" | "bridge" | "everyday" | "warning" };
   [BlockType.LetterSpotlight]: { letterId: string };
   [BlockType.LetterCompare]: { letterIds: string[] };
   [BlockType.FormsTable]: { letterIds: string[] };
@@ -427,9 +449,11 @@ export interface BlockParamsMap {
 /**
  * A lesson block. `id` is unique within its lesson and keys optional text:
  * section namespace → lessons.<lessonId>.blocks.<blockId>.title / .body
+ * `audiences` limits the block to some locales (absent = every audience); text is
+ * then needed only in those locales.
  */
 export type LessonBlock = {
-  [K in BlockType]: { id: string; type: K; params: BlockParamsMap[K] };
+  [K in BlockType]: { id: string; type: K; params: BlockParamsMap[K]; audiences?: Locale[] };
 }[BlockType];
 
 /* ─────────────────────────── Curriculum structure ─────────────────────────── */
@@ -448,6 +472,8 @@ export type Level = (typeof Level)[keyof typeof Level];
 export interface LessonFile {
   /** Unique within its section. */
   id: string;
+  /** Locales whose learners see this lesson (absent = every audience). */
+  audiences?: Locale[];
   blocks: LessonBlock[];
 }
 
@@ -468,7 +494,7 @@ export interface SectionMeta {
   /** lucide-react icon name registered in src/lib/icons.ts */
   icon: string;
   level: Level;
-  /** Design token accent name (see DESIGN.md → Section accents). */
+  /** Design token accent name (see docs/DESIGN.md → Section accents). */
   accent: SectionAccent;
   /** Soft prerequisites (section ids). Shown as a hint — sections are never locked. */
   recommendedAfter?: string[];
@@ -507,7 +533,7 @@ export const StrokeKind = {
 } as const;
 export type StrokeKind = (typeof StrokeKind)[keyof typeof StrokeKind];
 
-/** Where a form's stroke order comes from (see reports/Arabic handwriting letter distinctions.md). */
+/** Where a form's stroke order comes from (see docs/research/reports/Arabic handwriting letter distinctions.md). */
 export const StrokeSource = {
   /** General rules only: right to left, body first, dots after. */
   GeneralRule: "general-rule",

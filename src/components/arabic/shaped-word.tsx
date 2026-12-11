@@ -58,7 +58,10 @@ export function ShapedWord({
           key={key}
           type="button"
           onClick={() => onClusterClick(cluster)}
-          className={cn("focus-visible:ring-ring/50 cursor-pointer rounded-md outline-none focus-visible:ring-4", classes)}
+          className={cn(
+            "cursor-pointer rounded-md outline-none focus-visible:ring-4 focus-visible:ring-ring/50",
+            classes,
+          )}
         >
           {content}
         </button>
@@ -72,7 +75,11 @@ export function ShapedWord({
 
   // Lines may break only between words — never inside a connected word.
   return (
-    <span lang={ARABIC_LANG} dir="rtl" className={cn("font-arabic inline-flex flex-wrap items-baseline", ArabicSize[size], className)}>
+    <span
+      lang={ARABIC_LANG}
+      dir="rtl"
+      className={cn("inline-flex flex-wrap items-baseline font-arabic", ArabicSize[size], className)}
+    >
       {words.map((word) => (
         <span key={word[0][0].index} className="inline-flex flex-nowrap items-baseline">
           {word.map(renderOne)}

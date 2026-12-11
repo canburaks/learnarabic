@@ -7,14 +7,17 @@ import { MAIN_NAV } from "@/config/navigation";
 
 const isActivePath = (current: string, href: string) => current === href || current.startsWith(`${href}/`);
 
-export function MainNav({ orientation = "horizontal", onNavigate }: { orientation?: "horizontal" | "vertical"; onNavigate?: () => void }) {
+export function MainNav({
+  orientation = "horizontal",
+  onNavigate,
+}: {
+  orientation?: "horizontal" | "vertical";
+  onNavigate?: () => void;
+}) {
   const { t } = useTranslation(Namespace.Common);
   const { pathname } = useRouter();
   return (
-    <nav
-      aria-label={t("nav.label")}
-      className={cn("flex gap-1", orientation === "vertical" && "flex-col")}
-    >
+    <nav aria-label={t("nav.label")} className={cn("flex gap-1", orientation === "vertical" && "flex-col")}>
       {MAIN_NAV.map(({ key, href }) => {
         const isActive = isActivePath(pathname, href);
         return (
@@ -25,7 +28,9 @@ export function MainNav({ orientation = "horizontal", onNavigate }: { orientatio
             aria-current={isActive ? "page" : undefined}
             className={cn(
               "rounded-lg px-3 py-2 text-sm font-medium transition-colors",
-              isActive ? "bg-accent text-accent-foreground" : "text-muted-foreground hover:text-foreground hover:bg-muted",
+              isActive
+                ? "bg-accent text-accent-foreground"
+                : "text-muted-foreground hover:bg-muted hover:text-foreground",
             )}
           >
             {t(`nav.${key}`)}

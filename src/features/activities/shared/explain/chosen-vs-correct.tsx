@@ -13,11 +13,11 @@ function Cell({ label, isCorrect, children }: CellProps) {
   return (
     <div
       className={cn(
-        "bg-card flex min-w-0 flex-1 flex-col items-center gap-1 rounded-xl border-2 px-3 py-2 text-center",
+        "flex min-w-0 flex-1 flex-col items-center gap-1 rounded-xl border-2 bg-card px-3 py-2 text-center",
         isCorrect ? "border-success/50" : "border-destructive/40",
       )}
     >
-      <span className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">{label}</span>
+      <span className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">{label}</span>
       {children}
     </div>
   );
@@ -35,7 +35,7 @@ interface ChosenVsCorrectProps {
 export function ChosenVsCorrect({ chosen, correct, correctLabel, className }: ChosenVsCorrectProps) {
   const { t } = useTranslation(Namespace.Feedback);
   return (
-    <div className={cn("text-foreground flex w-full max-w-md items-stretch gap-3", className)}>
+    <div className={cn("flex w-full max-w-md items-stretch gap-3 text-foreground", className)}>
       <Cell label={t("vs.chosen")} isCorrect={false}>
         {chosen}
       </Cell>

@@ -8,15 +8,14 @@
     "next": "Next lesson"
   },
   "footer": {
-    "pending": "Finish the exercises to complete the lesson ({{done}}/{{total}}).",
     "ready": "Great! You scored {{percent}}%. You can complete the lesson.",
     "retry": "You scored {{percent}}%. Try the exercises again to pass."
   },
   "tip": {
     "info": "Good to know",
-    "turkish": "For Turkish speakers",
-    "uae": "In the UAE",
-    "warning": "Watch out"
+    "everyday": "In everyday life",
+    "warning": "Watch out",
+    "bridge": "For English speakers"
   },
   "player": {
     "step": "Step {{current}} of {{total}}",

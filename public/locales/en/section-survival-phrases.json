@@ -2,22 +2,22 @@
   "lessons": {
     "gulf-sounds": {
       "title": "Gulf sounds",
-      "summary": "What you will hear in Abu Dhabi: writing is MSA, speech is Gulf; a few key sounds and phrases.",
+      "summary": "Writing is MSA, speech in the Gulf is dialect: a few key sounds and phrases.",
       "goals": "You will say that signs and writing are MSA and everyday speech is Gulf Arabic.\nYou will recognise that ق is usually g in the Gulf (قهوة = gahwa).\nYou will recognise verified Gulf phrases (أبا, وين, شو, الحين, وايد) beside their MSA counterparts.",
       "recap": "Writing and signs are MSA, the spoken target is Gulf.\nTrap: ك → ch and ج → y are optional and conditioned, not rules (g for ق is the normal one).\nHook: أبا (I want), وين (where), شو (what), الحين (now), وايد (very).",
       "blocks": {
         "intro": {
           "title": "What you see is not what you hear",
-          "body": "In Abu Dhabi signs, menus and official writing are in Modern Standard Arabic (MSA). Everyday speech is in the Gulf (Emirati) dialect. In this lesson you see both side by side: the phrase you read, next to the way you will hear it.\n\nThis is not a test, just ear-familiarity. Recognise first, use later if you like."
+          "body": "Across the Arab world, signs, menus and official writing are in Modern Standard Arabic (MSA), while everyday speech is in the local dialect. This lesson uses Gulf Arabic as the example and shows both side by side: the phrase you read, next to the way you will hear it.\n\nThis is not a test, just ear-familiarity. Recognise first, use later if you like."
         },
         "target": {
           "body": "Writing: MSA. Spoken target: Gulf. In this section every Gulf phrase carries a register badge (\"Gulf\") and its MSA counterpart beside it. Mixing the two is fine, but learning them together connects the Arabic on signs with the Arabic in speech."
         },
         "english": {
-          "body": "In Abu Dhabi most services work in English too. You do not have to speak Arabic; it is courtesy and a way to join in. Even a greeting or a thank-you is warmly received."
+          "body": "You do not need to speak the dialect to get by. Trying it is courtesy and a way to join in: even a greeting or a thank-you is warmly received."
         },
         "sound-card": {
-          "body": "Sound card (Gulf): ق is usually said like g (قهوة = gahwa). ك sometimes shifts to ch (especially near front vowels and in the \"-ik\" ending) and ج sometimes to y; these are optional and conditioned, not rules. The interdentals ث, ذ and ظ are kept. Source: Dubai and northern-Emirates data."
+          "body": "Sound card (Gulf): ق is usually said like g (قهوة = gahwa). ك sometimes shifts to ch (especially near front vowels and in the \"-ik\" ending) and ج sometimes to y; these are optional and conditioned, not rules. The interdentals ث, ذ and ظ are kept."
         },
         "qaf-words": {
           "title": "ق: q in writing, usually g in speech",
@@ -28,7 +28,7 @@
           "body": "In each pair the MSA phrase comes first, then the Gulf counterpart."
         },
         "verify": {
-          "body": "Note: these Gulf phrases come from Dubai and northern-Emirates data and await a check with an Abu Dhabi speaker. For example, the negation may be heard as مب in the north and ماش in Abu Dhabi. If an Emirati says it differently, take theirs as right."
+          "body": "Note: Gulf Arabic is not one fixed form. Words and sounds vary from country to country and even between cities; the negation, for example, can be مب or ماش. If a local speaker says it differently, take theirs as right."
         },
         "pidgin": {
           "body": "At work and on the street you may also hear a simplified \"Gulf Pidgin Arabic\" (no gender or tense, phrases like ما في). Just recognise it; it is not a model to copy."
@@ -52,7 +52,7 @@
           "body": "You can start this section without knowing the script: every phrase comes with a transliteration. Learn to speak first and read later if you like.\n\nIn Arab culture conversation starts with a greeting: first salaam, then small talk, then business. Even a simple \"hello\" changes the mood.\n\nHere you see both Modern Standard Arabic (Fusha) and Gulf dialect. The badge on each phrase tells you which register it belongs to."
         },
         "registers": {
-          "body": "Writing and signs are MSA (news, official text); the spoken target is Gulf Arabic (Khaleeji). Verified Gulf phrases appear beside their MSA counterpart; phrases badged \"Gulf\" rest on Dubai and northern-Emirates data and await an Abu Dhabi check. Phrases marked \"both\" work in both. Most residents of Abu Dhabi are expats, English works almost everywhere, and Arabic adds respect and warmth."
+          "body": "Writing and signs are MSA (news, official text); the spoken examples in this course are Gulf Arabic (Khaleeji). Gulf phrases appear beside their MSA counterpart, and phrases marked \"both\" work in both. Arabic speakers everywhere appreciate the effort: a few words add respect and warmth."
         },
         "hello": {
           "title": "Hello and welcome"
@@ -67,14 +67,14 @@
         "etiquette": {
           "body": "Handshakes: between men and women, wait for the other person to offer their hand; placing your hand on your heart with a slight nod is always polite. When leaving, say \"maʿa s-salāma\"."
         },
+        "listen": {
+          "title": "Listen and pick"
+        },
         "smalltalk": {
           "title": "Meeting and parting"
         },
         "match": {
           "title": "Match the phrases"
-        },
-        "listen": {
-          "title": "Listen and pick"
         }
       }
     },
@@ -86,7 +86,7 @@
       "blocks": {
         "intro": {
           "title": "Small words, big effect",
-          "body": "Courtesy phrases carry a lot of weight in Arabic conversation. Many you know from Turkish (inshallah, mashallah, tamam) mean the same here.\n\nSome words are Gulf-only; look at the register badges."
+          "body": "Courtesy phrases carry a lot of weight in Arabic conversation. You may already have heard several of them (inshallah, mashallah, yalla, khalas), and they mean the same here.\n\nSome words are Gulf-only; look at the register badges."
         },
         "thanks": {
           "title": "Thanks and replies"
@@ -94,14 +94,11 @@
         "please": {
           "title": "Please and sorry"
         },
-        "tr-note": {
-          "body": "You already know a lot: tamam, inshallah, mashallah. Yalla means \"come on\", khalas means \"done/enough\"."
-        },
         "everyday": {
           "title": "Words you will hear daily"
         },
-        "uae": {
-          "body": "إِنْ شَاءَ اللَّه (inshallah) is not only \"God willing\": in the UAE it can also mean \"maybe\" or a polite \"no\". If a time or date matters, confirm it again."
+        "everyday-tip": {
+          "body": "إِنْ شَاءَ اللَّه (inshallah) is not only \"God willing\": in everyday talk it can also mean \"maybe\" or a polite \"no\". If a time or date matters, confirm it again."
         },
         "match": {
           "title": "Match the phrases"
@@ -119,7 +116,7 @@
       "blocks": {
         "intro": {
           "title": "Arabic at the office",
-          "body": "English is the common language at most workplaces in Abu Dhabi, yet a few Arabic sentences help you bond with your team. Here you learn how to introduce yourself, mention meetings, ask the time and say you did not understand."
+          "body": "Even where English is the working language, a few Arabic sentences help you bond with your team. Here you learn how to introduce yourself, mention meetings, ask the time and say you did not understand."
         },
         "intro-phrases": {
           "title": "Introductions and the office"
@@ -127,21 +124,21 @@
         "time-phrases": {
           "title": "Meetings and time"
         },
+        "listen": {
+          "title": "Listen and pick"
+        },
         "words": {
           "title": "Office words",
-          "body": "Some are familiar from Turkish: vezir, muallim, sultan."
+          "body": "Several will ring a bell: \"vizier\" (wazīr) and \"sultan\" are English words too, and so is madrasa."
         },
-        "uae": {
-          "body": "In business, honorifics like \"Saadat\" (سَعَادَة) and \"Sheikh\" (شَيْخ) are used. Learn someone's title before using their name."
+        "everyday": {
+          "body": "In formal settings, honorifics like \"Saʿādat\" (سَعَادَة, \"His Excellency\") and \"Sheikh\" (شَيْخ) are used. Learn someone's title before using their name."
         },
         "repair": {
           "title": "When you did not catch it"
         },
         "match": {
           "title": "Match the phrases"
-        },
-        "listen": {
-          "title": "Listen and pick"
         }
       }
     },
@@ -159,24 +156,21 @@
           "title": "Directions and taxi",
           "body": "MSA \"where\" is أَيْنَ, Gulf is وين: both are shown side by side."
         },
-        "dughri": {
-          "body": "In the Gulf \"دُغْرِي\" (dughrī) matches the Turkish word \"doğru\" and is generally considered a Turkish loan, meaning \"straight\". Tell a driver \"dughrī\" to go straight."
+        "match-taxi": {
+          "title": "Match the direction phrases"
         },
         "shopping": {
           "title": "Shopping",
           "body": "MSA and Gulf phrases side by side: أُرِيد / أبا, جدا / وايد."
         },
         "bargain": {
-          "body": "In Abu Dhabi malls prices are fixed. In souks a little bargaining is expected; \"ممكن خصم؟\" is enough. Both \"bikam\" and \"kam as-siʿr\" are correct, but \"bikam\" is more natural in daily life."
+          "body": "In malls and supermarkets prices are fixed. In souks a little bargaining is often expected; \"ممكن خصم؟\" is enough. Both \"bikam\" and \"kam as-siʿr\" are correct, but \"bikam\" is more natural in daily life."
         },
         "match": {
           "title": "Match the shopping phrases"
         },
         "listen": {
           "title": "Listen and pick"
-        },
-        "match-taxi": {
-          "title": "Match the direction phrases"
         }
       }
     },
@@ -184,14 +178,14 @@
       "title": "Emergencies",
       "summary": "Ask for help, call a doctor, say you are lost. Memorise the numbers.",
       "goals": "You will ask for help.\nYou will call a doctor or an ambulance.\nYou will say you are lost.",
-      "recap": "In an emergency be short and clear: help, doctor, hospital.\nTrap: do not mix up 999, 998 and 997.\nHook: musāʿada = help.",
+      "recap": "In an emergency be short and clear: help, doctor, hospital.\nTrap: emergency numbers differ by country; save the local ones before you need them.\nHook: musāʿada = help.",
       "blocks": {
         "intro": {
           "title": "Hopefully you never need it",
           "body": "These are phrases you learn hoping you never use them: help, doctor, hospital, police, lost. Every Arabic speaker understands them, Standard or Gulf; the badge shows where a form comes from (e.g. أين is Standard, Gulf speakers say وين)."
         },
         "numbers": {
-          "body": "UAE emergency numbers: police 999, ambulance 998, fire 997. In Arabic digits: ٩٩٩ ٩٩٨ ٩٩٧. Make sure you recognise them on any screen."
+          "body": "Emergency numbers differ from country to country; look up the local police, ambulance and fire numbers and save them. Many are three digits, and you may see them in Arabic digits (for example ٩٩٩): make sure you recognise them on any screen."
         },
         "help": {
           "title": "Asking for help"
@@ -199,14 +193,14 @@
         "medical": {
           "title": "Medical and police"
         },
+        "match": {
+          "title": "Match the phrases"
+        },
         "signs": {
           "title": "Words on signs"
         },
-        "uae": {
-          "body": "UAE emergency operators answer in English too, but knowing the place name in Arabic helps. Keep your location-sharing feature ready on your phone."
-        },
-        "match": {
-          "title": "Match the phrases"
+        "everyday": {
+          "body": "Emergency operators in many places answer in English too, but knowing the place name in Arabic helps. Keep your location-sharing feature ready on your phone."
         },
         "listen": {
           "title": "Listen and pick"

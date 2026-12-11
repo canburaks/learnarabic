@@ -14,7 +14,7 @@ interface LetterInfoProps {
   className?: string;
 }
 
-const FIELDS = ["sound", "turkishHint", "tip", "mnemonic"] as const;
+const FIELDS = ["sound", "bridgeHint", "tip", "mnemonic"] as const;
 
 /** Name, scholarly transliteration/IPA and every available localised hint. */
 export function LetterInfo({ letter, headingAs: Heading = "h3", className }: LetterInfoProps) {
@@ -35,7 +35,9 @@ export function LetterInfo({ letter, headingAs: Heading = "h3", className }: Let
         {FIELDS.map((field) =>
           text[field] ? (
             <div key={field} className="flex flex-col gap-0.5">
-              <dt className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">{t(`spotlight.${field}`)}</dt>
+              <dt className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+                {t(`spotlight.${field}`)}
+              </dt>
               <dd className="text-base leading-relaxed">{text[field]}</dd>
             </div>
           ) : null,

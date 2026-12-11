@@ -147,16 +147,6 @@
       ]
     },
     {
-      "id": "r-ash-shariqa",
-      "ar": "الشارقة",
-      "voweled": "اَلشَّارِقَة",
-      "tags": [
-        "sun-article",
-        "uae",
-        "place"
-      ]
-    },
-    {
       "id": "r-al-qamar",
       "ar": "القمر",
       "voweled": "اَلْقَمَر",
@@ -209,8 +199,7 @@
       "voweled": "اَلْجَامِعَة",
       "tags": [
         "moon-article",
-        "place",
-        "uae"
+        "place"
       ]
     },
     {
@@ -219,8 +208,7 @@
       "voweled": "اَلْفُنْدُق",
       "tags": [
         "moon-article",
-        "place",
-        "uae"
+        "place"
       ]
     },
     {
@@ -274,8 +262,7 @@
       "voweled": "اَلْمَسْجِد",
       "tags": [
         "moon-article",
-        "place",
-        "uae"
+        "place"
       ]
     },
     {
@@ -339,18 +326,15 @@
       "voweled": "اَلْعَيْن",
       "tags": [
         "moon-article",
-        "uae",
         "place"
       ]
     },
     {
-      "id": "r-al-emarat",
-      "ar": "الإمارات",
-      "voweled": "اَلْإِمَارَات",
+      "id": "r-al-ard",
+      "ar": "الأرض",
+      "voweled": "اَلْأَرْض",
       "tags": [
-        "moon-article",
-        "uae",
-        "place"
+        "moon-article"
       ]
     },
     {
@@ -733,8 +717,7 @@
       "voweled": "شَيْخ",
       "tags": [
         "turkish-cognate",
-        "everyday",
-        "uae"
+        "everyday"
       ]
     },
     {
@@ -772,33 +755,10 @@
       ]
     },
     {
-      "id": "r-abu-dhabi",
-      "ar": "أبوظبي",
-      "voweled": "أَبُوظَبْي",
-      "tags": [
-        "uae",
-        "place",
-        "sign"
-      ],
-      "signEn": "Abu Dhabi"
-    },
-    {
-      "id": "r-dubay",
-      "ar": "دبي",
-      "voweled": "دُبَيّ",
-      "tags": [
-        "uae",
-        "place",
-        "sign"
-      ],
-      "signEn": "Dubai"
-    },
-    {
       "id": "r-matar",
       "ar": "مطار",
       "voweled": "مَطَار",
       "tags": [
-        "uae",
         "place",
         "sign"
       ],
@@ -809,7 +769,6 @@
       "ar": "مستشفى",
       "voweled": "مُسْتَشْفَى",
       "tags": [
-        "uae",
         "place",
         "sign"
       ],
@@ -820,7 +779,6 @@
       "ar": "صيدلية",
       "voweled": "صَيْدَلِيَّة",
       "tags": [
-        "uae",
         "place",
         "sign"
       ],
@@ -831,7 +789,6 @@
       "ar": "شارع",
       "voweled": "شَارِع",
       "tags": [
-        "uae",
         "place",
         "sign"
       ],
@@ -842,7 +799,6 @@
       "ar": "مخرج",
       "voweled": "مَخْرَج",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Exit"
@@ -852,7 +808,6 @@
       "ar": "دخول",
       "voweled": "دُخُول",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Entrance"
@@ -862,7 +817,6 @@
       "ar": "خروج",
       "voweled": "خُرُوج",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Exit"
@@ -872,7 +826,6 @@
       "ar": "موقف",
       "voweled": "مَوْقِف",
       "tags": [
-        "uae",
         "sign",
         "place"
       ],
@@ -883,7 +836,6 @@
       "ar": "فندق",
       "voweled": "فُنْدُق",
       "tags": [
-        "uae",
         "place",
         "sign"
       ],
@@ -894,7 +846,6 @@
       "ar": "مكتب",
       "voweled": "مَكْتَب",
       "tags": [
-        "uae",
         "work",
         "place"
       ],
@@ -905,7 +856,6 @@
       "ar": "سوق",
       "voweled": "سُوق",
       "tags": [
-        "uae",
         "place"
       ],
       "signEn": "Souk"
@@ -915,7 +865,6 @@
       "ar": "كورنيش",
       "voweled": "كُورْنِيش",
       "tags": [
-        "uae",
         "place",
         "sign"
       ],
@@ -926,7 +875,6 @@
       "ar": "جامعة",
       "voweled": "جَامِعَة",
       "tags": [
-        "uae",
         "place"
       ],
       "signEn": "University"
@@ -936,7 +884,6 @@
       "ar": "بنك",
       "voweled": "بَنْك",
       "tags": [
-        "uae",
         "place",
         "sign"
       ],
@@ -947,7 +894,6 @@
       "ar": "شرطة",
       "voweled": "شُرْطَة",
       "tags": [
-        "uae",
         "sign",
         "place"
       ],
@@ -958,7 +904,6 @@
       "ar": "حافلة",
       "voweled": "حَافِلَة",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Bus"
@@ -968,7 +913,6 @@
       "ar": "تاكسي",
       "voweled": "تَاكْسِي",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Taxi"
@@ -978,7 +922,6 @@
       "ar": "ممنوع",
       "voweled": "مَمْنُوع",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Prohibited"
@@ -988,7 +931,6 @@
       "ar": "تدخين",
       "voweled": "تَدْخِين",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Smoking"
@@ -998,7 +940,6 @@
       "ar": "مغلق",
       "voweled": "مُغْلَق",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Closed"
@@ -1008,7 +949,6 @@
       "ar": "مفتوح",
       "voweled": "مَفْتُوح",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Open"
@@ -1018,7 +958,6 @@
       "ar": "سحب",
       "voweled": "سَحْب",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Pull"
@@ -1028,7 +967,6 @@
       "ar": "دفع",
       "voweled": "دَفْع",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Push"
@@ -1038,7 +976,6 @@
       "ar": "مصعد",
       "voweled": "مِصْعَد",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Lift"
@@ -1048,7 +985,6 @@
       "ar": "مدخل",
       "voweled": "مَدْخَل",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Entrance"
@@ -1058,7 +994,6 @@
       "ar": "طوارئ",
       "voweled": "طَوَارِئ",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Emergency"
@@ -1068,7 +1003,6 @@
       "ar": "مطعم",
       "voweled": "مَطْعَم",
       "tags": [
-        "uae",
         "food",
         "place",
         "sign"
@@ -1080,7 +1014,6 @@
       "ar": "مقهى",
       "voweled": "مَقْهَى",
       "tags": [
-        "uae",
         "food",
         "place",
         "sign"
@@ -1092,7 +1025,6 @@
       "ar": "حمام",
       "voweled": "حَمَّام",
       "tags": [
-        "uae",
         "sign",
         "place"
       ],
@@ -1103,7 +1035,6 @@
       "ar": "رجال",
       "voweled": "رِجَال",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Men"
@@ -1113,7 +1044,6 @@
       "ar": "نساء",
       "voweled": "نِسَاء",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Women"
@@ -1123,7 +1053,6 @@
       "ar": "محطة",
       "voweled": "مَحَطَّة",
       "tags": [
-        "uae",
         "sign",
         "place"
       ],
@@ -1134,7 +1063,6 @@
       "ar": "مركز",
       "voweled": "مَرْكَز",
       "tags": [
-        "uae",
         "place",
         "sign"
       ],
@@ -1145,7 +1073,6 @@
       "ar": "متحف",
       "voweled": "مَتْحَف",
       "tags": [
-        "uae",
         "place",
         "sign"
       ],
@@ -1156,7 +1083,6 @@
       "ar": "جزيرة",
       "voweled": "جَزِيرَة",
       "tags": [
-        "uae",
         "place"
       ]
     },
@@ -1165,7 +1091,6 @@
       "ar": "شاطئ",
       "voweled": "شَاطِئ",
       "tags": [
-        "uae",
         "place",
         "sign"
       ],
@@ -1176,7 +1101,6 @@
       "ar": "بوابة",
       "voweled": "بَوَّابَة",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Gate"
@@ -1186,7 +1110,6 @@
       "ar": "خصم",
       "voweled": "خَصْم",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Discount"
@@ -1196,7 +1119,6 @@
       "ar": "استقبال",
       "voweled": "اِسْتِقْبَال",
       "tags": [
-        "uae",
         "sign",
         "work"
       ],
@@ -1207,7 +1129,6 @@
       "ar": "سيارات",
       "voweled": "سَيَّارَات",
       "tags": [
-        "uae",
         "sign"
       ],
       "signEn": "Cars"
@@ -1217,7 +1138,6 @@
       "ar": "درهم",
       "voweled": "دِرْهَم",
       "tags": [
-        "uae",
         "everyday"
       ]
     },
@@ -1255,8 +1175,7 @@
       "ar": "تمر",
       "voweled": "تَمْر",
       "tags": [
-        "food",
-        "uae"
+        "food"
       ],
       "signEn": "Dates"
     },

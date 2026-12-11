@@ -28,7 +28,10 @@ export function ReverseLoanActivity({ params, activityKey, onComplete }: Activit
   const [start, end] = loan.highlight;
   const sound = t(`reverseLoan.sounds.${loan.sound}`, { defaultValue: loan.sound });
   const articulation = t(`letters:${letter.id}.articulation`, { defaultValue: "" });
-  const chosen = session.selectedAnswer && session.selectedAnswer !== letter.id ? q.choices.find((c) => c.id === session.selectedAnswer) : undefined;
+  const chosen =
+    session.selectedAnswer && session.selectedAnswer !== letter.id
+      ? q.choices.find((c) => c.id === session.selectedAnswer)
+      : undefined;
   const nameOf = (id: string) => t(`letters:${id}.name`);
 
   return (
@@ -44,12 +47,12 @@ export function ReverseLoanActivity({ params, activityKey, onComplete }: Activit
               {nameOf(letter.id)}
             </span>
           </div>
-          <span className="text-muted-foreground text-sm">
-            {t("reverseLoan.source", { turkish: loan.turkish, letter: nameOf(letter.id) })}
+          <span className="text-sm text-muted-foreground">
+            {t("reverseLoan.source", { word: loan.word, letter: nameOf(letter.id) })}
           </span>
-          {articulation && <span className="text-muted-foreground text-sm">{articulation}</span>}
+          {articulation && <span className="text-sm text-muted-foreground">{articulation}</span>}
           {chosen && (
-            <span className="text-muted-foreground text-sm">
+            <span className="text-sm text-muted-foreground">
               {t("reverseLoan.merged", { chosen: nameOf(chosen.id), correct: nameOf(letter.id), sound })}
             </span>
           )}
@@ -59,9 +62,9 @@ export function ReverseLoanActivity({ params, activityKey, onComplete }: Activit
       <div className="flex flex-col items-center gap-8">
         <PromptCard label={t("reverseLoan.ask", { sound })}>
           <span className="text-5xl font-bold tracking-tight">
-            {loan.turkish.slice(0, start)}
-            <mark className="bg-primary/15 text-primary rounded-md px-1">{loan.turkish.slice(start, end)}</mark>
-            {loan.turkish.slice(end)}
+            {loan.word.slice(0, start)}
+            <mark className="rounded-md bg-primary/15 px-1 text-primary">{loan.word.slice(start, end)}</mark>
+            {loan.word.slice(end)}
           </span>
         </PromptCard>
         <div className="w-full">
@@ -76,7 +79,7 @@ export function ReverseLoanActivity({ params, activityKey, onComplete }: Activit
               content: (
                 <div className="flex flex-col items-center gap-1">
                   <LetterForm letter={c} position={LetterPosition.Isolated} size="xl" isColored={false} />
-                  <span className="text-muted-foreground text-xs">{nameOf(c.id)}</span>
+                  <span className="text-xs text-muted-foreground">{nameOf(c.id)}</span>
                 </div>
               ),
             }))}

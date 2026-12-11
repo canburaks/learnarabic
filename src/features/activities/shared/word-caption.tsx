@@ -13,7 +13,7 @@ export function WordCaption({ word }: { word: WordEntry }) {
     <div className="flex flex-col items-center gap-0.5 text-center">
       <span className="text-lg font-semibold">{t(`${ns}:${word.id}.meaning`)}</span>
       {shouldShowTransliteration && (
-        <span className="text-muted-foreground text-sm italic">{t(`${ns}:${word.id}.translit`)}</span>
+        <span className="text-sm text-muted-foreground italic">{t(`${ns}:${word.id}.translit`)}</span>
       )}
     </div>
   );

@@ -27,6 +27,7 @@ export const Namespace = {
   Phrases: "phrases",
   WordsAlphabet: "words-alphabet",
   WordsReading: "words-reading",
+  WordsInternational: "words-international",
   /** Elaborated feedback strings for activities. */
   Feedback: "feedback",
   /** Minimal-pair contrast texts (id → title, a, b). */
@@ -39,18 +40,18 @@ export const Namespace = {
 export type Namespace = (typeof Namespace)[keyof typeof Namespace];
 
 /** Section namespaces follow a fixed rule so content and code never drift. */
-export const SECTION_NAMESPACE_PREFIX = "section-";
-export const sectionNamespace = (sectionId: string) =>
-  `${SECTION_NAMESPACE_PREFIX}${sectionId}`;
+const SECTION_NAMESPACE_PREFIX = "section-";
+export const sectionNamespace = (sectionId: string) => `${SECTION_NAMESPACE_PREFIX}${sectionId}`;
 
 /** Namespaces holding vocabulary/glossary data that most learning pages need. */
-export const CONTENT_NAMESPACES: readonly string[] = [
+const CONTENT_NAMESPACES: readonly string[] = [
   Namespace.Letters,
   Namespace.Diacritics,
   Namespace.Numbers,
   Namespace.Phrases,
   Namespace.WordsAlphabet,
   Namespace.WordsReading,
+  Namespace.WordsInternational,
   Namespace.Contrasts,
   Namespace.FalseFriends,
 ];
@@ -68,3 +69,7 @@ export const LEARNING_NAMESPACES: readonly string[] = [
   Namespace.Curriculum,
   ...CONTENT_NAMESPACES,
 ];
+
+/** Narrows a Next.js locale string (getStaticProps / router) to a supported Locale. */
+export const asLocale = (locale: string | undefined): Locale =>
+  LOCALES.includes(locale as Locale) ? (locale as Locale) : DEFAULT_LOCALE;

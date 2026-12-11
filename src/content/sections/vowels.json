@@ -37,8 +37,11 @@
         {
           "id": "tr-note",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
           }
         },
         {
@@ -72,6 +75,16 @@
               "malik",
               "qalam"
             ]
+          }
+        },
+        {
+          "id": "reduce-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -196,8 +209,21 @@
         {
           "id": "no-length",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "glide-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -350,8 +376,21 @@
         {
           "id": "tr-note",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "shadda-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -408,17 +447,17 @@
           "params": {
             "wordIds": [
               "r-hammam",
-              "r-dubay",
+              "r-saydaliyya",
               "r-sayyarat",
               "r-madrasa"
             ]
           }
         },
         {
-          "id": "uae",
+          "id": "everyday",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {
@@ -433,7 +472,7 @@
                 "r-sabr",
                 "r-muallim",
                 "r-hammam",
-                "r-dubay",
+                "r-saydaliyya",
                 "r-madrasa"
               ],
               "rounds": 6
@@ -492,8 +531,21 @@
         {
           "id": "tr-note",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
+          }
+        },
+        {
+          "id": "tanwin-en",
+          "type": "tip",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "variant": "bridge"
           }
         },
         {
@@ -530,10 +582,10 @@
           }
         },
         {
-          "id": "uae",
+          "id": "everyday",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {

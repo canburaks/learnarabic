@@ -20,14 +20,16 @@ export function LetterGlyphPanel({ letter, position, className, isNoteHidden = f
   const { t } = useTranslation(Namespace.Alphabet);
   const isStroked = hasStrokes(letter, position);
   return (
-    <figure className={cn("bg-pattern-mashrabiya bg-card flex flex-col items-center gap-2 rounded-3xl border p-4", className)}>
+    <figure
+      className={cn("bg-pattern-mashrabiya flex flex-col items-center gap-2 rounded-3xl border bg-card p-4", className)}
+    >
       {isStroked ? (
         <StrokePlayer key={`${letter.id}-${position}`} letter={letter} position={position} size={GLYPH_PANEL_SIZE} />
       ) : (
         <GlyphStroke letter={letter} position={position} size={GLYPH_PANEL_SIZE} />
       )}
       {!(isNoteHidden && isStroked) && (
-        <figcaption className="text-muted-foreground max-w-60 text-center text-xs text-balance">
+        <figcaption className="max-w-60 text-center text-xs text-balance text-muted-foreground">
           {t(isStroked ? "strokes.honesty" : "glyph.note")}
         </figcaption>
       )}

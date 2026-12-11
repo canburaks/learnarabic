@@ -20,7 +20,8 @@ const t = (key: string, options: Record<string, unknown> = {}) => {
 };
 const families = new Map<string, string>();
 for (const f of fs.readdirSync(path.resolve("src/content/strokes")))
-  for (const key of Object.keys(JSON.parse(fs.readFileSync(path.resolve("src/content/strokes", f), "utf8")))) families.set(key, f.replace(".json", ""));
+  for (const key of Object.keys(JSON.parse(fs.readFileSync(path.resolve("src/content/strokes", f), "utf8"))))
+    families.set(key, f.replace(".json", ""));
 
 for (const [key, entry] of Object.entries(getAllLetterStrokes())) {
   if (wanted.length && !wanted.includes(key) && !wanted.includes(families.get(key) ?? "")) continue;

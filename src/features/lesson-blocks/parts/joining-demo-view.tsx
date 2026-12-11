@@ -93,11 +93,13 @@ export function JoiningDemoView({ word }: { word: WordEntry }) {
   })();
 
   return (
-    <div className="bg-card flex flex-col gap-4 rounded-3xl border p-4 sm:p-6">
+    <div className="flex flex-col gap-4 rounded-3xl border bg-card p-4 sm:p-6">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="flex flex-col gap-0.5">
           {meaning && <span className="text-lg font-semibold">{meaning}</span>}
-          {shouldShowTransliteration && translit && <span className="text-muted-foreground text-sm italic">{translit}</span>}
+          {shouldShowTransliteration && translit && (
+            <span className="text-sm text-muted-foreground italic">{translit}</span>
+          )}
         </div>
         <SpeakButton text={word.voweled} />
       </div>
@@ -132,7 +134,10 @@ export function JoiningDemoView({ word }: { word: WordEntry }) {
         })}
       </div>
 
-      <p aria-live="polite" className="bg-muted/60 min-h-12 rounded-2xl px-4 py-3 text-center text-sm font-medium text-balance">
+      <p
+        aria-live="polite"
+        className="min-h-12 rounded-2xl bg-muted/60 px-4 py-3 text-center text-sm font-medium text-balance"
+      >
         {isDone ? t("joining.done") : caption}
       </p>
 
@@ -141,7 +146,12 @@ export function JoiningDemoView({ word }: { word: WordEntry }) {
           {isRunning ? <PauseIcon /> : <PlayIcon />}
           {isRunning ? t("joining.pause") : t("joining.play")}
         </Button>
-        <Button type="button" variant="outline" onClick={() => setStep((s) => Math.min(s + 1, total))} disabled={isDone}>
+        <Button
+          type="button"
+          variant="outline"
+          onClick={() => setStep((s) => Math.min(s + 1, total))}
+          disabled={isDone}
+        >
           <SkipForwardIcon />
           {t("joining.step")}
         </Button>
@@ -149,7 +159,9 @@ export function JoiningDemoView({ word }: { word: WordEntry }) {
           <RotateCcwIcon />
           {t("joining.reset")}
         </Button>
-        <span className="text-muted-foreground text-sm tabular-nums">{t("joining.counter", { current: step, total })}</span>
+        <span className="text-sm text-muted-foreground tabular-nums">
+          {t("joining.counter", { current: step, total })}
+        </span>
       </div>
     </div>
   );

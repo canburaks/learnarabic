@@ -30,12 +30,12 @@ export function AlphabetExplorer() {
       />
       <div className="flex flex-wrap items-center justify-between gap-3">
         <FormLegend />
-        <span aria-live="polite" className="text-muted-foreground text-sm">
+        <span aria-live="polite" className="text-sm text-muted-foreground">
           {t("explorer.count", { count: core.length + supplementary.length })}
         </span>
       </div>
       {core.length + supplementary.length === 0 && (
-        <p className="text-muted-foreground py-10 text-center">{t("explorer.empty")}</p>
+        <p className="py-10 text-center text-muted-foreground">{t("explorer.empty")}</p>
       )}
       <LetterGrid letters={core} view={view} title={t("explorer.coreTitle")} />
       <LetterGrid

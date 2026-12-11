@@ -4,6 +4,7 @@ import { useHydrated } from "@/hooks/use-hydrated";
 import { useProgressStore } from "@/stores/progress-store";
 import { collectReviewItems, getDueItems, milestoneProgress, queueStats } from "@/lib/progress/review-queue";
 import { computeStreak } from "@/lib/progress/streak";
+import { useAudience } from "@/hooks/use-audience";
 
 /** Re-evaluate "now" periodically so items become due while the page is open. */
 const CLOCK_TICK_MS = 60_000;
@@ -16,6 +17,7 @@ export const useReviewQueue = () => {
   const isHydrated = useHydrated();
   const mastery = useProgressStore((s) => s.mastery);
   const studyDays = useProgressStore((s) => s.studyDays);
+  const audience = useAudience();
   const [now, setNow] = useState(() => Date.now());
 
   useEffect(() => {
@@ -23,7 +25,7 @@ export const useReviewQueue = () => {
     return () => window.clearInterval(id);
   }, []);
 
-  const items = useMemo(() => collectReviewItems(mastery), [mastery]);
+  const items = useMemo(() => collectReviewItems(mastery, audience), [mastery, audience]);
   const due = useMemo(() => getDueItems(items, now, ReviewConfig.dailyReviewCap), [items, now]);
   const stats = useMemo(() => queueStats(items, now), [items, now]);
   const milestones = useMemo(() => milestoneProgress(items), [items]);

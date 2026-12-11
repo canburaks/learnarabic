@@ -24,24 +24,51 @@ function SideView({ isLeft }: { isLeft: boolean }) {
       <g transform={isLeft ? "translate(220 0) scale(-1 1)" : undefined}>
         <line x1="10" y1="128" x2="210" y2="128" className="stroke-muted-foreground/60" strokeWidth="2" />
         <g transform="rotate(-52 50 128)">
-          <rect x="50" y="122" width="160" height="12" rx="5" className="fill-card stroke-muted-foreground" strokeWidth="1.5" />
+          <rect
+            x="50"
+            y="122"
+            width="160"
+            height="12"
+            rx="5"
+            className="fill-card stroke-muted-foreground"
+            strokeWidth="1.5"
+          />
           <rect x="74" y="121" width="44" height="14" rx="5" className="fill-primary/80" />
           <path d="M50 122 L38 128 L50 134 Z" className="fill-foreground" />
         </g>
         {/* tip-to-fingers bracket */}
         <path d="M30 134 L58 98" className="stroke-primary" strokeWidth="1.5" strokeDasharray="3 3" />
         {/* light pressure arrow */}
-        <path d="M118 30 L104 48" className="stroke-muted-foreground" strokeWidth="1.5" markerEnd="url(#pen-hold-arrow)" />
+        <path
+          d="M118 30 L104 48"
+          className="stroke-muted-foreground"
+          strokeWidth="1.5"
+          markerEnd="url(#pen-hold-arrow)"
+        />
       </g>
       <defs>
-        <marker id="pen-hold-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+        <marker
+          id="pen-hold-arrow"
+          viewBox="0 0 10 10"
+          refX="5"
+          refY="5"
+          markerWidth="5"
+          markerHeight="5"
+          orient="auto"
+        >
           <path d="M0,0 L10,5 L0,10 z" className="fill-muted-foreground" />
         </marker>
       </defs>
       <g className="fill-foreground text-[14px]">
-        <text x={flip(24)} y="146" textAnchor="middle" className="fill-primary font-semibold">{t("penHold.distance")}</text>
-        <text x={flip(118)} y="98" textAnchor={isLeft ? "end" : "start"}>{t("penHold.fingersHere")}</text>
-        <text x={flip(124)} y="26" textAnchor={isLeft ? "end" : "start"} className="fill-muted-foreground">{t("penHold.light")}</text>
+        <text x={flip(24)} y="146" textAnchor="middle" className="fill-primary font-semibold">
+          {t("penHold.distance")}
+        </text>
+        <text x={flip(118)} y="98" textAnchor={isLeft ? "end" : "start"}>
+          {t("penHold.fingersHere")}
+        </text>
+        <text x={flip(124)} y="26" textAnchor={isLeft ? "end" : "start"} className="fill-muted-foreground">
+          {t("penHold.light")}
+        </text>
       </g>
     </svg>
   );
@@ -59,7 +86,14 @@ function TripodView({ isLeft }: { isLeft: boolean }) {
   return (
     <svg viewBox="0 0 180 156" role="img" aria-label={t("penHold.tripodLabel")} className="w-full overflow-visible">
       {pads.map((p) => (
-        <circle key={p.key} cx={p.cx} cy={p.cy} r="26" className="fill-accent-sand/70 stroke-muted-foreground/70" strokeWidth="1.5" />
+        <circle
+          key={p.key}
+          cx={p.cx}
+          cy={p.cy}
+          r="26"
+          className="fill-accent-sand/70 stroke-muted-foreground/70"
+          strokeWidth="1.5"
+        />
       ))}
       <circle cx="90" cy="84" r="16" className="fill-card stroke-foreground" strokeWidth="2" />
       <circle cx="90" cy="84" r="4" className="fill-primary" />
@@ -82,9 +116,9 @@ export function PenHoldGuide({ className }: { className?: string }) {
   const handedness = useSettingsStore((s) => s.handedness);
   const isLeft = isHydrated && handedness === Handedness.Left;
   return (
-    <section className={cn("bg-card flex flex-col gap-4 rounded-3xl border p-5", className)} aria-labelledby={titleId}>
+    <section className={cn("flex flex-col gap-4 rounded-3xl border bg-card p-5", className)} aria-labelledby={titleId}>
       <div className="flex items-center gap-2">
-        <HandIcon className="text-primary size-5" aria-hidden />
+        <HandIcon className="size-5 text-primary" aria-hidden />
         <h3 id={titleId} className="text-lg font-semibold">
           {t("penHold.title")}
         </h3>
@@ -92,17 +126,17 @@ export function PenHoldGuide({ className }: { className?: string }) {
       <div className="grid grid-cols-2 items-end gap-3">
         <figure className="flex flex-col gap-1">
           <SideView isLeft={isLeft} />
-          <figcaption className="text-muted-foreground text-center text-xs">{t("penHold.sideCaption")}</figcaption>
+          <figcaption className="text-center text-xs text-muted-foreground">{t("penHold.sideCaption")}</figcaption>
         </figure>
         <figure className="flex flex-col gap-1">
           <TripodView isLeft={isLeft} />
-          <figcaption className="text-muted-foreground text-center text-xs">{t("penHold.tripodCaption")}</figcaption>
+          <figcaption className="text-center text-xs text-muted-foreground">{t("penHold.tripodCaption")}</figcaption>
         </figure>
       </div>
       <ul className="flex flex-col gap-2 text-sm leading-relaxed">
         {TIPS.map((tip) => (
           <li key={tip} className="flex gap-2">
-            <span className="bg-primary mt-2 size-1.5 shrink-0 rounded-full" aria-hidden />
+            <span className="mt-2 size-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
             <span>
               {t(`penHold.tips.${tip}`)}
               {tip === "lift" && (
@@ -116,11 +150,11 @@ export function PenHoldGuide({ className }: { className?: string }) {
           </li>
         ))}
         <li className="flex gap-2">
-          <span className="bg-primary mt-2 size-1.5 shrink-0 rounded-full" aria-hidden />
+          <span className="mt-2 size-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
           <span>{t(isLeft ? "penHold.hand.left" : "penHold.hand.right")}</span>
         </li>
       </ul>
-      <p className="text-muted-foreground text-xs text-balance">{t("penHold.evidence")}</p>
+      <p className="text-xs text-balance text-muted-foreground">{t("penHold.evidence")}</p>
     </section>
   );
 }

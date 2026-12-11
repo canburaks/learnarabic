@@ -36,7 +36,10 @@ export function FormsTableView({ letters }: { letters: Letter[] }) {
           <caption className="sr-only">{t("table.caption")}</caption>
           <thead>
             <tr className="bg-muted/50">
-              <th scope="col" className="text-muted-foreground p-3 text-start text-xs font-semibold tracking-wide uppercase">
+              <th
+                scope="col"
+                className="p-3 text-start text-xs font-semibold tracking-wide text-muted-foreground uppercase"
+              >
                 {t("table.letter")}
               </th>
               {LETTER_POSITIONS.map((p) => (
@@ -74,15 +77,15 @@ export function FormsTableView({ letters }: { letters: Letter[] }) {
                             onClick={select}
                             aria-label={`${nameOf(letter)} · ${t(`common:positions.${position}`)}`}
                             className={cn(
-                              "focus-visible:ring-ring/50 mx-auto flex h-16 w-full min-w-14 items-center justify-center rounded-2xl border-2 border-transparent outline-none transition-colors focus-visible:ring-4",
-                              hasForm ? "hover:bg-muted/60 cursor-pointer" : "border-border/70 border-dashed",
+                              "mx-auto flex h-16 w-full min-w-14 items-center justify-center rounded-2xl border-2 border-transparent transition-colors outline-none focus-visible:ring-4 focus-visible:ring-ring/50",
+                              hasForm ? "cursor-pointer hover:bg-muted/60" : "border-dashed border-border/70",
                               isActive && hasForm && [FORM_BORDER_CLASS[position], FORM_SOFT_BG_CLASS[position]],
                             )}
                           >
                             {hasForm ? (
                               <LetterForm letter={letter} position={position} size="lg" className="leading-none" />
                             ) : (
-                              <MinusIcon className="text-muted-foreground/60 size-4" />
+                              <MinusIcon className="size-4 text-muted-foreground/60" />
                             )}
                           </button>
                         </TooltipTrigger>
@@ -97,11 +100,19 @@ export function FormsTableView({ letters }: { letters: Letter[] }) {
         </table>
       </div>
 
-      <aside aria-live="polite" className="bg-card flex min-h-48 flex-col items-center justify-center gap-2 rounded-3xl border p-4 lg:w-60">
+      <aside
+        aria-live="polite"
+        className="flex min-h-48 flex-col items-center justify-center gap-2 rounded-3xl border bg-card p-4 lg:w-60"
+      >
         {active && hasActiveForm ? (
           <>
             {hasStrokes(active.letter, active.position) ? (
-              <StrokePlayer key={`${active.letter.id}-${active.position}`} letter={active.letter} position={active.position} size={PREVIEW_SIZE} />
+              <StrokePlayer
+                key={`${active.letter.id}-${active.position}`}
+                letter={active.letter}
+                position={active.position}
+                size={PREVIEW_SIZE}
+              />
             ) : (
               <GlyphStroke letter={active.letter} position={active.position} size={PREVIEW_SIZE} isReplayable={false} />
             )}
@@ -109,9 +120,9 @@ export function FormsTableView({ letters }: { letters: Letter[] }) {
             <PositionBadge position={active.position} />
           </>
         ) : active ? (
-          <p className="text-muted-foreground text-center text-sm text-balance">{t("common:forms.noInitialMedial")}</p>
+          <p className="text-center text-sm text-balance text-muted-foreground">{t("common:forms.noInitialMedial")}</p>
         ) : (
-          <p className="text-muted-foreground flex items-center gap-2 text-center text-sm text-balance">
+          <p className="flex items-center gap-2 text-center text-sm text-balance text-muted-foreground">
             <PointerIcon className="size-4 shrink-0" />
             {t("table.previewHint")}
           </p>

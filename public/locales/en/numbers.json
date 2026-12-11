@@ -1,7 +1,7 @@
 {
   "n0": {
     "name": "zero",
-    "note": "Turkish \"sıfır\" and English \"zero\" and \"cipher\" all come from ṣifr."
+    "note": "English \"zero\" and \"cipher\" both come from ṣifr; the digits 0-9 used in the West reached Europe through Arabic scholars."
   },
   "n1": {
     "name": "one",
@@ -41,7 +41,7 @@
   },
   "n10": {
     "name": "ten",
-    "note": "Two digits: ١٠. In the UAE you will see both ١٠ and 10: tags and plates often show both."
+    "note": "Two digits: ١٠. In many Arab countries you will see both ١٠ and 10: tags and plates often show both."
   },
   "n11": {
     "name": "eleven",
@@ -102,7 +102,7 @@
   },
   "n100": {
     "name": "one hundred",
-    "note": "Often written مئة; Ottoman Turkish used \"mie\" for hundred."
+    "note": "Often written مئة (also مائة)."
   },
   "n200": {
     "name": "two hundred",
@@ -113,7 +113,6 @@
     "note": "Written as a single word."
   },
   "n1000": {
-    "name": "one thousand",
-    "note": "Ottoman Turkish \"elf\" is the same word."
+    "name": "one thousand"
   }
 }

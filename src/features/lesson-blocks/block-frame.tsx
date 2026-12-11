@@ -26,7 +26,7 @@ export function BlockFrame({
 /** Splits localized text on blank lines into paragraphs. */
 export function RichParagraphs({ text, className }: { text: string; className?: string }) {
   return (
-    <div className={cn("text-muted-foreground flex flex-col gap-3 text-base leading-relaxed sm:text-lg", className)}>
+    <div className={cn("flex flex-col gap-3 text-base leading-relaxed text-muted-foreground sm:text-lg", className)}>
       {text.split(/\n{2,}/).map((p, i) => (
         <p key={i}>
           <MixedText text={p} />

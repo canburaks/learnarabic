@@ -16,7 +16,11 @@ export function LessonList({ section }: { section: Section }) {
   const lessons = useProgressStore((s) => s.lessons);
 
   if (section.lessons.length === 0) {
-    return <p className="text-muted-foreground rounded-2xl border border-dashed p-8 text-center">{t("common:status.comingSoon")}</p>;
+    return (
+      <p className="rounded-2xl border border-dashed p-8 text-center text-muted-foreground">
+        {t("common:status.comingSoon")}
+      </p>
+    );
   }
 
   return (
@@ -27,20 +31,27 @@ export function LessonList({ section }: { section: Section }) {
           <li key={lesson.id}>
             <Link
               href={Routes.lesson(section.id, lesson.id)}
-              className="group bg-card hover:border-primary/40 flex items-center gap-4 rounded-2xl border p-4 transition-colors sm:p-5"
+              className="group flex items-center gap-4 rounded-2xl border bg-card p-4 transition-colors hover:border-primary/40 sm:p-5"
             >
-              <span className={cn("grid size-10 shrink-0 place-items-center rounded-full border text-sm font-semibold tabular-nums", isDone && "border-success bg-success/10 text-success")}>
+              <span
+                className={cn(
+                  "grid size-10 shrink-0 place-items-center rounded-full border text-sm font-semibold tabular-nums",
+                  isDone && "border-success bg-success/10 text-success",
+                )}
+              >
                 {isDone ? <CheckCircle2Icon className="size-5" /> : i + 1}
               </span>
               <span className="flex flex-1 flex-col gap-0.5">
                 <span className="font-medium group-hover:underline">{t(`${ns}:lessons.${lesson.id}.title`)}</span>
-                <span className="text-muted-foreground line-clamp-2 text-sm">{t(`${ns}:lessons.${lesson.id}.summary`)}</span>
+                <span className="line-clamp-2 text-sm text-muted-foreground">
+                  {t(`${ns}:lessons.${lesson.id}.summary`)}
+                </span>
               </span>
-              <span className="text-muted-foreground hidden items-center gap-1 text-xs sm:flex">
+              <span className="hidden items-center gap-1 text-xs text-muted-foreground sm:flex">
                 <ClockIcon className="size-3.5" />
                 {t("lesson:minutes", { count: lesson.minutes })}
               </span>
-              {!isDone && <CircleIcon className="text-muted-foreground/40 size-4 shrink-0" />}
+              {!isDone && <CircleIcon className="size-4 shrink-0 text-muted-foreground/40" />}
             </Link>
           </li>
         );

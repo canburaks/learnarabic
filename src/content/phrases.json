@@ -149,14 +149,30 @@
       "voweled": "مِنْ أَيْنَ أَنْت",
       "register": "msa",
       "category": "smalltalk",
-      "replyId": "ana-min-turkiya"
+      "replyId": "ana-min-turkiya",
+      "replyIdByAudience": {
+        "en": "ana-min-britaniya"
+      }
     },
     {
       "id": "ana-min-turkiya",
       "ar": "أنا من تركيا",
       "voweled": "أَنَا مِنْ تُرْكِيَا",
       "register": "both",
-      "category": "smalltalk"
+      "category": "smalltalk",
+      "audiences": [
+        "tr"
+      ]
+    },
+    {
+      "id": "ana-min-britaniya",
+      "ar": "أنا من بريطانيا",
+      "voweled": "أَنَا مِنْ بِرِيطَانِيَا",
+      "register": "both",
+      "category": "smalltalk",
+      "audiences": [
+        "en"
+      ]
     },
     {
       "id": "atakallam-qalilan",

@@ -32,7 +32,7 @@ export function SmartReviewRunner({ steps, onExit }: SmartReviewRunnerProps) {
     <div className="flex flex-col gap-4">
       <div className="flex items-center gap-3">
         <Progress value={((stepIndex + (isStepDone ? 1 : 0)) / steps.length) * 100} className="h-1.5 flex-1" />
-        <span className="text-muted-foreground text-sm tabular-nums">
+        <span className="text-sm text-muted-foreground tabular-nums">
           {t("smartReview.step", { current: stepIndex + 1, total: steps.length })}
         </span>
         <Button variant="ghost" size="sm" onClick={onExit}>
@@ -40,7 +40,12 @@ export function SmartReviewRunner({ steps, onExit }: SmartReviewRunnerProps) {
           {t("smartReview.exit")}
         </Button>
       </div>
-      <ActivityRunner key={stepIndex} spec={step} activityKey={SMART_REVIEW_KEY} onComplete={() => setIsStepDone(true)} />
+      <ActivityRunner
+        key={stepIndex}
+        spec={step}
+        activityKey={SMART_REVIEW_KEY}
+        onComplete={() => setIsStepDone(true)}
+      />
       {isStepDone && (
         <Button size="lg" className="self-end" onClick={advance}>
           {isLast ? <CheckIcon /> : null}

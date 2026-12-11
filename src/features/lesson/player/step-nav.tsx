@@ -19,7 +19,7 @@ export function StepNav({ canGoBack, hasNext, isSkippable, isLastBeforeRecap, on
   const { t } = useTranslation(Namespace.Lesson);
   const nextLabel = isSkippable ? t("player.skip") : t(isLastBeforeRecap ? "player.toRecap" : "player.continue");
   return (
-    <div className="bg-background/90 supports-backdrop-filter:bg-background/70 sticky bottom-0 z-10 -mx-4 flex items-center gap-3 border-t px-4 py-3 backdrop-blur sm:static sm:mx-0 sm:border-t-0 sm:bg-transparent sm:px-0 sm:py-0 sm:backdrop-blur-none">
+    <div className="sticky bottom-0 z-10 -mx-4 flex items-center gap-3 border-t bg-background/90 px-4 py-3 backdrop-blur supports-backdrop-filter:bg-background/70 sm:static sm:mx-0 sm:border-t-0 sm:bg-transparent sm:px-0 sm:py-0 sm:backdrop-blur-none">
       <Button variant="ghost" onClick={onBack} disabled={!canGoBack}>
         <ArrowLeftIcon />
         {t("player.back")}

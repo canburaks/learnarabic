@@ -1,46 +1,85 @@
 {
   "soundGroups": {
-    "z": [
-      "zay",
-      "dhal",
-      "dad",
-      "zza"
-    ],
-    "s": [
-      "sin",
-      "sad",
-      "tha"
-    ],
-    "h": [
-      "ha",
-      "hha",
-      "kha"
-    ],
-    "t": [
-      "ta",
-      "tta"
-    ],
-    "k": [
-      "kaf",
-      "qaf"
-    ],
-    "d": [
-      "dal",
-      "dad"
-    ],
-    "glottal": [
-      "hamza",
-      "ayn"
-    ],
-    "g": [
-      "ghayn",
-      "ayn"
-    ]
+    "tr": {
+      "z": [
+        "zay",
+        "dhal",
+        "dad",
+        "zza"
+      ],
+      "s": [
+        "sin",
+        "sad",
+        "tha"
+      ],
+      "h": [
+        "ha",
+        "hha",
+        "kha"
+      ],
+      "t": [
+        "ta",
+        "tta"
+      ],
+      "k": [
+        "kaf",
+        "qaf"
+      ],
+      "d": [
+        "dal",
+        "dad"
+      ],
+      "glottal": [
+        "hamza",
+        "ayn"
+      ],
+      "g": [
+        "ghayn",
+        "ayn"
+      ]
+    },
+    "en": {
+      "z": [
+        "zay",
+        "dhal",
+        "zza"
+      ],
+      "s": [
+        "sin",
+        "sad"
+      ],
+      "h": [
+        "ha",
+        "hha",
+        "kha"
+      ],
+      "t": [
+        "ta",
+        "tta"
+      ],
+      "k": [
+        "kaf",
+        "qaf"
+      ],
+      "d": [
+        "dal",
+        "dad"
+      ],
+      "glottal": [
+        "hamza",
+        "ayn"
+      ],
+      "g": [
+        "ghayn",
+        "jim"
+      ]
+    }
   },
   "loans": [
     {
       "id": "zabita",
-      "turkish": "zabıta",
+      "audience": "tr",
+      "word": "zabıta",
       "highlight": [
         0,
         1
@@ -52,7 +91,8 @@
     },
     {
       "id": "ramazan",
-      "turkish": "ramazan",
+      "audience": "tr",
+      "word": "ramazan",
       "highlight": [
         4,
         5
@@ -64,7 +104,8 @@
     },
     {
       "id": "ziyafet",
-      "turkish": "ziyafet",
+      "audience": "tr",
+      "word": "ziyafet",
       "highlight": [
         0,
         1
@@ -76,7 +117,8 @@
     },
     {
       "id": "darbe",
-      "turkish": "darbe",
+      "audience": "tr",
+      "word": "darbe",
       "highlight": [
         0,
         1
@@ -88,7 +130,8 @@
     },
     {
       "id": "zulum",
-      "turkish": "zulüm",
+      "audience": "tr",
+      "word": "zulüm",
       "highlight": [
         0,
         1
@@ -100,7 +143,8 @@
     },
     {
       "id": "nazar",
-      "turkish": "nazar",
+      "audience": "tr",
+      "word": "nazar",
       "highlight": [
         2,
         3
@@ -112,7 +156,8 @@
     },
     {
       "id": "zarf",
-      "turkish": "zarf",
+      "audience": "tr",
+      "word": "zarf",
       "highlight": [
         0,
         1
@@ -124,7 +169,8 @@
     },
     {
       "id": "zikir",
-      "turkish": "zikir",
+      "audience": "tr",
+      "word": "zikir",
       "highlight": [
         0,
         1
@@ -136,7 +182,8 @@
     },
     {
       "id": "zeka",
-      "turkish": "zekâ",
+      "audience": "tr",
+      "word": "zekâ",
       "highlight": [
         0,
         1
@@ -148,7 +195,8 @@
     },
     {
       "id": "zaman",
-      "turkish": "zaman",
+      "audience": "tr",
+      "word": "zaman",
       "highlight": [
         0,
         1
@@ -160,7 +208,8 @@
     },
     {
       "id": "sabir",
-      "turkish": "sabır",
+      "audience": "tr",
+      "word": "sabır",
       "highlight": [
         0,
         1
@@ -172,7 +221,8 @@
     },
     {
       "id": "sahip",
-      "turkish": "sahip",
+      "audience": "tr",
+      "word": "sahip",
       "highlight": [
         0,
         1
@@ -184,7 +234,8 @@
     },
     {
       "id": "sihhat",
-      "turkish": "sıhhat",
+      "audience": "tr",
+      "word": "sıhhat",
       "highlight": [
         0,
         1
@@ -196,7 +247,8 @@
     },
     {
       "id": "sabah",
-      "turkish": "sabah",
+      "audience": "tr",
+      "word": "sabah",
       "highlight": [
         0,
         1
@@ -208,7 +260,8 @@
     },
     {
       "id": "sabit",
-      "turkish": "sabit",
+      "audience": "tr",
+      "word": "sabit",
       "highlight": [
         0,
         1
@@ -220,7 +273,8 @@
     },
     {
       "id": "servet",
-      "turkish": "servet",
+      "audience": "tr",
+      "word": "servet",
       "highlight": [
         0,
         1
@@ -232,7 +286,8 @@
     },
     {
       "id": "sene",
-      "turkish": "sene",
+      "audience": "tr",
+      "word": "sene",
       "highlight": [
         0,
         1
@@ -244,7 +299,8 @@
     },
     {
       "id": "tabip",
-      "turkish": "tabip",
+      "audience": "tr",
+      "word": "tabip",
       "highlight": [
         0,
         1
@@ -256,7 +312,8 @@
     },
     {
       "id": "tabiat",
-      "turkish": "tabiat",
+      "audience": "tr",
+      "word": "tabiat",
       "highlight": [
         0,
         1
@@ -268,7 +325,8 @@
     },
     {
       "id": "tayyare",
-      "turkish": "tayyare",
+      "audience": "tr",
+      "word": "tayyare",
       "highlight": [
         0,
         1
@@ -280,7 +338,8 @@
     },
     {
       "id": "tarih",
-      "turkish": "tarih",
+      "audience": "tr",
+      "word": "tarih",
       "highlight": [
         0,
         1
@@ -292,7 +351,8 @@
     },
     {
       "id": "tamam",
-      "turkish": "tamam",
+      "audience": "tr",
+      "word": "tamam",
       "highlight": [
         0,
         1
@@ -304,7 +364,8 @@
     },
     {
       "id": "kalem",
-      "turkish": "kalem",
+      "audience": "tr",
+      "word": "kalem",
       "highlight": [
         0,
         1
@@ -316,7 +377,8 @@
     },
     {
       "id": "kader",
-      "turkish": "kader",
+      "audience": "tr",
+      "word": "kader",
       "highlight": [
         0,
         1
@@ -328,7 +390,8 @@
     },
     {
       "id": "kalp",
-      "turkish": "kalp",
+      "audience": "tr",
+      "word": "kalp",
       "highlight": [
         0,
         1
@@ -340,7 +403,8 @@
     },
     {
       "id": "kitap",
-      "turkish": "kitap",
+      "audience": "tr",
+      "word": "kitap",
       "highlight": [
         0,
         1
@@ -352,7 +416,8 @@
     },
     {
       "id": "katip",
-      "turkish": "kâtip",
+      "audience": "tr",
+      "word": "kâtip",
       "highlight": [
         0,
         1
@@ -364,7 +429,8 @@
     },
     {
       "id": "hayat",
-      "turkish": "hayat",
+      "audience": "tr",
+      "word": "hayat",
       "highlight": [
         0,
         1
@@ -376,7 +442,8 @@
     },
     {
       "id": "hesap",
-      "turkish": "hesap",
+      "audience": "tr",
+      "word": "hesap",
       "highlight": [
         0,
         1
@@ -388,7 +455,8 @@
     },
     {
       "id": "haber",
-      "turkish": "haber",
+      "audience": "tr",
+      "word": "haber",
       "highlight": [
         0,
         1
@@ -400,7 +468,8 @@
     },
     {
       "id": "hayir",
-      "turkish": "hayır",
+      "audience": "tr",
+      "word": "hayır",
       "highlight": [
         0,
         1
@@ -412,7 +481,8 @@
     },
     {
       "id": "hediye",
-      "turkish": "hediye",
+      "audience": "tr",
+      "word": "hediye",
       "highlight": [
         0,
         1
@@ -424,7 +494,8 @@
     },
     {
       "id": "hilal",
-      "turkish": "hilâl",
+      "audience": "tr",
+      "word": "hilâl",
       "highlight": [
         0,
         1
@@ -436,7 +507,8 @@
     },
     {
       "id": "dua",
-      "turkish": "dua",
+      "audience": "tr",
+      "word": "dua",
       "highlight": [
         0,
         1
@@ -448,7 +520,8 @@
     },
     {
       "id": "dunya",
-      "turkish": "dünya",
+      "audience": "tr",
+      "word": "dünya",
       "highlight": [
         0,
         1
@@ -460,7 +533,8 @@
     },
     {
       "id": "ilim",
-      "turkish": "ilim",
+      "audience": "tr",
+      "word": "ilim",
       "highlight": [
         0,
         1
@@ -472,7 +546,8 @@
     },
     {
       "id": "adalet",
-      "turkish": "adalet",
+      "audience": "tr",
+      "word": "adalet",
       "highlight": [
         0,
         1
@@ -484,7 +559,8 @@
     },
     {
       "id": "saat",
-      "turkish": "saat",
+      "audience": "tr",
+      "word": "saat",
       "highlight": [
         2,
         3
@@ -496,7 +572,8 @@
     },
     {
       "id": "garip",
-      "turkish": "garip",
+      "audience": "tr",
+      "word": "garip",
       "highlight": [
         0,
         1
@@ -508,7 +585,8 @@
     },
     {
       "id": "gurbet",
-      "turkish": "gurbet",
+      "audience": "tr",
+      "word": "gurbet",
       "highlight": [
         0,
         1
@@ -516,6 +594,435 @@
       "ar": "غربة",
       "voweled": "غُرْبَة",
       "letterId": "ghayn",
+      "sound": "g"
+    },
+    {
+      "id": "en-coffee",
+      "audience": "en",
+      "word": "coffee",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "قهوة",
+      "voweled": "قَهْوَة",
+      "letterId": "qaf",
+      "sound": "k"
+    },
+    {
+      "id": "en-carat",
+      "audience": "en",
+      "word": "carat",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "قيراط",
+      "voweled": "قِيرَاط",
+      "letterId": "qaf",
+      "sound": "k"
+    },
+    {
+      "id": "en-cotton",
+      "audience": "en",
+      "word": "cotton",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "قطن",
+      "voweled": "قُطُن",
+      "letterId": "qaf",
+      "sound": "k"
+    },
+    {
+      "id": "en-alkali",
+      "audience": "en",
+      "word": "alkali",
+      "highlight": [
+        2,
+        3
+      ],
+      "ar": "القلي",
+      "voweled": "اَلْقِلْي",
+      "letterId": "qaf",
+      "sound": "k"
+    },
+    {
+      "id": "en-sumac",
+      "audience": "en",
+      "word": "sumac",
+      "highlight": [
+        4,
+        5
+      ],
+      "ar": "سماق",
+      "voweled": "سُمَّاق",
+      "letterId": "qaf",
+      "sound": "k"
+    },
+    {
+      "id": "en-kohl",
+      "audience": "en",
+      "word": "kohl",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "كحل",
+      "voweled": "كُحْل",
+      "letterId": "kaf",
+      "sound": "k"
+    },
+    {
+      "id": "en-kebab",
+      "audience": "en",
+      "word": "kebab",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "كباب",
+      "voweled": "كَبَاب",
+      "letterId": "kaf",
+      "sound": "k"
+    },
+    {
+      "id": "en-kismet",
+      "audience": "en",
+      "word": "kismet",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "قسمة",
+      "voweled": "قِسْمَة",
+      "letterId": "qaf",
+      "sound": "k"
+    },
+    {
+      "id": "en-sofa",
+      "audience": "en",
+      "word": "sofa",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "صفة",
+      "voweled": "صُفَّة",
+      "letterId": "sad",
+      "sound": "s"
+    },
+    {
+      "id": "en-cipher",
+      "audience": "en",
+      "word": "cipher",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "صفر",
+      "voweled": "صِفْر",
+      "letterId": "sad",
+      "sound": "s"
+    },
+    {
+      "id": "en-sugar",
+      "audience": "en",
+      "word": "sugar",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "سكر",
+      "voweled": "سُكَّر",
+      "letterId": "sin",
+      "sound": "s"
+    },
+    {
+      "id": "en-sultan",
+      "audience": "en",
+      "word": "sultan",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "سلطان",
+      "voweled": "سُلْطَان",
+      "letterId": "sin",
+      "sound": "s"
+    },
+    {
+      "id": "en-henna",
+      "audience": "en",
+      "word": "henna",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "حناء",
+      "voweled": "حِنَّاء",
+      "letterId": "hha",
+      "sound": "h"
+    },
+    {
+      "id": "en-alcohol",
+      "audience": "en",
+      "word": "alcohol",
+      "highlight": [
+        4,
+        5
+      ],
+      "ar": "الكحل",
+      "voweled": "اَلْكُحْل",
+      "letterId": "hha",
+      "sound": "h"
+    },
+    {
+      "id": "en-harem",
+      "audience": "en",
+      "word": "harem",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "حرم",
+      "voweled": "حَرَم",
+      "letterId": "hha",
+      "sound": "h"
+    },
+    {
+      "id": "en-hummus",
+      "audience": "en",
+      "word": "hummus",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "حمص",
+      "voweled": "حُمُّص",
+      "letterId": "hha",
+      "sound": "h"
+    },
+    {
+      "id": "en-hegira",
+      "audience": "en",
+      "word": "hegira",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "هجرة",
+      "voweled": "هِجْرَة",
+      "letterId": "ha",
+      "sound": "h"
+    },
+    {
+      "id": "en-magazine",
+      "audience": "en",
+      "word": "magazine",
+      "highlight": [
+        4,
+        5
+      ],
+      "ar": "مخازن",
+      "voweled": "مَخَازِن",
+      "letterId": "zay",
+      "sound": "z"
+    },
+    {
+      "id": "en-gazelle-z",
+      "audience": "en",
+      "word": "gazelle",
+      "highlight": [
+        2,
+        3
+      ],
+      "ar": "غزال",
+      "voweled": "غَزَال",
+      "letterId": "zay",
+      "sound": "z"
+    },
+    {
+      "id": "en-tariff",
+      "audience": "en",
+      "word": "tariff",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "تعريف",
+      "voweled": "تَعْرِيف",
+      "letterId": "ta",
+      "sound": "t"
+    },
+    {
+      "id": "en-mattress",
+      "audience": "en",
+      "word": "mattress",
+      "highlight": [
+        2,
+        4
+      ],
+      "ar": "مطرح",
+      "voweled": "مَطْرَح",
+      "letterId": "tta",
+      "sound": "t"
+    },
+    {
+      "id": "en-talc",
+      "audience": "en",
+      "word": "talc",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "طلق",
+      "voweled": "طَلْق",
+      "letterId": "tta",
+      "sound": "t"
+    },
+    {
+      "id": "en-tahini",
+      "audience": "en",
+      "word": "tahini",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "طحينة",
+      "voweled": "طَحِينَة",
+      "letterId": "tta",
+      "sound": "t"
+    },
+    {
+      "id": "en-carat-t",
+      "audience": "en",
+      "word": "carat",
+      "highlight": [
+        4,
+        5
+      ],
+      "ar": "قيراط",
+      "voweled": "قِيرَاط",
+      "letterId": "tta",
+      "sound": "t"
+    },
+    {
+      "id": "en-dinar",
+      "audience": "en",
+      "word": "dinar",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "دينار",
+      "voweled": "دِينَار",
+      "letterId": "dal",
+      "sound": "d"
+    },
+    {
+      "id": "en-dirham",
+      "audience": "en",
+      "word": "dirham",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "درهم",
+      "voweled": "دِرْهَم",
+      "letterId": "dal",
+      "sound": "d"
+    },
+    {
+      "id": "en-ramadan",
+      "audience": "en",
+      "word": "ramadan",
+      "highlight": [
+        4,
+        5
+      ],
+      "ar": "رمضان",
+      "voweled": "رَمَضَان",
+      "letterId": "dad",
+      "sound": "d"
+    },
+    {
+      "id": "en-arab",
+      "audience": "en",
+      "word": "Arab",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "عرب",
+      "voweled": "عَرَب",
+      "letterId": "ayn",
+      "sound": "glottal"
+    },
+    {
+      "id": "en-amber",
+      "audience": "en",
+      "word": "amber",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "عنبر",
+      "voweled": "عَنْبَر",
+      "letterId": "ayn",
+      "sound": "glottal"
+    },
+    {
+      "id": "en-eid",
+      "audience": "en",
+      "word": "Eid",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "عيد",
+      "voweled": "عِيد",
+      "letterId": "ayn",
+      "sound": "glottal"
+    },
+    {
+      "id": "en-gazelle",
+      "audience": "en",
+      "word": "gazelle",
+      "highlight": [
+        0,
+        1
+      ],
+      "ar": "غزال",
+      "voweled": "غَزَال",
+      "letterId": "ghayn",
+      "sound": "g"
+    },
+    {
+      "id": "en-ghoul",
+      "audience": "en",
+      "word": "ghoul",
+      "highlight": [
+        0,
+        2
+      ],
+      "ar": "غول",
+      "voweled": "غُول",
+      "letterId": "ghayn",
+      "sound": "g"
+    },
+    {
+      "id": "en-algebra",
+      "audience": "en",
+      "word": "algebra",
+      "highlight": [
+        2,
+        3
+      ],
+      "ar": "الجبر",
+      "voweled": "اَلْجَبْر",
+      "letterId": "jim",
       "sound": "g"
     }
   ]

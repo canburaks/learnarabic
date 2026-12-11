@@ -6,6 +6,4 @@ import { DEFAULT_LOCALE, Namespace } from "@/config/i18n";
  * Usage: `props: { ...(await loadTranslations(locale, [Namespace.Home])) }`
  */
 export const loadTranslations = (locale: string | undefined, namespaces: readonly string[] = []) =>
-  serverSideTranslations(locale ?? DEFAULT_LOCALE, [
-    ...new Set<string>([Namespace.Common, ...namespaces]),
-  ]);
+  serverSideTranslations(locale ?? DEFAULT_LOCALE, [...new Set<string>([Namespace.Common, ...namespaces])]);

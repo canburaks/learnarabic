@@ -25,9 +25,7 @@ export interface NumberMatchQuestion extends QuestionBase {
 }
 
 const modesFor = (item: NumberItem): NumberMatchMode[] =>
-  item.word
-    ? Object.values(NumberMatchMode)
-    : [NumberMatchMode.DigitsToValue, NumberMatchMode.ValueToDigits];
+  item.word ? Object.values(NumberMatchMode) : [NumberMatchMode.DigitsToValue, NumberMatchMode.ValueToDigits];
 
 export const generateNumberMatch = (
   numberIds: string[],

@@ -12,7 +12,11 @@ export default function AlphabetPage() {
     <>
       <PageHead title={t("explorer.title")} description={t("explorer.description")} />
       <PageContainer>
-        <PageHeading eyebrow={t("explorer.eyebrow")} title={t("explorer.title")} description={t("explorer.description")} />
+        <PageHeading
+          eyebrow={t("explorer.eyebrow")}
+          title={t("explorer.title")}
+          description={t("explorer.description")}
+        />
         <AlphabetExplorer />
       </PageContainer>
     </>

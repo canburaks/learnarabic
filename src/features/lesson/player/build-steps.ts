@@ -17,12 +17,12 @@ export interface LessonStep {
   blocks: LessonBlock[];
 }
 
-export const RECAP_STEP_ID = "recap";
+const RECAP_STEP_ID = "recap";
 
 const isOnlyTips = (blocks: LessonBlock[]): boolean => blocks.every((b) => b.type === BlockType.Tip);
 
 /**
- * Groups a lesson's blocks into player steps (see CURRICULUM.md §3):
+ * Groups a lesson's blocks into player steps (see docs/CURRICULUM.md §3):
  * one block per step, a tip joins the explanation step before it,
  * every activity is its own step, and a recap step closes the lesson.
  */

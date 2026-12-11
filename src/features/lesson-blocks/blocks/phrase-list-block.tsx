@@ -8,7 +8,7 @@ import { ACCENT_CLASSES } from "@/lib/accents";
 import { SectionAccent } from "@/types/content";
 import { Register } from "@/types/content";
 import { cn } from "@/lib/utils";
-import { getPhrase, getPhrases } from "@/lib/content/glossary";
+import { getReplyId, getPhrase, getPhrases } from "@/lib/content/glossary";
 import { Badge } from "@/components/ui/badge";
 import { ArabicText } from "@/components/arabic/arabic-text";
 import { SpeakButton } from "@/components/arabic/speak-button";
@@ -17,6 +17,7 @@ import type { BlockComponentProps } from "@/features/lesson-blocks/types";
 import { useBlockText } from "@/features/lesson-blocks/use-block-text";
 import { BlockFrame } from "@/features/lesson-blocks/block-frame";
 import { usePhraseText } from "@/features/lesson-blocks/text/use-content-text";
+import { useAudience } from "@/hooks/use-audience";
 
 const REGISTER_ACCENT: Record<Register, SectionAccent> = {
   [Register.Msa]: SectionAccent.Indigo,
@@ -50,7 +51,9 @@ function PhraseCard({ phrase, isReply = false }: { phrase: Phrase; isReply?: boo
   const { t } = useTranslation(Namespace.Alphabet);
   const { meaning, translit, usage } = usePhraseText(phrase.id);
   const shouldShowTransliteration = useSettingsStore((s) => s.shouldShowTransliteration);
-  const reply = !isReply && phrase.replyId ? getPhrase(phrase.replyId) : undefined;
+  const audience = useAudience();
+  const replyId = isReply ? undefined : getReplyId(phrase, audience);
+  const reply = replyId ? getPhrase(replyId) : undefined;
   const accent = ACCENT_CLASSES[REGISTER_ACCENT[phrase.register]];
 
   return (
@@ -66,11 +69,11 @@ function PhraseCard({ phrase, isReply = false }: { phrase: Phrase; isReply?: boo
         </div>
       </div>
       {meaning && <p className="font-semibold">{meaning}</p>}
-      {shouldShowTransliteration && translit && <p className="text-muted-foreground text-sm italic">{translit}</p>}
-      {usage && <p className="text-muted-foreground text-sm">{usage}</p>}
+      {shouldShowTransliteration && translit && <p className="text-sm text-muted-foreground italic">{translit}</p>}
+      {usage && <p className="text-sm text-muted-foreground">{usage}</p>}
       {reply && (
         <div className="flex flex-col gap-1.5">
-          <span className="text-muted-foreground flex items-center gap-1.5 text-xs font-semibold tracking-wide uppercase">
+          <span className="flex items-center gap-1.5 text-xs font-semibold tracking-wide text-muted-foreground uppercase">
             <CornerDownLeftIcon className="size-3.5" />
             {t("phrases.reply")}
           </span>

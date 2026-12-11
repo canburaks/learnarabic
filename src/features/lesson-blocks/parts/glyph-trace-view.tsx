@@ -38,15 +38,21 @@ export function GlyphTraceView({ letter, positions }: GlyphTraceViewProps) {
       {tabs.map((p) => (
         <TabsContent key={p} value={p} className="grid gap-4 md:grid-cols-[auto_1fr] md:items-start">
           {hasStrokes(letter, p) ? (
-            <div className="bg-card w-full rounded-3xl border p-4 md:w-80">
-              <StrokePlayer letter={letter} position={p} variant={StrokePlayerVariant.Full} size={DEMO_SIZE} className="items-center [&>*:not(:first-child)]:w-full" />
+            <div className="w-full rounded-3xl border bg-card p-4 md:w-80">
+              <StrokePlayer
+                letter={letter}
+                position={p}
+                variant={StrokePlayerVariant.Full}
+                size={DEMO_SIZE}
+                className="items-center [&>*:not(:first-child)]:w-full"
+              />
             </div>
           ) : (
             <div className="flex flex-col items-center gap-2">
-              <div className="bg-card rounded-3xl border p-3">
+              <div className="rounded-3xl border bg-card p-3">
                 <GlyphStroke letter={letter} position={p} size={DEMO_SIZE} />
               </div>
-              <p className="text-muted-foreground max-w-52 text-center text-xs text-balance">{t("glyph.note")}</p>
+              <p className="max-w-52 text-center text-xs text-balance text-muted-foreground">{t("glyph.note")}</p>
             </div>
           )}
           <div className="flex flex-col gap-4">

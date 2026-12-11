@@ -1,6 +1,6 @@
 /** Small, dependency-free randomness helpers for question generators. */
 
-export const shuffle = <T,>(items: readonly T[]): T[] => {
+export const shuffle = <T>(items: readonly T[]): T[] => {
   const out = items.slice();
   for (let i = out.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -9,12 +9,12 @@ export const shuffle = <T,>(items: readonly T[]): T[] => {
   return out;
 };
 
-export const sample = <T,>(items: readonly T[], n: number): T[] => shuffle(items).slice(0, n);
+export const sample = <T>(items: readonly T[], n: number): T[] => shuffle(items).slice(0, n);
 
-export const pickOne = <T,>(items: readonly T[]): T => items[Math.floor(Math.random() * items.length)];
+export const pickOne = <T>(items: readonly T[]): T => items[Math.floor(Math.random() * items.length)];
 
 /** Weighted pick: higher weight → more likely. */
-export const weightedPick = <T,>(items: readonly T[], weight: (item: T) => number): T => {
+export const weightedPick = <T>(items: readonly T[], weight: (item: T) => number): T => {
   const weights = items.map((i) => Math.max(weight(i), 0.0001));
   const total = weights.reduce((a, b) => a + b, 0);
   let r = Math.random() * total;
@@ -29,7 +29,7 @@ export const weightedPick = <T,>(items: readonly T[], weight: (item: T) => numbe
  * Distractors: prefer "similar" items first (e.g. same letter family) so the
  * exercise trains real discrimination, then fill from the rest of the pool.
  */
-export const pickDistractors = <T,>(
+export const pickDistractors = <T>(
   correct: T,
   pool: readonly T[],
   count: number,

@@ -9,13 +9,20 @@ import {
   DropdownMenuRadioItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { LOCALES, Namespace } from "@/config/i18n";
+import { LOCALES, type Locale, Namespace } from "@/config/i18n";
+import { Routes } from "@/config/routes";
+import type { PageLocalesProps } from "@/components/layout/site-layout";
 
-export function LocaleSwitcher() {
+export function LocaleSwitcher({ pageLocales }: PageLocalesProps) {
   const router = useRouter();
   const { t } = useTranslation(Namespace.Common);
-  const changeLocale = (locale: string) =>
-    router.push({ pathname: router.pathname, query: router.query }, router.asPath, { locale, scroll: false });
+  const changeLocale = (locale: string) => {
+    // An audience-only lesson has no page in the other locale: go to its section instead.
+    const sectionId = router.query.sectionId;
+    if (pageLocales && !pageLocales.includes(locale as Locale) && typeof sectionId === "string")
+      return router.push(Routes.section(sectionId), undefined, { locale });
+    return router.push({ pathname: router.pathname, query: router.query }, router.asPath, { locale, scroll: false });
+  };
 
   return (
     <DropdownMenu>

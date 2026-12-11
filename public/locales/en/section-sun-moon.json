@@ -14,15 +14,16 @@
           "title": "Spot the article",
           "body": "Both words write ال the same way, but read it differently. You will see why in the next lessons."
         },
-        "tr-note": {
-          "body": "You already know this rule: \"as-salāmu ʿalaykum\" is written al-salām but read as-salām, with the l swallowed and the s doubled. Names like Nūr ad-Dīn or ʿAbd ar-Raḥmān show the same assimilation."
-        },
         "join": {
           "title": "Watch ال join"
         },
         "words": {
           "title": "Four words",
           "body": "All four start with ال. In which is the l silent?"
+        },
+        "signs-en": {
+          "title": "\"Al\" on English signs",
+          "body": "In English spellings of Arabic names the article is nearly always written \"Al\": Al Rashid Street, Al Noor Hospital, Al Qamar Hotel. In Arabic it is always ال, and the sun-or-moon rule tells you how it is said: for الرشيد the lām gives way to the rā' (ar-Rashīd), for القمر it stays (al-Qamar)."
         },
         "rule": {
           "body": "The lam is always written. Only its pronunciation changes: it is silent before \"sun letters\". In the next lessons you will tell the 14 sun letters from the 14 moon letters."
@@ -51,14 +52,14 @@
         "mnemonic": {
           "body": "The classic mnemonic (14 sun letters in order): طب ثم صل رحما تفز ضف ذا نعم دع سوء ظن زر شريفا للكرم. The first letter of each word is a sun letter."
         },
+        "find-sin": {
+          "title": "Find the sin"
+        },
         "words": {
           "title": "Sun words"
         },
-        "tr-note": {
-          "body": "Turkish usage of Arabic names shows the same pattern: Eş-Şeyh, Es-Sûd, Ez-Zehrâvî, En-Nâsır, Er-Râzî: the lam is always swallowed."
-        },
-        "find-sin": {
-          "title": "Find the sin"
+        "assim-en": {
+          "body": "English does the same thing in its spelling. In + legal becomes \"illegal\", in + regular becomes \"irregular\": the n turns into the next letter and doubles. Arabic does it in speech but keeps ال in writing: al-shams is spelled one way and said ash-shams."
         },
         "find-shin": {
           "title": "Find the shin"
@@ -87,14 +88,14 @@
         "mnemonic": {
           "body": "Mnemonic for the moon letters: ابغ حجك وخف عقيمه. The 14 letters of this phrase are exactly the moon letters."
         },
+        "find-mim": {
+          "title": "Find the mim"
+        },
         "words": {
           "title": "Moon words"
         },
         "alif": {
           "body": "Alif and hamza-bearing letters are moon letters too: ال + ماء = الماء (al-māʾ, the water), ال + عين = العين (al-ʿAyn). The lam is read."
-        },
-        "find-mim": {
-          "title": "Find the mim"
         },
         "find-ba": {
           "title": "Find the ba"
@@ -107,8 +108,8 @@
     "sun-moon-practice": {
       "title": "Sun or moon? Practice",
       "summary": "Sort words to lock in the sun and moon letters.",
-      "goals": "You will look at the letter after ال and say sun or moon.\nYou will read ال correctly in Abu Dhabi place names.\nYou will make deciding on an unknown word a habit.",
-      "recap": "Deciding question: which letter follows ال?\nTrap: the urge to pronounce the lām every time when reading fast.\nHook: no lām in Sharjah, a lām in Ayn.",
+      "goals": "You will look at the letter after ال and say sun or moon.\nYou will read ال correctly in everyday words.\nYou will make deciding on an unknown word a habit.",
+      "recap": "Deciding question: which letter follows ال?\nTrap: the urge to pronounce the lām every time when reading fast.\nHook: no lām in ash-shāy, a lām in al-ʿayn.",
       "blocks": {
         "intro": {
           "title": "Decide: swallowed or pronounced?",
@@ -123,11 +124,11 @@
         "sort2": {
           "title": "Sorting 2"
         },
-        "uae": {
-          "body": "UAE place names: الشارقة (ash-Shāriqa, sun letter ش), العين (al-ʿAyn, moon letter ع), الإمارات (al-Imārāt, moon letter ا). Check what follows ال: in Sharjah the l is silent, in Al Ain it is pronounced."
-        },
         "places": {
           "title": "Three place names"
+        },
+        "everyday": {
+          "body": "Three everyday words: الشاي (ash-shāy, tea; sun letter ش), العين (al-ʿayn, the eye; moon letter ع), الأرض (al-arḍ, the earth; moon letter ء). Check what follows ال: in ash-shāy the l is silent, in al-ʿayn it is pronounced."
         },
         "sort3": {
           "title": "Sorting 3: mixed"

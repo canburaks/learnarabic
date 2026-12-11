@@ -16,7 +16,7 @@ export const LearningConfig = {
 } as const;
 
 /**
- * Spaced review (LEARNING-STRATEGY.md → P1). Intervals are in days; step 0 = new.
+ * Spaced review (docs/LEARNING-STRATEGY.md → P1). Intervals are in days; step 0 = new.
  * A correct answer advances one step at most once per local day; a wrong answer
  * drops one step and makes the item due again after `relearnMinutes`.
  */

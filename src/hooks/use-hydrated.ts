@@ -9,10 +9,8 @@ const subscribe = (onChange: () => void) => {
   ];
   return () => unsubs.forEach((u) => u());
 };
-const getSnapshot = () =>
-  useProgressStore.persist.hasHydrated() && useSettingsStore.persist.hasHydrated();
+const getSnapshot = () => useProgressStore.persist.hasHydrated() && useSettingsStore.persist.hasHydrated();
 const getServerSnapshot = () => false;
 
 /** true once persisted stores have been read from localStorage (client only). */
-export const useHydrated = (): boolean =>
-  useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+export const useHydrated = (): boolean => useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);

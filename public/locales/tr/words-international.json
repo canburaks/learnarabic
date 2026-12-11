@@ -1,0 +1,187 @@
+{
+  "i-mall": {
+    "meaning": "AVM, alışveriş merkezi",
+    "translit": "mûl",
+    "note": "Tabelalarda \"mall\" hep böyle yazılır."
+  },
+  "i-bus": {
+    "meaning": "otobüs",
+    "translit": "bâs",
+    "note": "Resmî sözcük حَافِلَة; konuşmada ve tabelada باص."
+  },
+  "i-supermarket": {
+    "meaning": "süpermarket",
+    "translit": "sûbar-mârkit",
+    "note": "İki kelime olarak da yazılır: سوبر ماركت."
+  },
+  "i-cafe": {
+    "meaning": "kafe",
+    "translit": "kâfîh",
+    "note": "Bazı tabelalarda كافي ya da كوفي yazar."
+  },
+  "i-burger": {
+    "meaning": "hamburger",
+    "translit": "burcur",
+    "note": "برغر biçimi de var. Arapçada sert g yok; yerine ج ya da غ yazılır."
+  },
+  "i-pizza": {
+    "meaning": "pizza",
+    "translit": "bîtzâ",
+    "note": "Arapçada p yok: yerine ب yazılır. بيزا da görülür."
+  },
+  "i-chocolate": {
+    "meaning": "çikolata",
+    "translit": "şûkûlâta",
+    "note": "Kısa biçimi: شوكولا."
+  },
+  "i-computer": {
+    "meaning": "bilgisayar",
+    "translit": "kumbyûtar",
+    "note": "Arapça konuşanlar da \"kompüter\" der."
+  },
+  "i-internet": {
+    "meaning": "internet",
+    "translit": "intarnit"
+  },
+  "i-mobile": {
+    "meaning": "cep telefonu",
+    "translit": "mûbâyil",
+    "note": "Körfezde جَوَّال (cevvâl) da denir."
+  },
+  "i-villa": {
+    "meaning": "villa",
+    "translit": "fîllâ",
+    "note": "Arapçada v yok: ف yazılır."
+  },
+  "i-gym": {
+    "meaning": "spor salonu",
+    "translit": "cîm",
+    "note": "Harfin adı gibi yazılır: جيم, ama burada \"gym\" demek."
+  },
+  "i-salon": {
+    "meaning": "kuaför, salon",
+    "translit": "sâlûn",
+    "note": "Dükkânda: صالون رجالي erkek kuaförüdür."
+  },
+  "i-metro": {
+    "meaning": "metro",
+    "translit": "mitrû",
+    "note": "Ayrıca ميترو yazılır."
+  },
+  "i-cinema": {
+    "meaning": "sinema",
+    "translit": "sînimâ",
+    "note": "Türkçedeki gibi okunur."
+  },
+  "i-cappuccino": {
+    "meaning": "kapuçino",
+    "translit": "kâbutşînû",
+    "note": "\"çi\" sesi ت + ش ile yazılır. كابوتشينو da görülür."
+  },
+  "i-latte": {
+    "meaning": "latte",
+    "translit": "lâtîh",
+    "note": "لاتي olarak da yazılır."
+  },
+  "i-petrol": {
+    "meaning": "benzin",
+    "translit": "binzîn",
+    "note": "Türkçedeki benzin ile aynı kök."
+  },
+  "i-television": {
+    "meaning": "televizyon",
+    "translit": "tilifizyûn",
+    "note": "Saf Arapça karşılığı تِلْفَاز."
+  },
+  "i-telephone": {
+    "meaning": "telefon",
+    "translit": "tilifûn",
+    "note": "Resmî sözcük هَاتِف; Mısır'da تليفون."
+  },
+  "i-camera": {
+    "meaning": "kamera",
+    "translit": "kâmîrâ",
+    "note": "Tabelada كاميرات مراقبة \"güvenlik kamerası\" demek."
+  },
+  "i-radio": {
+    "meaning": "radyo",
+    "translit": "râdyû"
+  },
+  "i-ice-cream": {
+    "meaning": "dondurma",
+    "translit": "âyskrîm",
+    "note": "İki kelime olarak da yazılır: آيس كريم."
+  },
+  "i-sandwich": {
+    "meaning": "sandviç",
+    "translit": "sandwîtş",
+    "note": "Birçok yazılışı var: ساندويتش, سندويش."
+  },
+  "i-market": {
+    "meaning": "market",
+    "translit": "mârkit",
+    "note": "Sıkça ميني ماركت (mini market) gibi adlarda geçer."
+  },
+  "i-buffet": {
+    "meaning": "açık büfe",
+    "translit": "bûfîh",
+    "note": "Otellerde بوفيه مفتوح \"açık büfe\" demek."
+  },
+  "i-diesel": {
+    "meaning": "dizel",
+    "translit": "dîzil",
+    "note": "Benzin pompalarında بنزين yanında görülür."
+  },
+  "i-visa": {
+    "meaning": "vize",
+    "translit": "fîzâ",
+    "note": "Resmî sözcük تَأْشِيرَة; konuşmada فيزا."
+  },
+  "i-email": {
+    "meaning": "e-posta",
+    "translit": "îmîl",
+    "note": "Resmî: بَرِيد إِلِكْتْرُونِي."
+  },
+  "i-steak": {
+    "meaning": "biftek",
+    "translit": "stîk",
+    "note": "Arapça kelime iki ünsüzle başlamaz; bu yüzden س sükûnludur: سْتِيك."
+  },
+  "i-pasta": {
+    "meaning": "makarna",
+    "translit": "bâstâ",
+    "note": "Dikkat: Türkçedeki \"pasta\" (kek) değil, makarna demek."
+  },
+  "i-sushi": {
+    "meaning": "suşi",
+    "translit": "sûşî"
+  },
+  "i-cake": {
+    "meaning": "kek, pasta",
+    "translit": "kayk",
+    "note": "Türkçedeki \"pasta\" Arapçada كيك."
+  },
+  "i-biscuit": {
+    "meaning": "bisküvi",
+    "translit": "biskwît"
+  },
+  "i-doctor": {
+    "meaning": "doktor",
+    "translit": "duktûr",
+    "note": "Addan önce kısaltılır: د."
+  },
+  "i-vitamin": {
+    "meaning": "vitamin",
+    "translit": "fîtâmîn",
+    "note": "v harfi ف ile yazılır."
+  },
+  "i-espresso": {
+    "meaning": "espresso",
+    "translit": "isbrîsû",
+    "note": "p yerine ب yazılır."
+  },
+  "i-online": {
+    "meaning": "online",
+    "translit": "ûnlâyn"
+  }
+}

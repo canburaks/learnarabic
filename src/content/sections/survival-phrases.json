@@ -20,7 +20,7 @@
           "id": "english",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {
@@ -127,7 +127,7 @@
           "id": "registers",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {
@@ -202,6 +202,9 @@
         {
           "id": "smalltalk",
           "type": "phrase-list",
+          "audiences": [
+            "tr"
+          ],
           "params": {
             "phraseIds": [
               "ma-ismak",
@@ -216,8 +219,30 @@
           }
         },
         {
+          "id": "smalltalk-en",
+          "type": "phrase-list",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "phraseIds": [
+              "ma-ismak",
+              "tasharrafna",
+              "min-ayn-anta",
+              "ana-min-britaniya",
+              "atakallam-qalilan",
+              "hal-tatakallam-inglizi",
+              "ma-salama",
+              "fi-aman-allah"
+            ]
+          }
+        },
+        {
           "id": "match",
           "type": "activity",
+          "audiences": [
+            "tr"
+          ],
           "params": {
             "activity": "phrase-match",
             "params": {
@@ -229,6 +254,29 @@
                 "shlonak",
                 "ma-salama",
                 "ana-min-turkiya",
+                "tasharrafna"
+              ],
+              "rounds": 8
+            }
+          }
+        },
+        {
+          "id": "match-en",
+          "type": "activity",
+          "audiences": [
+            "en"
+          ],
+          "params": {
+            "activity": "phrase-match",
+            "params": {
+              "phraseIds": [
+                "salam-alaykum",
+                "marhaba",
+                "sabah-khayr",
+                "kayf-halak",
+                "shlonak",
+                "ma-salama",
+                "ana-min-britaniya",
                 "tasharrafna"
               ],
               "rounds": 8
@@ -274,8 +322,11 @@
         {
           "id": "tr-note",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
           }
         },
         {
@@ -296,10 +347,10 @@
           }
         },
         {
-          "id": "uae",
+          "id": "everyday-tip",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {
@@ -411,10 +462,10 @@
           }
         },
         {
-          "id": "uae",
+          "id": "everyday",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {
@@ -481,8 +532,11 @@
         {
           "id": "dughri",
           "type": "tip",
+          "audiences": [
+            "tr"
+          ],
           "params": {
-            "variant": "turkish"
+            "variant": "bridge"
           }
         },
         {
@@ -529,7 +583,7 @@
           "id": "bargain",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {
@@ -654,10 +708,10 @@
           }
         },
         {
-          "id": "uae",
+          "id": "everyday",
           "type": "tip",
           "params": {
-            "variant": "uae"
+            "variant": "everyday"
           }
         },
         {

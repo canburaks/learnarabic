@@ -69,7 +69,12 @@ export function GlyphStroke({
 
   return (
     <div className={cn("group/glyph relative", className)} style={boxStyle}>
-      <svg viewBox={outline.viewBox} role="img" aria-label={label} className={cn("size-full overflow-visible", colorClass)}>
+      <svg
+        viewBox={outline.viewBox}
+        role="img"
+        aria-label={label}
+        className={cn("size-full overflow-visible", colorClass)}
+      >
         <motion.path
           key={drawKey}
           d={outline.d}

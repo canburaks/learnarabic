@@ -14,7 +14,7 @@ interface MarkedLetterProps {
 /** A letter with its mark in a highlight colour (one text run, so the mark stays attached). */
 export function MarkedLetter({ base, mark, size = "display", className }: MarkedLetterProps) {
   return (
-    <span lang={ARABIC_LANG} dir="rtl" className={cn("font-arabic inline-block", ArabicSize[size], className)}>
+    <span lang={ARABIC_LANG} dir="rtl" className={cn("inline-block font-arabic", ArabicSize[size], className)}>
       <span>{base}</span>
       <span className="text-gold">{mark}</span>
     </span>

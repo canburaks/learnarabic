@@ -66,7 +66,7 @@
   "shakhbarak": {
     "meaning": "Ne haber? (Körfez)",
     "translit": "şahbârek",
-    "usage": "Samimi, arkadaşça. Emirlik konuşmasında doğrulanmadı; emin olmak için şlonek ya da şa'lomek de kullanılabilir."
+    "usage": "Samimi, arkadaşça. Körfezin her yerinde kullanılmaz; emin olmak için şlonek ya da şa'lomek de kullanılabilir."
   },
   "zayn-alhamdulillah": {
     "meaning": "İyiyim, şükür",
@@ -99,7 +99,7 @@
   "ana-min-turkiya": {
     "meaning": "Türkiye'denim",
     "translit": "ene min Türkiyâ",
-    "usage": "BAE'de Türklere karşı genelde sıcak bir ilgi vardır."
+    "usage": "İlk sorulan sorulardan biridir; Arapça cevap vermen genelde sıcak karşılanır."
   },
   "atakallam-qalilan": {
     "meaning": "Biraz Arapça konuşuyorum",
@@ -109,7 +109,7 @@
   "hal-tatakallam-inglizi": {
     "meaning": "İngilizce konuşuyor musun?",
     "translit": "hel tetekellemü'l-inglîziyye",
-    "usage": "Abu Dabi'de çoğu yerde İngilizce yeterlidir."
+    "usage": "Her yerde işe yarar; büyük şehirlerde ve turistik yerlerde İngilizce yaygındır."
   },
   "al-jaw-har": {
     "meaning": "Hava sıcak",
@@ -173,7 +173,7 @@
   "inshallah": {
     "meaning": "İnşallah",
     "translit": "in şâe'llâh",
-    "usage": "Gelecek hakkında konuşurken; BAE'de her gün onlarca kez duyarsın. Bazen \"belki\" anlamına gelir."
+    "usage": "Gelecek hakkında konuşurken; Arapça konuşulan her yerde günde onlarca kez duyarsın. Bazen \"belki\" anlamına gelir."
   },
   "mashallah": {
     "meaning": "Maşallah",
@@ -286,7 +286,7 @@
   "shaghghil-addad": {
     "meaning": "Taksimetreyi aç",
     "translit": "şaggılel addâd",
-    "usage": "BAE'de taksilerin taksimetresi vardır."
+    "usage": "Taksimetre kapalıysa yolculuk başlamadan sor."
   },
   "hal-huwa-qarib": {
     "meaning": "Yakın mı?",
@@ -320,7 +320,7 @@
   "abghi-hadha": {
     "meaning": "Bunu istiyorum (Körfez; Suudi/Kuveyt ağzı)",
     "translit": "ebgî hâzâ",
-    "usage": "أبغى daha çok Suudi, Kuveyt ve Katar konuşmasında duyulur; Emirliklerde yaygın söyleyiş أبا'dır (ebâ hâzâ). Kayıt Körfez olarak kalıyor."
+    "usage": "أبغى Körfezin büyük bölümünde duyulur; bazı yerlerde أبا (ebâ hâzâ) tercih edilir. Kayıt Körfez olarak kalıyor."
   },
   "bas-ashuf": {
     "meaning": "Sadece bakıyorum",
@@ -366,7 +366,7 @@
   "hal-hadha-halal": {
     "meaning": "Bu helal mi?",
     "translit": "hel hâzâ halâl",
-    "usage": "BAE'de restoranların çoğu helaldir, ama domuz ürünleri belirli yerlerde satılır."
+    "usage": "Etiket ve menülerde \"حلال\" yazısını arayabilirsin; emin değilsen bu soruyu sor."
   },
   "ladhidh": {
     "meaning": "Lezzetli",
@@ -404,17 +404,17 @@
   "ittasil-isaaf": {
     "meaning": "Ambulansı ara",
     "translit": "ittasıl bil-is'âf",
-    "usage": "BAE'de ambulans: 998."
+    "usage": "Acil numaralar ülkeden ülkeye değişir; gittiğin yerin numaralarını öğren."
   },
   "ittasil-shurta": {
     "meaning": "Polisi ara",
     "translit": "ittasıl biş-şurta",
-    "usage": "BAE'de polis: 999."
+    "usage": "Acil numaralar ülkeden ülkeye değişir; gittiğin yerin numaralarını öğren."
   },
   "hariq": {
     "meaning": "Yangın",
     "translit": "harîk",
-    "usage": "BAE'de itfaiye: 997."
+    "usage": "Çevrendekileri uyarmak için bağır, sonra yerel itfaiyeyi ara."
   },
   "khatar": {
     "meaning": "Tehlike",
@@ -443,51 +443,51 @@
   "shalomak": {
     "meaning": "Ne var ne yok? (Körfez)",
     "translit": "şa'lomek",
-    "usage": "\"Ne haber?\" gibi samimi hal hatır sorusu. Genelde \"el-hamdü lillâh\" ya da \"zeyn\" ile karşılık verilir. Biçim Dubai ve kuzey emirlikleri verilerine dayanıyor; Abu Dabi'de yerel bir konuşurun kontrolünü bekliyor."
+    "usage": "\"Ne haber?\" gibi samimi hal hatır sorusu. Genelde \"el-hamdü lillâh\" ya da \"zeyn\" ile karşılık verilir. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
   },
   "ana-zayn": {
     "meaning": "İyiyim (Körfez)",
     "translit": "ene zeyn",
-    "usage": "\"Nasılsın?\" sorusuna kısa cevap. Biçim Dubai ve kuzey emirlikleri verilerine dayanıyor; Abu Dabi'de yerel bir konuşurun kontrolünü bekliyor."
+    "usage": "\"Nasılsın?\" sorusuna kısa cevap. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
   },
   "aba-hadha": {
     "meaning": "Bunu istiyorum (Körfez)",
     "translit": "ebâ hâzâ",
-    "usage": "Körfez \"istiyorum\": أبا. Fusha karşılığı أُرِيد (urîdü). Biçim Dubai ve kuzey emirlikleri verilerine dayanıyor; Abu Dabi'de yerel bir konuşurun kontrolünü bekliyor."
+    "usage": "Körfez \"istiyorum\": أبا. Fusha karşılığı أُرِيد (urîdü). Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
   },
   "aba-qahwa": {
     "meaning": "Kahve istiyorum (Körfez)",
     "translit": "ebâ gahve",
-    "usage": "قهوة Körfezde \"gahve\" gibi söylenir: ق çoğunlukla g olur. Biçim Dubai ve kuzey emirlikleri verilerine dayanıyor; Abu Dabi'de yerel bir konuşurun kontrolünü bekliyor."
+    "usage": "قهوة Körfezde \"gahve\" gibi söylenir: ق çoğunlukla g olur. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
   },
   "wayn-al-hammam": {
     "meaning": "Tuvalet nerede? (Körfez)",
     "translit": "vên el-hammâm",
-    "usage": "Körfez \"nerede\": وين. Fusha karşılığı أَيْنَ (eyne). Biçim Dubai ve kuzey emirlikleri verilerine dayanıyor; Abu Dabi'de yerel bir konuşurun kontrolünü bekliyor."
+    "usage": "Körfez \"nerede\": وين. Fusha karşılığı أَيْنَ (eyne). Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
   },
   "wayn-al-matar": {
     "meaning": "Havalimanı nerede? (Körfez)",
     "translit": "vên el-matâr",
-    "usage": "Körfez \"nerede\": وين. Fusha karşılığı أَيْنَ. Biçim Dubai ve kuzey emirlikleri verilerine dayanıyor; Abu Dabi'de yerel bir konuşurun kontrolünü bekliyor."
+    "usage": "Körfez \"nerede\": وين. Fusha karşılığı أَيْنَ. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
   },
   "wayn-al-mustashfa": {
     "meaning": "Hastane nerede? (Körfez)",
     "translit": "vên el-müstaşfâ",
-    "usage": "Körfez \"nerede\": وين. Fusha karşılığı أَيْنَ. Acil durumda İngilizce \"hospital\" da anlaşılır. Biçim Dubai ve kuzey emirlikleri verilerine dayanıyor; Abu Dabi'de yerel bir konuşurun kontrolünü bekliyor."
+    "usage": "Körfez \"nerede\": وين. Fusha karşılığı أَيْنَ. Acil durumda İngilizce \"hospital\" da anlaşılır. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
   },
   "shu-hadha": {
     "meaning": "Bu ne? (Körfez)",
     "translit": "şû hâzâ",
-    "usage": "Körfez \"ne\": شو. Fusha karşılığı مَاذَا (mâzâ). Biçim Dubai ve kuzey emirlikleri verilerine dayanıyor; Abu Dabi'de yerel bir konuşurun kontrolünü bekliyor."
+    "usage": "Körfez \"ne\": شو. Fusha karşılığı مَاذَا (mâzâ). Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
   },
   "alhin": {
     "meaning": "Şimdi (Körfez)",
     "translit": "el-hîn",
-    "usage": "Körfez \"şimdi\": الحين. Fusha karşılığı الآن (el-ân). Biçim Dubai ve kuzey emirlikleri verilerine dayanıyor; Abu Dabi'de yerel bir konuşurun kontrolünü bekliyor."
+    "usage": "Körfez \"şimdi\": الحين. Fusha karşılığı الآن (el-ân). Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
   },
   "wayed-ghali": {
     "meaning": "Çok pahalı (Körfez)",
     "translit": "vâyid gâlî",
-    "usage": "وايد \"çok\" demektir; Fusha'daki جدا yerine kullanılır. Biçim Dubai ve kuzey emirlikleri verilerine dayanıyor; Abu Dabi'de yerel bir konuşurun kontrolünü bekliyor."
+    "usage": "وايد \"çok\" demektir; Fusha'daki جدا yerine kullanılır. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
   }
 }

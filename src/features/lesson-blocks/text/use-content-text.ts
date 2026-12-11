@@ -4,7 +4,11 @@ import { Namespace } from "@/config/i18n";
 import { wordNamespace } from "@/lib/content/words";
 
 /** Reads optional locale fields of one content item: `<ns>:<id>.<field>`; missing → undefined. */
-const useOptionalFields = <K extends string>(ns: string, id: string, fields: readonly K[]): Record<K, string | undefined> => {
+const useOptionalFields = <K extends string>(
+  ns: string,
+  id: string,
+  fields: readonly K[],
+): Record<K, string | undefined> => {
   const { t, i18n } = useTranslation(ns);
   const entries = fields.map((field) => {
     const key = `${id}.${field}`;
@@ -13,7 +17,7 @@ const useOptionalFields = <K extends string>(ns: string, id: string, fields: rea
   return Object.fromEntries(entries) as Record<K, string | undefined>;
 };
 
-const LETTER_FIELDS = ["name", "sound", "turkishHint", "tip", "mnemonic", "articulation", "hiddenIn"] as const;
+const LETTER_FIELDS = ["name", "sound", "bridgeHint", "tip", "mnemonic", "articulation", "hiddenIn"] as const;
 export type LetterText = Record<(typeof LETTER_FIELDS)[number], string | undefined> & { displayName: string };
 
 /** Localised letter text; `displayName` falls back to the scholarly transliteration. */
@@ -37,7 +41,7 @@ export type WordText = Record<(typeof WORD_FIELDS)[number], string | undefined>;
 export const useWordText = (word: WordEntry): WordText =>
   useOptionalFields(wordNamespace(word.collection), word.id, WORD_FIELDS);
 
-const DIACRITIC_FIELDS = ["name", "description", "turkishHint"] as const;
+const DIACRITIC_FIELDS = ["name", "description", "bridgeHint"] as const;
 export const useDiacriticText = (id: string) => useOptionalFields(Namespace.Diacritics, id, DIACRITIC_FIELDS);
 
 const NUMBER_FIELDS = ["name", "note"] as const;

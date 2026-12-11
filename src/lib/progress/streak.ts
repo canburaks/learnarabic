@@ -2,7 +2,7 @@ import { ReviewConfig } from "@/config/learning";
 import { daysBetween, localDay } from "@/lib/progress/days";
 
 /**
- * Forgiving streak (LEARNING-STRATEGY.md → Motivation): consecutive study days
+ * Forgiving streak (docs/LEARNING-STRATEGY.md → Motivation): consecutive study days
  * where a gap of up to `streakGraceDays` missed days does not break the streak.
  */
 export interface StreakInfo {

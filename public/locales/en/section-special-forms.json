@@ -8,7 +8,7 @@
       "blocks": {
         "intro": {
           "title": "One sound, several seats",
-          "body": "Hamza (ء) is the glottal stop: the throat closing and opening briefly. The apostrophe we write in Turkish words like sü'âl and şe'n is exactly a hamza. In writing it is a small ء; it can stand alone or \"sit\" on a letter.\n\nIn this lesson we look at hamza on its own and on alif (أ and إ). Hamza on wāw and yā' comes in the next lesson. The sound is the same; only the seat changes."
+          "body": "Hamza (ء) is the glottal stop: the throat closing and opening briefly, like the catch in the middle of \"uh-oh\". English has it but never writes it; Arabic treats it as a full consonant. In writing it is a small ء; it can stand alone or \"sit\" on a letter.\n\nIn this lesson we look at hamza on its own and on alif (أ and إ). Hamza on wāw and yā' comes in the next lesson. The sound is the same; only the seat changes."
         },
         "tip-rule": {
           "body": "A rough rule: at the start of a word hamza always sits on alif: أ with a or u, إ with i. In the middle and at the end the seat can change; we see that in the next lesson."
@@ -24,7 +24,7 @@
           "title": "Hamza in words",
           "body": "In إنسان the hamza is below the alif, in أخ and أهل above it; in سماء it stands alone at the end of the word."
         },
-        "tip-uae": {
+        "tip-everyday": {
           "body": "In everyday writing, messages and some signs, hamza is often dropped: you will see انسان instead of إنسان. Don't be thrown: read the letters first, then use context."
         },
         "trace": {
@@ -47,7 +47,7 @@
       "blocks": {
         "intro": {
           "title": "Wāw and yā' are seats too",
-          "body": "Depending on the surrounding vowels, hamza can also sit on wāw or yā': سؤال (sü'âl, question), شاطئ (shāṭi', shore). The sound is still the same hamza; only the seat has changed.\n\nHamza on wāw (ؤ) does not join to the left; hamza on yā' (ئ) joins on both sides like a yā'."
+          "body": "Depending on the surrounding vowels, hamza can also sit on wāw or yā': سؤال (suʾāl, question), شاطئ (shāṭiʾ, shore). The sound is still the same hamza; only the seat has changed.\n\nHamza on wāw (ؤ) does not join to the left; hamza on yā' (ئ) joins on both sides like a yā'."
         },
         "tip-rule": {
           "body": "A rough rule: the strongest of the neighbouring vowels picks the seat. The order is i (yā') > u (wāw) > a (alif). This is a simplified summary; the details come later."
@@ -82,19 +82,19 @@
     "ta-marbuta": {
       "title": "Tā' marbūṭa (ة)",
       "summary": "What the final ة is and how it differs from ه and ت.",
-      "goals": "You will recognise the final ة (tā' marbūṭa, the \"tied tā'\").\nYou will tell it from ه and ت by the dots.\nYou will know that ة reads -a/-e or -t.",
+      "goals": "You will recognise the final ة (tā' marbūṭa, the \"tied tā'\").\nYou will tell it from ه and ت by the dots.\nYou will know that ة reads -a or -at.",
       "recap": "ة is a feminine ending at the end of a word: a hā' body with tā' dots. Trap: a dotless ه is something else (a pronoun or a letter). Memory hook: two dots mean ة, none mean ه.",
       "blocks": {
         "intro": {
           "title": "The tied tā'",
-          "body": "Feminine words in Arabic mostly end in ة. It is called tā' marbūṭa, \"tied tā'\": the two dots of tā' appear tied onto the body of hā'. It sits at the end of a word and joins only to the letter on its right.\n\nAs a sound, when the word stands alone it reads -a or -e (مدينة → madīna); when another word follows, a -t sound appears (madīnat...)."
+          "body": "Feminine words in Arabic mostly end in ة. It is called tā' marbūṭa, \"tied tā'\": the two dots of tā' appear tied onto the body of hā'. It sits at the end of a word and joins only to the letter on its right.\n\nAs a sound, when the word stands alone it reads -a (مدينة → madīna); when another word follows, a -t sound appears (madīnat ...)."
         },
         "anatomy": {
           "title": "The final ة",
           "body": "All are feminine words. ة is always at the far left, at the end of the word."
         },
-        "tip-turkish": {
-          "body": "Turkish took these words as -e, -a, -et, -at: medrese, hükûmet, hayat, saat, şirket, cemaat, kıssa. When you see a final ة, look for its Turkish cousin."
+        "marbuta-en": {
+          "body": "You already meet ة in English spellings of Arabic names and words: Medina (المدينة), Fatima (فاطمة), Aisha (عائشة) and Jeddah (جدة). The final -ah or -a in each of them is a tā' marbūṭa."
         },
         "quiz-find": {
           "title": "Find the ة"
@@ -124,8 +124,8 @@
     "alif-maqsura": {
       "title": "Alif maqṣūra (ى)",
       "summary": "The dotless-yā'-shaped ى that is read as ā at the end of a word.",
-      "goals": "You will recognise the final ى (alif maqṣūra).\nYou will tell ى (â) from ي (î) by the dots.\nYou will read words such as على and معنى.",
-      "recap": "ى is written like a dotless yā' at the end of a word but is read â. Trap: a final ي has two dots and is read î. Memory hook: dots mean î, no dots mean â.",
+      "goals": "You will recognise the final ى (alif maqṣūra).\nYou will tell ى (ā) from ي (ī) by the dots.\nYou will read words such as على and معنى.",
+      "recap": "ى is written like a dotless yā' at the end of a word but is read ā. Trap: a final ي has two dots and is read ī. Memory hook: dots mean ī, no dots mean ā.",
       "blocks": {
         "intro": {
           "title": "A yā' that acts as alif",
@@ -135,8 +135,8 @@
           "title": "The final ى",
           "body": "In all three words ى is last and read as ā."
         },
-        "tip-turkish": {
-          "body": "Turkish keeps these words with â: mânâ (معنى), Mevlâ (مولى), Mûsâ (موسى), Mustafa (مصطفى). A final â in Turkish is often an Arabic ى."
+        "maqsura-en": {
+          "body": "Names you know show it: Layla (ليلى), Mustafa (مصطفى), Musa (موسى), Isa (عيسى). The final -a in each is a ى, not an alif."
         },
         "quiz-find": {
           "title": "Find the ى"
@@ -164,21 +164,21 @@
       "title": "Lām-alif (لا) and madda (آ)",
       "summary": "The compulsory ligature when lām meets alif, and the madda that marks a long ā.",
       "goals": "You will know that lām + alif always becomes لا.\nYou will recognise آ with its madda mark.\nYou will read words containing لا and آ.",
-      "recap": "Lām + alif always becomes لا; آ is hamza fused with a long â. Trap: لا looks like one letter but is two (ل + ا). Memory hook: when lām sees alif, it wraps around it diagonally.",
+      "recap": "Lām + alif always becomes لا; آ is hamza fused with a long ā. Trap: لا looks like one letter but is two (ل + ا). Memory hook: when lām sees alif, it wraps around it diagonally.",
       "blocks": {
         "intro": {
           "title": "Two special cases",
-          "body": "Look at سلام (selâm) and كلام (kelâm): when ل meets ا they are not written separately; they merge into the crossed shape لا. This is compulsory: lām + alif always looks like لا. It reads \"lā\" (no).\n\nMadda (آ) is the wavy mark over alif: hamza and long ā fused. At the start of a word it reads \"â\": âlet, âhir."
+          "body": "Look at سلام (salām) and كلام (kalām): when ل meets ا they are not written separately; they merge into the crossed shape لا. This is compulsory: lām + alif always looks like لا. It reads \"lā\" (no).\n\nMadda (آ) is the wavy mark over alif: hamza and long ā fused. At the start of a word it reads a long ā: ākhir (last), ālat (machine)."
         },
         "joining": {
           "title": "How لا is built",
           "body": "ك joins at the start; then ل and ا merge into لا; finally م stands apart."
         },
-        "tip-turkish": {
-          "body": "The sound \"lâ\" is heard in many Turkish words of Arabic origin: lâzım, lâyık, lâmekân. When you write these words in Arabic you use the لا ligature."
-        },
         "quiz-recognize": {
           "title": "Your turn"
+        },
+        "madda-en": {
+          "body": "The English spelling \"Qur'an\" hides a madda: in قرآن the apostrophe stands for the hamza and the a after it is the long ā, both fused in آ."
         },
         "tip-forms": {
           "body": "Lām also merges with the hamzated alifs: لأ، لإ، لآ. They all use the same crossed shape, with the hamza or madda added on top or below."

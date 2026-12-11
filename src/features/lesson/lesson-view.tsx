@@ -29,7 +29,7 @@ interface LessonViewProps {
 }
 
 /**
- * Plays a lesson one step at a time (CURRICULUM.md §3). Visited steps stay
+ * Plays a lesson one step at a time (docs/CURRICULUM.md §3). Visited steps stay
  * mounted (hidden) so a half-finished activity survives Back / Continue.
  */
 export function LessonView({ section, lesson, next, prev }: LessonViewProps) {
@@ -47,13 +47,19 @@ export function LessonView({ section, lesson, next, prev }: LessonViewProps) {
   const topRef = useRef<HTMLDivElement>(null);
   const stepRefs = useRef<Record<number, HTMLDivElement | null>>({});
   const hasNavigated = useRef(false);
-  const context = useMemo(() => ({ sectionId: section.id, lessonId: lesson.id, namespace: ns }), [section.id, lesson.id, ns]);
+  const context = useMemo(
+    () => ({ sectionId: section.id, lessonId: lesson.id, namespace: ns }),
+    [section.id, lesson.id, ns],
+  );
   const accent = ACCENT_CLASSES[section.accent];
 
   const practiceSteps = steps.flatMap((s, i) => (s.kind === StepKind.Practice ? [{ step: s, index: i }] : []));
   const finished = practiceSteps.filter(({ step }) => results[step.id]);
   const doneStepIds = useMemo(() => new Set(Object.keys(results)), [results]);
-  const accuracy = finished.length > 0 ? finished.reduce((sum, { step }) => sum + accuracyOf(results[step.id]), 0) / finished.length : 1;
+  const accuracy =
+    finished.length > 0
+      ? finished.reduce((sum, { step }) => sum + accuracyOf(results[step.id]), 0) / finished.length
+      : 1;
   const canComplete = finished.length === practiceSteps.length;
   const hasPassed = accuracy >= LearningConfig.lessonPassAccuracy;
   const isOnRecap = steps[current].kind === StepKind.Recap;
@@ -102,7 +108,10 @@ export function LessonView({ section, lesson, next, prev }: LessonViewProps) {
   return (
     <article className="mx-auto flex w-full max-w-3xl flex-col gap-8 px-4 py-10 sm:py-14">
       <header className="flex flex-col gap-4">
-        <Link href={Routes.section(section.id)} className="text-muted-foreground hover:text-foreground inline-flex items-center gap-1.5 text-sm">
+        <Link
+          href={Routes.section(section.id)}
+          className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground"
+        >
           <ArrowLeftIcon className="size-4" />
           {t(`curriculum:sections.${section.id}.title`)}
         </Link>
@@ -121,8 +130,10 @@ export function LessonView({ section, lesson, next, prev }: LessonViewProps) {
             </Badge>
           )}
         </div>
-        <h1 className="text-3xl font-bold tracking-tight text-balance sm:text-4xl">{t(`${ns}:lessons.${lesson.id}.title`)}</h1>
-        <p className="text-muted-foreground text-lg">{t(`${ns}:lessons.${lesson.id}.summary`)}</p>
+        <h1 className="text-3xl font-bold tracking-tight text-balance sm:text-4xl">
+          {t(`${ns}:lessons.${lesson.id}.title`)}
+        </h1>
+        <p className="text-lg text-muted-foreground">{t(`${ns}:lessons.${lesson.id}.summary`)}</p>
       </header>
 
       <div ref={topRef} className="scroll-mt-24">
@@ -138,7 +149,7 @@ export function LessonView({ section, lesson, next, prev }: LessonViewProps) {
               }}
               tabIndex={-1}
               hidden={i !== current}
-              className="animate-in fade-in slide-in-from-bottom-2 flex scroll-mt-24 flex-col gap-10 outline-none duration-300 motion-reduce:animate-none"
+              className="flex animate-in scroll-mt-24 flex-col gap-10 duration-300 outline-none fade-in slide-in-from-bottom-2 motion-reduce:animate-none"
             >
               {i === 0 && <LessonGoals goals={goals} />}
               {step.kind === StepKind.Recap ? (
@@ -149,14 +160,21 @@ export function LessonView({ section, lesson, next, prev }: LessonViewProps) {
                   canComplete={canComplete}
                   hasPassed={hasPassed}
                   percent={Math.round(accuracy * 100)}
-                  pending={practiceSteps.filter(({ step: s }) => !results[s.id]).map(({ step: s, index }) => ({ stepIndex: index, label: stepLabel(s) }))}
+                  pending={practiceSteps
+                    .filter(({ step: s }) => !results[s.id])
+                    .map(({ step: s, index }) => ({ stepIndex: index, label: stepLabel(s) }))}
                   next={next}
                   onComplete={() => completeLesson(key, accuracy)}
                   onJump={goTo}
                 />
               ) : (
                 step.blocks.map((block) => (
-                  <LessonBlockRenderer key={block.id} block={block} context={context} onActivityComplete={onActivityComplete} />
+                  <LessonBlockRenderer
+                    key={block.id}
+                    block={block}
+                    context={context}
+                    onActivityComplete={onActivityComplete}
+                  />
                 ))
               )}
             </div>
@@ -173,7 +191,10 @@ export function LessonView({ section, lesson, next, prev }: LessonViewProps) {
         onNext={() => goTo(current + 1)}
       />
       {prev && current === 0 && (
-        <Link href={Routes.lesson(prev.sectionId, prev.lessonId)} className="text-muted-foreground hover:text-foreground -mt-4 inline-flex items-center gap-1.5 self-start text-sm">
+        <Link
+          href={Routes.lesson(prev.sectionId, prev.lessonId)}
+          className="-mt-4 inline-flex items-center gap-1.5 self-start text-sm text-muted-foreground hover:text-foreground"
+        >
           <ArrowLeftIcon className="size-4" />
           {t("lesson:nav.prev")}
         </Link>

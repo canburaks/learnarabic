@@ -84,7 +84,9 @@ export const scoreTrace = (d: string, box: Box, strokes: readonly InkStroke[], b
   const coverage = interior.length > 0 ? 1 - missed.length / interior.length : 0;
 
   const outside = ink.filter(
-    (p) => !ctx.isPointInPath(path, p.x, p.y) && !nearestWithin(p.x, p.y, interior, brushRadius * TraceConfig.overshootTolerance),
+    (p) =>
+      !ctx.isPointInPath(path, p.x, p.y) &&
+      !nearestWithin(p.x, p.y, interior, brushRadius * TraceConfig.overshootTolerance),
   ).length;
   const overshoot = ink.length > 0 ? outside / ink.length : 0;
   const score = Math.max(0, Math.min(1, coverage * (1 - TraceConfig.overshootPenalty * overshoot)));

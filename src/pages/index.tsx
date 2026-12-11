@@ -1,6 +1,6 @@
 import type { GetStaticProps } from "next";
 import { useTranslation } from "next-i18next/pages";
-import { Namespace } from "@/config/i18n";
+import { Namespace, asLocale } from "@/config/i18n";
 import type { Section } from "@/types/content";
 import { getSectionSummaries } from "@/lib/content/curriculum";
 import { loadTranslations } from "@/lib/i18n/translations";
@@ -33,7 +33,7 @@ export default function HomePage({ sections }: HomePageProps) {
 
 export const getStaticProps: GetStaticProps<HomePageProps> = async ({ locale }) => ({
   props: {
-    sections: getSectionSummaries(),
+    sections: getSectionSummaries(asLocale(locale)),
     ...(await loadTranslations(locale, [Namespace.Home, Namespace.Curriculum, Namespace.Letters])),
   },
 });

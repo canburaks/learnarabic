@@ -44,7 +44,14 @@ export function TracePad({ letter, position, ...rest }: TracePadProps) {
   return <TracePadSurface key={`${letter.id}-${position}`} letter={letter} position={position} {...rest} />;
 }
 
-function TracePadSurface({ letter, position, onScored, isGuideHiddenUntilChecked = false, hint, className }: TracePadProps) {
+function TracePadSurface({
+  letter,
+  position,
+  onScored,
+  isGuideHiddenUntilChecked = false,
+  hint,
+  className,
+}: TracePadProps) {
   const { t } = useTranslation(Namespace.Alphabet);
   const { outline, isLoading } = useGlyphOutline(letter, position);
   const shouldColorForms = useSettingsStore((s) => s.shouldColorForms);
@@ -131,7 +138,9 @@ function TracePadSurface({ letter, position, onScored, isGuideHiddenUntilChecked
     if (!canvas || !view) return null;
     const rect = canvas.getBoundingClientRect();
     const isPen = event.pointerType === "pen" && event.pressure > 0;
-    const w = isPen ? TraceConfig.pressureMin + (TraceConfig.pressureMax - TraceConfig.pressureMin) * event.pressure : 1;
+    const w = isPen
+      ? TraceConfig.pressureMin + (TraceConfig.pressureMax - TraceConfig.pressureMin) * event.pressure
+      : 1;
     return {
       x: view.x + (event.clientX - rect.left) / view.fit,
       y: view.y + (event.clientY - rect.top) / view.fit,
@@ -212,7 +221,7 @@ function TracePadSurface({ letter, position, onScored, isGuideHiddenUntilChecked
     <div className={cn("flex w-full flex-col gap-3", className)}>
       <div
         ref={frameRef}
-        className="bg-card relative w-full touch-none overflow-hidden rounded-3xl border select-none"
+        className="relative w-full touch-none overflow-hidden rounded-3xl border bg-card select-none"
         style={{ aspectRatio: TraceConfig.surfaceAspect }}
       >
         {view && (
@@ -225,7 +234,13 @@ function TracePadSurface({ letter, position, onScored, isGuideHiddenUntilChecked
               d={outline.d}
               fill="currentColor"
               className="transition-opacity"
-              style={{ opacity: result ? TraceConfig.guideRevealedOpacity : !isGuideShown || isGuideHiddenUntilChecked ? 0 : TraceConfig.guideOpacity }}
+              style={{
+                opacity: result
+                  ? TraceConfig.guideRevealedOpacity
+                  : !isGuideShown || isGuideHiddenUntilChecked
+                    ? 0
+                    : TraceConfig.guideOpacity,
+              }}
             />
             {result?.missed.map((p) => (
               <rect
@@ -243,7 +258,7 @@ function TracePadSurface({ letter, position, onScored, isGuideHiddenUntilChecked
           ref={canvasRef}
           role="img"
           aria-label={t("trace.canvasLabel", { letter: letter.char })}
-          className="text-primary absolute inset-0 size-full cursor-crosshair"
+          className="absolute inset-0 size-full cursor-crosshair text-primary"
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}
           onPointerUp={endStroke}
@@ -291,12 +306,12 @@ function TracePadSurface({ letter, position, onScored, isGuideHiddenUntilChecked
                 <span className="text-lg font-bold tabular-nums">{toPercent(result.score)}%</span>
               </div>
               <Progress value={toPercent(result.score)} />
-              <p className="text-muted-foreground text-xs">
+              <p className="text-xs text-muted-foreground">
                 {t("trace.details", { coverage: toPercent(result.coverage), overshoot: toPercent(result.overshoot) })}
               </p>
             </motion.div>
           ) : (
-            <motion.p key="prompt" exit={{ opacity: 0 }} className="text-muted-foreground text-sm">
+            <motion.p key="prompt" exit={{ opacity: 0 }} className="text-sm text-muted-foreground">
               {hint ?? t("trace.prompt")}
             </motion.p>
           )}

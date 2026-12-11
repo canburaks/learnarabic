@@ -2,12 +2,12 @@
   "kitab": {
     "meaning": "book",
     "translit": "kitāb",
-    "note": "Turkish \"kitap\" comes straight from this word."
+    "note": "Same root (k-t-b) as maktab (office), kātib (writer) and kataba (he wrote)."
   },
   "bab": {
     "meaning": "door, gate",
     "translit": "bāb",
-    "note": "Ottoman \"Babıâli\" (Bāb-i ʿĀlī) means \"the Sublime Porte (high gate)\"."
+    "note": "Seen in place names such as \"Bab Al Shams\" (Gate of the Sun)."
   },
   "kalb": {
     "meaning": "dog",
@@ -21,18 +21,16 @@
   },
   "qalam": {
     "meaning": "pen",
-    "translit": "qalam",
-    "note": "Turkish \"kalem\" comes from this word."
+    "translit": "qalam"
   },
   "qalb": {
     "meaning": "heart",
-    "translit": "qalb",
-    "note": "Turkish \"kalp\" (heart) comes from this word."
+    "translit": "qalb"
   },
   "ilm": {
     "meaning": "knowledge",
     "translit": "ʿilm",
-    "note": "\"İlim, âlim, âlem, alâmet, malûm\" all share the root ʿ-l-m."
+    "note": "ʿĀlim (scholar) and maʿlūm (known) share the root ʿ-l-m."
   },
   "sabah": {
     "meaning": "morning",
@@ -46,8 +44,7 @@
   },
   "dunya": {
     "meaning": "world",
-    "translit": "dunyā",
-    "note": "Turkish \"dünya\" comes from this word."
+    "translit": "dunyā"
   },
   "hisab": {
     "meaning": "calculation, bill",
@@ -56,38 +53,35 @@
   },
   "jawab": {
     "meaning": "answer",
-    "translit": "jawāb",
-    "note": "Turkish \"cevap\" comes from this word."
+    "translit": "jawāb"
   },
   "insan": {
     "meaning": "human being",
-    "translit": "ʾinsān",
-    "note": "Turkish \"insan\" comes from this word."
+    "translit": "ʾinsān"
   },
   "saa": {
     "meaning": "hour; clock, watch",
     "translit": "sāʿa",
-    "note": "Turkish \"saat\" comes from this word; ع is the throaty stop between the two a's."
+    "note": "ع is the throaty stop between the two a's."
   },
   "maktub": {
     "meaning": "written; letter",
     "translit": "maktūb",
-    "note": "\"Kitap, kâtip, mektep, mektup\" all share the root k-t-b."
+    "note": "Kitāb, kātib (writer) and maktab (office) share the root k-t-b."
   },
   "waqt": {
     "meaning": "time",
     "translit": "waqt",
-    "note": "Turkish \"vakit\" comes from this word; it is also used for prayer times."
+    "note": "Also used for prayer times (awqāt aṣ-ṣalāh)."
   },
   "fikr": {
     "meaning": "thought",
-    "translit": "fikr",
-    "note": "Turkish \"fikir\" comes from this word."
+    "translit": "fikr"
   },
   "shahr": {
     "meaning": "month",
     "translit": "shahr",
-    "note": "The Ottoman \"şehr-i Ramazan\" uses this word. In Persian the same spelling means \"city\"."
+    "note": "In Persian the same spelling means \"city\"."
   },
   "madina": {
     "meaning": "city",
@@ -102,12 +96,11 @@
   "maktab": {
     "meaning": "office, desk",
     "translit": "maktab",
-    "note": "Turkish \"mektep\" (school) comes from this; in Arabic it now means \"office\"."
+    "note": "In daily use it means \"office\"; look for it on office doors."
   },
   "bayt": {
     "meaning": "house",
-    "translit": "bayt",
-    "note": "Turkish \"beyit\" (verse of a poem) is the same word."
+    "translit": "bayt"
   },
   "tamr": {
     "meaning": "dates",
@@ -121,12 +114,11 @@
   "thawb": {
     "meaning": "garment, robe",
     "translit": "thawb",
-    "note": "The white robe worn by Gulf men is called a \"kandura\" (or \"thawb\")."
+    "note": "The long white robe worn by men in the Gulf; also called a \"kandura\" in some countries."
   },
   "khabar": {
     "meaning": "news",
-    "translit": "khabar",
-    "note": "Turkish \"haber\" comes from this word."
+    "translit": "khabar"
   },
   "khubz": {
     "meaning": "bread",
@@ -144,13 +136,12 @@
   },
   "kharij": {
     "meaning": "outside",
-    "translit": "khārij",
-    "note": "Turkish \"hariç\" and \"hariciye\" come from this word."
+    "translit": "khārij"
   },
   "shaykh": {
     "meaning": "sheikh, elder",
     "translit": "shaykh",
-    "note": "In the UAE, the rulers of the emirates carry the title \"Sheikh\"."
+    "note": "A title for elders, religious scholars and members of ruling families."
   },
   "bakhur": {
     "meaning": "incense",
@@ -164,7 +155,7 @@
   "ustadh": {
     "meaning": "professor, master",
     "translit": "ʾustādh",
-    "note": "Turkish \"üstat\" comes from this word."
+    "note": "Also a respectful title for a teacher or expert."
   },
   "ism": {
     "meaning": "name",
@@ -174,12 +165,12 @@
   "dar": {
     "meaning": "house, home",
     "translit": "dār",
-    "note": "The \"dâr\" in \"Darülfünun\" and \"Dârüşşafaka\" is this word."
+    "note": "Appears in place names such as Dar es Salaam (\"house of peace\")."
   },
   "dars": {
     "meaning": "lesson",
     "translit": "dars",
-    "note": "Turkish \"ders\" and \"müderris\" share this root."
+    "note": "Same root (d-r-s) as madrasa (school)."
   },
   "abd": {
     "meaning": "servant, slave",
@@ -189,22 +180,19 @@
   "dhahab": {
     "meaning": "gold",
     "translit": "dhahab",
-    "note": "Dubai's famous gold market is advertised with this word."
+    "note": "Gold markets (souks) advertise themselves with this word."
   },
   "dhikr": {
     "meaning": "remembrance",
-    "translit": "dhikr",
-    "note": "Turkish \"zikir\" comes from this word."
+    "translit": "dhikr"
   },
   "akhdh": {
     "meaning": "taking",
-    "translit": "ʾakhdh",
-    "note": "The Turkish \"ahz\" (as in \"ahz u itâ\", give and take) is this word."
+    "translit": "ʾakhdh"
   },
   "dhawq": {
     "meaning": "taste",
-    "translit": "dhawq",
-    "note": "Turkish \"zevk\" comes from this word."
+    "translit": "dhawq"
   },
   "hadhihi": {
     "meaning": "this (feminine)",
@@ -217,43 +205,37 @@
   },
   "rajul": {
     "meaning": "man",
-    "translit": "rajul",
-    "note": "Ottoman Turkish used \"racül\" for \"man\"."
+    "translit": "rajul"
   },
   "rasm": {
     "meaning": "drawing, picture",
     "translit": "rasm",
-    "note": "Turkish \"resim\" comes from this. In Arabic writing, the letter skeleton is also called \"rasm\"."
+    "note": "In Arabic writing, the letter skeleton is also called \"rasm\"."
   },
   "ruh": {
     "meaning": "spirit, soul",
-    "translit": "rūḥ",
-    "note": "Turkish \"ruh\" comes from this word."
+    "translit": "rūḥ"
   },
   "bahr": {
     "meaning": "sea",
     "translit": "baḥr",
-    "note": "\"Bahriye\" (navy) and \"Bahrain\" (two seas) come from this word."
+    "note": "Bahrain (\"two seas\") comes from this word."
   },
   "sirr": {
     "meaning": "secret",
-    "translit": "sirr",
-    "note": "Turkish \"sır\" comes from this word."
+    "translit": "sirr"
   },
   "zaman": {
     "meaning": "time",
-    "translit": "zamān",
-    "note": "Turkish \"zaman\" comes from this word."
+    "translit": "zamān"
   },
   "zawj": {
     "meaning": "spouse, husband",
-    "translit": "zawj",
-    "note": "Turkish \"zevce\" and \"zevc\" come from this word."
+    "translit": "zawj"
   },
   "zaytun": {
     "meaning": "olives",
-    "translit": "zaytūn",
-    "note": "Turkish \"zeytin\" comes from this word."
+    "translit": "zaytūn"
   },
   "salam": {
     "meaning": "peace; hello",
@@ -262,43 +244,40 @@
   },
   "shams": {
     "meaning": "sun",
-    "translit": "shams",
-    "note": "Turkish \"şemsiye\" (umbrella, \"sun-thing\") comes from this word."
+    "translit": "shams"
   },
   "shukr": {
     "meaning": "gratitude, thanks",
-    "translit": "shukr",
-    "note": "Turkish \"şükür\" comes from this word."
+    "translit": "shukr"
   },
   "asr": {
     "meaning": "era; late afternoon",
     "translit": "ʿaṣr",
-    "note": "Turkish \"asır\" (century) and the afternoon prayer \"asr\" come from this."
+    "note": "The afternoon prayer is called ʿaṣr."
   },
   "sadiq": {
     "meaning": "friend",
     "translit": "ṣadīq",
-    "note": "Not to be confused with صادق (sādiq, \"truthful\"), which gives Turkish \"sadık\"."
+    "note": "Not to be confused with صادق (sādiq, \"truthful\")."
   },
   "qasr": {
     "meaning": "palace",
     "translit": "qaṣr",
-    "note": "Turkish \"kasır\" (mansion) comes from this word."
+    "note": "Appears in the names of palaces and castles."
   },
   "dayf": {
     "meaning": "guest",
     "translit": "ḍayf",
-    "note": "Turkish \"ziyafet\" (feast) comes from the same root."
+    "note": "Same root as ḍiyāfa (hospitality), a core value in Gulf culture."
   },
   "ard": {
     "meaning": "presentation; width",
-    "translit": "ʿarḍ",
-    "note": "The Turkish \"arz etmek\" (to present) uses this word."
+    "translit": "ʿarḍ"
   },
   "mazbut": {
     "meaning": "precise, firm, correct",
     "translit": "maḍbūṭ",
-    "note": "Turkish \"mazbut\" (solid, firm) comes from this word."
+    "note": "In Gulf speech \"mazbūṭ!\" means \"exactly right\" or \"perfect\"."
   },
   "abyad": {
     "meaning": "white",
@@ -308,12 +287,12 @@
   "tayyib": {
     "meaning": "good, pleasant",
     "translit": "ṭayyib",
-    "note": "The name \"Tayyip\" comes from this word."
+    "note": "In spoken Arabic \"ṭayyib\" is also the everyday \"OK, fine\"."
   },
   "watan": {
     "meaning": "homeland",
     "translit": "waṭan",
-    "note": "Turkish \"vatan\" comes from this word."
+    "note": "National days are called \"al-yawm al-waṭanī\"."
   },
   "batal": {
     "meaning": "hero",
@@ -322,17 +301,15 @@
   "khatt": {
     "meaning": "line; script",
     "translit": "khaṭṭ",
-    "note": "Turkish \"hat sanatı\" is the art of calligraphy."
+    "note": "Arabic calligraphy is called khaṭṭ ʿarabī."
   },
   "shart": {
     "meaning": "condition",
-    "translit": "sharṭ",
-    "note": "Turkish \"şart\" comes from this word."
+    "translit": "sharṭ"
   },
   "wasat": {
     "meaning": "middle",
-    "translit": "wasaṭ",
-    "note": "Turkish \"vasat\" comes from this word."
+    "translit": "wasaṭ"
   },
   "zuhr": {
     "meaning": "noon",
@@ -341,28 +318,25 @@
   },
   "nazar": {
     "meaning": "look, view",
-    "translit": "naẓar",
-    "note": "Turkish \"nazar\" (gaze, evil eye) comes from this word."
+    "translit": "naẓar"
   },
   "hifz": {
     "meaning": "memorising, protection",
     "translit": "ḥifẓ",
-    "note": "Turkish \"hafız\" and \"hıfzıssıhha\" share this root."
+    "note": "Memorising the Qur'an is called ḥifẓ."
   },
   "hifaz": {
     "meaning": "preservation",
-    "translit": "ḥifāẓ",
-    "note": "Turkish \"muhafaza\" and \"muhafız\" share this root."
+    "translit": "ḥifāẓ"
   },
   "azim": {
     "meaning": "great, mighty",
     "translit": "ʿaẓīm",
-    "note": "\"Azamet\" and \"muazzam\" share the root. (Turkish \"azim\", resolve, is عزم.)"
+    "note": "Common in praise: \"ʿaẓīm!\" means \"great!\"."
   },
   "mawdu": {
     "meaning": "topic, subject",
-    "translit": "mawḍūʿ",
-    "note": "Turkish \"mevzu\" comes from this word."
+    "translit": "mawḍūʿ"
   },
   "baad": {
     "meaning": "after",
@@ -375,7 +349,7 @@
   "gharb": {
     "meaning": "west",
     "translit": "gharb",
-    "note": "Turkish \"garp\", \"garip\" and \"gurbet\" share the root gh-r-b."
+    "note": "Same root as maghrib (west, sunset) and the Maghreb."
   },
   "maghrib": {
     "meaning": "sunset; Morocco",
@@ -384,23 +358,20 @@
   },
   "dimagh": {
     "meaning": "brain",
-    "translit": "dimāgh",
-    "note": "Turkish \"dimağ\" comes from this word."
+    "translit": "dimāgh"
   },
   "tabligh": {
     "meaning": "announcement",
-    "translit": "tablīgh",
-    "note": "Turkish \"tebliğ\" comes from this word."
+    "translit": "tablīgh"
   },
   "khawf": {
     "meaning": "fear",
-    "translit": "khawf",
-    "note": "Turkish \"havf\" comes from this word."
+    "translit": "khawf"
   },
   "sifr": {
     "meaning": "zero",
     "translit": "ṣifr",
-    "note": "Turkish \"sıfır\", English \"zero\" and \"cipher\" all come from this word."
+    "note": "English \"zero\" and \"cipher\" both come from this word."
   },
   "saff": {
     "meaning": "row, rank",
@@ -410,17 +381,16 @@
   "suq": {
     "meaning": "market",
     "translit": "sūq",
-    "note": "The souq is the traditional market in Dubai and Abu Dhabi."
+    "note": "The souq is the traditional market found in Arab cities."
   },
   "tariq": {
     "meaning": "road, way",
     "translit": "ṭarīq",
-    "note": "\"Tarikat\" and the name \"Tarık\" share the root ṭ-r-q (way)."
+    "note": "Also a common boy's name, Tāriq."
   },
   "aql": {
     "meaning": "mind, reason",
-    "translit": "ʿaql",
-    "note": "Turkish \"akıl\" comes from this word."
+    "translit": "ʿaql"
   },
   "mubarak": {
     "meaning": "blessed",
@@ -440,7 +410,7 @@
   "jamal": {
     "meaning": "beauty",
     "translit": "jamāl",
-    "note": "The name \"Cemal/Jamal\" comes from this word."
+    "note": "A common name, Jamal."
   },
   "samaa": {
     "meaning": "sky",
@@ -449,13 +419,11 @@
   },
   "unwan": {
     "meaning": "address, title",
-    "translit": "ʿunwān",
-    "note": "Turkish \"unvan\" comes from this word."
+    "translit": "ʿunwān"
   },
   "din": {
     "meaning": "religion",
-    "translit": "dīn",
-    "note": "Turkish \"din\" comes from this word."
+    "translit": "dīn"
   },
   "ayn": {
     "meaning": "eye; spring",
@@ -464,28 +432,25 @@
   },
   "wajh": {
     "meaning": "face",
-    "translit": "wajh",
-    "note": "Turkish \"vech\" (face, aspect) comes from this word."
+    "translit": "wajh"
   },
   "hilal": {
     "meaning": "crescent",
     "translit": "hilāl",
-    "note": "Turkish \"hilal\" comes from this word."
+    "note": "Sighting the crescent moon marks the start of Ramadan."
   },
   "mashhur": {
     "meaning": "famous",
-    "translit": "mashhūr",
-    "note": "Turkish \"meşhur\" comes from this word."
+    "translit": "mashhūr"
   },
   "ahl": {
     "meaning": "people, family",
     "translit": "ʾahl",
-    "note": "\"Ehil\", \"ehliyet\" and \"ahlan wa sahlan\" share this word."
+    "note": "\"Ahlan wa sahlan\" (welcome) shares this root."
   },
   "yawm": {
     "meaning": "day",
-    "translit": "yawm",
-    "note": "Turkish \"yevmiye\" (daily wage) comes from this word."
+    "translit": "yawm"
   },
   "yad": {
     "meaning": "hand",
@@ -494,17 +459,15 @@
   "shay": {
     "meaning": "tea",
     "translit": "shāy",
-    "note": "Arabic says \"shāy\", very close to Turkish \"çay\"."
+    "note": "Karak chai (spiced milk tea) is popular in the Gulf."
   },
   "adi": {
     "meaning": "ordinary",
-    "translit": "ʿādī",
-    "note": "Turkish \"adî\" (ordinary) comes from this word."
+    "translit": "ʿādī"
   },
   "kursi": {
     "meaning": "chair",
-    "translit": "kursī",
-    "note": "Turkish \"kürsü\" comes from this word."
+    "translit": "kursī"
   },
   "arabi": {
     "meaning": "Arab, Arabic",
@@ -513,18 +476,16 @@
   },
   "shajara": {
     "meaning": "tree",
-    "translit": "shajara",
-    "note": "Turkish \"şecere\" (family tree) comes from this word."
+    "translit": "shajara"
   },
   "fath": {
     "meaning": "opening, conquest",
     "translit": "fatḥ",
-    "note": "\"Fetih\", \"Fatih\" and \"miftah\" (key) share this root."
+    "note": "Same root as the vowel mark fatḥa and miftāḥ (key)."
   },
   "mawj": {
     "meaning": "wave",
-    "translit": "mawj",
-    "note": "Turkish \"mevcut\" (موجود) comes from the same root."
+    "translit": "mawj"
   },
   "matam": {
     "meaning": "restaurant",
@@ -532,8 +493,7 @@
   },
   "taam": {
     "meaning": "food",
-    "translit": "ṭaʿām",
-    "note": "Turkish \"taam\" (food) comes from this word."
+    "translit": "ṭaʿām"
   },
   "matar": {
     "meaning": "airport",
@@ -545,33 +505,24 @@
     "translit": "bank"
   },
   "dirham": {
-    "meaning": "dirham (UAE currency)",
+    "meaning": "dirham (a currency)",
     "translit": "dirham",
-    "note": "Turkish \"dirhem\" is also an old unit of weight."
-  },
-  "dubai": {
-    "meaning": "Dubai",
-    "translit": "dubayy"
+    "note": "A currency name in several Arab countries; the word goes back to Greek \"drachma\"."
   },
   "zaby": {
     "meaning": "gazelle",
     "translit": "ẓaby",
-    "note": "\"Abu Dhabi\" (أبو ظبي) means \"father of the gazelle\"."
+    "note": "Gazelles are a classic image in Arabic poetry."
   },
   "abu": {
     "meaning": "father (of)",
     "translit": "ʾabū",
-    "note": "Turkish \"Ebû\" appears in names like Ebû Bekir."
-  },
-  "imarat": {
-    "meaning": "emirates",
-    "translit": "ʾimārāt",
-    "note": "The word in the Arabic name of the UAE: الإمارات."
+    "note": "Used in names and nicknames: Abū Muḥammad = \"father of Muhammad\"."
   },
   "qahwa": {
     "meaning": "coffee",
     "translit": "qahwa",
-    "note": "Turkish \"kahve\" comes from this; Gulf Arabs say \"gahwa\"."
+    "note": "English \"coffee\" comes from this word (via Turkish kahve); Gulf Arabs say \"gahwa\"."
   },
   "mai": {
     "meaning": "water",
@@ -580,12 +531,12 @@
   "halal": {
     "meaning": "permitted",
     "translit": "ḥalāl",
-    "note": "Turkish \"helal\" comes from this word."
+    "note": "English borrowed \"halal\" directly; look for it on food labels."
   },
   "haram": {
     "meaning": "forbidden",
     "translit": "ḥarām",
-    "note": "Turkish \"haram\" comes from this word."
+    "note": "The opposite of ḥalāl."
   },
   "ayd": {
     "meaning": "festival, feast",
@@ -595,17 +546,16 @@
   "ramadan": {
     "meaning": "Ramadan",
     "translit": "ramaḍān",
-    "note": "Turkish \"Ramazan\" comes from this word."
+    "note": "Many workplaces in Muslim countries shorten working hours during Ramadan."
   },
   "jumua": {
     "meaning": "Friday",
     "translit": "jumʿa",
-    "note": "The root means \"gathering\" (جمع): cuma, cami, cemaat."
+    "note": "The root means \"gathering\" (جمع); Friday is the day of the congregational prayer."
   },
   "salah": {
     "meaning": "prayer",
-    "translit": "ṣalāh",
-    "note": "Turkish \"salât\" comes from this word."
+    "translit": "ṣalāh"
   },
   "muhammad": {
     "meaning": "Muhammad (name)",
@@ -614,53 +564,45 @@
   },
   "sabun": {
     "meaning": "soap",
-    "translit": "ṣābūn",
-    "note": "Turkish \"sabun\" comes from this word."
+    "translit": "ṣābūn"
   },
   "sunduq": {
     "meaning": "chest, box",
-    "translit": "ṣundūq",
-    "note": "Turkish \"sandık\" comes from this word."
+    "translit": "ṣundūq"
   },
   "askar": {
     "meaning": "army, soldiers",
-    "translit": "ʿaskar",
-    "note": "Turkish \"asker\" comes from this word."
+    "translit": "ʿaskar"
   },
   "sharab": {
     "meaning": "drink, syrup",
     "translit": "sharāb",
-    "note": "\"Şerbet\", \"şarap\" and \"şurup\" share the root sh-r-b."
+    "note": "English \"sherbet\" and \"syrup\" come from the same root (sh-r-b)."
   },
   "naqqash": {
     "meaning": "painter, decorator",
-    "translit": "naqqāsh",
-    "note": "Turkish \"nakkaş\" comes from this word."
+    "translit": "naqqāsh"
   },
   "naqsh": {
     "meaning": "pattern, engraving",
-    "translit": "naqsh",
-    "note": "Turkish \"nakış\" comes from this word."
+    "translit": "naqsh"
   },
   "naqs": {
     "meaning": "lack, deficiency",
-    "translit": "naqṣ",
-    "note": "Turkish \"noksan\" comes from this root."
+    "translit": "naqṣ"
   },
   "khass": {
     "meaning": "special, private",
-    "translit": "khāṣṣ",
-    "note": "Turkish \"has\" and \"hususi\" come from this root."
+    "translit": "khāṣṣ"
   },
   "mustashfa": {
     "meaning": "hospital",
     "translit": "mustashfā",
-    "note": "The root is \"healing\" (sh-f-y), like Turkish \"şifa\". Common on signs."
+    "note": "The root is \"healing\" (sh-f-y). Common on signs."
   },
   "mana": {
     "meaning": "meaning",
-    "translit": "maʿnā",
-    "note": "Turkish \"mana\" comes from this word."
+    "translit": "maʿnā"
   },
   "ala": {
     "meaning": "on, upon",
@@ -669,23 +611,22 @@
   },
   "suaal": {
     "meaning": "question",
-    "translit": "suʾāl",
-    "note": "Turkish \"sual\" comes from this word."
+    "translit": "suʾāl"
   },
   "ruya": {
     "meaning": "sight, vision",
     "translit": "ruʾya",
-    "note": "Turkish \"rüya\" (dream) is the close relative رؤيا."
+    "note": "The related word رؤيا (ruʾyā) means \"a dream\"."
   },
   "shati": {
     "meaning": "beach, shore",
     "translit": "shāṭiʾ",
-    "note": "You will see it on signs for beaches in Abu Dhabi."
+    "note": "You will see it on signs for beaches."
   },
   "hayaa": {
     "meaning": "committee, authority",
     "translit": "hayʾa",
-    "note": "Turkish \"heyet\" comes from this word; in the UAE it appears in authority names."
+    "note": "Appears in the names of public authorities."
   },
   "aimma": {
     "meaning": "imams",
@@ -694,23 +635,21 @@
   },
   "malja": {
     "meaning": "shelter",
-    "translit": "maljaʾ",
-    "note": "Turkish \"melce\" (refuge) comes from this word."
+    "translit": "maljaʾ"
   },
   "naba": {
     "meaning": "report, news",
     "translit": "nabaʾ",
-    "note": "Turkish \"nebi\" (prophet) comes from the same root."
+    "note": "Same root as nabī (prophet)."
   },
   "alat": {
     "meaning": "tool, machine",
-    "translit": "ʾāla",
-    "note": "Turkish \"alet\" comes from this word."
+    "translit": "ʾāla"
   },
   "akhir": {
     "meaning": "last",
     "translit": "ʾākhir",
-    "note": "Turkish \"âhir\" and \"âhiret\" share this root."
+    "note": "Same root as ākhira (the afterlife)."
   },
   "quran": {
     "meaning": "Qur'an",
@@ -724,43 +663,38 @@
   },
   "kalam": {
     "meaning": "speech",
-    "translit": "kalām",
-    "note": "Turkish \"kelâm\" comes from this word."
+    "translit": "kalām"
   },
   "hawa": {
     "meaning": "air",
-    "translit": "hawāʾ",
-    "note": "Turkish \"hava\" comes from this word."
+    "translit": "hawāʾ"
   },
   "wazir": {
     "meaning": "minister",
     "translit": "wazīr",
-    "note": "Turkish \"vezir\" comes from this word."
+    "note": "English \"vizier\" comes from this word."
   },
   "waraqa": {
     "meaning": "sheet of paper, leaf",
-    "translit": "waraqa",
-    "note": "Turkish \"varak\" and \"evrak\" share this root."
+    "translit": "waraqa"
   },
   "mawsim": {
     "meaning": "season",
     "translit": "mawsim",
-    "note": "Turkish \"mevsim\" comes from this word."
+    "note": "English \"monsoon\" comes from this word (via Portuguese)."
   },
   "mudir": {
     "meaning": "manager, director",
     "translit": "mudīr",
-    "note": "Turkish \"müdür\" comes from this word."
+    "note": "Common in job titles, e.g. \"mudīr ʿāmm\" (general manager)."
   },
   "sharika": {
     "meaning": "company",
-    "translit": "sharika",
-    "note": "Turkish \"şirket\" comes from this word."
+    "translit": "sharika"
   },
   "amal": {
     "meaning": "work, deed",
-    "translit": "ʿamal",
-    "note": "Turkish \"amele\" (labourer) and \"ameliyat\" share this root."
+    "translit": "ʿamal"
   },
   "jawaz": {
     "meaning": "permit, pass(port)",
@@ -774,48 +708,41 @@
   },
   "tabib": {
     "meaning": "doctor",
-    "translit": "ṭabīb",
-    "note": "Turkish \"tabip\" comes from this word."
+    "translit": "ṭabīb"
   },
   "tabia": {
     "meaning": "nature",
-    "translit": "ṭabīʿa",
-    "note": "Turkish \"tabiat\" comes from this word."
+    "translit": "ṭabīʿa"
   },
   "qissa": {
     "meaning": "story",
-    "translit": "qiṣṣa",
-    "note": "Turkish \"kıssa\" comes from this word."
+    "translit": "qiṣṣa"
   },
   "qadim": {
     "meaning": "old, ancient",
-    "translit": "qadīm",
-    "note": "Turkish \"kadim\" comes from this word."
+    "translit": "qadīm"
   },
   "jadid": {
     "meaning": "new",
-    "translit": "jadīd",
-    "note": "Turkish \"cedit\" (new) comes from this word."
+    "translit": "jadīd"
   },
   "kabir": {
     "meaning": "big, great",
-    "translit": "kabīr",
-    "note": "Turkish \"kebir\" comes from this word."
+    "translit": "kabīr"
   },
   "khayr": {
     "meaning": "good, goodness",
     "translit": "khayr",
-    "note": "Turkish \"hayırlı olsun\" and \"ṣabāḥ al-khayr\" come from this."
+    "note": "Part of the greeting \"ṣabāḥ al-khayr\" (good morning)."
   },
   "shar": {
     "meaning": "evil",
-    "translit": "sharr",
-    "note": "\"Hayr and şer\" (good and evil) are used together in Turkish."
+    "translit": "sharr"
   },
   "hadir": {
     "meaning": "present, ready",
     "translit": "ḥāḍir",
-    "note": "Turkish \"hazır\" comes from this word."
+    "note": "Often said as \"ḥāḍir!\" meaning \"sure, right away!\"."
   },
   "shukran": {
     "meaning": "thank you",
@@ -825,7 +752,7 @@
   "marhaba": {
     "meaning": "hello",
     "translit": "marḥaba",
-    "note": "Turkish \"merhaba\" comes from this word."
+    "note": "The everyday \"hello\" across the Gulf; a common reply is \"marḥabtayn\"."
   },
   "ahlan": {
     "meaning": "welcome",
@@ -842,8 +769,7 @@
   },
   "nur": {
     "meaning": "light",
-    "translit": "nūr",
-    "note": "Turkish \"nur\" comes from this word."
+    "translit": "nūr"
   },
   "aruzz": {
     "meaning": "rice",
@@ -857,17 +783,14 @@
   },
   "mirath": {
     "meaning": "inheritance",
-    "translit": "mīrāth",
-    "note": "Turkish \"miras\" comes from this word."
+    "translit": "mīrāth"
   },
   "kathir": {
     "meaning": "much, many",
-    "translit": "kathīr",
-    "note": "Turkish \"kesir\" (fraction) comes from the same root."
+    "translit": "kathīr"
   },
   "hadith": {
     "meaning": "talk, tradition; new",
-    "translit": "ḥadīth",
-    "note": "Turkish \"hadis\" comes from this word."
+    "translit": "ḥadīth"
   }
 }

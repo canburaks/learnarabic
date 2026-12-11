@@ -28,7 +28,7 @@ export function WordBuilderActivity({ params, activityKey, onComplete }: Activit
       session={session}
       feedback={
         <div className="flex flex-col gap-2">
-          <span className="text-muted-foreground flex items-center gap-2 text-sm">
+          <span className="flex items-center gap-2 text-sm text-muted-foreground">
             {t("wordBuilder.answerIs")}
             <ShapedWord text={q.word.voweled} size="base" respectHarakatSetting />
           </span>

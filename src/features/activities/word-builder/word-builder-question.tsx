@@ -32,12 +32,16 @@ export function WordBuilderQuestionView({ question, isAnswering, onSubmit }: Pro
   const byId = new Map(question.tiles.map((tile) => [tile.id, tile]));
   const picked = pickedIds.map((id) => byId.get(id)!);
   const built = picked.map((tile) => tile.char).join("");
-  const isCorrectNow = picked.length === question.target.length && picked.every((tile, i) => tile.letterId === question.target[i]);
+  const isCorrectNow =
+    picked.length === question.target.length && picked.every((tile, i) => tile.letterId === question.target[i]);
 
   const pick = (id: string) => isAnswering && setPickedIds((ids) => (ids.includes(id) ? ids : [...ids, id]));
   const undo = () => isAnswering && setPickedIds((ids) => ids.slice(0, -1));
   const clear = () => isAnswering && setPickedIds([]);
-  const check = () => isAnswering && picked.length > 0 && onSubmit(isCorrectNow, picked.map((tile) => tile.letterId).join(PICKED_SEPARATOR));
+  const check = () =>
+    isAnswering &&
+    picked.length > 0 &&
+    onSubmit(isCorrectNow, picked.map((tile) => tile.letterId).join(PICKED_SEPARATOR));
 
   const isActive = useIsActivityActive();
   useEffect(() => {
@@ -54,7 +58,9 @@ export function WordBuilderQuestionView({ question, isAnswering, onSubmit }: Pro
   return (
     <div className="flex flex-col items-center gap-6">
       <div className="flex flex-col items-center gap-1">
-        <span className="text-muted-foreground text-xs font-medium tracking-wide uppercase">{t("wordBuilder.meaningLabel")}</span>
+        <span className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
+          {t("wordBuilder.meaningLabel")}
+        </span>
         <WordCaption word={question.word} />
       </div>
 
@@ -66,12 +72,22 @@ export function WordBuilderQuestionView({ question, isAnswering, onSubmit }: Pro
                 <ShapedWord text={built} size="display" isColored={false} />
               </motion.div>
             ) : (
-              <motion.span key="hint" initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="text-muted-foreground text-sm">
+              <motion.span
+                key="hint"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                className="text-sm text-muted-foreground"
+              >
                 {t("wordBuilder.emptyHint")}
               </motion.span>
             )
           ) : (
-            <motion.div key="answer" initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={Spring.bouncy}>
+            <motion.div
+              key="answer"
+              initial={{ scale: 0.9, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              transition={Spring.bouncy}
+            >
               <ShapedWord text={question.word.ar} size="display" isColored />
             </motion.div>
           )}
@@ -92,8 +108,8 @@ export function WordBuilderQuestionView({ question, isAnswering, onSubmit }: Pro
               whileTap={{ scale: 0.92 }}
               transition={{ ...Spring.snappy, delay: i * 0.03 }}
               className={cn(
-                "bg-card grid size-16 place-items-center rounded-2xl border-2 text-center outline-none",
-                "hover:border-primary/60 hover:bg-primary/5 focus-visible:ring-ring/50 focus-visible:ring-4",
+                "grid size-16 place-items-center rounded-2xl border-2 bg-card text-center outline-none",
+                "hover:border-primary/60 hover:bg-primary/5 focus-visible:ring-4 focus-visible:ring-ring/50",
               )}
             >
               <ArabicText text={tile.char} size="lg" />

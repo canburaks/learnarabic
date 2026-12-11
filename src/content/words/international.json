@@ -1,0 +1,377 @@
+{
+  "words": [
+    {
+      "id": "i-mall",
+      "ar": "مول",
+      "voweled": "مُول",
+      "tags": [
+        "english-cognate",
+        "sign",
+        "place"
+      ],
+      "signEn": "Mall"
+    },
+    {
+      "id": "i-bus",
+      "ar": "باص",
+      "voweled": "بَاص",
+      "tags": [
+        "english-cognate",
+        "sign",
+        "everyday"
+      ],
+      "signEn": "Bus"
+    },
+    {
+      "id": "i-supermarket",
+      "ar": "سوبرماركت",
+      "voweled": "سُوبَرْمَارْكِت",
+      "tags": [
+        "english-cognate",
+        "sign",
+        "place",
+        "food"
+      ],
+      "signEn": "Supermarket"
+    },
+    {
+      "id": "i-cafe",
+      "ar": "كافيه",
+      "voweled": "كَافِيه",
+      "tags": [
+        "english-cognate",
+        "sign",
+        "place",
+        "food"
+      ],
+      "signEn": "Café"
+    },
+    {
+      "id": "i-burger",
+      "ar": "برجر",
+      "voweled": "بُرْجَر",
+      "tags": [
+        "english-cognate",
+        "food"
+      ]
+    },
+    {
+      "id": "i-pizza",
+      "ar": "بيتزا",
+      "voweled": "بِيتْزَا",
+      "tags": [
+        "english-cognate",
+        "food"
+      ]
+    },
+    {
+      "id": "i-chocolate",
+      "ar": "شوكولاتة",
+      "voweled": "شُوكُولَاتَة",
+      "tags": [
+        "english-cognate",
+        "food"
+      ]
+    },
+    {
+      "id": "i-computer",
+      "ar": "كمبيوتر",
+      "voweled": "كُمْبْيُوتَر",
+      "tags": [
+        "english-cognate",
+        "work"
+      ]
+    },
+    {
+      "id": "i-internet",
+      "ar": "إنترنت",
+      "voweled": "إِنْتَرْنِت",
+      "tags": [
+        "english-cognate",
+        "work",
+        "everyday"
+      ]
+    },
+    {
+      "id": "i-mobile",
+      "ar": "موبايل",
+      "voweled": "مُوبَايِل",
+      "tags": [
+        "english-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "i-villa",
+      "ar": "فيلا",
+      "voweled": "فِيلَّا",
+      "tags": [
+        "english-cognate",
+        "place"
+      ]
+    },
+    {
+      "id": "i-gym",
+      "ar": "جيم",
+      "voweled": "جِيم",
+      "tags": [
+        "english-cognate",
+        "sign",
+        "place"
+      ],
+      "signEn": "Gym"
+    },
+    {
+      "id": "i-salon",
+      "ar": "صالون",
+      "voweled": "صَالُون",
+      "tags": [
+        "english-cognate",
+        "sign",
+        "place"
+      ],
+      "signEn": "Salon"
+    },
+    {
+      "id": "i-metro",
+      "ar": "مترو",
+      "voweled": "مِتْرُو",
+      "tags": [
+        "english-cognate",
+        "sign",
+        "place"
+      ],
+      "signEn": "Metro"
+    },
+    {
+      "id": "i-cinema",
+      "ar": "سينما",
+      "voweled": "سِينِمَا",
+      "tags": [
+        "english-cognate",
+        "sign",
+        "place"
+      ],
+      "signEn": "Cinema"
+    },
+    {
+      "id": "i-cappuccino",
+      "ar": "كابتشينو",
+      "voweled": "كَابُتْشِينُو",
+      "tags": [
+        "english-cognate",
+        "food"
+      ]
+    },
+    {
+      "id": "i-latte",
+      "ar": "لاتيه",
+      "voweled": "لَاتِيه",
+      "tags": [
+        "english-cognate",
+        "food"
+      ]
+    },
+    {
+      "id": "i-petrol",
+      "ar": "بنزين",
+      "voweled": "بِنْزِين",
+      "tags": [
+        "english-cognate",
+        "sign",
+        "everyday"
+      ],
+      "signEn": "Petrol"
+    },
+    {
+      "id": "i-television",
+      "ar": "تلفزيون",
+      "voweled": "تِلِفِزْيُون",
+      "tags": [
+        "english-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "i-telephone",
+      "ar": "تلفون",
+      "voweled": "تِلِفُون",
+      "tags": [
+        "english-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "i-camera",
+      "ar": "كاميرا",
+      "voweled": "كَامِيرَا",
+      "tags": [
+        "english-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "i-radio",
+      "ar": "راديو",
+      "voweled": "رَادْيُو",
+      "tags": [
+        "english-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "i-ice-cream",
+      "ar": "آيسكريم",
+      "voweled": "آيْسْكْرِيم",
+      "tags": [
+        "english-cognate",
+        "food"
+      ]
+    },
+    {
+      "id": "i-sandwich",
+      "ar": "سندويتش",
+      "voweled": "سَنْدْوِيتْش",
+      "tags": [
+        "english-cognate",
+        "food"
+      ]
+    },
+    {
+      "id": "i-market",
+      "ar": "ماركت",
+      "voweled": "مَارْكِت",
+      "tags": [
+        "english-cognate",
+        "sign",
+        "place",
+        "food"
+      ],
+      "signEn": "Market"
+    },
+    {
+      "id": "i-buffet",
+      "ar": "بوفيه",
+      "voweled": "بُوفِيه",
+      "tags": [
+        "english-cognate",
+        "sign",
+        "food"
+      ],
+      "signEn": "Buffet"
+    },
+    {
+      "id": "i-diesel",
+      "ar": "ديزل",
+      "voweled": "دِيزِل",
+      "tags": [
+        "english-cognate",
+        "sign"
+      ],
+      "signEn": "Diesel"
+    },
+    {
+      "id": "i-visa",
+      "ar": "فيزا",
+      "voweled": "فِيزَا",
+      "tags": [
+        "english-cognate",
+        "everyday",
+        "work"
+      ]
+    },
+    {
+      "id": "i-email",
+      "ar": "إيميل",
+      "voweled": "إِيمِيل",
+      "tags": [
+        "english-cognate",
+        "work"
+      ]
+    },
+    {
+      "id": "i-steak",
+      "ar": "ستيك",
+      "voweled": "سْتِيك",
+      "tags": [
+        "english-cognate",
+        "food"
+      ]
+    },
+    {
+      "id": "i-pasta",
+      "ar": "باستا",
+      "voweled": "بَاسْتَا",
+      "tags": [
+        "english-cognate",
+        "food"
+      ]
+    },
+    {
+      "id": "i-sushi",
+      "ar": "سوشي",
+      "voweled": "سُوشِي",
+      "tags": [
+        "english-cognate",
+        "food"
+      ]
+    },
+    {
+      "id": "i-cake",
+      "ar": "كيك",
+      "voweled": "كَيْك",
+      "tags": [
+        "english-cognate",
+        "food"
+      ]
+    },
+    {
+      "id": "i-biscuit",
+      "ar": "بسكويت",
+      "voweled": "بِسْكُوِيت",
+      "tags": [
+        "english-cognate",
+        "food"
+      ]
+    },
+    {
+      "id": "i-doctor",
+      "ar": "دكتور",
+      "voweled": "دُكْتُور",
+      "tags": [
+        "english-cognate",
+        "work",
+        "sign"
+      ],
+      "signEn": "Doctor"
+    },
+    {
+      "id": "i-vitamin",
+      "ar": "فيتامين",
+      "voweled": "فِيتَامِين",
+      "tags": [
+        "english-cognate",
+        "everyday"
+      ]
+    },
+    {
+      "id": "i-espresso",
+      "ar": "إسبريسو",
+      "voweled": "إِسْبْرِيسُو",
+      "tags": [
+        "english-cognate",
+        "food"
+      ]
+    },
+    {
+      "id": "i-online",
+      "ar": "أونلاين",
+      "voweled": "أُونْلَايْن",
+      "tags": [
+        "english-cognate",
+        "everyday",
+        "work"
+      ]
+    }
+  ]
+}

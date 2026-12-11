@@ -33,18 +33,20 @@ export function FalseFriendActivity({ params, activityKey, onComplete }: Activit
 
   const { friend } = q;
   const textOf = (c: FalseFriendQuestion["choices"][number]) =>
-    t(`false-friends:${c.friendId}.${c.role === ChoiceRole.Trap ? "turkishMeaning" : "arabicMeaning"}`);
+    t(`false-friends:${c.friendId}.${c.role === ChoiceRole.Trap ? "lookalikeMeaning" : "arabicMeaning"}`);
   // Drop choices whose text repeats an earlier (higher priority) one, keep at most MAX_CHOICES.
   const seen = new Set<string>();
-  const kept = q.choices.filter((c) => {
-    const text = textOf(c);
-    if (seen.has(text)) return false;
-    seen.add(text);
-    return true;
-  }).slice(0, MAX_CHOICES);
+  const kept = q.choices
+    .filter((c) => {
+      const text = textOf(c);
+      if (seen.has(text)) return false;
+      seen.add(text);
+      return true;
+    })
+    .slice(0, MAX_CHOICES);
   const choices = q.order.flatMap((id) => kept.filter((c) => c.id === id));
   const arabicMeaning = t(`false-friends:${friend.id}.arabicMeaning`);
-  const turkishMeaning = t(`false-friends:${friend.id}.turkishMeaning`);
+  const lookalikeMeaning = t(`false-friends:${friend.id}.lookalikeMeaning`);
   const note = t(`false-friends:${friend.id}.note`, { defaultValue: "" });
   const isTrapPicked = session.selectedAnswer === TRAP_CHOICE_ID;
 
@@ -54,9 +56,7 @@ export function FalseFriendActivity({ params, activityKey, onComplete }: Activit
       session={session}
       feedback={
         <div className="flex flex-col gap-1 text-sm">
-          <span>
-            {t("falseFriend.compare", { turkish: friend.turkish, turkishMeaning, arabicMeaning })}
-          </span>
+          <span>{t("falseFriend.compare", { word: friend.lookalike, lookalikeMeaning, arabicMeaning })}</span>
           {isTrapPicked && <span className="text-muted-foreground">{t("falseFriend.trapPicked")}</span>}
           {note && <span className="text-muted-foreground">{note}</span>}
         </div>
@@ -66,8 +66,8 @@ export function FalseFriendActivity({ params, activityKey, onComplete }: Activit
         <PromptCard label={t("falseFriend.ask")}>
           <div className="flex flex-col items-center gap-3">
             <ArabicText text={friend.voweled} size="display" />
-            <p className="text-muted-foreground text-center text-sm">
-              {t("falseFriend.lookalike", { turkish: friend.turkish, turkishMeaning })}
+            <p className="text-center text-sm text-muted-foreground">
+              {t("falseFriend.lookalike", { word: friend.lookalike, lookalikeMeaning })}
             </p>
           </div>
         </PromptCard>

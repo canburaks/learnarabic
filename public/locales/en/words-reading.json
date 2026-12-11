@@ -19,18 +19,15 @@
   },
   "r-an-nahr": {
     "meaning": "the river",
-    "translit": "an-nahr",
-    "note": "Turkish \"nehir\" comes from this word."
+    "translit": "an-nahr"
   },
   "r-ad-dar": {
     "meaning": "the house, the abode",
-    "translit": "ad-dār",
-    "note": "The same dār as in Turkish compounds like \"darülaceze\"."
+    "translit": "ad-dār"
   },
   "r-ar-rajul": {
     "meaning": "the man",
-    "translit": "ar-rajul",
-    "note": "Turkish \"racül\" (man) is the Ottoman usage."
+    "translit": "ar-rajul"
   },
   "r-at-tamr": {
     "meaning": "the dates",
@@ -39,8 +36,7 @@
   },
   "r-as-sabah": {
     "meaning": "the morning",
-    "translit": "aṣ-ṣabāḥ",
-    "note": "Turkish \"sabah\" is this word."
+    "translit": "aṣ-ṣabāḥ"
   },
   "r-al-layl": {
     "meaning": "the night",
@@ -50,12 +46,12 @@
   "r-ath-thalj": {
     "meaning": "the snow",
     "translit": "ath-thalj",
-    "note": "Rare in Abu Dhabi, but you can find it at Ski Dubai."
+    "note": "Rare in hot climates, but you will see it on drinks and ice-cream menus."
   },
   "r-adh-dhahab": {
     "meaning": "the gold",
     "translit": "adh-dhahab",
-    "note": "Dubai's Gold Souk is famous."
+    "note": "Gold souks are famous across the Arab world."
   },
   "r-an-nur": {
     "meaning": "the light",
@@ -69,22 +65,15 @@
   },
   "r-ad-din": {
     "meaning": "the religion",
-    "translit": "ad-dīn",
-    "note": "Turkish uses it as \"din\"."
+    "translit": "ad-dīn"
   },
   "r-ash-shay": {
     "meaning": "the tea",
     "translit": "ash-shāy"
   },
-  "r-ash-shariqa": {
-    "meaning": "Sharjah (emirate)",
-    "translit": "ash-Shāriqa",
-    "note": "The third-largest city of the UAE."
-  },
   "r-al-qamar": {
     "meaning": "the moon",
-    "translit": "al-qamar",
-    "note": "The Turkish word \"kamer\" (moon) is this word."
+    "translit": "al-qamar"
   },
   "r-al-kitab": {
     "meaning": "the book",
@@ -98,12 +87,11 @@
   "r-al-bahr": {
     "meaning": "the sea",
     "translit": "al-baḥr",
-    "note": "Turkish \"bahriye\" (navy) comes from this root."
+    "note": "Same root as Bahrain, \"the two seas\"."
   },
   "r-al-bab": {
     "meaning": "the door",
-    "translit": "al-bāb",
-    "note": "As in Ottoman \"Bab-ı Âli\" (Sublime Porte)."
+    "translit": "al-bāb"
   },
   "r-al-jamia": {
     "meaning": "the university",
@@ -121,8 +109,7 @@
   },
   "r-al-amal": {
     "meaning": "the work",
-    "translit": "al-ʿamal",
-    "note": "Turkish \"amel\" comes from the same root."
+    "translit": "al-ʿamal"
   },
   "r-al-qahwa": {
     "meaning": "the coffee",
@@ -152,37 +139,33 @@
   },
   "r-al-maktab": {
     "meaning": "the office",
-    "translit": "al-maktab",
-    "note": "Same root as Turkish \"mektep\" (k-t-b = write)."
+    "translit": "al-maktab"
   },
   "r-al-walad": {
     "meaning": "the boy",
-    "translit": "al-walad",
-    "note": "Turkish \"veled\" also means child/son."
+    "translit": "al-walad"
   },
   "r-al-yawm": {
     "meaning": "today",
-    "translit": "al-yawm",
-    "note": "Turkish \"yevmiye\" (daily wage) comes from it."
+    "translit": "al-yawm"
   },
   "r-al-ghurfa": {
     "meaning": "the room",
     "translit": "al-ghurfa"
   },
   "r-al-ain": {
-    "meaning": "Al Ain (city)",
+    "meaning": "the eye; the spring",
     "translit": "al-ʿAyn",
-    "note": "Abu Dhabi's inland oasis city; ʿayn means eye or spring."
+    "note": "ʿayn means both eye and water spring; it is also a place name."
   },
-  "r-al-emarat": {
-    "meaning": "the Emirates",
-    "translit": "al-Imārāt",
-    "note": "From the root of \"amīr\" (emir): the emirates."
+  "r-al-ard": {
+    "meaning": "the earth, the ground",
+    "translit": "al-arḍ"
   },
   "r-madrasa": {
     "meaning": "school",
     "translit": "madrasa",
-    "note": "Turkish \"medrese\"; in Arabic it means any school."
+    "note": "In Arabic it means any school."
   },
   "r-masjid": {
     "meaning": "mosque",
@@ -192,112 +175,95 @@
   "r-jami": {
     "meaning": "congregational mosque",
     "translit": "jāmiʿ",
-    "note": "The big Friday mosque; Turkish \"cami\" is exactly this."
+    "note": "The large congregational mosque used for Friday prayers."
   },
   "r-saa": {
     "meaning": "hour, watch, clock",
-    "translit": "sāʿa",
-    "note": "Turkish \"saat\"."
+    "translit": "sāʿa"
   },
   "r-hisab": {
     "meaning": "bill, calculation",
     "translit": "ḥisāb",
-    "note": "Turkish \"hesap\"; in a restaurant: ask for the bill."
+    "note": "In a restaurant, ask for \"al-ḥisāb\" to get the bill."
   },
   "r-dunya": {
     "meaning": "world",
-    "translit": "dunyā",
-    "note": "Turkish \"dünya\"."
+    "translit": "dunyā"
   },
   "r-fikr": {
     "meaning": "thought, idea",
-    "translit": "fikr",
-    "note": "Turkish \"fikir\"."
+    "translit": "fikr"
   },
   "r-khabar": {
     "meaning": "news",
-    "translit": "khabar",
-    "note": "Turkish \"haber\"."
+    "translit": "khabar"
   },
   "r-qalb": {
     "meaning": "heart",
-    "translit": "qalb",
-    "note": "Turkish \"kalp\"."
+    "translit": "qalb"
   },
   "r-aql": {
     "meaning": "mind, reason",
-    "translit": "ʿaql",
-    "note": "Turkish \"akıl\"."
+    "translit": "ʿaql"
   },
   "r-sabr": {
     "meaning": "patience",
-    "translit": "ṣabr",
-    "note": "Turkish \"sabır\"."
+    "translit": "ṣabr"
   },
   "r-shukr": {
     "meaning": "thanks, gratitude",
     "translit": "shukr",
-    "note": "Turkish \"şükür\"; shukran = thank you."
+    "note": "\"Shukran\" means thank you."
   },
   "r-salam": {
     "meaning": "peace, greeting",
-    "translit": "salām",
-    "note": "Turkish \"selam\"."
+    "translit": "salām"
   },
   "r-harf": {
     "meaning": "letter, character",
-    "translit": "ḥarf",
-    "note": "Turkish \"harf\"."
+    "translit": "ḥarf"
   },
   "r-kalima": {
     "meaning": "word",
-    "translit": "kalima",
-    "note": "Turkish \"kelime\"."
+    "translit": "kalima"
   },
   "r-qahwa": {
     "meaning": "coffee",
     "translit": "qahwa",
-    "note": "The origin of \"coffee\" and \"café\"."
+    "note": "Source of English \"coffee\" (via Turkish kahve) and \"café\"."
   },
   "r-sabab": {
     "meaning": "reason, cause",
-    "translit": "sabab",
-    "note": "Turkish \"sebep\"."
+    "translit": "sabab"
   },
   "r-hal": {
     "meaning": "state, condition",
     "translit": "ḥāl",
-    "note": "Turkish \"hâl\"; used in kayfa ḥāluk (how are you)."
+    "note": "Used in kayfa ḥāluk (how are you)."
   },
   "r-waqt": {
     "meaning": "time",
-    "translit": "waqt",
-    "note": "Turkish \"vakit\"."
+    "translit": "waqt"
   },
   "r-ada": {
     "meaning": "habit, custom",
-    "translit": "ʿāda",
-    "note": "Turkish \"âdet\"."
+    "translit": "ʿāda"
   },
   "r-nasib": {
     "meaning": "share, fate",
-    "translit": "naṣīb",
-    "note": "Turkish \"nasip\"."
+    "translit": "naṣīb"
   },
   "r-dawa": {
     "meaning": "invitation",
-    "translit": "daʿwa",
-    "note": "Turkish \"davet\"."
+    "translit": "daʿwa"
   },
   "r-maydan": {
     "meaning": "square",
-    "translit": "maydān",
-    "note": "Turkish \"meydan\"."
+    "translit": "maydān"
   },
   "r-hukuma": {
     "meaning": "government",
-    "translit": "ḥukūma",
-    "note": "Turkish \"hükümet\"."
+    "translit": "ḥukūma"
   },
   "r-madina": {
     "meaning": "city",
@@ -307,22 +273,19 @@
   "r-mubarak": {
     "meaning": "blessed",
     "translit": "mubārak",
-    "note": "Turkish \"mübarek\"; same root as mabrūk (congratulations)."
+    "note": "Same root as mabrūk (congratulations)."
   },
   "r-safar": {
     "meaning": "travel",
-    "translit": "safar",
-    "note": "Turkish \"sefer\" (trip)."
+    "translit": "safar"
   },
   "r-darar": {
     "meaning": "harm, damage",
-    "translit": "ḍarar",
-    "note": "Turkish \"zarar\"."
+    "translit": "ḍarar"
   },
   "r-umr": {
     "meaning": "life, age",
-    "translit": "ʿumr",
-    "note": "Turkish \"ömür\"."
+    "translit": "ʿumr"
   },
   "r-saada": {
     "meaning": "happiness",
@@ -331,38 +294,31 @@
   },
   "r-haqiqa": {
     "meaning": "truth",
-    "translit": "ḥaqīqa",
-    "note": "Turkish \"hakikat\"."
+    "translit": "ḥaqīqa"
   },
   "r-qalam": {
     "meaning": "pen",
-    "translit": "qalam",
-    "note": "Turkish \"kalem\"."
+    "translit": "qalam"
   },
   "r-daftar": {
     "meaning": "notebook",
-    "translit": "daftar",
-    "note": "Turkish \"defter\"."
+    "translit": "daftar"
   },
   "r-tabib": {
     "meaning": "doctor",
-    "translit": "ṭabīb",
-    "note": "Turkish \"tabip\"."
+    "translit": "ṭabīb"
   },
   "r-muallim": {
     "meaning": "teacher",
-    "translit": "muʿallim",
-    "note": "Turkish \"muallim\"."
+    "translit": "muʿallim"
   },
   "r-shair": {
     "meaning": "poet",
-    "translit": "shāʿir",
-    "note": "Turkish \"şair\"."
+    "translit": "shāʿir"
   },
   "r-alam": {
     "meaning": "world, universe",
-    "translit": "ʿālam",
-    "note": "Turkish \"âlem\"."
+    "translit": "ʿālam"
   },
   "r-karim": {
     "meaning": "generous",
@@ -382,22 +338,20 @@
   "r-wazir": {
     "meaning": "minister",
     "translit": "wazīr",
-    "note": "Turkish \"vezir\" (vizier)."
+    "note": "English \"vizier\" comes from this word."
   },
   "r-shaykh": {
     "meaning": "sheikh",
     "translit": "shaykh",
-    "note": "Title of UAE ruling families."
+    "note": "Title of elders, scholars and ruling families."
   },
   "r-mal": {
     "meaning": "money, wealth",
-    "translit": "māl",
-    "note": "Turkish \"mal\"."
+    "translit": "māl"
   },
   "r-musafir": {
     "meaning": "traveller",
-    "translit": "musāfir",
-    "note": "Turkish \"misafir\" shifted from traveller to guest."
+    "translit": "musāfir"
   },
   "r-kabir": {
     "meaning": "big",
@@ -406,18 +360,7 @@
   },
   "r-nur": {
     "meaning": "light",
-    "translit": "nūr",
-    "note": "Turkish \"nur\"."
-  },
-  "r-abu-dhabi": {
-    "meaning": "Abu Dhabi",
-    "translit": "Abū Ẓabī",
-    "note": "\"Father of the gazelle\": abū = father, ẓabī = gazelle."
-  },
-  "r-dubay": {
-    "meaning": "Dubai",
-    "translit": "Dubayy",
-    "note": "The shadda on the ya doubles the y sound."
+    "translit": "nūr"
   },
   "r-matar": {
     "meaning": "airport",
@@ -464,7 +407,7 @@
   "r-maktab": {
     "meaning": "office, desk",
     "translit": "maktab",
-    "note": "Same root as Turkish \"mektep\"; in Arabic it is an office."
+    "note": "In Arabic it means an office."
   },
   "r-suq": {
     "meaning": "market",
@@ -473,7 +416,7 @@
   "r-kurnish": {
     "meaning": "corniche",
     "translit": "kūrnīsh",
-    "note": "The Abu Dhabi Corniche is the city's famous seafront."
+    "note": "A seafront promenade; many coastal Arab cities have one."
   },
   "r-jamia": {
     "meaning": "university",
@@ -500,7 +443,7 @@
   "r-mamnu": {
     "meaning": "forbidden",
     "translit": "mamnūʿ",
-    "note": "Same word as Turkish \"memnu\" (forbidden)."
+    "note": "Common on signs: \"mamnūʿ\" means \"not allowed\"."
   },
   "r-tadkhin": {
     "meaning": "smoking",
@@ -509,8 +452,7 @@
   },
   "r-mughlaq": {
     "meaning": "closed",
-    "translit": "mughlaq",
-    "note": "Turkish \"muğlak\" comes from the same root."
+    "translit": "mughlaq"
   },
   "r-maftuh": {
     "meaning": "open",
@@ -548,12 +490,12 @@
   "r-maqha": {
     "meaning": "café",
     "translit": "maqhā",
-    "note": "Related to Turkish \"kahve\" and \"kahvehane\"."
+    "note": "Related to qahwa (coffee)."
   },
   "r-hammam": {
     "meaning": "restroom, bath",
     "translit": "ḥammām",
-    "note": "Turkish \"hamam\"; in Arabic also the restroom."
+    "note": "In many Arabic-speaking places it also means restroom."
   },
   "r-rijal": {
     "meaning": "men",
@@ -573,17 +515,17 @@
   "r-markaz": {
     "meaning": "centre, mall",
     "translit": "markaz",
-    "note": "Turkish \"merkez\"; shopping centres use it too."
+    "note": "Shopping centres use it too."
   },
   "r-mathaf": {
     "meaning": "museum",
     "translit": "matḥaf",
-    "note": "Like the Louvre Abu Dhabi."
+    "note": "Museum signs use this word."
   },
   "r-jazira": {
     "meaning": "island",
     "translit": "jazīra",
-    "note": "Yas Island, Saadiyat Island."
+    "note": "Island names start with it: جزيرة + the name."
   },
   "r-shati": {
     "meaning": "beach",
@@ -610,9 +552,9 @@
     "note": "\"Mawqif sayyārāt\" = car park."
   },
   "r-dirham": {
-    "meaning": "dirham (UAE currency)",
+    "meaning": "dirham (a currency)",
     "translit": "dirham",
-    "note": "The word also exists in Turkish as a unit of weight."
+    "note": "The word goes back to Greek \"drachma\"."
   },
   "r-shay": {
     "meaning": "tea",
@@ -643,8 +585,7 @@
   },
   "r-lahm": {
     "meaning": "meat",
-    "translit": "laḥm",
-    "note": "Turkish \"lahmacun\" starts with this word."
+    "translit": "laḥm"
   },
   "r-samak": {
     "meaning": "fish",
@@ -693,7 +634,7 @@
   "r-mashrub": {
     "meaning": "drink",
     "translit": "mashrūb",
-    "note": "As in Turkish \"meşrubat\"."
+    "note": "Menus list drinks under \"mashrūbāt\"."
   },
   "r-futur": {
     "meaning": "breakfast",

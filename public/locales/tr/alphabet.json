@@ -20,7 +20,7 @@
   },
   "spotlight": {
     "sound": "Sesi",
-    "turkishHint": "Türkçe konuşanlar için",
+    "bridgeHint": "Türkçe konuşanlar için",
     "tip": "İpucu",
     "mnemonic": "Aklında tutmak için",
     "noExample": "Bu biçim için örnek kelime henüz yok.",
@@ -89,14 +89,14 @@
   "words": {
     "tags": {
       "turkish-cognate": "Türkçedeki karşılığı",
-      "uae": "BAE",
       "sun-article": "Güneş harfi",
       "moon-article": "Ay harfi",
       "everyday": "Günlük",
       "sign": "Tabela",
       "food": "Yiyecek",
       "work": "İş",
-      "place": "Yer"
+      "place": "Yer",
+      "english-cognate": "İngilizcedeki karşılığı"
     }
   },
   "filters": {

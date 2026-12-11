@@ -1,0 +1,185 @@
+{
+  "i-mall": {
+    "meaning": "mall",
+    "translit": "mūl",
+    "note": "Mall names often follow it: مول + the name."
+  },
+  "i-bus": {
+    "meaning": "bus",
+    "translit": "bāṣ",
+    "note": "The formal word is حَافِلَة (ḥāfila); people say and write باص."
+  },
+  "i-supermarket": {
+    "meaning": "supermarket",
+    "translit": "sūbar-mārkit",
+    "note": "Often split into two words: سوبر ماركت."
+  },
+  "i-cafe": {
+    "meaning": "café",
+    "translit": "kāfīh",
+    "note": "Some names use كافي or كوفي instead."
+  },
+  "i-burger": {
+    "meaning": "burger",
+    "translit": "burjur",
+    "note": "Also برغر, common in the Levant. Arabic has no hard g, so ج or غ stands in."
+  },
+  "i-pizza": {
+    "meaning": "pizza",
+    "translit": "bītzā",
+    "note": "There is no p in Arabic: ب (b) stands in. Also written بيزا."
+  },
+  "i-chocolate": {
+    "meaning": "chocolate",
+    "translit": "shūkūlāta",
+    "note": "Short form: شوكولا."
+  },
+  "i-computer": {
+    "meaning": "computer",
+    "translit": "kumbyūtar"
+  },
+  "i-internet": {
+    "meaning": "internet",
+    "translit": "intarnit"
+  },
+  "i-mobile": {
+    "meaning": "mobile phone",
+    "translit": "mūbāyil",
+    "note": "Gulf Arabic also says جَوَّال (jawwāl)."
+  },
+  "i-villa": {
+    "meaning": "villa",
+    "translit": "fīllā",
+    "note": "v is written ف (f): there is no v in Arabic."
+  },
+  "i-gym": {
+    "meaning": "gym",
+    "translit": "jīm",
+    "note": "Spelled like the letter name جيم, but here it is just \"gym\"."
+  },
+  "i-salon": {
+    "meaning": "salon (hair, beauty)",
+    "translit": "ṣālūn",
+    "note": "On a shop front: صالون رجالي is a men's salon."
+  },
+  "i-metro": {
+    "meaning": "metro",
+    "translit": "mitrū",
+    "note": "Also written ميترو."
+  },
+  "i-cinema": {
+    "meaning": "cinema",
+    "translit": "sīnimā"
+  },
+  "i-cappuccino": {
+    "meaning": "cappuccino",
+    "translit": "kābutshīnū",
+    "note": "The \"cc\" sound is ت + ش. Also كابوتشينو."
+  },
+  "i-latte": {
+    "meaning": "latte",
+    "translit": "lātīh",
+    "note": "Also written لاتي."
+  },
+  "i-petrol": {
+    "meaning": "petrol, gasoline",
+    "translit": "binzīn",
+    "note": "Arabic says \"benzene\" for petrol."
+  },
+  "i-television": {
+    "meaning": "television",
+    "translit": "tilifizyūn",
+    "note": "The Arabic word تِلْفَاز (tilfāz) also exists."
+  },
+  "i-telephone": {
+    "meaning": "telephone",
+    "translit": "tilifūn",
+    "note": "The formal word is هَاتِف; Egyptian says تليفون."
+  },
+  "i-camera": {
+    "meaning": "camera",
+    "translit": "kāmīrā",
+    "note": "Signs warn: كاميرات مراقبة (CCTV cameras)."
+  },
+  "i-radio": {
+    "meaning": "radio",
+    "translit": "rādyū"
+  },
+  "i-ice-cream": {
+    "meaning": "ice cream",
+    "translit": "āyskrīm",
+    "note": "Also written as two words: آيس كريم."
+  },
+  "i-sandwich": {
+    "meaning": "sandwich",
+    "translit": "sandwītsh",
+    "note": "Many spellings: ساندويتش, سندويش."
+  },
+  "i-market": {
+    "meaning": "market",
+    "translit": "mārkit",
+    "note": "Often in names such as ميني ماركت (mini market)."
+  },
+  "i-buffet": {
+    "meaning": "buffet",
+    "translit": "būfīh",
+    "note": "Hotels advertise بوفيه مفتوح (open buffet)."
+  },
+  "i-diesel": {
+    "meaning": "diesel",
+    "translit": "dīzil",
+    "note": "Seen on petrol pumps next to بنزين."
+  },
+  "i-visa": {
+    "meaning": "visa",
+    "translit": "fīzā",
+    "note": "The official word is تَأْشِيرَة (taʾshīra), but فيزا is what people say."
+  },
+  "i-email": {
+    "meaning": "email",
+    "translit": "īmīl",
+    "note": "Formal: بَرِيد إِلِكْتْرُونِي."
+  },
+  "i-steak": {
+    "meaning": "steak",
+    "translit": "stīk",
+    "note": "Arabic words do not normally start with two consonants, so س carries a sukūn: سْتِيك."
+  },
+  "i-pasta": {
+    "meaning": "pasta",
+    "translit": "bāstā",
+    "note": "p is written ب."
+  },
+  "i-sushi": {
+    "meaning": "sushi",
+    "translit": "sūshī"
+  },
+  "i-cake": {
+    "meaning": "cake",
+    "translit": "kayk",
+    "note": "ي here makes the \"ay\" sound of \"cake\"."
+  },
+  "i-biscuit": {
+    "meaning": "biscuit, cookie",
+    "translit": "biskwīt"
+  },
+  "i-doctor": {
+    "meaning": "doctor",
+    "translit": "duktūr",
+    "note": "Abbreviated د. before a name."
+  },
+  "i-vitamin": {
+    "meaning": "vitamin",
+    "translit": "fītāmīn",
+    "note": "v is written ف."
+  },
+  "i-espresso": {
+    "meaning": "espresso",
+    "translit": "isbrīsū",
+    "note": "There is no p: ب is used."
+  },
+  "i-online": {
+    "meaning": "online",
+    "translit": "ūnlāyn"
+  }
+}

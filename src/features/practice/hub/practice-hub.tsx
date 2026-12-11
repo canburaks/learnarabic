@@ -12,6 +12,7 @@ import { SmartReviewCard } from "@/features/practice/hub/smart-review-card";
 import { buildSmartReviewSteps } from "@/features/practice/smart-review/build-steps";
 import { SmartReviewRunner } from "@/features/practice/smart-review/smart-review-runner";
 import { collectWeakItems } from "@/features/practice/smart-review/weak-items";
+import { useAudience } from "@/hooks/use-audience";
 
 export function PracticeHub() {
   const { t } = useTranslation(Namespace.Practice);
@@ -19,12 +20,13 @@ export function PracticeHub() {
   const mastery = useProgressStore((s) => s.mastery);
   const activities = useProgressStore((s) => s.activities);
   const [isReviewing, setIsReviewing] = useState(false);
+  const audience = useAudience();
 
   const availability = useMemo(() => {
     const selection = createDefaultSelection();
-    return new Map(ALL_ACTIVITY_TYPES.map((type) => [type, buildPracticeSpec(type, selection) !== null]));
-  }, []);
-  const weakItems = useMemo(() => collectWeakItems(mastery), [mastery]);
+    return new Map(ALL_ACTIVITY_TYPES.map((type) => [type, buildPracticeSpec(type, selection, audience) !== null]));
+  }, [audience]);
+  const weakItems = useMemo(() => collectWeakItems(mastery, audience), [mastery, audience]);
   const steps = useMemo(() => buildSmartReviewSteps(weakItems), [weakItems]);
   // Freeze the plan when the review starts so answering never reshuffles the steps.
   const [plan, setPlan] = useState(steps);

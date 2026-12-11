@@ -8,7 +8,15 @@ import { LearningConfig } from "@/config/learning";
 
 const PERFECT = 1;
 
-export function ActivitySummary({ correct, total, onRestart }: { correct: number; total: number; onRestart: () => void }) {
+export function ActivitySummary({
+  correct,
+  total,
+  onRestart,
+}: {
+  correct: number;
+  total: number;
+  onRestart: () => void;
+}) {
   const { t } = useTranslation(Namespace.Activities);
   const accuracy = total > 0 ? correct / total : 0;
   const tier = accuracy >= PERFECT ? "perfect" : accuracy >= LearningConfig.lessonPassAccuracy ? "good" : "retry";
@@ -23,14 +31,12 @@ export function ActivitySummary({ correct, total, onRestart }: { correct: number
         initial={{ rotate: -20, scale: 0.6 }}
         animate={{ rotate: 0, scale: 1 }}
         transition={Spring.bouncy}
-        className="bg-gold/20 text-gold grid size-16 place-items-center rounded-full"
+        className="grid size-16 place-items-center rounded-full bg-gold/20 text-gold"
       >
         <TrophyIcon className="size-8" />
       </motion.div>
-      <div className="text-4xl font-bold tabular-nums">
-        {t("summary.score", { correct, total })}
-      </div>
-      <p className="text-muted-foreground max-w-sm">{t(`summary.${tier}`)}</p>
+      <div className="text-4xl font-bold tabular-nums">{t("summary.score", { correct, total })}</div>
+      <p className="max-w-sm text-muted-foreground">{t(`summary.${tier}`)}</p>
       <Button variant="outline" onClick={onRestart}>
         <RotateCcwIcon />
         {t("actions.restart")}

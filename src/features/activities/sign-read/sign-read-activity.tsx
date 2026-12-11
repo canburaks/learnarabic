@@ -29,7 +29,10 @@ export function SignReadActivity({ params, activityKey, onComplete }: ActivityCo
   const { word } = q;
   const ns = wordNamespace(word.collection);
   const meaningOf = (w: typeof word) => t(`${wordNamespace(w.collection)}:${w.id}.meaning`);
-  const chosen = session.selectedAnswer && session.selectedAnswer !== word.id ? q.choices.find((c) => c.id === session.selectedAnswer) : undefined;
+  const chosen =
+    session.selectedAnswer && session.selectedAnswer !== word.id
+      ? q.choices.find((c) => c.id === session.selectedAnswer)
+      : undefined;
 
   return (
     <ActivityShell
@@ -40,17 +43,21 @@ export function SignReadActivity({ params, activityKey, onComplete }: ActivityCo
           <span className="flex flex-wrap items-center gap-x-3">
             <ArabicText text={word.voweled} size="lg" />
             <span className="font-semibold">{meaningOf(word)}</span>
-            {shouldShowTransliteration && <span className="text-muted-foreground italic">{t(`${ns}:${word.id}.translit`)}</span>}
+            {shouldShowTransliteration && (
+              <span className="text-muted-foreground italic">{t(`${ns}:${word.id}.translit`)}</span>
+            )}
           </span>
           {word.signEn && <span className="text-muted-foreground">{t("signRead.onSign", { text: word.signEn })}</span>}
-          {chosen && <span className="text-muted-foreground">{t("signRead.youPicked", { meaning: meaningOf(chosen) })}</span>}
+          {chosen && (
+            <span className="text-muted-foreground">{t("signRead.youPicked", { meaning: meaningOf(chosen) })}</span>
+          )}
           <span className="text-muted-foreground">{t("signRead.voweledNote")}</span>
         </div>
       }
     >
       <div className="flex flex-col items-center gap-8">
         <PromptCard label={t("signRead.ask")}>
-          <div className="bg-foreground text-background border-border/40 flex min-w-64 items-center justify-center rounded-2xl border-4 px-10 py-6 shadow-md">
+          <div className="flex min-w-64 items-center justify-center rounded-2xl border-4 border-border/40 bg-foreground px-10 py-6 text-background shadow-md">
             <ArabicText text={word.ar} size="hero" />
           </div>
         </PromptCard>

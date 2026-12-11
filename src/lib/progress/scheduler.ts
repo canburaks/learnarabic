@@ -2,7 +2,7 @@ import { ReviewConfig } from "@/config/learning";
 import { addLocalDays, localDay } from "@/lib/progress/days";
 
 /**
- * Spaced-review scheduler (LEARNING-STRATEGY.md → P1). Pure functions; the
+ * Spaced-review scheduler (docs/LEARNING-STRATEGY.md → P1). Pure functions; the
  * progress store calls `applyAnswer` for every activity answer.
  */
 
@@ -26,20 +26,17 @@ export interface MasteryRecord {
   history: ReviewEvent[];
 }
 
-export const ItemStage = {
-  New: "new",
-  Learning: "learning",
-  Learned: "learned",
-} as const;
-export type ItemStage = (typeof ItemStage)[keyof typeof ItemStage];
-
 const MAX_STEP = ReviewConfig.intervalsDays.length - 1;
 const MINUTE = 60_000;
 
 const keepLast = <T>(items: T[], limit: number) => (items.length > limit ? items.slice(-limit) : items);
 
 /** Applies one answer to a record (undefined = first encounter). */
-export const applyAnswer = (prev: MasteryRecord | undefined, isCorrect: boolean, now: number = Date.now()): MasteryRecord => {
+export const applyAnswer = (
+  prev: MasteryRecord | undefined,
+  isCorrect: boolean,
+  now: number = Date.now(),
+): MasteryRecord => {
   const today = localDay(now);
   const base: MasteryRecord = prev ?? {
     step: 0,
@@ -85,15 +82,10 @@ export const applyAnswer = (prev: MasteryRecord | undefined, isCorrect: boolean,
 export const isLearned = (r: MasteryRecord | undefined): boolean =>
   Boolean(
     r &&
-      r.correct >= ReviewConfig.learnedMinCorrect &&
-      r.correctDays.length >= ReviewConfig.learnedMinDays &&
-      r.step >= ReviewConfig.learnedMinStep,
+    r.correct >= ReviewConfig.learnedMinCorrect &&
+    r.correctDays.length >= ReviewConfig.learnedMinDays &&
+    r.step >= ReviewConfig.learnedMinStep,
   );
-
-export const itemStage = (r: MasteryRecord | undefined): ItemStage => {
-  if (!r || r.attempts === 0) return ItemStage.New;
-  return isLearned(r) ? ItemStage.Learned : ItemStage.Learning;
-};
 
 export const isDue = (r: MasteryRecord | undefined, now: number = Date.now()): boolean =>
   Boolean(r && r.attempts > 0 && r.dueAt <= now);
@@ -119,7 +111,11 @@ export interface LegacyMasteryRecord {
 
 const BOX_TO_STEP = [0, 1, 2, 3, 3, 4];
 
-export const migrateLegacyRecord = (legacy: LegacyMasteryRecord, index: number, now: number = Date.now()): MasteryRecord => {
+export const migrateLegacyRecord = (
+  legacy: LegacyMasteryRecord,
+  index: number,
+  now: number = Date.now(),
+): MasteryRecord => {
   const step = Math.min(BOX_TO_STEP[legacy.box] ?? 0, MAX_STEP);
   const seenAt = legacy.lastSeenAt || now;
   const naturalDue = addLocalDays(seenAt, ReviewConfig.intervalsDays[step]);

@@ -36,12 +36,18 @@ export function PracticeConfigPanel({ type, selection, onChange, isStartable, on
   const settingsDifficulty = useSettingsStore((s) => s.difficulty);
   const patch = (partial: Partial<PracticeSelection>) => onChange({ ...selection, ...partial });
   const lettersWithoutWords = useMemo(
-    () => new Set(getCoreLetters().filter((l) => wordsContainingLetter(l.id).length === 0).map((l) => l.id)),
+    () =>
+      new Set(
+        getCoreLetters()
+          .filter((l) => wordsContainingLetter(l.id).length === 0)
+          .map((l) => l.id),
+      ),
     [],
   );
   const needsLetterSet =
     meta.need === PracticeNeed.Letters ||
-    (meta.need === PracticeNeed.ItemKind && (selection.itemKind === ItemKind.Letter || selection.itemKind === ItemKind.Word));
+    (meta.need === PracticeNeed.ItemKind &&
+      (selection.itemKind === ItemKind.Letter || selection.itemKind === ItemKind.Word));
 
   return (
     <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={Spring.gentle}>
@@ -97,7 +103,7 @@ export function PracticeConfigPanel({ type, selection, onChange, isStartable, on
           )}
 
           {!isStartable && (
-            <p role="status" className="bg-muted text-muted-foreground rounded-2xl p-4 text-sm">
+            <p role="status" className="rounded-2xl bg-muted p-4 text-sm text-muted-foreground">
               {t("config.empty")}
             </p>
           )}

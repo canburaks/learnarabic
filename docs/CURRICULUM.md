@@ -1,7 +1,8 @@
 # CURRICULUM.md — how Harf Harf teaches
 
-The curriculum exists for one person: a Turkish speaker with no Arabic who is moving to Abu
-Dhabi and wants to **read signs, menus and names, and say the basic phrases**. Every lesson is
+The curriculum exists for one person: a Turkish (or, in `en`, English) speaker with no Arabic who
+wants to **read signs, menus and names, and say the basic phrases** anywhere Arabic is written.
+Content stays location-neutral: no single city or country is the setting. Every lesson is
 judged against two questions: *can a complete beginner follow it without help?* and *will they
 still know it next week?*
 
@@ -40,6 +41,19 @@ Data lives in `src/content/curriculum.json` + `src/content/sections/*.json`, tex
    **ض ط ظ ص ع ح خ غ ق** do **not** say "sounds like Turkish X": describe where the sound is made
    (articulation), play it, and contrast it with its Turkish look-alike sound in a minimal-pair
    drill. Mark Turkish analogies as "approximate".
+
+   **6b. English first, for English speakers (`en` locale) — same rule, different anchors.**
+   English text is written *for* English speakers, never as a translation of the Turkish
+   course. Use the standard English names (*fatḥa, kasra, ḍamma, sukūn, shadda, tanwīn*).
+   Genuine anchors only: ث = *th* in "think", ذ = *th* in "this", خ ≈ *ch* in Scottish "loch" /
+   German "Bach", the tapped ر ≈ the American flap in "butter" (approximate, dialects differ).
+   **No anchor at all** for ع ح ق غ and the emphatics ص ض ط ظ — articulation + minimal pair,
+   exactly as for Turkish. English-specific traps to name: long vowels must not glide
+   (ي is not "ay"), unstressed vowels must not fade to *uh*, doubled consonants are held, and
+   h ≠ ḥ (ه/ح). Link letters to **English words of Arabic origin** they hide in
+   (sofa → ص, coffee → ق, algebra → ج) only with a cited etymology. Where a Turkish note has no
+   genuine English counterpart, the English locale simply omits it (optional fields) or the
+   block is gated with `audiences` — never invent a parallel.
 7. **Say what you will learn, then what you learned.** 2–3 *goals* on the first step, a short
    *recap* on the last.
 8. **Never block.** Sections stay freely selectable; order is a recommendation
@@ -81,7 +95,7 @@ Recommended order (soft). ★ = new or changed in v3.
 | 4 | Vowel marks in depth | Script basics | short vowels · long vowels (★ length drill) · cezm & şedde (★ gemination drill) · tenvin · reading syllables |
 | 5 | Sun & moon letters | Vowel marks | the article ال · sun letters · moon letters · practice |
 | 6 | Numbers | Script basics | digits (both systems) · 1–10 · 11–100 · prices · phones & plates |
-| 7 | Reading practice | Letter families, Vowel marks | cognates · ★ false friends · Abu Dhabi signs · places · food · ★ signs without vowels |
+| 7 | Reading practice | Letter families, Vowel marks | cognates · ★ false friends · street signs · places · food · ★ signs without vowels |
 | 8 | Everyday phrases | — (transliterated, start any time) | ★ Gulf sounds & variety · greetings · courtesy · work · shopping & taxi · restaurant · emergencies |
 
 ## 5. Content rules for goals & recap

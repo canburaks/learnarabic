@@ -26,15 +26,15 @@ export function StageBreakdown({ items, now }: { items: ReviewItem[]; now: numbe
     <section className="flex flex-col gap-4">
       <div className="flex flex-col gap-1">
         <h2 className="text-xl font-semibold">{t("stages.title")}</h2>
-        <p className="text-muted-foreground text-sm">{t("stages.description")}</p>
+        <p className="text-sm text-muted-foreground">{t("stages.description")}</p>
       </div>
       {rows.length === 0 ? (
-        <p className="text-muted-foreground text-sm">{t("stages.empty")}</p>
+        <p className="text-sm text-muted-foreground">{t("stages.empty")}</p>
       ) : (
-        <div className="bg-card overflow-x-auto rounded-3xl border">
+        <div className="overflow-x-auto rounded-3xl border bg-card">
           <table className="w-full text-sm">
             <thead>
-              <tr className="text-muted-foreground border-b text-left text-xs">
+              <tr className="border-b text-left text-xs text-muted-foreground">
                 <th className="p-3 font-medium" />
                 <th className="p-3 text-right font-medium">{t("stages.learned")}</th>
                 <th className="p-3 text-right font-medium">{t("stages.learning")}</th>

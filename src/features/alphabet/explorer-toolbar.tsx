@@ -17,24 +17,32 @@ interface ExplorerToolbarProps {
   onViewChange: (view: LetterPosition) => void;
 }
 
-const FAMILIES: Array<{ id: string; members: Letter[] }> = getCoreLetters().reduce<Array<{ id: string; members: Letter[] }>>(
-  (groups, letter) => {
-    const group = groups.find((g) => g.id === letter.family);
-    if (group) group.members.push(letter);
-    else groups.push({ id: letter.family, members: [letter] });
-    return groups;
-  },
-  [],
-);
+const FAMILIES: Array<{ id: string; members: Letter[] }> = getCoreLetters().reduce<
+  Array<{ id: string; members: Letter[] }>
+>((groups, letter) => {
+  const group = groups.find((g) => g.id === letter.family);
+  if (group) group.members.push(letter);
+  else groups.push({ id: letter.family, members: [letter] });
+  return groups;
+}, []);
 
 export const DEFAULT_FAMILY_ID = FAMILIES[0]?.id ?? "";
 
-export function ExplorerToolbar({ filter, onFilterChange, familyId, onFamilyChange, view, onViewChange }: ExplorerToolbarProps) {
+export function ExplorerToolbar({
+  filter,
+  onFilterChange,
+  familyId,
+  onFamilyChange,
+  view,
+  onViewChange,
+}: ExplorerToolbarProps) {
   const { t } = useTranslation(Namespace.Alphabet);
   return (
     <div className="flex flex-col gap-4">
       <div className="flex flex-col gap-1.5">
-        <span className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">{t("filters.label")}</span>
+        <span className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+          {t("filters.label")}
+        </span>
         <ToggleGroup
           type="single"
           variant="outline"
@@ -59,9 +67,21 @@ export function ExplorerToolbar({ filter, onFilterChange, familyId, onFamilyChan
             className="mt-1 flex-wrap"
           >
             {FAMILIES.map((family) => (
-              <ToggleGroupItem key={family.id} value={family.id} className="h-10 gap-2 px-3" aria-label={family.members.map((m) => m.translit).join(" ")}>
+              <ToggleGroupItem
+                key={family.id}
+                value={family.id}
+                className="h-10 gap-2 px-3"
+                aria-label={family.members.map((m) => m.translit).join(" ")}
+              >
                 {family.members.map((m) => (
-                  <LetterForm key={m.id} letter={m} position={Position.Isolated} size="base" isColored={false} className="leading-none" />
+                  <LetterForm
+                    key={m.id}
+                    letter={m}
+                    position={Position.Isolated}
+                    size="base"
+                    isColored={false}
+                    className="leading-none"
+                  />
                 ))}
               </ToggleGroupItem>
             ))}
@@ -70,7 +90,7 @@ export function ExplorerToolbar({ filter, onFilterChange, familyId, onFamilyChan
       </div>
 
       <div className="flex flex-col gap-1.5">
-        <span className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">{t("view.label")}</span>
+        <span className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">{t("view.label")}</span>
         <ToggleGroup
           type="single"
           variant="outline"
@@ -85,7 +105,7 @@ export function ExplorerToolbar({ filter, onFilterChange, familyId, onFamilyChan
             </ToggleGroupItem>
           ))}
         </ToggleGroup>
-        <p className="text-muted-foreground text-xs">{t("view.hint")}</p>
+        <p className="text-xs text-muted-foreground">{t("view.hint")}</p>
       </div>
     </div>
   );

@@ -31,13 +31,18 @@ const ANSWER_FACE: Record<NumberMatchMode, Face> = {
 
 function NumberFace({ item, face, isPrompt }: { item: NumberItem; face: Face; isPrompt: boolean }) {
   if (face === "value") {
-    return <span className={isPrompt ? "text-7xl font-bold tabular-nums" : "text-2xl font-semibold tabular-nums"}>{item.value}</span>;
+    return (
+      <span className={isPrompt ? "text-7xl font-bold tabular-nums" : "text-2xl font-semibold tabular-nums"}>
+        {item.value}
+      </span>
+    );
   }
   if (face === "digits") return <ArabicText text={item.digits} size={isPrompt ? "hero" : "xl"} />;
   return <ArabicText text={item.word} size={isPrompt ? "display" : "lg"} respectHarakatSetting />;
 }
 
-const faceLabel = (item: NumberItem, face: Face) => (face === "value" ? String(item.value) : face === "digits" ? item.digits : item.word);
+const faceLabel = (item: NumberItem, face: Face) =>
+  face === "value" ? String(item.value) : face === "digits" ? item.digits : item.word;
 
 export function NumberMatchActivity({ params, activityKey, onComplete }: ActivityComponentProps<"number-match">) {
   const { t } = useTranslation(Namespace.Activities);
@@ -56,9 +61,7 @@ export function NumberMatchActivity({ params, activityKey, onComplete }: Activit
     <ActivityShell
       type={ActivityType.NumberMatch}
       session={session}
-      feedback={
-        <NumberRule target={q.target} chosen={q.choices.find((c) => c.id === session.selectedAnswer)} />
-      }
+      feedback={<NumberRule target={q.target} chosen={q.choices.find((c) => c.id === session.selectedAnswer)} />}
     >
       <div className="flex flex-col items-center gap-8">
         <PromptCard label={t(`numberMatch.ask.${q.mode}`)}>

@@ -40,12 +40,7 @@ export function ArabicText<T extends ElementType = "span">({
   const shouldShowHarakat = useSettingsStore((s) => s.shouldShowHarakat);
   const shown = respectHarakatSetting && !shouldShowHarakat ? stripDiacritics(text) : text;
   return (
-    <Component
-      lang={ARABIC_LANG}
-      dir="rtl"
-      className={cn("font-arabic", ArabicSize[size], className)}
-      {...rest}
-    >
+    <Component lang={ARABIC_LANG} dir="rtl" className={cn("font-arabic", ArabicSize[size], className)} {...rest}>
       {shown}
     </Component>
   );

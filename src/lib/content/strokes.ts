@@ -24,12 +24,29 @@ import hamzaStrokes from "@/content/strokes/hamza.json";
  * the glyph frame of `getGlyphOutline` (font units, baseline y = 1000).
  */
 const FILES: StrokesFile[] = [
-  alifStrokes, baStrokes, jimStrokes, dalStrokes, raStrokes, sinStrokes, sadStrokes, ttaStrokes, aynStrokes, faStrokes, kafStrokes, lamStrokes, mimStrokes, nunStrokes, haStrokes, wawStrokes, yaStrokes, hamzaStrokes,
+  alifStrokes,
+  baStrokes,
+  jimStrokes,
+  dalStrokes,
+  raStrokes,
+  sinStrokes,
+  sadStrokes,
+  ttaStrokes,
+  aynStrokes,
+  faStrokes,
+  kafStrokes,
+  lamStrokes,
+  mimStrokes,
+  nunStrokes,
+  haStrokes,
+  wawStrokes,
+  yaStrokes,
+  hamzaStrokes,
 ] as unknown as StrokesFile[];
 
 const ALL: StrokesFile = Object.assign({}, ...FILES);
 
-export const strokesKey = (letterId: string, position: LetterPosition): string => `${letterId}:${position}`;
+const strokesKey = (letterId: string, position: LetterPosition): string => `${letterId}:${position}`;
 
 export const getLetterStrokes = (letterId: string, position: LetterPosition): LetterStrokes | undefined =>
   ALL[strokesKey(letterId, position)];

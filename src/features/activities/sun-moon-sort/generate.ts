@@ -26,7 +26,10 @@ const articleLetterOf = (word: WordEntry): Letter | undefined =>
     ? analyzeLetters(word.ar)[LETTER_AFTER_ARTICLE_INDEX]?.letter
     : undefined;
 
-export const generateSunMoonSort = (wordIds: string[], rounds: number = LearningConfig.defaultRounds): SunMoonQuestion[] => {
+export const generateSunMoonSort = (
+  wordIds: string[],
+  rounds: number = LearningConfig.defaultRounds,
+): SunMoonQuestion[] => {
   const entries = getWords(wordIds).flatMap((word) => {
     const letter = articleLetterOf(word);
     return letter ? [{ word, letter }] : [];

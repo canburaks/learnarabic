@@ -2,22 +2,22 @@
   "lessons": {
     "gulf-sounds": {
       "title": "Körfez sesleri",
-      "summary": "Abu Dabi'de ne duyacaksın: yazı Fusha, konuşma Körfez; birkaç temel ses ve kalıp.",
+      "summary": "Yazı Fusha, Körfezde konuşma lehçe: birkaç temel ses ve kalıp.",
       "goals": "Tabela ve yazının Fusha (MSA), günlük konuşmanın Körfez Arapçası olduğunu söyleyeceksin.\nق sesinin Körfezde çoğunlukla g olduğunu tanıyacaksın (قهوة = gahve).\nأبا, وين, شو, الحين, وايد gibi doğrulanmış Körfez kalıplarını Fusha karşılıklarının yanında tanıyacaksın.",
       "recap": "Yazı ve tabela Fusha, konuşulan hedef Körfez.\nTuzak: ك → çh ve ج → y koşullu seçenektir, kural değil; ق için g ise olağandır.\nAklında tut: أبا (istiyorum), وين (nerede), شو (ne), الحين (şimdi), وايد (çok).",
       "blocks": {
         "intro": {
           "title": "Gördüğün ile duyduğun ayrı",
-          "body": "Abu Dabi'de tabela, menü ve resmî yazı Standart Arapçadadır (Fusha, MSA). Günlük konuşma ise Körfez (Emirati) lehçesindedir. Bu derste ikisini yan yana göreceksin: yazıda okuduğun kalıbın yanında konuşmada duyacağın söyleyiş.\n\nBu bir sınav değil, kulak aşinalığı. Önce tanı, sonra istersen kullan."
+          "body": "Arap dünyasında tabela, menü ve resmî yazı Standart Arapçadır (Fusha, MSA); günlük konuşma ise yerel lehçededir. Bu ders örnek olarak Körfez Arapçasını kullanır ve ikisini yan yana gösterir: yazıda okuduğun kalıbın yanında konuşmada duyacağın söyleyiş.\n\nBu bir sınav değil, kulak aşinalığı. Önce tanı, sonra istersen kullan."
         },
         "target": {
           "body": "Yazı: Fusha. Konuşma hedefi: Körfez. Bu bölümde her Körfez kalıbı kaydı (\"Gulf\" rozeti) ve yanında Fusha karşılığıyla görünür. Aynı anlama gelen iki söyleyişi karıştırmak sorun değildir; ama bir arada öğrenmek tabeladaki ve konuşmadaki Arapçayı bağlar."
         },
         "english": {
-          "body": "Abu Dabi'de çoğu hizmet İngilizceyle de yürür. Arapça konuşmak gerekli değil; nezaket ve dâhil olma duygusu verir. Selam ve teşekkür bile sıcak karşılanır."
+          "body": "İdare etmek için lehçeyi konuşman gerekmez. Denemek nezaket ve dâhil olma duygusu verir; selam ve teşekkür bile sıcak karşılanır."
         },
         "sound-card": {
-          "body": "Ses kartı (Körfez): ق çoğunlukla g gibi söylenir (قهوة = gahve). ك bazen çh'ye (özellikle ince ünlülerin yanında ve \"-ik\" eki), ج bazen y'ye kayar; bunlar isteğe bağlı ve duruma bağlıdır, kural değildir. ث, ذ ve ظ gibi dişlerarası sesler korunur. Kaynak: Dubai ve kuzey emirlikleri verileri."
+          "body": "Ses kartı (Körfez): ق çoğunlukla g gibi söylenir (قهوة = gahve). ك bazen çh'ye (özellikle ince ünlülerin yanında ve \"-ik\" eki), ج bazen y'ye kayar; bunlar isteğe bağlı ve duruma bağlıdır, kural değildir. ث, ذ ve ظ gibi dişlerarası sesler korunur."
         },
         "qaf-words": {
           "title": "ق: yazıda q, konuşmada çoğunlukla g",
@@ -28,7 +28,7 @@
           "body": "Her çiftte önce Fusha, sonra Körfez karşılığı var."
         },
         "verify": {
-          "body": "Dikkat: bu Körfez kalıpları Dubai ve kuzey emirlikleri verilerinden; Abu Dabi'de yerel bir konuşurla kontrol edilmesi bekliyor. Örneğin olumsuzlukta kuzeyde مب, Abu Dabi'de ماش duyulabilir. Bir Emirlili farklı söylerse onu doğru kabul et."
+          "body": "Dikkat: Körfez Arapçası tek ve sabit bir biçim değildir. Kelime ve sesler ülkeden ülkeye, hatta şehirden şehre değişir; örneğin olumsuzluk مب ya da ماش olabilir. Yerel bir konuşur farklı söylerse onunkini doğru kabul et."
         },
         "pidgin": {
           "body": "İş yerlerinde ve sokakta ayrıca basitleşmiş bir \"Körfez Pidgin Arapçası\" duyabilirsin (cinsiyet ve zaman yok, ما في gibi kalıplar). Bunu sadece tanı; örnek alınacak bir model değildir."
@@ -52,7 +52,7 @@
           "body": "Bu bölümü yazıyı bilmeden de başlatabilirsin: her ifadenin okunuşu Türkçe yazımıyla gösterilir. İstersen önce konuşmayı, sonra yazıyı öğren.\n\nArap kültüründe konuşma selamla başlar. Önce selam, sonra hal hatır, en son iş. Sadece \"Merhaba\" demek bile fark yaratır.\n\nBu derste hem Standart Arapça (Fusha) hem Körfez lehçesi ifadelerini göreceksin. Her ifadenin yanındaki rozet hangi kayıtta kullanıldığını gösterir."
         },
         "registers": {
-          "body": "Yazı dili ve tabelalar MSA'dır (haber, resmî metin); konuşma hedefi Körfez Arapçası (Khaleeji). Doğrulanmış Körfez kalıpları Fusha karşılığının yanında gösterilir; \"Gulf\" rozetli kalıplar Dubai ve kuzey emirlikleri verilerine dayanır ve Abu Dabi kontrolünü bekler. \"Both\" rozetli ifadeler ikisinde de anlaşılır. Abu Dabi'de nüfusun çoğu yabancıdır; İngilizce çoğu yerde işe yarar, Arapça ise saygı ve sıcaklık katar."
+          "body": "Yazı dili ve tabelalar MSA'dır (haber, resmî metin); bu kurstaki konuşma örnekleri Körfez Arapçasıdır (Khaleeji). Körfez kalıpları Fusha karşılığının yanında gösterilir; \"Both\" rozetli ifadeler ikisinde de anlaşılır. Arapça konuşan herkes çabanı takdir eder: birkaç kelime bile saygı ve sıcaklık katar."
         },
         "hello": {
           "title": "Selam ve hoş geldin"
@@ -100,8 +100,8 @@
         "everyday": {
           "title": "Her gün duyacağın sözler"
         },
-        "uae": {
-          "body": "إِنْ شَاءَ اللَّه (inşallah) sadece \"Allah izin verirse\" değildir: BAE'de \"belki\", \"umarım\" ya da kibarca \"hayır\" da olabilir. Bir sözün peşine inşallah eklenmişse kesin söz olarak almayabilirsin; tarih ve saat gerekiyorsa tekrar teyit et."
+        "everyday-tip": {
+          "body": "إِنْ شَاءَ اللَّه (inşallah) sadece \"Allah izin verirse\" değildir: günlük konuşmada \"belki\", \"umarım\" ya da kibarca \"hayır\" da olabilir. Bir sözün peşine inşallah eklenmişse kesin söz olarak almayabilirsin; tarih ve saat gerekiyorsa tekrar teyit et."
         },
         "match": {
           "title": "İfadeleri eşleştir"
@@ -119,7 +119,7 @@
       "blocks": {
         "intro": {
           "title": "Ofiste Arapça",
-          "body": "Abu Dabi'deki iş yerlerinin çoğunda ortak dil İngilizcedir; yine de birkaç Arapça cümle ekibinle bağ kurmanı sağlar. Bu derste tanışma, toplantı, saat sorma ve anlamadığını söyleme kalıplarını öğreneceksin."
+          "body": "Ortak dilin İngilizce olduğu iş yerlerinde bile birkaç Arapça cümle ekibinle bağ kurmanı sağlar. Bu derste tanışma, toplantı, saat sorma ve anlamadığını söyleme kalıplarını öğreneceksin."
         },
         "intro-phrases": {
           "title": "Tanışma ve ofis"
@@ -131,8 +131,8 @@
           "title": "Ofis kelimeleri",
           "body": "Bazıları Türkçeden tanıdık: ofis, vezir, muallim, sultan."
         },
-        "uae": {
-          "body": "İş hayatında resmî hitap için \"Saadet\" (سَعَادَة) ve \"Şeyh\" (شَيْخ) gibi unvanlar kullanılır. Birine ismiyle seslenmeden önce unvanını öğren."
+        "everyday": {
+          "body": "Resmî ortamlarda \"Saadet\" (سَعَادَة, \"Ekselansları\") ve \"Şeyh\" (شَيْخ) gibi unvanlar kullanılır. Birine ismiyle seslenmeden önce unvanını öğren."
         },
         "repair": {
           "title": "Anlamadığında"
@@ -167,7 +167,7 @@
           "body": "Fusha ve Körfez kalıpları yan yana: أُرِيد / أبا, جدا / وايد."
         },
         "bargain": {
-          "body": "Abu Dabi'de AVM'lerde fiyatlar sabittir. Çarşılarda (سُوق) küçük pazarlık beklenir; \"ممكن خصم؟\" demek yeterlidir. \"بِكَمْ\" ve \"كَمِ السِّعْر\" ikisi de doğru, ama günlük hayatta \"بكم\" daha doğal."
+          "body": "AVM ve süpermarketlerde fiyatlar sabittir. Çarşılarda (سُوق) küçük pazarlık çoğu zaman beklenir; \"ممكن خصم؟\" demek yeterlidir. \"بِكَمْ\" ve \"كَمِ السِّعْر\" ikisi de doğru, ama günlük hayatta \"بكم\" daha doğal."
         },
         "match": {
           "title": "Alışveriş ifadelerini eşleştir"
@@ -184,14 +184,14 @@
       "title": "Acil durumlar",
       "summary": "Yardım iste, doktor çağır, kaybolduğunu söyle. Numaraları ezberle.",
       "goals": "Yardım isteyeceksin.\nDoktor ya da ambulans çağıracaksın.\nKayboldum diyeceksin.",
-      "recap": "Acilde kısa ve net konuş: yardım, doktor, hastane.\nTuzak: 999, 998, 997 numaralarını karıştırma.\nAklında tut: musâada = yardım.",
+      "recap": "Acilde kısa ve net konuş: yardım, doktor, hastane.\nTuzak: acil numaralar ülkeden ülkeye değişir; ihtiyacın olmadan yerel numaraları kaydet.\nAklında tut: musâada = yardım.",
       "blocks": {
         "intro": {
           "title": "Umarım hiç lazım olmaz",
           "body": "Bu derste hiç kullanmayacağın umuduyla öğrendiğin ifadeler var: yardım, doktor, hastane, polis ve kayboldum. Hepsi hem Standart hem Körfez Arapçası konuşanlarca anlaşılır; rozet, biçimin hangisinden geldiğini gösterir (ör. أين Standart'tır, Körfez'de وين denir)."
         },
         "numbers": {
-          "body": "BAE acil numaraları: polis 999, ambulans 998, itfaiye 997. Arapça rakamlar: ٩٩٩ ٩٩٨ ٩٩٧. Telefon ekranında hangisi olursa olsun tanıyabilmelisin."
+          "body": "Acil numaralar ülkeden ülkeye değişir; gittiğin yerin polis, ambulans ve itfaiye numaralarını öğrenip kaydet. Çoğu üç hanelidir ve Arapça rakamlarla da yazılabilir (örneğin ٩٩٩): telefon ekranında hangisi olursa olsun tanıyabilmelisin."
         },
         "help": {
           "title": "Yardım isteme"
@@ -202,8 +202,8 @@
         "signs": {
           "title": "Tabelalarda göreceğin kelimeler"
         },
-        "uae": {
-          "body": "BAE'de acil çağrılara İngilizce cevap verilir; yine de adres ya da yer adını Arapça biliyorsan avantajdır. Telefonunda konumunu paylaşma özelliğini hazır tut."
+        "everyday": {
+          "body": "Pek çok yerde acil çağrılara İngilizce de cevap verilir; yine de adres ya da yer adını Arapça biliyorsan avantajdır. Telefonunda konumunu paylaşma özelliğini hazır tut."
         },
         "match": {
           "title": "İfadeleri eşleştir"

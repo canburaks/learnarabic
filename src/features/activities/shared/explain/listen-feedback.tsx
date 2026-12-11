@@ -26,5 +26,11 @@ export function ListenFeedback({ target, chosen }: { target: ListenItem; chosen?
   if (heardLetter && pickedLetter) {
     return <LetterContrast correct={heardLetter} chosen={pickedLetter} correctLabel={t("vs.heard")} />;
   }
-  return <ChosenVsCorrect correctLabel={t("vs.heard")} chosen={<ListenCell item={chosen} />} correct={<ListenCell item={target} />} />;
+  return (
+    <ChosenVsCorrect
+      correctLabel={t("vs.heard")}
+      chosen={<ListenCell item={chosen} />}
+      correct={<ListenCell item={target} />}
+    />
+  );
 }

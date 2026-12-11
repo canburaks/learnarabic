@@ -79,16 +79,16 @@ export function ChoiceGrid({ choices, selectedId, correctId, onSelect, columns =
             animate={state === ChoiceState.Wrong ? { opacity: 1, y: 0, x: Shake.x } : { opacity: 1, y: 0 }}
             transition={{ ...Spring.snappy, delay: i * 0.04, x: Shake.transition }}
             className={cn(
-              "bg-card relative flex min-h-20 items-center justify-center rounded-2xl border-2 px-4 py-3 text-base font-medium transition-colors",
-              "focus-visible:ring-ring/50 outline-none focus-visible:ring-4",
+              "relative flex min-h-20 items-center justify-center rounded-2xl border-2 bg-card px-4 py-3 text-base font-medium transition-colors",
+              "outline-none focus-visible:ring-4 focus-visible:ring-ring/50",
               STATE_CLASS[state],
               itemClassName,
             )}
           >
-            <span className="text-muted-foreground absolute top-2 left-3 text-xs tabular-nums">{i + 1}</span>
+            <span className="absolute top-2 left-3 text-xs text-muted-foreground tabular-nums">{i + 1}</span>
             {choice.content}
-            {state === ChoiceState.Correct && <CheckIcon className="text-success absolute top-2 right-2 size-4" />}
-            {state === ChoiceState.Wrong && <XIcon className="text-destructive absolute top-2 right-2 size-4" />}
+            {state === ChoiceState.Correct && <CheckIcon className="absolute top-2 right-2 size-4 text-success" />}
+            {state === ChoiceState.Wrong && <XIcon className="absolute top-2 right-2 size-4 text-destructive" />}
           </motion.button>
         );
       })}

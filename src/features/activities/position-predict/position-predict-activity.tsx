@@ -25,7 +25,7 @@ function MaskSlot() {
   return (
     <motion.span
       aria-hidden
-      className="border-primary/60 bg-primary/10 mx-1 inline-block h-[0.9em] w-[0.8em] translate-y-[0.1em] rounded-lg border-2 border-dashed"
+      className="mx-1 inline-block h-[0.9em] w-[0.8em] translate-y-[0.1em] rounded-lg border-2 border-dashed border-primary/60 bg-primary/10"
       animate={{ opacity: [0.5, 1, 0.5] }}
       transition={{ duration: 1.6, repeat: Infinity }}
     />
@@ -39,7 +39,11 @@ const previousLetterOf = (text: string, slotIndex: number) => {
   return at > 0 ? clusters[at - 1][0].letter : undefined;
 };
 
-export function PositionPredictActivity({ params, activityKey, onComplete }: ActivityComponentProps<"position-predict">) {
+export function PositionPredictActivity({
+  params,
+  activityKey,
+  onComplete,
+}: ActivityComponentProps<"position-predict">) {
   const { t } = useTranslation(Namespace.Activities);
   const session = useActivitySession({
     activityKey,
@@ -57,8 +61,11 @@ export function PositionPredictActivity({ params, activityKey, onComplete }: Act
       session={session}
       feedback={
         <div className="flex flex-col gap-2">
-          <span className="text-muted-foreground text-sm">
-            {t("positionPredict.reveal", { letter: t(`letters:${q.letter.id}.name`), position: t(`common:positions.${q.position}`) })}
+          <span className="text-sm text-muted-foreground">
+            {t("positionPredict.reveal", {
+              letter: t(`letters:${q.letter.id}.name`),
+              position: t(`common:positions.${q.position}`),
+            })}
           </span>
           <PositionRule
             letter={q.letter}
@@ -70,7 +77,7 @@ export function PositionPredictActivity({ params, activityKey, onComplete }: Act
       }
     >
       <div className="flex flex-col items-center gap-6">
-        <p className="text-muted-foreground text-sm">
+        <p className="text-sm text-muted-foreground">
           {t("positionPredict.ask", { letter: t(`letters:${q.letter.id}.name`) })}
         </p>
         <PromptCard className="content-center gap-3">
@@ -79,11 +86,9 @@ export function PositionPredictActivity({ params, activityKey, onComplete }: Act
             size="display"
             isColored={!isAnswering}
             clusterClassName={(cluster) =>
-              cn(!isAnswering && cluster[0].index === q.slotIndex && "bg-primary/10 rounded-lg px-1")
+              cn(!isAnswering && cluster[0].index === q.slotIndex && "rounded-lg bg-primary/10 px-1")
             }
-            wrapCluster={(cluster, node) =>
-              isAnswering && cluster[0].index === q.slotIndex ? <MaskSlot /> : node
-            }
+            wrapCluster={(cluster, node) => (isAnswering && cluster[0].index === q.slotIndex ? <MaskSlot /> : node)}
           />
           <WordCaption word={q.word} />
         </PromptCard>

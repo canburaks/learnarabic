@@ -24,7 +24,9 @@ export function BuilderFeedback({ target, pickedLetterIds }: BuilderFeedbackProp
     <ExplainNote>
       {correct && chosen ? (
         <>
-          <ExplainLine>{t("wordBuilder.wrongLetter", { n: mismatchAt + 1, correct: nameOf(correct), chosen: nameOf(chosen) })}</ExplainLine>
+          <ExplainLine>
+            {t("wordBuilder.wrongLetter", { n: mismatchAt + 1, correct: nameOf(correct), chosen: nameOf(chosen) })}
+          </ExplainLine>
           <LetterContrast correct={correct} chosen={chosen} />
         </>
       ) : (

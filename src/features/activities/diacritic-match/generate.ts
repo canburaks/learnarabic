@@ -37,7 +37,7 @@ export interface DiacriticMatchQuestion extends QuestionBase {
   choices: Syllable[];
 }
 
-export const toSyllable = (letter: Letter, diacritic: Diacritic): Syllable => ({
+const toSyllable = (letter: Letter, diacritic: Diacritic): Syllable => ({
   id: `${letter.id}:${diacritic.id}`,
   letter,
   diacritic,
@@ -46,7 +46,8 @@ export const toSyllable = (letter: Letter, diacritic: Diacritic): Syllable => ({
 });
 
 const uniqueLetters = (letters: Letter[]) => [...new Map(letters.map((l) => [l.id, l])).values()];
-const syllables = (letters: Letter[], diacritics: Diacritic[]) => letters.flatMap((l) => diacritics.map((d) => toSyllable(l, d)));
+const syllables = (letters: Letter[], diacritics: Diacritic[]) =>
+  letters.flatMap((l) => diacritics.map((d) => toSyllable(l, d)));
 
 /**
  * Decoys come only from what the lesson teaches (its letters × its marks), so a beginner

@@ -2,66 +2,66 @@
   "fatha": {
     "name": "Üstün (fetha) — َ",
     "description": "Harfin üstüne konan küçük eğik çizgi. Harften sonra kısa \"a\" (veya \"e\") sesi ekler: بَ = ba.",
-    "turkishHint": "Osmanlıcadaki \"üstün\". Türkçe \"a\" ile \"e\" arası bir ses; bazı harflerin yanında e'ye kayar."
+    "bridgeHint": "Osmanlıcadaki \"üstün\". Türkçe \"a\" ile \"e\" arası bir ses; bazı harflerin yanında e'ye kayar."
   },
   "kasra": {
     "name": "Esre (kesre) — ِ",
     "description": "Harfin altına konan eğik çizgi. Kısa \"i\" sesi verir: بِ = bi.",
-    "turkishHint": "Osmanlıcadaki \"esre\" (altında). Türkçedeki kısa \"i\" gibi."
+    "bridgeHint": "Osmanlıcadaki \"esre\" (altında). Türkçedeki kısa \"i\" gibi."
   },
   "damma": {
     "name": "Ötre (damme) — ُ",
     "description": "Harfin üstüne konan küçük bir \"و\" gibi kıvrım. Kısa \"u\" sesi verir: بُ = bu.",
-    "turkishHint": "Osmanlıcadaki \"ötre\". Türkçe \"u\" ile \"o\" arası."
+    "bridgeHint": "Osmanlıcadaki \"ötre\". Türkçe \"u\" ile \"o\" arası."
   },
   "sukun": {
     "name": "Cezm (sükûn) — ْ",
     "description": "Harfin üstüne konan küçük daire. \"Bu harften sonra ünlü yok\" demektir; harf sessiz biter ya da bir sonrakiyle çarpışır: بْ = b.",
-    "turkishHint": "Osmanlıcadaki \"cezm\". Türkçe \"kalp\" kelimesindeki lp çarpışması gibi: قَلْب."
+    "bridgeHint": "Osmanlıcadaki \"cezm\". Türkçe \"kalp\" kelimesindeki lp çarpışması gibi: قَلْب."
   },
   "shadda": {
     "name": "Şedde — ّ",
     "description": "Harfin üstünde küçük bir \"w\" biçimi. Harfi iki kez okutur (ikizleştirir); genelde üstüne bir ünlü işareti de gelir: بَّ = bba.",
-    "turkishHint": "Türkçe \"hakkı\", \"tekke\", \"muallim\" gibi çift ünsüzler. Aynı terim Türkçede de \"şedde\"."
+    "bridgeHint": "Türkçe \"hakkı\", \"tekke\", \"muallim\" gibi çift ünsüzler. Aynı terim Türkçede de \"şedde\"."
   },
   "tanwin-fath": {
     "name": "Üstün tenvini (tenvin fetha) — ً",
     "description": "Kelime sonunda çift fetha: \"-an\". Genelde bir alif ile yazılır (بًا). Belirsiz hâl ve zarf yapar: شُكْرًا = şükran (teşekkürler).",
-    "turkishHint": "Türkçedeki \"-en/-an\" zarfları (aslen, tamamen, mutlaka) bu tenvinden gelir."
+    "bridgeHint": "Türkçedeki \"-en/-an\" zarfları (aslen, tamamen, mutlaka) bu tenvinden gelir."
   },
   "tanwin-kasr": {
     "name": "Esre tenvini (tenvin kesre) — ٍ",
     "description": "Kelime sonunda çift kesre: \"-in\". Belirsiz, tamlanan isimde görülür: بَيْتٍ = beytin.",
-    "turkishHint": "Yazıda her zaman yazılmaz; çoğu metinde kelime sonu tenvini hiç görmezsin."
+    "bridgeHint": "Yazıda her zaman yazılmaz; çoğu metinde kelime sonu tenvini hiç görmezsin."
   },
   "tanwin-damm": {
     "name": "Ötre tenvini (tenvin damme) — ٌ",
     "description": "Kelime sonunda çift damme: \"-un\". Belirsiz özne durumunda: بَيْتٌ = beytun.",
-    "turkishHint": "Sözlüklerde ve Kuran'da görürsün; günlük yazıda yazılmaz."
+    "bridgeHint": "Sözlüklerde ve Kuran'da görürsün; günlük yazıda yazılmaz."
   },
   "madda": {
     "name": "Medde — ٓ",
     "description": "Alif'in üstündeki dalga: iki alifin birleşmesi, yani hemze + uzun \"â\". Sözcük başında آ = â: آسِف (âsif, üzgün).",
-    "turkishHint": "Türkçe yazımdaki \"â\" şapkasının Arapça kökeni gibi düşün."
+    "bridgeHint": "Türkçe yazımdaki \"â\" şapkasının Arapça kökeni gibi düşün."
   },
   "dagger-alif": {
     "name": "Hançer elif — ٰ",
     "description": "Harfin üstünde kısa dik bir çizgi: yazılmayan uzun \"â\"yı gösterir. هٰذَا = hâzâ (bu), اللّٰه = Allâh.",
-    "turkishHint": "Sadece birkaç kelimede olur: هذا, ذلك, الله, لكن… Sözcüğü ezberle."
+    "bridgeHint": "Sadece birkaç kelimede olur: هذا, ذلك, الله, لكن… Sözcüğü ezberle."
   },
   "long-a": {
     "name": "Uzun â — ا",
     "description": "Alif harften sonra fetha ile birlikte gelince uzun \"â\" verir: بَا = bâ.",
-    "turkishHint": "Türkçede \"kâr\", \"hâl\" gibi şapkalı â."
+    "bridgeHint": "Türkçede \"kâr\", \"hâl\" gibi şapkalı â."
   },
   "long-i": {
     "name": "Uzun î — ي",
     "description": "Ye harfi kesre ile birlikte uzun \"î\" verir: بِي = bî. Ünlü olunca altına noktaları durur.",
-    "turkishHint": "Türkçedeki \"hâlî\", \"kâtib\" gibi; \"-î\" ekini düşün."
+    "bridgeHint": "Türkçedeki \"hâlî\", \"kâtib\" gibi; \"-î\" ekini düşün."
   },
   "long-u": {
     "name": "Uzun û — و",
     "description": "Vav harfi damme ile birlikte uzun \"û\" verir: بُو = bû.",
-    "turkishHint": "Türkçedeki \"nûr\", \"sükût\" gibi."
+    "bridgeHint": "Türkçedeki \"nûr\", \"sükût\" gibi."
   }
 }

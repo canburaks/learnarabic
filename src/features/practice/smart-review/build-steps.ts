@@ -17,7 +17,10 @@ export const buildSmartReviewSteps = (weak: WeakItem[]): ActivitySpec[] => {
   const letterIds = idsOf(weak, ItemKind.Letter);
   if (letterIds.length > 0) {
     // Normal difficulty makes the decoys look-alike letters of the same skeleton family.
-    steps.push({ activity: ActivityType.LetterRecognize, params: { letterIds, rounds, difficulty: Difficulty.Normal } });
+    steps.push({
+      activity: ActivityType.LetterRecognize,
+      params: { letterIds, rounds, difficulty: Difficulty.Normal },
+    });
     const hasForms = letterIds.some((id) => {
       const letter = getLetter(id);
       return letter && getAvailablePositions(letter).length > 1;
@@ -29,8 +32,11 @@ export const buildSmartReviewSteps = (weak: WeakItem[]): ActivitySpec[] => {
   const signIds = words.filter((i) => i.variant === UNVOWELED_VARIANT).map((i) => i.id);
   if (signIds.length > 0) {
     // Sign reading needs decoy meanings: top up with other sign words.
-    const spare = getAllWords().filter((w) => w.tags.includes(WordTag.Sign) && !signIds.includes(w.id)).map((w) => w.id);
-    const wordIds = signIds.length >= MIN_SIGN_WORDS ? signIds : [...signIds, ...spare.slice(0, MIN_SIGN_WORDS - signIds.length)];
+    const spare = getAllWords()
+      .filter((w) => w.tags.includes(WordTag.Sign) && !signIds.includes(w.id))
+      .map((w) => w.id);
+    const wordIds =
+      signIds.length >= MIN_SIGN_WORDS ? signIds : [...signIds, ...spare.slice(0, MIN_SIGN_WORDS - signIds.length)];
     steps.push({ activity: ActivityType.SignRead, params: { wordIds, rounds } });
   }
   const wordIds = words.filter((i) => i.variant !== UNVOWELED_VARIANT).map((i) => i.id);
@@ -50,7 +56,11 @@ export const buildSmartReviewSteps = (weak: WeakItem[]): ActivitySpec[] => {
     const letters = diacriticItems.flatMap((i) => (i.variant && getLetter(i.variant) ? [i.variant] : []));
     steps.push({
       activity: ActivityType.DiacriticMatch,
-      params: { diacriticIds: diacriticItems.map((i) => i.id), letterIds: letters.length > 0 ? letters : getCoreLetters().map((l) => l.id), rounds },
+      params: {
+        diacriticIds: diacriticItems.map((i) => i.id),
+        letterIds: letters.length > 0 ? letters : getCoreLetters().map((l) => l.id),
+        rounds,
+      },
     });
   }
 

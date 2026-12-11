@@ -29,7 +29,7 @@ export function LetterMasteryGrid() {
                 href={Routes.letter(letter.id)}
                 className="relative grid aspect-square place-items-center overflow-hidden rounded-xl border transition-transform hover:scale-105"
               >
-                <span className="bg-primary absolute inset-0" style={{ opacity: 0.08 + level * 0.6 }} />
+                <span className="absolute inset-0 bg-primary" style={{ opacity: 0.08 + level * 0.6 }} />
                 <ArabicText text={letter.char} size="lg" className="relative" />
               </Link>
             </TooltipTrigger>

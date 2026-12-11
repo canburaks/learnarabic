@@ -25,7 +25,7 @@ function Section({ title, hint, children }: { title: string; hint?: string; chil
     <section className="flex flex-col gap-4">
       <div className="flex flex-col gap-1">
         <h2 className="text-2xl font-semibold tracking-tight">{title}</h2>
-        {hint && <p className="text-muted-foreground max-w-2xl text-base">{hint}</p>}
+        {hint && <p className="max-w-2xl text-base text-muted-foreground">{hint}</p>}
       </div>
       {children}
     </section>
@@ -43,7 +43,10 @@ export function LetterPageView({ letter }: { letter: Letter }) {
   return (
     <div className="flex flex-col gap-12">
       <header className="flex flex-col gap-5">
-        <Link href={Routes.alphabet()} className="text-muted-foreground hover:text-foreground inline-flex w-fit items-center gap-1.5 text-sm">
+        <Link
+          href={Routes.alphabet()}
+          className="inline-flex w-fit items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground"
+        >
           <ArrowLeftIcon className="size-4" />
           {t("letter.backToGrid")}
         </Link>
@@ -58,7 +61,12 @@ export function LetterPageView({ letter }: { letter: Letter }) {
               aria-label={t("letter.formsSwitcher")}
             >
               {getAvailablePositions(letter).map((p) => (
-                <ToggleGroupItem key={p} value={p} className="h-12 min-w-12 px-3" aria-label={t("letter.formsSwitcherItem", { position: t(`common:positions.${p}`) })}>
+                <ToggleGroupItem
+                  key={p}
+                  value={p}
+                  className="h-12 min-w-12 px-3"
+                  aria-label={t("letter.formsSwitcherItem", { position: t(`common:positions.${p}`) })}
+                >
                   <LetterForm letter={letter} position={p} size="lg" className="leading-none" />
                 </ToggleGroupItem>
               ))}
@@ -76,7 +84,7 @@ export function LetterPageView({ letter }: { letter: Letter }) {
       {hasStrokes(letter, position) && (
         <Section title={t("letter.writeTitle")} hint={t("letter.writeHint")}>
           <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] lg:items-start">
-            <div className="bg-card rounded-3xl border p-5">
+            <div className="rounded-3xl border bg-card p-5">
               <StrokePlayer
                 key={`${letter.id}-${position}`}
                 letter={letter}
@@ -92,9 +100,11 @@ export function LetterPageView({ letter }: { letter: Letter }) {
       )}
 
       <Section title={t("letter.joiningTitle")}>
-        <div className="bg-card flex flex-col gap-3 rounded-3xl border p-5">
+        <div className="flex flex-col gap-3 rounded-3xl border bg-card p-5">
           <div className="flex flex-wrap items-center gap-2">
-            <Badge variant={letter.joining === JoiningType.Dual ? "default" : "secondary"}>{t(`letter.joining.${letter.joining}.label`)}</Badge>
+            <Badge variant={letter.joining === JoiningType.Dual ? "default" : "secondary"}>
+              {t(`letter.joining.${letter.joining}.label`)}
+            </Badge>
             {getAvailablePositions(letter).map((p) => (
               <PositionBadge key={p} position={p} />
             ))}
@@ -104,7 +114,11 @@ export function LetterPageView({ letter }: { letter: Letter }) {
       </Section>
 
       <Section title={t("letter.familyTitle")} hint={family.length > 1 ? t("letter.familyHint") : undefined}>
-        {family.length > 1 ? <LetterCompareView letters={family} /> : <p className="text-muted-foreground">{t("letter.familyAlone")}</p>}
+        {family.length > 1 ? (
+          <LetterCompareView letters={family} />
+        ) : (
+          <p className="text-muted-foreground">{t("letter.familyAlone")}</p>
+        )}
       </Section>
 
       <Section title={t("letter.traceTitle")} hint={t("letter.traceHint")}>

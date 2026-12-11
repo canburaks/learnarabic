@@ -38,11 +38,15 @@ export function FindLetterFeedback({ question, wrongIndexes, isCorrect }: FindLe
       </ExplainLine>
       {tapped && (
         <>
-          <ExplainLine>{t("findLetter.wrongTap", { letter: nameOf(question.letter), other: nameOf(tapped) })}</ExplainLine>
+          <ExplainLine>
+            {t("findLetter.wrongTap", { letter: nameOf(question.letter), other: nameOf(tapped) })}
+          </ExplainLine>
           <LetterContrast correct={question.letter} chosen={tapped} />
         </>
       )}
-      {!isCorrect && !tapped && <ExplainLine>{t("findLetter.missed", { letter: nameOf(question.letter) })}</ExplainLine>}
+      {!isCorrect && !tapped && (
+        <ExplainLine>{t("findLetter.missed", { letter: nameOf(question.letter) })}</ExplainLine>
+      )}
     </ExplainNote>
   );
 }

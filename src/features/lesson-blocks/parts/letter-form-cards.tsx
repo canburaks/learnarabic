@@ -38,16 +38,19 @@ export function LetterFormCards({ letter, selected, onSelect, className }: Lette
               viewport={{ once: true }}
               transition={{ ...Spring.gentle, delay: index * Stagger.base }}
               className={cn(
-                "bg-card flex flex-col gap-2 rounded-2xl border-2 p-3 transition-colors",
+                "flex flex-col gap-2 rounded-2xl border-2 bg-card p-3 transition-colors",
                 isSelected ? [FORM_BORDER_CLASS[position], FORM_SOFT_BG_CLASS[position]] : "border-border",
               )}
             >
               <button
                 type="button"
                 aria-pressed={isSelected}
-                aria-label={t("common:forms.isPosition", { letter: letter.char, position: t(`common:positions.${position}`) })}
+                aria-label={t("common:forms.isPosition", {
+                  letter: letter.char,
+                  position: t(`common:positions.${position}`),
+                })}
                 onClick={() => onSelect(position)}
-                className="focus-visible:ring-ring/50 flex flex-col items-center gap-1 rounded-xl outline-none focus-visible:ring-4"
+                className="flex flex-col items-center gap-1 rounded-xl outline-none focus-visible:ring-4 focus-visible:ring-ring/50"
               >
                 <LetterForm letter={letter} position={position} size="xl" />
                 <PositionBadge position={position} />
@@ -55,14 +58,16 @@ export function LetterFormCards({ letter, selected, onSelect, className }: Lette
               {word ? (
                 <WordExample word={word} letter={letter} position={position} className="border-t pt-2" />
               ) : (
-                <p className="text-muted-foreground border-t pt-2 text-xs">{t("spotlight.noExample")}</p>
+                <p className="border-t pt-2 text-xs text-muted-foreground">{t("spotlight.noExample")}</p>
               )}
             </motion.li>
           );
         })}
       </ul>
       {isNonConnector(letter) && (
-        <p className="text-muted-foreground bg-muted/60 rounded-xl px-3 py-2 text-sm">{t("common:forms.noInitialMedial")}</p>
+        <p className="rounded-xl bg-muted/60 px-3 py-2 text-sm text-muted-foreground">
+          {t("common:forms.noInitialMedial")}
+        </p>
       )}
     </div>
   );

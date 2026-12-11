@@ -22,21 +22,28 @@ export function SectionCard({ section, index }: { section: Section; index: numbe
     <motion.div whileHover={{ y: -4 }} transition={Spring.snappy} className="h-full">
       <Link
         href={Routes.section(section.id)}
-        className="group bg-card focus-visible:ring-ring/50 relative flex h-full flex-col gap-4 overflow-hidden rounded-3xl border p-6 shadow-xs transition-shadow outline-none hover:shadow-lg focus-visible:ring-4"
+        className="group relative flex h-full flex-col gap-4 overflow-hidden rounded-3xl border bg-card p-6 shadow-xs transition-shadow outline-none hover:shadow-lg focus-visible:ring-4 focus-visible:ring-ring/50"
       >
-        <div className={cn("absolute -top-10 -right-10 size-32 rounded-full opacity-60 blur-2xl transition-opacity group-hover:opacity-100", accent.softBg)} />
+        <div
+          className={cn(
+            "absolute -top-10 -right-10 size-32 rounded-full opacity-60 blur-2xl transition-opacity group-hover:opacity-100",
+            accent.softBg,
+          )}
+        />
         <div className="relative flex items-start justify-between">
           <span className={cn("grid size-12 place-items-center rounded-2xl", accent.softBg, accent.text)}>
             <DynamicIcon name={section.icon} className="size-6" />
           </span>
-          <span className="text-muted-foreground text-sm font-semibold tabular-nums">{String(index + 1).padStart(2, "0")}</span>
+          <span className="text-sm font-semibold text-muted-foreground tabular-nums">
+            {String(index + 1).padStart(2, "0")}
+          </span>
         </div>
         <div className="relative flex flex-1 flex-col gap-2">
           <h3 className="flex items-center gap-1.5 text-lg font-semibold tracking-tight">
             {t(`sections.${section.id}.title`)}
             <ArrowUpRightIcon className="size-4 opacity-0 transition-opacity group-hover:opacity-100" />
           </h3>
-          <p className="text-muted-foreground text-sm leading-relaxed">{t(`sections.${section.id}.description`)}</p>
+          <p className="text-sm leading-relaxed text-muted-foreground">{t(`sections.${section.id}.description`)}</p>
           <SectionPathHint section={section} isFirst={index === 0} className="mt-auto pt-1" />
         </div>
         <div className="relative flex flex-col gap-2">

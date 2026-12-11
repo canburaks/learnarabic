@@ -4,6 +4,7 @@ import { getAllFalseFriends, getAllLoans, getAllMinimalPairs } from "@/lib/conte
 import { getAllWords } from "@/lib/content/words";
 import { WordTag } from "@/types/content";
 import { sunMoonWords, wordsContainingLetter, wordsWithinLetters } from "@/features/practice/lib/content-sets";
+import type { Locale } from "@/config/i18n";
 
 /** What the learner chose in the configuration panel. */
 export interface PracticeSelection {
@@ -17,22 +18,22 @@ export interface PracticeSelection {
 
 const ids = (items: ReadonlyArray<{ id: string }>) => items.map((i) => i.id);
 
-const listenIds = (s: PracticeSelection): string[] => {
+const listenIds = (s: PracticeSelection, locale: Locale): string[] => {
   switch (s.itemKind) {
     case ItemKind.Letter:
       return s.letterIds;
     case ItemKind.Word:
       return ids(wordsWithinLetters(s.letterIds));
     case ItemKind.Phrase:
-      return ids(getAllPhrases());
+      return ids(getAllPhrases(locale));
     case ItemKind.Number:
       return ids(getAllNumbers());
     case ItemKind.Diacritic:
       return ids(getAllDiacritics());
     case ItemKind.Loan:
-      return ids(getAllLoans());
+      return ids(getAllLoans(locale));
     case ItemKind.FalseFriend:
-      return ids(getAllFalseFriends());
+      return ids(getAllFalseFriends(locale));
     case ItemKind.Contrast:
       return [];
   }
@@ -42,7 +43,7 @@ const listenIds = (s: PracticeSelection): string[] => {
  * Builds the activity spec from ALL available content at runtime.
  * Returns null when the chosen set is empty (the UI shows an empty state).
  */
-export const buildPracticeSpec = (type: ActivityType, s: PracticeSelection): ActivitySpec | null => {
+export const buildPracticeSpec = (type: ActivityType, s: PracticeSelection, locale: Locale): ActivitySpec | null => {
   const base = { rounds: s.rounds, difficulty: s.difficulty ?? undefined };
   switch (type) {
     case ActivityType.FormIdentify:
@@ -72,11 +73,11 @@ export const buildPracticeSpec = (type: ActivityType, s: PracticeSelection): Act
       return numberIds.length > 1 ? { activity: type, params: { ...base, numberIds } } : null;
     }
     case ActivityType.PhraseMatch: {
-      const phraseIds = ids(getAllPhrases());
+      const phraseIds = ids(getAllPhrases(locale));
       return phraseIds.length > 1 ? { activity: type, params: { ...base, phraseIds } } : null;
     }
     case ActivityType.ListenPick: {
-      const itemIds = listenIds(s);
+      const itemIds = listenIds(s, locale);
       return itemIds.length > 1 ? { activity: type, params: { ...base, itemKind: s.itemKind, itemIds } } : null;
     }
     case ActivityType.Trace:
@@ -88,11 +89,11 @@ export const buildPracticeSpec = (type: ActivityType, s: PracticeSelection): Act
     case ActivityType.WriteRecall:
       return s.letterIds.length > 0 ? { activity: type, params: { ...base, letterIds: s.letterIds } } : null;
     case ActivityType.ReverseLoan: {
-      const loanIds = ids(getAllLoans());
+      const loanIds = ids(getAllLoans(locale));
       return loanIds.length > 0 ? { activity: type, params: { ...base, loanIds } } : null;
     }
     case ActivityType.FalseFriend: {
-      const friendIds = ids(getAllFalseFriends());
+      const friendIds = ids(getAllFalseFriends(locale));
       return friendIds.length > 0 ? { activity: type, params: { ...base, friendIds } } : null;
     }
     case ActivityType.SignRead: {

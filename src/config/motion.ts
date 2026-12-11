@@ -1,5 +1,5 @@
 /**
- * Motion tokens (mirrors DESIGN.md → "Motion"). Components must use these
+ * Motion tokens (mirrors docs/DESIGN.md → "Motion"). Components must use these
  * instead of inline numbers so timing stays consistent site-wide.
  */
 export const Duration = {

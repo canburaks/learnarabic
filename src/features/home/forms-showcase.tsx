@@ -27,7 +27,7 @@ export function FormsShowcase() {
   const positions = getAvailablePositions(letter);
 
   return (
-    <div className="bg-card/70 relative flex aspect-square w-full max-w-md flex-col items-center justify-between overflow-hidden rounded-[2.5rem] border p-8 shadow-2xl backdrop-blur">
+    <div className="relative flex aspect-square w-full max-w-md flex-col items-center justify-between overflow-hidden rounded-[2.5rem] border bg-card/70 p-8 shadow-2xl backdrop-blur">
       <div className="bg-pattern-mashrabiya absolute inset-0 opacity-70" />
       <div className="relative flex w-full items-center justify-between text-sm">
         <span className="font-semibold">{t(`letters:${letter.id}.name`)}</span>
