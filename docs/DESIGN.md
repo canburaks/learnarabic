@@ -145,6 +145,35 @@ radix-nova components style states with custom variants defined in `globals.css`
 Radix `data-state`/`data-orientation` attributes and bare boolean data attributes. Use these
 instead of raw `data-[state=…]:` selectors.
 
+### 6.3 Explainer cards (`features/explainers`)
+
+One idea per card, after the *card-content* "field-notes" formula: a diagram panel, a title
+(numbered in decks), an optional italic serif kicker, a one-idea body and a concrete "Like …" /
+"Tıpkı … gibi" example with a gold rule. Used as the `explainer` lesson block (eyebrow "Key idea")
+and as the home deck (`content/home/explainers.json`, text in `home → explainers`).
+
+- `ExplainerCard` (layout), `CardText` (markup `**bold**`, `*italic*`, `[[accent]]`; Arabic runs via
+  `MixedText`), `DiagramSvg` (1000×560 viewBox, decorative, `aria-hidden`).
+- Diagrams are `DiagramDef`s in `diagrams/<area>/<name>.tsx`, id `"<area>/<name>"`, registered in
+  the area's `index.ts` and merged in `diagram-registry.ts`. Each declares the label keys it reads;
+  labels are locale text (`…labels.<key>`), uppercased by CSS. Arabic only via `SvgArabicText`
+  with strings from content loaders.
+- Colours come only from the `.dg-*` role classes in `globals.css` (light + dark):
+
+| Class | Token |
+|---|---|
+| `dg-ln` / `-thin` / `-bold` (+ `dg-dash`) | `foreground` stroke, 4 / 2.5 / 6 units |
+| `dg-st-a` / `-b` / `-c` / `-muted` | `primary` / `accent-coral` / `gold` / `muted-foreground` |
+| `dg-fill-a` / `-b` / `-c` / `-soft` / `-paper` / `-ink` / `-panel` | `primary` / `accent-coral` / `gold` / 16 % `primary` / `card` / `foreground` / `muted` |
+| `dg-lbl` (+ `-sm` / `-lg` / `-a` / `-b` / `-muted` / `-plain` / `-on-a`) | UI sans, 40 / 32 / 52 units, uppercase |
+| `dg-hl` | `gold` at 75 % |
+| `dg-ar` | `--arabic-font-family` |
+| `dg-form-*` | positional-form colours — only in diagrams about positional forms (§2.1) |
+
+- QA: the dev-only gallery `/dev/explainers` (404 in production) shows every card of a locale.
+  The validator checks text, diagram ids, label keys and length limits (title ≤ 6, body ≤ 40,
+  example ≤ 32 words — warnings).
+
 ## 7. Site icon
 
 `public/icon.svg` and the raster set (`favicon.ico`, `apple-touch-icon.png`, `icon-192/512.png`,

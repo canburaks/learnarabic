@@ -6,8 +6,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "numbers/digits-direction"
+          }
         },
         {
           "id": "grid",
@@ -220,8 +222,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "numbers/ones-then-tens"
+          }
         },
         {
           "id": "teens",
@@ -445,8 +449,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "numbers/digit-string"
+          }
         },
         {
           "id": "grid",

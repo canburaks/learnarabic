@@ -7,8 +7,13 @@
       "recap": "Arapça sağdan sola yazılır ve harfler bir zincir gibi birbirine bağlanır. Tuzak: gözün alışkanlıkla soldan başlar; her zaman sağdaki harften başla. Hatırlatma: kalem sağ kenardan çıkar, sola yürür; eski Osmanlıca gibi.",
       "blocks": {
         "intro": {
-          "title": "Kalemi sağdan başlat",
-          "body": "Arapça sağdan sola yazılır ve okunur. Satıra sağ kenardan başlarsın, göz ve kalem sola doğru ilerler. Kitaplar da tersten açılır: bir Arapça kitabın ilk sayfası, bizim kitapların son sayfasının olduğu yerdedir.\n\nYazı bitişiktir. Matbu metinde bile harfler bir kordon gibi birbirine bağlanır; kalemi kaldırmadan yazılan bu zincirlere sözcük deriz. Sözcükler arasında boşluk bulunur. Büyük harf – küçük harf ayrımı yoktur.\n\nHer harf bitişik yazılabildiği için kelime içindeki yerine göre biçim değiştirir. Bunu bir sonraki derste ayrıntılı göreceğiz."
+          "title": "Sağdan Sola, Zincir Gibi",
+          "body": "Arapça sağdan sola yazılır ve okunur; harfler bir zincir gibi birbirine bağlanır. Sözcükler arasında boşluk bırakılır ve büyük harf yoktur.",
+          "example": "Tıpkı bitişik el yazısıyla yazılmış bir ev kapısı tabelası gibi: ب ي ت üç harfi sağdan sola bağlanıp بيت (beyt, ev) olur.",
+          "labels": {
+            "apart": "Ayrı",
+            "joined": "Bitişik"
+          }
         },
         "tip-turkish": {
           "body": "Atalarımızın Osmanlıcası da bu yönde yazılıyordu: Arap harfli Türkçe metinler sağdan sola okunurdu. 1928'deki harf devrimi yazı yönünü değiştirdi; bu kursta eski bir alışkanlığı yeniden uyandırıyorsun."
@@ -53,8 +58,15 @@
           "title": "Be hangi biçimde?"
         },
         "rule": {
-          "title": "Kural: dört biçim",
-          "body": "Az önce gördüklerini adlandıralım. Bir harf, sözcükte şu biçimlerden birini alır:\n\nYalın: hiçbir harfe bağlanmıyor (tek başına ya da öncesindeki harf ona bağlanamıyor).\n\nBaşta: yalnızca solundaki harfe bağlanıyor.\n\nOrtada: iki yandan bağlanıyor.\n\nSonda: yalnızca sağındaki harfe bağlanıyor.\n\nÇekirdek aynı kalır; yalnızca bağlantı çizgileri ve kuyruk değişir."
+          "title": "Dört Biçim, Bir Kural",
+          "body": "Bir harf, sağındaki ve solundaki harfe bağlanıp bağlanmadığına göre yalın, başta, ortada ya da sonda biçimini alır. Çekirdek aynı kalır.",
+          "example": "Tıpkı bir yol tabelasında komşularına tutunan ب gibi: جبل (dağ) sözcüğünde iki yanından bağlıdır, كلب (köpek) sözcüğünde yalnızca sağdan.",
+          "labels": {
+            "isolated": "Yalın",
+            "initial": "Başta",
+            "medial": "Ortada",
+            "final": "Sonda"
+          }
         },
         "forms-table": {
           "title": "Be'nin dört biçimi",
@@ -76,8 +88,13 @@
       "recap": "Bu altı harf yalnızca sağdakine bağlanır, sola uzanmaz; arkasından yeni zincir başlar. Tuzak: كتاب'daki son ب sondadır ama yalın biçimdedir, çünkü elif ona bağlanmaz. Hatırlatma: \"ا د ذ ر ز و: sağdan tutun, solda boşluk bırak.\"",
       "blocks": {
         "intro": {
-          "title": "Sola uzanamayan harfler",
-          "body": "كتاب (kitâb, kitap) sözcüğüne bak: sondaki ب neden ayrı duruyor? Çünkü önündeki elif sola bağlanmaz.\n\nÇoğu harf hem sağındaki hem solundaki harfe bağlanır. Ama altı harf yalnızca sağdakine tutunur, soldakine uzanmaz: ا (elif), د (dal), ذ (zel), ر (re), ز (ze) ve و (vav). Bu harflerin yalnızca iki biçimi vardır: yalın ve son. Kendilerinden sonra gelen harf yeni bir zincir başlatır.\n\nBu derste altı harfi tek tek öğrenmiyoruz, yalnızca kuralı görüyoruz. Dal, zel, re, ze ve vav'a ilerleyen derslerde ayrı ayrı bakacağız."
+          "title": "Zinciri Koparan Altı Harf",
+          "body": "ا د ذ ر ز و yalnızca sağındaki harfe bağlanır, soluna uzanmaz. Bu harflerden sonra gelen harf yeni bir zincir başlatır.",
+          "example": "Tıpkı مدرسة (medrese, okul) tabelası gibi: د ve ر'den sonra zincir kopar, sözcük üç ayrı parça hâlinde yazılır.",
+          "labels": {
+            "chain": "Zincir",
+            "gap": "Boşluk"
+          }
         },
         "demo-kitab": {
           "title": "Elif zinciri keser",
@@ -112,8 +129,13 @@
       "recap": "Aynı gövdeyi paylaşan harfleri yalnızca noktalar ayırır: sayısı ve yeri. Tuzak: başta ve ortada beş harf aynı dişe benzer; noktaya bakmadan okuma. Hatırlatma: ب bir alt, ت iki üst, ث üç üst, ن bir üst, ي iki alt.",
       "blocks": {
         "intro": {
-          "title": "Aynı gövde, farklı noktalar",
-          "body": "Arap harflerinin çoğu bir gövdeden ve bir ya da birkaç noktadan oluşur. Aynı gövdeyi paylaşan harfleri ayıran tek şey noktalardır: kaç tane olduğu ve nerede durduğu (üstte mi, altta mı).\n\nBaşta ve ortada ب ت ث ن ي beş harf neredeyse aynı görünür: küçük bir diş. Doğru okumak için noktalara bak. Önce üç sözcükte nasıl çalıştığını gör."
+          "title": "Aynı Gövde, Farklı Nokta",
+          "body": "Çoğu harf bir gövde ve noktalardan oluşur. ب ت ث ن ي başta ve ortada aynı görünür; onları yalnızca noktanın sayısı ve yeri (üst ya da alt) ayırır.",
+          "example": "Tıpkı fiyat etiketinde yanlış okunan bir rakam gibi: gözden kaçan bir nokta harfi, dolayısıyla sözcüğü değiştirir.",
+          "labels": {
+            "body": "Aynı gövde",
+            "dots": "Farklı nokta"
+          }
         },
         "anatomy": {
           "title": "Noktalar sözcükte",
@@ -148,8 +170,14 @@
       "recap": "Üç kısa ünlü işareti: üstün a, esre i, ötre u. Tuzak: esre harfin altına, üstün ve ötre üstüne gelir; karıştırma. Hatırlatma: ا و ي ünlüyü uzatır (â, î, û). Kulak: kısa ünlü bir an, uzun ünlü iki an sürer; Türkçede bu fark yok, Arapçada anlam değiştirir.",
       "blocks": {
         "intro": {
-          "title": "Harfler ünsüzdür, işaretler ses katar",
-          "body": "Sözcüklerin üstünde ve altında küçük çizgiler gördün. Bunlar kısa ünlüleri gösteren işaretlerdir (Arapçada harekât). Arapça harfler esas olarak ünsüzdür; a, i, u sesini bu işaretler verir.\n\nÜç tane var ve Osmanlıca bilen herkes adlarını tanır: üstün (Arapçada fetha), esre (kesra) ve ötre (damma). Bu derste ب ت ن harfleriyle üçünü de sesli okuyacaksın."
+          "title": "Harf Ünsüz, İşaret Ünlü",
+          "body": "Arapça harfler esas olarak ünsüzdür. Kısa ünlüyü harfin üstüne ya da altına konan harekeler verir: üstün (a), esre (i), ötre (u).",
+          "example": "Tıpkı elif-be cüzünde olduğu gibi: ب harfine üstün koyarsan «be», esre koyarsan «bi», ötre koyarsan «bu» okursun.",
+          "labels": {
+            "consonant": "Ünsüz",
+            "above": "Üstte",
+            "below": "Altta"
+          }
         },
         "spot-fatha": {
           "title": "Üstün (fetha) — َ",
@@ -170,8 +198,13 @@
           "body": "Medresede ya da Kur'an kursunda elif-be cüzünü okuyanlar bu işaretleri zaten ezberlemiştir: \"elif üstün e, be üstün be\"; \"esre\" i, \"ötre\" u sesi verir. Aynı üç işaret, aynı adlarla burada."
         },
         "long-vowels": {
-          "title": "Uzatan harfler: ا و ي",
-          "body": "Kısa ünlüyü işaret gösterir; uzun ünlüyü ise bir harf taşır. Üstünden sonra ا gelirse â, esreden sonra ي gelirse î, ötreden sonra و gelirse û okunur: بَا = bâ, بِي = bî, بُو = bû. Türkçedeki şapkalı ünlüler gibi: kâtip, dîn, nûr.\n\nUzun ünlüleri ünlü işaretleri bölümünde ayrıntılı çalışacaksın; şimdilik yalnızca bu üç harfin sesi uzattığını bil."
+          "title": "Kısa İşaret, Uzun Harf",
+          "body": "Kısa ünlüyü işaret gösterir, uzun ünlüyü bir harf taşır: üstün + ا = â, esre + ي = î, ötre + و = û. Uzun ünlü, kısanın yaklaşık iki katı sürer.",
+          "example": "Tıpkı «kâtip» ve «nûr» sözcüklerindeki şapkalı ünlüler gibi: بَ kısa «ba», بَا ise uzatılmış «bâ» okunur.",
+          "labels": {
+            "short": "Kısa",
+            "long": "Uzun"
+          }
         },
         "tip-signs": {
           "body": "Tabelalarda, gazetede ve mesajlarda bu işaretler genellikle yazılmaz; onları ders kitaplarında, Kur'an'da ve çocuk kitaplarında görürsün. Bu kursta sözcükleri işaretli gösteriyoruz ki hepsini okuyabilesin; zamanla işaretsiz okumaya alışacaksın."

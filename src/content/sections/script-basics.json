@@ -6,8 +6,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "script-basics/chain-direction"
+          }
         },
         {
           "id": "tip-turkish",
@@ -125,8 +127,10 @@
         },
         {
           "id": "rule",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "script-basics/four-forms-links"
+          }
         },
         {
           "id": "forms-table",
@@ -167,8 +171,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "script-basics/chain-break"
+          }
         },
         {
           "id": "demo-kitab",
@@ -260,8 +266,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "script-basics/dots-skeleton"
+          }
         },
         {
           "id": "anatomy",
@@ -368,8 +376,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "script-basics/vowel-marks"
+          }
         },
         {
           "id": "spot-fatha",
@@ -437,8 +447,10 @@
         },
         {
           "id": "long-vowels",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "script-basics/vowel-length"
+          }
         },
         {
           "id": "tip-length",

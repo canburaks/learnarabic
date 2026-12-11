@@ -7,8 +7,13 @@
       "recap": "Eastern Arabic digits replace 0–9; numbers are read left to right.\nTrap: ٥ is round (five), ٠ is a dot (zero).\nHook: ٧ is a V, ٨ an upside-down V.",
       "blocks": {
         "intro": {
-          "title": "Digits run left to right",
-          "body": "The 0–9 digits we use are called \"Arabic numerals\", but much of the Arabic-speaking world also uses the Eastern Arabic-Indic digits: ٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩.\n\nText runs right to left but numbers are read left to right: ١٢٣ = one hundred twenty-three, with the hundreds still on the left.\n\nThis lesson teaches both systems: ٣ = 3. You will meet both on signs and price tags."
+          "title": "Digits Run Left to Right",
+          "body": "Text runs right to left, but numbers run left to right: ١٢٣ is one hundred twenty-three. This lesson pairs the Eastern digits (٣) with the Western ones (3).",
+          "example": "Like the plate غرفة ١٢٣ (room 123) on a hotel door: the word reads right to left, the number left to right.",
+          "labels": {
+            "text": "Text",
+            "number": "Number"
+          }
         },
         "grid": {
           "title": "Zero to nine",
@@ -66,8 +71,13 @@
       "recap": "11–19 = units + ʿashar; tens end in -ūn or -īn.\nTrap: in 21–99 the units come first.\nHook: \"five and twenty\" = 25.",
       "blocks": {
         "intro": {
-          "title": "Numbers built from parts",
-          "body": "11–19: ones + ʿashar: \"ثَلَاثَةَ عَشَر\" = three-ten = 13. Tens end in -ūn: عِشْرُون (20), ثَلَاثُون (30), أَرْبَعُون (40)…\n\nFor 21–99 you say the ones first, then \"and\" and the tens: \"five and twenty\" = 25 (خَمْسَةٌ وَعِشْرُون), like the old English \"four and twenty blackbirds\" or German."
+          "title": "Ones Come First",
+          "body": "In 11–19 the ones come before ʿashar (three-ten = 13). From 21 to 99 you also say the ones first, then wāw (و, and), then the tens: five and twenty = 25.",
+          "example": "Like reading a market price aloud: 25 dirhams is \"five and twenty\", the way \"four and twenty blackbirds\" once was in English.",
+          "labels": {
+            "ones": "Ones",
+            "tens": "Tens"
+          }
         },
         "teens": {
           "title": "Eleven – twenty"
@@ -127,8 +137,13 @@
       "recap": "Phones and plates are read digit by digit, not as a number.\nTrap: the same number can appear in Eastern (٠٥٠) and Western (050) digits.\nHook: read ٩٩٩ as nine-nine-nine, never nine hundred ninety-nine.",
       "blocks": {
         "intro": {
-          "title": "Not a number, a digit string",
-          "body": "Phone numbers and plates are read one digit at a time: ٠٥٠ ١٢٣ ٤٥٦٧. You say \"one, two, three\", not \"one hundred twenty-three\"."
+          "title": "A Digit String, Not a Number",
+          "body": "Phone numbers and plates are read one digit at a time, left to right, and are often grouped in twos or threes: \"one, two, three\", not \"one hundred twenty-three\".",
+          "example": "Like dictating a phone number to a friend: ٠٥٠ is \"zero, five, zero\", never \"fifty\".",
+          "labels": {
+            "digits": "Digit by digit",
+            "group": "Group"
+          }
         },
         "grid": {
           "title": "Zero to nine again"

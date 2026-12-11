@@ -46,5 +46,8 @@
     },
     "reviewNote": "Everything you answered here is now in your review queue. First review tomorrow; the gaps grow as you get it right.",
     "reviewAction": "Today page"
+  },
+  "explainer": {
+    "eyebrow": "Key idea"
   }
 }

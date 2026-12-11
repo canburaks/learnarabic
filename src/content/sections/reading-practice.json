@@ -288,8 +288,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "reading-practice/two-meanings-musafir"
+          }
         },
         {
           "id": "habit",
@@ -375,8 +377,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "reading-practice/merged-letters"
+          }
         },
         {
           "id": "merge",
@@ -492,8 +496,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "reading-practice/two-meanings-safar"
+          }
         },
         {
           "id": "ff1",
@@ -544,8 +550,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "reading-practice/sign-board"
+          }
         },
         {
           "id": "wl1",
@@ -1041,8 +1049,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "reading-practice/vowels-fade"
+          }
         },
         {
           "id": "fade",

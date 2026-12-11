@@ -7,11 +7,16 @@
       "recap": "Hamza is a short stop in the throat; its seat changes with the vowel. At the start of a word it is always on alif: أ with a/u, إ with i. Trap: in everyday writing hamza is often left out (انسان); use context. Memory hook: hamza is a small ء, and alif lends it a seat.",
       "blocks": {
         "intro": {
-          "title": "One sound, several seats",
-          "body": "Hamza (ء) is the glottal stop: the throat closing and opening briefly, like the catch in the middle of \"uh-oh\". English has it but never writes it; Arabic treats it as a full consonant. In writing it is a small ء; it can stand alone or \"sit\" on a letter.\n\nIn this lesson we look at hamza on its own and on alif (أ and إ). Hamza on wāw and yā' comes in the next lesson. The sound is the same; only the seat changes."
+          "title": "One Sound, Several Seats",
+          "body": "Hamza (ء) is the glottal stop, the catch in the middle of \"uh-oh\". The sound never changes; only its seat does. At the start of a word the seat is [[alif]]: أ or إ.",
+          "example": "Like a name tag that can be pinned to a jacket, a bag or a shirt: the name stays the same, only the place it hangs changes.",
+          "labels": {
+            "sound": "Sound",
+            "seats": "Seats"
+          }
         },
         "tip-rule": {
-          "body": "A rough rule: at the start of a word hamza always sits on alif: أ with a or u, إ with i. In the middle and at the end the seat can change; we see that in the next lesson."
+          "body": "With a or u it is written أ, with i it is إ. In the middle and at the end the seat can change; we see that in the next lesson."
         },
         "quiz-recognize": {
           "title": "Your turn"
@@ -46,11 +51,13 @@
       "recap": "In the middle and at the end the strongest vowel picks the seat: i (yā') > u (wāw) > a (alif). Trap: ؤ does not join to the left, but ئ joins on both sides like yā'. Memory hook: the seat changes the spelling, never the sound.",
       "blocks": {
         "intro": {
-          "title": "Wāw and yā' are seats too",
-          "body": "Depending on the surrounding vowels, hamza can also sit on wāw or yā': سؤال (suʾāl, question), شاطئ (shāṭiʾ, shore). The sound is still the same hamza; only the seat has changed.\n\nHamza on wāw (ؤ) does not join to the left; hamza on yā' (ئ) joins on both sides like a yā'."
-        },
-        "tip-rule": {
-          "body": "A rough rule: the strongest of the neighbouring vowels picks the seat. The order is i (yā') > u (wāw) > a (alif). This is a simplified summary; the details come later."
+          "title": "The Strongest Vowel Picks the Seat",
+          "body": "Hamza sits on the seat of the strongest neighbouring vowel: i (yā') first, then u (wāw), then a (alif). This is a simplified rule; details come later.",
+          "example": "Like the word for \"question\" on an exam sheet, سُؤَال: u outranks a, so hamza sits on wāw.",
+          "labels": {
+            "strongest": "Strongest",
+            "weakest": "Weakest"
+          }
         },
         "quiz-recognize": {
           "title": "Your turn"
@@ -86,8 +93,13 @@
       "recap": "ة is a feminine ending at the end of a word: a hā' body with tā' dots. Trap: a dotless ه is something else (a pronoun or a letter). Memory hook: two dots mean ة, none mean ه.",
       "blocks": {
         "intro": {
-          "title": "The tied tā'",
-          "body": "Feminine words in Arabic mostly end in ة. It is called tā' marbūṭa, \"tied tā'\": the two dots of tā' appear tied onto the body of hā'. It sits at the end of a word and joins only to the letter on its right.\n\nAs a sound, when the word stands alone it reads -a (مدينة → madīna); when another word follows, a -t sound appears (madīnat ...)."
+          "title": "One ة, Two Sounds",
+          "body": "Tā' marbūṭa (ة), the \"tied tā'\", ends most feminine words. Alone it reads -a (madīna); when another word follows, a -t appears (madīnat ...).",
+          "example": "Like \"madīna\" on a sign by itself, but \"madīnat\" before a name on a longer sign: the same ة, a different ending.",
+          "labels": {
+            "pause": "Alone",
+            "joined": "Word follows"
+          }
         },
         "anatomy": {
           "title": "The final ة",
@@ -128,8 +140,15 @@
       "recap": "ى is written like a dotless yā' at the end of a word but is read ā. Trap: a final ي has two dots and is read ī. Memory hook: dots mean ī, no dots mean ā.",
       "blocks": {
         "intro": {
-          "title": "A yā' that acts as alif",
-          "body": "Alif maqṣūra (ى) appears at the end of a word and gives a long ā. It looks like a yā' without dots: a tail curling left. \"Maqṣūra\" means shortened, i.e. a yā'-shaped stand-in for alif.\n\nIt joins to the letter on its right but not to the left. When you see it at the end of a word, read ā."
+          "title": "Dots Decide: ī or ā",
+          "body": "A final ي has two dots and reads ī. A final ى has none and reads long ā; it is a yā'-shaped stand-in for alif. At a word end, check the dots.",
+          "example": "Like two keys that differ by one notch: عربي (Arab) ends in ī, while على (on) loses its dots and ends in ā.",
+          "labels": {
+            "dots": "Two dots",
+            "no-dots": "No dots",
+            "sound-i": "ī",
+            "sound-a": "ā"
+          }
         },
         "anatomy": {
           "title": "The final ى",
@@ -167,8 +186,13 @@
       "recap": "Lām + alif always becomes لا; آ is hamza fused with a long ā. Trap: لا looks like one letter but is two (ل + ا). Memory hook: when lām sees alif, it wraps around it diagonally.",
       "blocks": {
         "intro": {
-          "title": "Two special cases",
-          "body": "Look at سلام (salām) and كلام (kalām): when ل meets ا they are not written separately; they merge into the crossed shape لا. This is compulsory: lām + alif always looks like لا. It reads \"lā\" (no).\n\nMadda (آ) is the wavy mark over alif: hamza and long ā fused. At the start of a word it reads a long ā: ākhir (last), ālat (machine)."
+          "title": "Lām and Alif Always Fuse",
+          "body": "When ل meets ا they are never written side by side. They merge into the crossed shape لا, read lā (no), as in سلام (salām).",
+          "example": "Like the لا on a sign or a form: one crossed shape, read lā, meaning no.",
+          "labels": {
+            "apart": "Never",
+            "fused": "Always"
+          }
         },
         "joining": {
           "title": "How لا is built",

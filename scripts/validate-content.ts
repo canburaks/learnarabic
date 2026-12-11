@@ -53,6 +53,8 @@ import { findLetterPositions, presentationChar } from "@/lib/arabic/shaping";
 import { getAllLetterStrokes } from "@/lib/content/strokes";
 import { getAvailablePositions } from "@/lib/content/letters";
 import { stripDiacritics } from "@/lib/arabic/unicode";
+import { getDiagram } from "@/features/explainers/diagram-registry";
+import homeExplainers from "@/content/home/explainers.json";
 
 const STRICT = process.argv.includes("--strict");
 const LOCALES_DIR = path.resolve("public/locales");
@@ -514,6 +516,28 @@ for (const f of getAllFalseFriendsUnfiltered()) {
 }
 
 /* ── 5. Curriculum ── */
+/** Explainer cards (lesson blocks and the home deck): text, diagram, labels and card-content length limits. */
+const EXPLAINER_LIMITS = { title: 6, body: 40, example: 32 } as const;
+const countWords = (text: string) =>
+  text
+    .replace(/\*\*|\[\[|\]\]|\*/g, "")
+    .split(/\s+/)
+    .filter(Boolean).length;
+const checkExplainer = (where: string, ns: string, base: string, diagramId: string, locales: readonly Locale[]) => {
+  requireKey(ns, `${base}.title`, where, false, locales);
+  requireKey(ns, `${base}.body`, where, false, locales);
+  const diagram = getDiagram(diagramId);
+  if (!diagram) err(`${where}: unknown explainer diagram "${diagramId}" (src/features/explainers/diagram-registry.ts)`);
+  diagram?.labels.forEach((k) => requireKey(ns, `${base}.labels.${k}`, `${where} diagram label`, false, locales));
+  for (const lng of locales) {
+    const flat = flatten(loadNs(lng, ns) ?? {});
+    for (const [field, max] of Object.entries(EXPLAINER_LIMITS)) {
+      const value = flat[`${base}.${field}`];
+      if (typeof value === "string" && countWords(value) > max)
+        warn(`${where} [${lng}]: explainer ${field} has ${countWords(value)} words (max ${max}); cut words`);
+    }
+  }
+};
 const checkIds = (where: string, kind: string, ids: string[] | undefined, exists: (id: string) => boolean) => {
   if (!ids || ids.length === 0) return err(`${where}: ${kind} list is empty`);
   ids.forEach((id) => !exists(id) && err(`${where}: unknown ${kind} "${id}"`));
@@ -574,6 +598,9 @@ const checkBlock = (where: string, block: LessonBlock, ns: string, lessonId: str
     case BlockType.PhraseList:
       checkIds(where, "phrase", ids("phraseIds"), (id) => Boolean(getPhrase(id)));
       phraseAudience(ids("phraseIds"));
+      break;
+    case BlockType.Explainer:
+      checkExplainer(where, ns, `lessons.${lessonId}.blocks.${block.id}`, block.params.diagram, locales);
       break;
     case BlockType.Activity: {
       const spec = block.params as unknown as { activity: string; params: Record<string, unknown> };
@@ -702,6 +729,14 @@ for (const section of getAllSectionsUnfiltered()) {
     lesson.blocks.forEach((b) => checkBlock(`${where}#${b.id}`, b, ns, lesson.id, b.audiences ?? lessonLocales));
   }
 }
+
+/* ── 6. Home explainer deck ── */
+uniq(
+  "home/explainers cards",
+  homeExplainers.cards.map((c) => c.id),
+);
+for (const card of homeExplainers.cards)
+  checkExplainer(`home/explainers#${card.id}`, Namespace.Home, `explainers.cards.${card.id}`, card.diagram, LOCALES);
 
 /* ── Report ── */
 if (warnings.length) {

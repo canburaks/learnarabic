@@ -46,5 +46,8 @@
     },
     "reviewNote": "Bu derste cevapladığın her şey tekrar listene girdi. İlk tekrar yarın; doğru bildikçe aralar uzar.",
     "reviewAction": "Bugün sayfası"
+  },
+  "explainer": {
+    "eyebrow": "Ana fikir"
   }
 }

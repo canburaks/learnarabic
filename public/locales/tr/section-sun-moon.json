@@ -7,8 +7,13 @@
       "recap": "ال = \"el-\": kelimeyi belirli yapar ve bitişik yazılır.\nTuzak: yazılışı hep aynıdır, okunuşu değişebilir.\nAklında tut: es-selâmü aleyküm'de lâm okunmaz.",
       "blocks": {
         "intro": {
-          "title": "ال = \"el-\"",
-          "body": "Arapçada \"bir\" diye bir sözcük yoktur: belirsiz isim sade yazılır (كِتَاب = bir kitap). \"Belirli\" yapmak için isme ال (el-) eklenir: الْكِتَاب = o kitap, kitap.\n\nال her zaman kelimeye bitişik yazılır ve harekeli metinde alif'e fetha konur: اَلْكِتَاب. Yani \"al-kitâb\" ya da Türkçe okunuşla \"el-kitâb\"."
+          "title": "Belirli Artikel: ال",
+          "body": "Arapçada \"bir\" yoktur: belirsiz isim sade yazılır. Belirli yapmak için başına ال (el-) eklenir ve her zaman bitişik yazılır.",
+          "example": "Tıpkı bir kitabevi tabelasında olduğu gibi: الكتاب tek parça yazılır, ال ile kitap arasında boşluk bırakılmaz.",
+          "labels": {
+            "bare": "bir kitap",
+            "definite": "o kitap"
+          }
         },
         "anatomy": {
           "title": "ال'yi gör",
@@ -39,8 +44,12 @@
       "recap": "Güneş harfinde lâm okunmaz, harf şeddeli gibi ikilenir.\nTuzak: yazıda şedde görünmeyebilir, harfe bakmayı unutma.\nAklında tut: eş-şems, es-sûk, en-nûr.",
       "blocks": {
         "intro": {
-          "title": "Lâm gider, harf ikilenir",
-          "body": "ال'den sonra gelen harf \"güneş harfi\" ise lâm okunmaz ve o harf şeddeli gibi iki kez okunur. الشَّمْس yazılır ama \"eş-şems\" okunur (\"el-şems\" değil).\n\nGüneş harfleri: ت ث د ذ ر ز س ش ص ض ط ظ ل ن. Dilin ucuyla ya da dişlerle çıkan harflerdir, lâm ile aynı yerde üretildikleri için kaynaşırlar."
+          "title": "Lâm Gider, Harf İkilenir",
+          "body": "Güneş harfinden önce ال'nin lâm'ı okunmaz ve o harf şeddeli gibi ikilenir. الشَّمْس yazılır ama \"eş-şems\" okunur.",
+          "example": "Tıpkı menüde yazan الشاي gibi: sayfada lâm var, ama garson \"eş-şây\" der.",
+          "labels": {
+            "silent": "okunmaz"
+          }
         },
         "compare1": {
           "title": "Güneş harfleri (1)"
@@ -49,7 +58,7 @@
           "title": "Güneş harfleri (2)"
         },
         "mnemonic": {
-          "body": "Geleneksel ezber cümlesi (14 güneş harfi sırayla): طب ثم صل رحما تفز ضف ذا نعم دع سوء ظن زر شريفا للكرم. Her kelimenin ilk harfi bir güneş harfidir."
+          "body": "14 güneş harfi: ت ث د ذ ر ز س ش ص ض ط ظ ل ن. Geleneksel ezber cümlesi (14 güneş harfi sırayla): طب ثم صل رحما تفز ضف ذا نعم دع سوء ظن زر شريفا للكرم. Her kelimenin ilk harfi bir güneş harfidir."
         },
         "words": {
           "title": "Güneş kelimeleri"
@@ -75,8 +84,12 @@
       "recap": "Ay harfinde lâm normal okunur ve cezm alır.\nTuzak: elif ve hemzeli elif de ay harfidir.\nAklında tut: el-kamer, el-kitâb, el-matâr.",
       "blocks": {
         "intro": {
-          "title": "Lâm okunur",
-          "body": "Ay harfleri ال'den sonra gelince lâm normal okunur: القَمَر = el-kamer (kamer = ay). Bu harfler: ا ب ج ح خ ع غ ف ق ك م ه و ي.\n\nHarekeli yazıda fark görünür: ay harflerinde lâm'ın üstüne sükûn gelir (اَلْقَمَر), güneş harflerinde sükûn yoktur ve harfin üstünde şedde bulunur (اَلشَّمْس)."
+          "title": "Lâm Okunur",
+          "body": "Ay harfinden önce lâm normal okunur ve harekeli yazıda sükûn alır: اَلْقَمَر. Güneş harfinde lâm'da sükûn yoktur, sonraki harf şeddelidir.",
+          "example": "Tıpkı otel tabelasındaki القمر gibi: lâm açıkça söylenir (el-kamer) ve ق tek kalır.",
+          "labels": {
+            "heard": "okunur"
+          }
         },
         "compare1": {
           "title": "Ay harfleri: ج ح خ"
@@ -85,7 +98,7 @@
           "title": "Ay harfleri: ع غ ف ق"
         },
         "mnemonic": {
-          "body": "Ay harfleri için ezber cümlesi: ابغ حجك وخف عقيمه. Cümledeki 14 harf, ay harflerinin tamamıdır."
+          "body": "14 ay harfi: ا ب ج ح خ ع غ ف ق ك م ه و ي. Ay harfleri için ezber cümlesi: ابغ حجك وخف عقيمه. Cümledeki 14 harf, ay harflerinin tamamıdır."
         },
         "words": {
           "title": "Ay kelimeleri"
@@ -111,8 +124,14 @@
       "recap": "Karar sorusu: ال'den sonra hangi harf var?\nTuzak: hızlı okurken lâm'ı hep okuma eğilimi.\nAklında tut: eş-şây'da lâm yok, el-ayn'da var.",
       "blocks": {
         "intro": {
-          "title": "Karar ver: yutulur mu, okunur mu?",
-          "body": "Sıralama oyununda ال'den sonraki harfe bakar, kelimeyi \"güneş\" ya da \"ay\" tarafına koyarsın. Yeni bir kelime görünce kendine sor: ال'den sonra hangi harf var?\n\nEzber gerekmez: 14 + 14 harfi birkaç kez gördükten sonra elin kendiliğinden doğrusunu bulur."
+          "title": "Önce Sonraki Harfe Bak",
+          "body": "ال'den sonra gelen harfe bak: güneş harfiyse lâm yutulur, ay harfiyse okunur. Ezber gerekmez; birkaç tekrardan sonra elin doğru tarafı kendiliğinden seçer.",
+          "example": "Tıpkı menüdeki الشاي (eş-şây) ile tabeladaki العين (el-ayn) gibi: ilkinde lâm yutulur, ikincisinde okunur.",
+          "labels": {
+            "question": "sonraki harf",
+            "sun": "güneş",
+            "moon": "ay"
+          }
         },
         "sort1": {
           "title": "Sıralama 1"

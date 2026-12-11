@@ -15,6 +15,7 @@ import { DiacriticSpotlightBlock } from "@/features/lesson-blocks/blocks/diacrit
 import { NumberGridBlock } from "@/features/lesson-blocks/blocks/number-grid-block";
 import { PhraseListBlock } from "@/features/lesson-blocks/blocks/phrase-list-block";
 import { WordListBlock } from "@/features/lesson-blocks/blocks/word-list-block";
+import { ExplainerBlock } from "@/features/lesson-blocks/blocks/explainer-block";
 
 export const blockRegistry: BlockRegistry = {
   [BlockType.Intro]: IntroBlock,
@@ -29,4 +30,5 @@ export const blockRegistry: BlockRegistry = {
   [BlockType.NumberGrid]: NumberGridBlock,
   [BlockType.PhraseList]: PhraseListBlock,
   [BlockType.WordList]: WordListBlock,
+  [BlockType.Explainer]: ExplainerBlock,
 };

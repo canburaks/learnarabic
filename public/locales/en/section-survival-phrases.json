@@ -7,8 +7,14 @@
       "recap": "Writing and signs are MSA, the spoken target is Gulf.\nTrap: ك → ch and ج → y are optional and conditioned, not rules (g for ق is the normal one).\nHook: أبا (I want), وين (where), شو (what), الحين (now), وايد (very).",
       "blocks": {
         "intro": {
-          "title": "What you see is not what you hear",
-          "body": "Across the Arab world, signs, menus and official writing are in Modern Standard Arabic (MSA), while everyday speech is in the local dialect. This lesson uses Gulf Arabic as the example and shows both side by side: the phrase you read, next to the way you will hear it.\n\nThis is not a test, just ear-familiarity. Recognise first, use later if you like."
+          "title": "Written Is Not Spoken",
+          "body": "Signs, menus and official text use Modern Standard Arabic (MSA); everyday speech is local dialect. Gulf Arabic is the spoken example here. Recognise first.",
+          "example": "Like a café menu that prints قَهْوَة while the waiter says gahwa: one word, written in MSA and spoken in Gulf Arabic.",
+          "labels": {
+            "written": "Written · MSA",
+            "spoken": "Spoken · Gulf",
+            "said": "gahwa"
+          }
         },
         "target": {
           "body": "Writing: MSA. Spoken target: Gulf. In this section every Gulf phrase carries a register badge (\"Gulf\") and its MSA counterpart beside it. Mixing the two is fine, but learning them together connects the Arabic on signs with the Arabic in speech."
@@ -48,11 +54,16 @@
       "recap": "First the greeting, then small talk, then business.\nTrap: do not mix MSA and Gulf forms (kayf ḥāluk / shlōnak).\nHook: \"as-salāmu alaykum\" and \"wa alaykum as-salām\".",
       "blocks": {
         "intro": {
-          "title": "A greeting opens every door",
-          "body": "You can start this section without knowing the script: every phrase comes with a transliteration. Learn to speak first and read later if you like.\n\nIn Arab culture conversation starts with a greeting: first salaam, then small talk, then business. Even a simple \"hello\" changes the mood.\n\nHere you see both Modern Standard Arabic (Fusha) and Gulf dialect. The badge on each phrase tells you which register it belongs to."
+          "title": "Call and Reply",
+          "body": "A greeting comes as a pair: one person calls, the other gives a fixed reply. السلام عليكم is answered with وعليكم السلام, in Standard and Gulf Arabic alike.",
+          "example": "Like walking into a shop: first the salaam, then small talk, and only then business.",
+          "labels": {
+            "call": "greeting",
+            "reply": "reply"
+          }
         },
         "registers": {
-          "body": "Writing and signs are MSA (news, official text); the spoken examples in this course are Gulf Arabic (Khaleeji). Gulf phrases appear beside their MSA counterpart, and phrases marked \"both\" work in both. Arabic speakers everywhere appreciate the effort: a few words add respect and warmth."
+          "body": "You can start this section without knowing the script: every phrase comes with a transliteration.\n\nWriting and signs are MSA (news, official text); the spoken examples in this course are Gulf Arabic (Khaleeji). Gulf phrases appear beside their MSA counterpart, and phrases marked \"both\" work in both. Arabic speakers everywhere appreciate the effort: a few words add respect and warmth."
         },
         "hello": {
           "title": "Hello and welcome"

@@ -188,6 +188,16 @@ Ownership for this phase (Phase 1 table still applies otherwise):
 - [ ] Narration: describe loops entered from a join (medial/final ف ق ع) and teeth "up and back down"
 - [ ] Qalam / broad-nib mode (angle-driven thick-thin) — only after a teacher review
 
+## Phase 8 — Explainer cards (card-content method; DESIGN.md §6.3)
+
+One idea per card: diagram panel, title, body, "Like …" example. Lesson blocks and a home deck.
+
+- [x] Contract: `explainer` block, `features/explainers` (card, markup, diagram registry per area), `.dg-*` tokens, `SvgArabicText`, validator, `/dev/explainers` gallery
+- [x] Home: six-card deck "The script in six ideas"; diagrams on "How it works"
+- [x] Lesson cards (41), mostly converted intros: script-basics, numbers, letter-families, special-forms, vowels, sun-moon, reading-practice, survival-phrases
+- [ ] Native-speaker review of the card copy and the articulation diagrams (places of articulation are schematic)
+- [ ] Optional: export the home deck as social PNG cards (card-content renderer) once the copy is reviewed
+
 ## Phase 7 — Location-neutral content
 
 The course was framed around relocating to Abu Dhabi. All copy is now location-neutral; Gulf

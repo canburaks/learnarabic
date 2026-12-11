@@ -6,8 +6,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "vowels/mark-positions"
+          }
         },
         {
           "id": "sp-fatha",
@@ -149,8 +151,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "vowels/long-vowel-bars"
+          }
         },
         {
           "id": "anatomy",
@@ -344,8 +348,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "vowels/shadda-timing"
+          }
         },
         {
           "id": "sp-sukun",
@@ -486,8 +492,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "vowels/tanwin-endings"
+          }
         },
         {
           "id": "sp-tf",
@@ -613,8 +621,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "vowels/syllable-blocks"
+          }
         },
         {
           "id": "recipe",

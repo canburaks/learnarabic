@@ -338,6 +338,12 @@ export const BlockType = {
   PhraseList: "phrase-list",
   /** Vocabulary cards. */
   WordList: "word-list",
+  /**
+   * Explainer card: one idea with a diagram panel, title, optional italic kicker,
+   * body and a concrete "Like …" example. Text: blocks.<id>.title | kicker | body |
+   * example | labels.<key> (diagram labels). Diagrams: src/features/explainers.
+   */
+  Explainer: "explainer",
   /** An interactive exercise (see ActivityType). */
   Activity: "activity",
 } as const;
@@ -443,6 +449,8 @@ export interface BlockParamsMap {
   [BlockType.NumberGrid]: { numberIds: string[] };
   [BlockType.PhraseList]: { phraseIds: string[] };
   [BlockType.WordList]: { wordIds: string[] };
+  /** `diagram` = "<area>/<name>" in src/features/explainers/diagram-registry.ts. */
+  [BlockType.Explainer]: { diagram: string };
   [BlockType.Activity]: ActivitySpec;
 }
 

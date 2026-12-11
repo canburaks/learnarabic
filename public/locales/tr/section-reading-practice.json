@@ -79,8 +79,15 @@
       "recap": "Yazılışı tanımak yetmez: anlam kaymış olabilir.\nTuzak: مسافر \"yolcu\", مكتب \"ofis\", شراب \"içecek\", جسد \"beden\".\nAklında tut: emin değilsen Arapça anlamını bir sözlükten kontrol et.",
       "blocks": {
         "intro": {
-          "title": "Tanıdık yüz, farklı kişi",
-          "body": "Önceki derste Türkçeye geçen Arapça sözcükleri tanıdın. Ama bu sözcüklerin dörtte biri kadarı Türkçede anlam değiştirmiş. Aynı yazılış, başka anlam: buna \"yanıltıcı arkadaş\" (false friend) denir.\n\nBir Arapça konuşana \"misafir\" dersen \"yolcu\" demiş olursun. Ofisi \"mektep\" sanarsan yanlış kapıya girersin. Bu derste en sık karıştırılan sözcüklere bakıyoruz."
+          "title": "Tanıdık Yüz, Farklı Kişi",
+          "body": "Aynı yazılış, başka anlam: Türkçeye geçen bazı Arapça sözcükler kaymıştır. Arapçada مُسَافِر \"yolcu\" demektir; Türkçedeki \"misafir\" ise konuktur.",
+          "example": "Tıpkı bir Arapça konuşana \"misafir\" deyip aslında \"yolcu\" demiş olmak gibi: kelime tanıdık, anlam başka.",
+          "labels": {
+            "from-a": "Arapça",
+            "meaning-a": "yolcu",
+            "from-b": "Türkçe",
+            "meaning-b": "konuk"
+          }
         },
         "habit": {
           "body": "Alışkanlık: Türkçedeki anlamı hemen Arapçaya taşıma. Önce yazılışı tanı, sonra \"bu Arapçada gerçekten bunu mu diyor?\" diye sor. Sözlükle kontrol etmek tuzağı kapatır."
@@ -106,8 +113,13 @@
       "recap": "Tabelalar kısa, harekesiz ve çoğu zaman iki dillidir.\nTuzak: دفع kapıda \"it\", kasada \"ödeme\" demektir.\nAklında tut: önce iskeleti, sonra bağlamı oku.",
       "blocks": {
         "intro": {
-          "title": "Tabela okumak",
-          "body": "Pek çok Arap şehrinde tabelalar iki dillidir: Arapça ve İngilizce. Arapça kısım harekesizdir ve kısa tutulur. Şimdiye kadar öğrendiklerinle bu kelimeleri okuyabilirsin.\n\nBir tabela okurken: harfleri tanı, ünlüleri bağlamdan tahmin et, sonra İngilizce karşılığıyla doğrula. Yanılırsan sorun yok: bu bir antrenman."
+          "title": "Oku, Sonra Doğrula",
+          "body": "Tabelalar çoğu zaman iki dillidir: üstte harekesiz Arapça, altta İngilizce satır. Harfleri tanı, ünlüleri bağlamdan tahmin et, sonra İngilizce satırla doğrula.",
+          "example": "Tıpkı otoyol çıkışındaki مخرج tabelası gibi: önce Arapçayı çözersin, alttaki \"Exit\" satırı doğru okuyup okumadığını söyler.",
+          "labels": {
+            "english": "EXIT",
+            "answer-key": "cevap anahtarı"
+          }
         },
         "wl1": {
           "title": "Yol ve bina tabelaları"
@@ -233,8 +245,13 @@
       "recap": "Tabelada harekeler yazılmaz; harfler ve bağlam yeter.\nTuzak: aynı iskelet farklı okunabilir; İngilizce satır doğrulama kaynağındır.\nAklında tut: önce harfleri, sonra bağlamı, en son İngilizce satırı kullan.",
       "blocks": {
         "intro": {
-          "title": "Harekeleri bırakma zamanı",
-          "body": "Şimdiye kadar çoğu sözcüğü harekeli gördün. Gerçek tabelalarda ve menülerde harekeler yazılmaz. Burada kelimeleri tabelada göründüğü gibi, harekesiz okuyacaksın.\n\nİlk turlarda yardım görürsün; sonraki turlarda yardım azalır. Cevabı kontrol etmenin yolu da tabelaların kendisinde: çoğu iki dilli, Arapçanın yanında İngilizce satır var."
+          "title": "Harekeler Silinir, Harfler Kalır",
+          "body": "Derslerde harekeleri görürsün; gerçek tabela ve menülerde yazılmazlar. Harf iskeletini okur, ünlüleri bağlama ve İngilizce satıra bırakırsın.",
+          "example": "Tıpkı havalimanı tabelasındaki harekesiz مطار gibi: iskeleti okursun, ünlüleri bağlam tamamlar.",
+          "labels": {
+            "learned": "harekeli",
+            "on-signs": "tabelada"
+          }
         },
         "fade": {
           "body": "Üç adım: önce harfleri ve bitişme biçimlerini tanı (iskelet), sonra bağlama bak (havalimanında mısın, kapıda mı?), son olarak İngilizce satırla kontrol et. Yanıldıysan sorun değil; asıl öğrenme orada olur."

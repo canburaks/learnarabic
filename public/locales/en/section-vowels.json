@@ -7,8 +7,12 @@
       "recap": "Fatḥa, kasra and ḍamma are read AFTER the letter; next to thick letters (ص ض ط ظ ق) the \"a\" turns darker.\nTrap: in unvowelled text one skeleton can be several words, so check the context.\nHook: read the consonant skeleton first, then look for a word you know.",
       "blocks": {
         "intro": {
-          "title": "You already know these three marks",
-          "body": "In Script Basics you met the three short vowels: fatḥa (a), kasra (i) and ḍamma (u). In Arabic they are called harakāt, the vowel marks. This lesson helps you use them better: how the sound shifts next to thick letters, how to break a word into syllables, and what to do when vowels are not written.\n\nQuick reminder: the vowel mark is read AFTER the letter. بَ = b + a = \"ba\"."
+          "title": "Three Marks, Three Vowels",
+          "body": "The short vowels are tiny marks: fatḥa above (a), kasra below (i), ḍamma a small curl above (u). The sound comes after the letter: بَ = ba.",
+          "example": "Like the tiny pronunciation marks in a dictionary entry: easy to overlook, but they tell you how to say the word.",
+          "labels": {
+            "marks": "Marks"
+          }
         },
         "sp-fatha": {
           "title": "Fatḥa: thin and thick letters"
@@ -49,8 +53,13 @@
       "recap": "Fatḥa + alif = ā, ḍamma + waw = ū, kasra + ya = ī.\nTrap: waw and ya that carry their own vowel are consonants (walad, yawm).\nHook: kitāb = ki-TĀB; a long vowel doubles the length of the syllable and does not glide.",
       "blocks": {
         "intro": {
-          "title": "كِتَاب: what is the alif doing?",
-          "body": "In كِتَاب (kitāb) there is an alif after ت and it gives the sound ā. Alif (ا), waw (و) and ya (ي) lengthen a short vowel when they sit beside its mark.\n\nRule: fatḥa + alif = ā, ḍamma + waw = ū, kasra + ya = ī. Say ā like the a of \"father\", ī like the ee of \"see\" and ū like the oo of \"moon\", each held for two beats."
+          "title": "Long Means Twice as Long",
+          "body": "A long vowel is a short vowel plus ا, و or ي: fatḥa + alif = ā. Hold it for two beats, steady, without gliding into another sound.",
+          "example": "Like holding a key down twice as long: in كِتَاب (kitāb) the ā lasts two beats and the i only one.",
+          "labels": {
+            "short": "Short",
+            "long": "Long"
+          }
         },
         "anatomy": {
           "title": "See the words first"
@@ -101,8 +110,13 @@
       "recap": "Sukūn (ْ) means \"no vowel\", shadda (ّ) means \"letter twice\".\nTrap: shadda counts the letter twice, but it is written only once.\nHook: hold the doubled consonant, like the k-k of \"book-keeper\".",
       "blocks": {
         "intro": {
-          "title": "No vowel, or twice",
-          "body": "First look at two words: قَلْب (qalb, heart) and مُعَلِّم (mu-ʿal-lim, teacher). The first has a small circle over ل, the second a tiny \"w\" shape.\n\nSukūn (ْ) is a small circle: \"no vowel after this letter\". That lets two consonants sit together: قَلْب = qalb.\n\nShadda (ّ) is a small w above a letter: the letter is pronounced twice. First the silent half, then the half with the vowel: مُعَلِّم = mu-ʿal-lim."
+          "title": "Shadda Holds the Letter",
+          "body": "Shadda doubles a letter: close on it, hold, then release into the vowel, as in مُعَلِّم (mu-ʿal-lim). Sukūn is the opposite: no vowel at all.",
+          "example": "Like saying \"hot tea\" without a gap: the first t is held, then released into the second.",
+          "labels": {
+            "single": "Single",
+            "doubled": "Doubled"
+          }
         },
         "sp-sukun": {
           "title": "Sukūn"
@@ -141,8 +155,12 @@
       "recap": "Tanwīn is a doubled mark at the end of a word: -an, -in, -un.\nTrap: tanwīn gives an n sound but no letter n is written.\nHook: shukran, ahlan, afwan: all end in -an.",
       "blocks": {
         "intro": {
-          "title": "A double mark, a final n",
-          "body": "The word you will hear most is shukran (شُكْرًا, thank you): it ends in a double mark and an alif. That double mark is called tanwīn.\n\nTanwīn doubles the vowel mark on the last letter: ً (-an), ٍ (-in), ٌ (-un). You read it as a short vowel + n. It usually means indefiniteness: \"a house\", \"a book\".\n\nThe fatḥa tanwīn is mostly written with an alif (ـًا) and makes adverbs: شُكْرًا (shukran), أَهْلًا (ahlan, welcome)."
+          "title": "A Double Mark, a Final n",
+          "body": "Tanwīn is a doubled vowel mark at the end of a word, read as the vowel plus n: -an, -in, -un. The best-known example is شُكْرًا (shukran), thank you.",
+          "example": "Like the first word on a thank-you note, شُكْرًا: the double mark at its end is the n of shukran.",
+          "labels": {
+            "doubled": "Doubled mark"
+          }
         },
         "sp-tf": {
           "title": "Fatḥa tanwīn"
@@ -177,8 +195,12 @@
       "recap": "Reading recipe: recognise the letter, check its mark, close the syllable, join.\nTrap: reading right to left, the vowel mark comes after its letter.\nHook: if you stall, step back one letter; the joining shape is a clue.",
       "blocks": {
         "intro": {
-          "title": "All the marks together",
-          "body": "You now have every piece: letters, short and long vowels, sukūn, shadda and tanwīn. In this lesson you put them together and read fully vowelled words.\n\nRead a word syllable by syllable: مَدْرَسَة = mad-ra-sa (school). Each syllable starts with a consonant; the vowel comes after it."
+          "title": "Read in Syllable Blocks",
+          "body": "Read right to left, one syllable at a time: every syllable starts with a consonant, and its vowel comes after it. مَدْرَسَة = mad-ra-sa (school).",
+          "example": "Like sounding out the sign on a school door: three small blocks, mad, ra, sa, join into one word.",
+          "labels": {
+            "start": "Start"
+          }
         },
         "recipe": {
           "body": "Reading recipe: 1) Recognise the letters right to left. 2) Check each letter's mark. 3) Split into syllables. 4) Blend them. If you stumble, step back one letter: the joined shape is a clue."

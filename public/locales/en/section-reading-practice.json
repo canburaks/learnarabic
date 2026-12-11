@@ -43,8 +43,14 @@
       "recap": "English merged several Arabic sounds into one letter: k covers ك and ق, s covers س and ص.\nTrap: Arabic keeps these sounds apart, so the letters are not interchangeable.\nHook: coffee starts with ق, sofa with ص, sugar with س.",
       "blocks": {
         "intro": {
-          "title": "Arabic is already in your English",
-          "body": "Coffee, sugar, sofa, cotton, algebra, hummus: English borrowed hundreds of words from Arabic, usually through Italian, Spanish or French. The surprise is that English spelled several different Arabic letters the same way.\n\nIn this lesson you work backwards: from the English sound to the Arabic letter that actually sits behind it."
+          "title": "Two Letters, One K",
+          "body": "English spelled several Arabic letters the same way: ق and ك both became k. This lesson works backwards, from the English sound to the Arabic letter behind it.",
+          "example": "Like the word coffee on a café sign: nothing in its spelling shows that the Arabic source, قَهْوَة, starts with ق rather than ك.",
+          "labels": {
+            "arabic": "Arabic",
+            "english": "English",
+            "letter": "k"
+          }
         },
         "merge": {
           "body": "English cannot tell ق from ك (both became k), ص from س (both became s), ح from ه (both became h) or ط from ت (both became t). Arabic keeps each pair apart, and learning to hear the difference is the point of the next lessons."
@@ -73,8 +79,15 @@
       "recap": "A word that travelled into English often changed its meaning on the way.\nTrap: safari (a trip to see animals) is not Arabic safar (any journey).\nHook: magazine started as a storehouse, admiral as a commander.",
       "blocks": {
         "intro": {
-          "title": "Same root, new meaning",
-          "body": "English kept the sound of many Arabic words but changed the meaning. Seeing the Arabic spelling reveals the original: a safari began as a journey, a magazine as a storehouse, an admiral as a commander.\n\nIt is a small hazard, not a big one: just remember that the Arabic word keeps its older meaning."
+          "title": "Same Root, New Meaning",
+          "body": "English kept the sound of some Arabic words but changed the meaning. سَفَر means any journey; English safari narrowed it to a wildlife trip.",
+          "example": "Like a safari brochure next to an airport board: the English word promises animals, but سفر on the board just means travel.",
+          "labels": {
+            "from-a": "Arabic",
+            "meaning-a": "journey",
+            "from-b": "English",
+            "meaning-b": "wildlife trip"
+          }
         },
         "ff1": {
           "title": "What does the Arabic word mean?"
@@ -94,8 +107,13 @@
       "recap": "Signs are short, unvowelled and usually bilingual.\nTrap: دفع means \"push\" on a door, \"payment\" at a till.\nHook: read the skeleton first, then the context.",
       "blocks": {
         "intro": {
-          "title": "Reading signs",
-          "body": "Signs in many Arab cities are bilingual, Arabic and English. The Arabic is unvowelled and short. With what you have learned so far you can read these words.\n\nWhen reading a sign: recognise the letters, guess the vowels from context, then check against the English line. Getting it wrong is fine: it is training."
+          "title": "Read, Then Check",
+          "body": "Signs are often bilingual, with unvowelled Arabic above an English line. Recognise the letters, guess the vowels from context, then check against the English line.",
+          "example": "Like an exit sign reading مخرج over \"Exit\": you decode the Arabic first, and the English line tells you whether you were right.",
+          "labels": {
+            "english": "EXIT",
+            "answer-key": "answer key"
+          }
         },
         "wl1": {
           "title": "Road and building signs"
@@ -221,8 +239,13 @@
       "recap": "Signs carry no vowel marks; letters and context are enough.\nTrap: one skeleton can be read in several ways; the English line is your check.\nHook: letters first, then context, then the English line.",
       "blocks": {
         "intro": {
-          "title": "Time to let go of the vowel marks",
-          "body": "So far most words had vowel marks. On real signs and menus they are not written. Here you read words as they appear on a sign, without marks.\n\nIn the first rounds you get some help; later rounds give less. The check is built into the signs themselves: many are bilingual, with an English line under the Arabic."
+          "title": "Marks Fade, Letters Stay",
+          "body": "Lessons show vowel marks; real signs and menus leave them out. You read the skeleton of letters and let context and the English line fill in the vowels.",
+          "example": "Like an airport sign: you see مطار with no marks, and the context tells you it is maṭār.",
+          "labels": {
+            "learned": "with marks",
+            "on-signs": "on a sign"
+          }
         },
         "fade": {
           "body": "Three steps: recognise the letters and their joining shapes (the skeleton), look at the context (airport? door?), and finally check against the English line. A wrong guess is fine; that is where the learning happens."

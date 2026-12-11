@@ -5,9 +5,11 @@
       "id": "alif-ba-ta-tha",
       "blocks": [
         {
-          "id": "intro",
-          "type": "intro",
-          "params": {}
+          "id": "rule-card",
+          "type": "explainer",
+          "params": {
+            "diagram": "letter-families/family-ba-ta-tha"
+          }
         },
         {
           "id": "spot-alif",
@@ -166,9 +168,11 @@
       "id": "nun-ya",
       "blocks": [
         {
-          "id": "intro",
-          "type": "intro",
-          "params": {}
+          "id": "rule-card",
+          "type": "explainer",
+          "params": {
+            "diagram": "letter-families/nun-ya-tails"
+          }
         },
         {
           "id": "spot-nun",
@@ -312,9 +316,11 @@
       "id": "jim-ha-kha",
       "blocks": [
         {
-          "id": "intro",
-          "type": "intro",
-          "params": {}
+          "id": "rule-card",
+          "type": "explainer",
+          "params": {
+            "diagram": "letter-families/articulation-hha-kha"
+          }
         },
         {
           "id": "spot-jim",
@@ -511,9 +517,11 @@
       "id": "dal-dhal",
       "blocks": [
         {
-          "id": "intro",
-          "type": "intro",
-          "params": {}
+          "id": "rule-card",
+          "type": "explainer",
+          "params": {
+            "diagram": "letter-families/family-dal-dhal"
+          }
         },
         {
           "id": "spot-dal",
@@ -694,9 +702,11 @@
       "id": "ra-zay-waw",
       "blocks": [
         {
-          "id": "intro",
-          "type": "intro",
-          "params": {}
+          "id": "rule-card",
+          "type": "explainer",
+          "params": {
+            "diagram": "letter-families/no-forward-join"
+          }
         },
         {
           "id": "spot-ra",
@@ -884,9 +894,11 @@
       "id": "sin-shin",
       "blocks": [
         {
-          "id": "intro",
-          "type": "intro",
-          "params": {}
+          "id": "rule-card",
+          "type": "explainer",
+          "params": {
+            "diagram": "letter-families/family-sin-shin"
+          }
         },
         {
           "id": "spot-sin",
@@ -1037,9 +1049,11 @@
       "id": "sad-dad",
       "blocks": [
         {
-          "id": "intro",
-          "type": "intro",
-          "params": {}
+          "id": "rule-card",
+          "type": "explainer",
+          "params": {
+            "diagram": "letter-families/articulation-emphatic"
+          }
         },
         {
           "id": "spot-sad",
@@ -1239,9 +1253,11 @@
       "id": "tta-zza",
       "blocks": [
         {
-          "id": "intro",
-          "type": "intro",
-          "params": {}
+          "id": "rule-card",
+          "type": "explainer",
+          "params": {
+            "diagram": "letter-families/family-tta-zza"
+          }
         },
         {
           "id": "spot-tta",
@@ -1451,9 +1467,11 @@
       "id": "ayn-ghayn",
       "blocks": [
         {
-          "id": "intro",
-          "type": "intro",
-          "params": {}
+          "id": "rule-card",
+          "type": "explainer",
+          "params": {
+            "diagram": "letter-families/articulation-ayn-ghayn"
+          }
         },
         {
           "id": "spot-ayn",
@@ -1650,9 +1668,11 @@
       "id": "fa-qaf",
       "blocks": [
         {
-          "id": "intro",
-          "type": "intro",
-          "params": {}
+          "id": "rule-card",
+          "type": "explainer",
+          "params": {
+            "diagram": "letter-families/family-fa-qaf"
+          }
         },
         {
           "id": "spot-fa",
@@ -1832,9 +1852,11 @@
       "id": "kaf-lam",
       "blocks": [
         {
-          "id": "intro",
-          "type": "intro",
-          "params": {}
+          "id": "rule-card",
+          "type": "explainer",
+          "params": {
+            "diagram": "letter-families/articulation-kaf-qaf"
+          }
         },
         {
           "id": "spot-kaf",

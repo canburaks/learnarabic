@@ -231,6 +231,120 @@
   }
 }
 
+/*
+ * Explainer diagrams (src/features/explainers). SVG role classes on a 1000×560
+ * viewBox, mapped to theme tokens so every diagram works in light and dark.
+ * Line classes set fill:none; fill classes come after them so they win.
+ */
+@layer components {
+  .dg-ln,
+  .dg-ln-thin,
+  .dg-ln-bold {
+    fill: none;
+    stroke: var(--foreground);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .dg-ln {
+    stroke-width: 4;
+  }
+  .dg-ln-thin {
+    stroke-width: 2.5;
+  }
+  .dg-ln-bold {
+    stroke-width: 6;
+  }
+  /* Arabic inside a diagram (SvgArabicText). Declared before the fill classes so `dg-fill-*` / `dg-form-*` can tint it. */
+  .dg-ar {
+    fill: var(--foreground);
+    font-family: var(--arabic-font-family);
+    font-feature-settings: "kern", "liga", "calt";
+  }
+  .dg-dash {
+    stroke-dasharray: 10 12;
+  }
+  .dg-st-a {
+    stroke: var(--primary);
+  }
+  .dg-st-b {
+    stroke: var(--accent-coral);
+  }
+  .dg-st-c {
+    stroke: var(--gold);
+  }
+  .dg-st-muted {
+    stroke: var(--muted-foreground);
+  }
+  .dg-fill-a {
+    fill: var(--primary);
+  }
+  .dg-fill-b {
+    fill: var(--accent-coral);
+  }
+  .dg-fill-c {
+    fill: var(--gold);
+  }
+  .dg-fill-soft {
+    fill: color-mix(in oklch, var(--primary) 16%, transparent);
+  }
+  .dg-fill-paper {
+    fill: var(--card);
+  }
+  .dg-fill-ink {
+    fill: var(--foreground);
+  }
+  .dg-fill-panel {
+    fill: var(--muted);
+  }
+  .dg-hl {
+    fill: var(--gold);
+    fill-opacity: 0.75;
+  }
+  .dg-lbl {
+    fill: var(--foreground);
+    font-family: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .dg-lbl-sm {
+    font-size: 32px;
+  }
+  .dg-lbl-lg {
+    font-size: 52px;
+  }
+  .dg-lbl-plain {
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .dg-lbl-a {
+    fill: var(--primary);
+  }
+  .dg-lbl-b {
+    fill: var(--accent-coral);
+  }
+  .dg-lbl-muted {
+    fill: var(--muted-foreground);
+  }
+  .dg-lbl-on-a {
+    fill: var(--primary-foreground);
+  }
+  /* Positional-form colours: ONLY for diagrams that are about positional forms. */
+  .dg-form-isolated {
+    fill: var(--form-isolated);
+  }
+  .dg-form-initial {
+    fill: var(--form-initial);
+  }
+  .dg-form-medial {
+    fill: var(--form-medial);
+  }
+  .dg-form-final {
+    fill: var(--form-final);
+  }
+}
+
 @layer utilities {
   /* Subtle geometric "mashrabiya" background pattern for hero areas. */
   .bg-pattern-mashrabiya {

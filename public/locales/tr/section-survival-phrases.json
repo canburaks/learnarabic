@@ -7,8 +7,14 @@
       "recap": "Yazı ve tabela Fusha, konuşulan hedef Körfez.\nTuzak: ك → çh ve ج → y koşullu seçenektir, kural değil; ق için g ise olağandır.\nAklında tut: أبا (istiyorum), وين (nerede), شو (ne), الحين (şimdi), وايد (çok).",
       "blocks": {
         "intro": {
-          "title": "Gördüğün ile duyduğun ayrı",
-          "body": "Arap dünyasında tabela, menü ve resmî yazı Standart Arapçadır (Fusha, MSA); günlük konuşma ise yerel lehçededir. Bu ders örnek olarak Körfez Arapçasını kullanır ve ikisini yan yana gösterir: yazıda okuduğun kalıbın yanında konuşmada duyacağın söyleyiş.\n\nBu bir sınav değil, kulak aşinalığı. Önce tanı, sonra istersen kullan."
+          "title": "Yazılan Konuşulan Değil",
+          "body": "Tabela, menü ve resmî yazı Standart Arapçadır (Fusha, MSA); günlük konuşma yerel lehçedir. Burada konuşma örneği Körfez Arapçasıdır. Önce tanı.",
+          "example": "Tıpkı menüde قَهْوَة yazarken garsonun \"gahve\" demesi gibi: tek kelime, yazıda Fusha, konuşmada Körfez.",
+          "labels": {
+            "written": "Yazı · Fusha",
+            "spoken": "Konuşma · Körfez",
+            "said": "gahve"
+          }
         },
         "target": {
           "body": "Yazı: Fusha. Konuşma hedefi: Körfez. Bu bölümde her Körfez kalıbı kaydı (\"Gulf\" rozeti) ve yanında Fusha karşılığıyla görünür. Aynı anlama gelen iki söyleyişi karıştırmak sorun değildir; ama bir arada öğrenmek tabeladaki ve konuşmadaki Arapçayı bağlar."
@@ -48,11 +54,16 @@
       "recap": "Önce selam, sonra hal hatır, en son iş.\nTuzak: Fusha ve Körfez kalıplarını karıştırma (kayf hâluk / şlônak).\nAklında tut: \"es-selâmü aleyküm\" ve \"ve aleyküm es-selâm\".",
       "blocks": {
         "intro": {
-          "title": "Selam her kapıyı açar",
-          "body": "Bu bölümü yazıyı bilmeden de başlatabilirsin: her ifadenin okunuşu Türkçe yazımıyla gösterilir. İstersen önce konuşmayı, sonra yazıyı öğren.\n\nArap kültüründe konuşma selamla başlar. Önce selam, sonra hal hatır, en son iş. Sadece \"Merhaba\" demek bile fark yaratır.\n\nBu derste hem Standart Arapça (Fusha) hem Körfez lehçesi ifadelerini göreceksin. Her ifadenin yanındaki rozet hangi kayıtta kullanıldığını gösterir."
+          "title": "Selam ve Karşılık",
+          "body": "Selam ikili gelir: biri selam verir, diğeri sabit bir kalıpla karşılık verir; hem Fusha'da hem Körfezde. Örnek: السلام عليكم, karşılığı وعليكم السلام.",
+          "example": "Tıpkı bir dükkâna girerken olduğu gibi: önce selam, sonra hal hatır, en son iş.",
+          "labels": {
+            "call": "selam",
+            "reply": "karşılık"
+          }
         },
         "registers": {
-          "body": "Yazı dili ve tabelalar MSA'dır (haber, resmî metin); bu kurstaki konuşma örnekleri Körfez Arapçasıdır (Khaleeji). Körfez kalıpları Fusha karşılığının yanında gösterilir; \"Both\" rozetli ifadeler ikisinde de anlaşılır. Arapça konuşan herkes çabanı takdir eder: birkaç kelime bile saygı ve sıcaklık katar."
+          "body": "Bu bölüme yazıyı bilmeden de başlayabilirsin: her ifadenin okunuşu Türkçe yazımıyla gösterilir.\n\nYazı dili ve tabelalar MSA'dır (haber, resmî metin); bu kurstaki konuşma örnekleri Körfez Arapçasıdır (Khaleeji). Körfez kalıpları Fusha karşılığının yanında gösterilir; \"Both\" rozetli ifadeler ikisinde de anlaşılır. Arapça konuşan herkes çabanı takdir eder: birkaç kelime bile saygı ve sıcaklık katar."
         },
         "hello": {
           "title": "Selam ve hoş geldin"

@@ -7,8 +7,13 @@
       "recap": "Doğu Arap rakamları 0–9'un yerine yazılır; sayılar soldan sağa okunur.\nTuzak: ٥ yuvarlak (beş), ٠ nokta (sıfır).\nAklında tut: ٧ bir V, ٨ ters V.",
       "blocks": {
         "intro": {
-          "title": "Rakamlar soldan sağa",
-          "body": "Bizim kullandığımız 0–9 rakamlarına \"Arap rakamları\" denir ama Arap dünyasının büyük kısmı ayrıca Doğu Arap-Hint rakamlarını kullanır: ٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩.\n\nYazı sağdan sola akar, ama sayılar soldan sağa okunur: ١٢٣ = yüz yirmi üç. Yani yüzler basamağı hâlâ solda.\n\nBu derste iki sistemi de öğrenirsin: ٣ = 3. Tabelada ve etiketlerde ikisiyle de karşılaşacaksın."
+          "title": "Rakamlar Soldan Sağa",
+          "body": "Metin sağdan sola akar, ama rakamlar soldan sağa okunur: ١٢٣ yüz yirmi üçtür. Bu derste Doğu rakamlarını (٣) Batı rakamlarıyla (3) eşleştireceksin.",
+          "example": "Tıpkı otel kapısındaki غرفة ١٢٣ (oda 123) tabelası gibi: sözcük sağdan sola, sayı ise soldan sağa okunur.",
+          "labels": {
+            "text": "Metin",
+            "number": "Sayı"
+          }
         },
         "grid": {
           "title": "Sıfırdan dokuza",
@@ -66,8 +71,13 @@
       "recap": "11–19 = birler + aşar; onluklar -ûn ya da -în ile biter.\nTuzak: 21–99'da önce birler söylenir.\nAklında tut: \"beş ve yirmi\" = 25.",
       "blocks": {
         "intro": {
-          "title": "Parçalardan kurulan sayılar",
-          "body": "11–19: birler + عَشَر (aşar): \"ثَلَاثَةَ عَشَر\" = üç-on = 13. Onlar ise \"-ûn\" ile biter: عِشْرُون (20), ثَلَاثُون (30), أَرْبَعُون (40)…\n\n21–99 arası sayılarda önce birler, sonra \"ve\" ile onlar söylenir: \"beş ve yirmi\" = 25 (خَمْسَةٌ وَعِشْرُون). Almanca gibi tersten söylenir."
+          "title": "Birler Önce Gelir",
+          "body": "11–19 arasında birler عَشَر'dan önce söylenir (üç-on = 13). 21–99 arasında önce birler, sonra «ve» (و), en sonda onlar gelir: beş ve yirmi = 25.",
+          "example": "Tıpkı pazarda 25 dirhemlik bir fiyatı söylerken olduğu gibi: önce beşi, sonra «ve», sonra yirmiyi dersin.",
+          "labels": {
+            "ones": "Birler",
+            "tens": "Onlar"
+          }
         },
         "teens": {
           "title": "On bir – yirmi"
@@ -127,8 +137,13 @@
       "recap": "Telefon ve plaka sayı gibi değil, rakam rakam okunur.\nTuzak: aynı numara Doğu (٠٥٠) ve Batı (050) rakamlarıyla yazılabilir.\nAklında tut: ٩٩٩'u dokuz-dokuz-dokuz diye oku, dokuz yüz doksan dokuz diye değil.",
       "blocks": {
         "intro": {
-          "title": "Sayı değil, rakam dizisi",
-          "body": "Telefon numaraları ve plakalar tek tek rakam okunur: ٠٥٠ ١٢٣ ٤٥٦٧. Sayı olarak (\"yüz yirmi üç\") değil, rakam rakam (\"bir, iki, üç\") söylersin."
+          "title": "Sayı Değil, Rakam Dizisi",
+          "body": "Telefon numaraları ve plakalar tek tek rakam okunur ve çoğu zaman ikişer ya da üçer gruplanır: «yüz yirmi üç» değil, «bir, iki, üç».",
+          "example": "Tıpkı bir telefon numarasını birine söylerken olduğu gibi: ٠٥٠ için «elli» değil, «sıfır, beş, sıfır» dersin.",
+          "labels": {
+            "digits": "Rakam rakam",
+            "group": "Grup"
+          }
         },
         "grid": {
           "title": "Sıfırdan dokuza tekrar"

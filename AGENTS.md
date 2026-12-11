@@ -78,7 +78,7 @@ src/
     strokes/<letterId>.json   # GENERATED stroke order — edit scripts/strokes/plans instead
     curriculum.json           # section index (order, icon, level, accent)
     sections/<sectionId>.json # lessons + blocks of one section
-    home/showcase.json
+    home/showcase.json home/explainers.json
   lib/
     arabic/      unicode.ts (ZWJ, marks, stripDiacritics), shaping.ts (joining engine)
     content/     letters words glossary curriculum bridges strokes (typed loaders)
@@ -99,13 +99,15 @@ src/
   features/      one folder per feature (micro-folders inside)
     home/  curriculum/  lesson/  progress/
     lesson-blocks/   types.ts, registry.ts, block-frame.tsx, blocks/*, parts/*, text/*
+    explainers/      ExplainerCard, CardText, DiagramSvg, diagram-registry.ts, diagrams/<area>/* (DESIGN.md §6.3)
     activities/      types.ts, registry.ts, shell/*, shared/*, generators/*, <activity>/{generate.ts,*-activity.tsx}
     glyph/           GlyphStroke (animated outline, fallback), TracePad (draw over guide)
     strokes/         StrokePlayer (pen animation of each stroke), PenHoldGuide, timeline, narration
     alphabet/        letter explorer (grid + detail)
     review/          Today page: review queue (due first) + next lesson
     practice/        practice hub
-  pages/         _app, _document, index, today, 404, 500, learn/…, alphabet/…, practice/…, progress
+  pages/         _app, _document, index, today, 404, 500, learn/…, alphabet/…, practice/…, progress,
+                 dev/explainers (dev-only gallery of every explainer card)
 ```
 
 ## 5. Content model (most important rules)
@@ -142,6 +144,9 @@ src/
   loaders take the locale (`getSections(locale)` …); components use `useAudience()`.
 - Lesson block / activity types and params: `src/types/content.ts` (`BlockType`, `ActivityType`,
   `BlockParamsMap`, `ActivityParamsMap`). The validator checks every referenced id exists.
+- **Explainer cards** (`type: "explainer"`, `params.diagram: "<area>/<name>"`): text in
+  `blocks.<id>.title|kicker?|body|example?|labels.<key>`; one idea per card, at most 2 per lesson,
+  convert an intro/tip rather than add a step (DESIGN.md §6.3).
 - `Word.voweled` must strip (remove harakat) to exactly `Word.ar`.
 - Letter `examples[position]` must be a word where the shaping engine finds that letter in that
   position — e.g. ب in كتاب is **isolated** (alif never connects forward). Run the validator.

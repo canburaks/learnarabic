@@ -1,0 +1,28 @@
+{
+  "cards": [
+    {
+      "id": "direction",
+      "diagram": "shared/reading-direction"
+    },
+    {
+      "id": "forms",
+      "diagram": "home/one-letter-forms"
+    },
+    {
+      "id": "break",
+      "diagram": "home/break-after"
+    },
+    {
+      "id": "dots",
+      "diagram": "home/dots-make-letter"
+    },
+    {
+      "id": "vowels",
+      "diagram": "home/vowels-optional"
+    },
+    {
+      "id": "article",
+      "diagram": "home/silent-lam"
+    }
+  ]
+}

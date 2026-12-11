@@ -6,8 +6,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "special-forms/hamza-seats"
+          }
         },
         {
           "id": "spot-hamza",
@@ -128,8 +130,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "special-forms/seat-ranking"
+          }
         },
         {
           "id": "spot-waw-hamza",
@@ -143,13 +147,6 @@
           "type": "letter-spotlight",
           "params": {
             "letterId": "ya-hamza"
-          }
-        },
-        {
-          "id": "tip-rule",
-          "type": "tip",
-          "params": {
-            "variant": "info"
           }
         },
         {
@@ -244,8 +241,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "special-forms/ta-marbuta-pause"
+          }
         },
         {
           "id": "spot-ta-marbuta",
@@ -382,8 +381,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "special-forms/maqsura-dots"
+          }
         },
         {
           "id": "spot-alif-maqsura",
@@ -506,8 +507,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "special-forms/lam-alif-fuse"
+          }
         },
         {
           "id": "spot-lam-alif",

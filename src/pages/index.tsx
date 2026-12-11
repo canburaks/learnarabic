@@ -7,6 +7,7 @@ import { loadTranslations } from "@/lib/i18n/translations";
 import { PageHead } from "@/components/layout/page-head";
 import { HomeHero } from "@/features/home/home-hero";
 import { HowItWorks } from "@/features/home/how-it-works";
+import { ExplainerDeck } from "@/features/home/explainer-deck";
 import { SectionGrid } from "@/features/curriculum/section-grid";
 
 interface HomePageProps {
@@ -19,6 +20,7 @@ export default function HomePage({ sections }: HomePageProps) {
     <>
       <PageHead />
       <HomeHero sections={sections} />
+      <ExplainerDeck />
       <HowItWorks />
       <section className="mx-auto max-w-6xl px-4 pb-20">
         <div className="mb-8 flex flex-col gap-2">

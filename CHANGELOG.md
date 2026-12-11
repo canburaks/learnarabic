@@ -5,6 +5,23 @@ See [PLAN.md](docs/PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conve
 
 ## 2026-12-11
 
+### Coordinator + Agents (home, script/numbers, letter families, forms/vowels, sun-moon/reading/phrases) — Phase 8: explainer cards
+- **Why:** key rules were taught as paragraphs. The *card-content* method gives each rule one card: a diagram, a short title, one idea and a concrete everyday example. A learner can take the rule in at a glance and remember it by its picture (dual coding; CURRICULUM §2.3 example before rule).
+- **Contract (Coordinator):**
+  - New lesson block `explainer` (`params.diagram: "<area>/<name>"`). Text goes in `blocks.<id>.title|kicker?|body|example?|labels.<key>`.
+  - Components in `features/explainers`: `ExplainerCard`, `CardText` (`**bold**`, `*italic*`, `[[accent]]`), `DiagramSvg`, and a diagram registry with one folder per area. `SvgArabicText` renders Arabic inside SVG.
+  - `.dg-*` diagram role classes in `globals.css` map to theme tokens, so diagrams work in light and dark.
+  - `BLOCK_MINUTES.explainer = 1`. The lesson eyebrow reads "Key idea" / "Ana fikir".
+  - The validator checks the text, diagram ids, label keys and length limits (title ≤ 6, body ≤ 40, example ≤ 32 words).
+  - Dev-only gallery `/dev/explainers` (404 in production) for QA.
+- **Home:**
+  - New deck "The script in six ideas" / "Yazı altı fikirde": right to left, four forms, the six non-connectors, dots make the letter, vowel marks are optional, the silent lām.
+  - "How it works" tiles now carry diagrams: letter → word, recognise → write, and review intervals 1 · 3 · 7 · 16 · 35 · 75 · 150 days.
+- **Lessons:** 41 cards, mostly converting each lesson's `intro` block, so step counts are unchanged and no lesson gained an explanation step.
+  - script-basics: 6 cards. numbers: 3. letter-families: 11 (shape families plus place-of-articulation diagrams for ح خ ع غ ق and the emphatics). special-forms: 5. vowels: 5. sun-moon: 4. reading-practice: 5 (audience-specific false-friend / drift / English-loan cards). survival-phrases: 2 (MSA vs Gulf, greeting and reply).
+  - tr and en are written separately for their audiences.
+- **Docs:** DESIGN.md §6.3 (component and token map) and AGENTS.md (layout, content rule).
+
 ### Coordinator — Prettier
 - Added Prettier 3 with `prettier-plugin-tailwindcss` (class sorting): `.prettierrc.json` (120 columns, double quotes, semicolons, trailing commas), `.prettierignore`, scripts `format` / `format:check`; `pnpm check` now includes the format check.
 - Formatted all TypeScript, JavaScript, CSS and config files. Not formatted: script-generated data (`src/content`, `public/locales`, stroke plans), shadcn-generated `src/components/ui`, and Markdown.

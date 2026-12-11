@@ -7,8 +7,13 @@
       "recap": "Arabic runs right to left and the letters link like a chain. Trap: your eye will start on the left out of habit; always begin with the rightmost letter. Memory hook: the pen leaves the right edge and walks left.",
       "blocks": {
         "intro": {
-          "title": "Start the pen on the right",
-          "body": "Arabic is written and read from right to left. You start at the right edge of the line and your eye and pen move left. Even the books run backwards: the first page of an Arabic book is where an English book ends.\n\nThe script is cursive. Think of joined-up handwriting: Arabic is always written like that, even in print, so the letters link into one connected chain, and a chain is a word. Words are separated by spaces. There are no capital letters.\n\nBecause letters connect, each one changes shape depending on its place in the word. We cover that in the next lesson."
+          "title": "Right to Left, Joined Up",
+          "body": "Arabic is written and read from right to left, and its letters link into a chain to form each word. Words are separated by spaces, and there are no capital letters.",
+          "example": "Like joined-up handwriting on a door sign: the three letters ب ي ت link from the right into one word, بيت (bayt, house).",
+          "labels": {
+            "apart": "Apart",
+            "joined": "Joined"
+          }
         },
         "demo-qalam": {
           "title": "Three letters, one word",
@@ -50,8 +55,15 @@
           "title": "Which form is this bā'?"
         },
         "rule": {
-          "title": "The rule: four forms",
-          "body": "Let us name what you just saw. In a word a letter takes one of these forms:\n\nIsolated: it connects to nothing (alone, or the letter before it cannot join to it).\n\nInitial: it connects only to the letter on its left.\n\nMedial: it connects on both sides.\n\nFinal: it connects only to the letter on its right.\n\nThe core stays the same; only the joining strokes and the tail change."
+          "title": "Four Forms, One Rule",
+          "body": "A letter takes its isolated, initial, medial or final form depending on whether it joins the letter on its right and the one on its left. The core stays the same.",
+          "example": "Like a letter on a street sign hooking onto its neighbours: ب in جبل (jabal, mountain) joins on both sides, in كلب (kalb, dog) only on its right.",
+          "labels": {
+            "isolated": "Isolated",
+            "initial": "Initial",
+            "medial": "Medial",
+            "final": "Final"
+          }
         },
         "forms-table": {
           "title": "The four forms of bā'",
@@ -73,8 +85,13 @@
       "recap": "These six letters join only to their right and never reach left; a new chain starts after them. Trap: the last ب in كتاب is at the end but isolated, because alif does not join to it. Memory hook: \"ا د ذ ر ز و: grab on the right, leave a gap on the left.\"",
       "blocks": {
         "intro": {
-          "title": "Letters that cannot reach left",
-          "body": "Look at كتاب (kitāb, book): why does the last ب stand apart? Because the alif before it does not join to the left.\n\nMost letters join to the letter on their right and the one on their left. But six letters join only to the right and never reach to the left: ا (alif), د (dāl), ذ (dhāl), ر (rā'), ز (zāy) and و (wāw). They have only two forms: isolated and final. The letter after them starts a brand-new chain.\n\nIn this lesson we do not learn the six letters one by one, we only see the rule. Dāl, dhāl, rā', zāy and wāw get their own lessons later."
+          "title": "Six Letters That Break the Chain",
+          "body": "Six letters join only to the letter on their right: ا د ذ ر ز و. The letter that follows any of them starts a brand-new chain.",
+          "example": "Like the sign مدرسة (madrasa, school): the chain breaks after د and again after ر, so the word is written in three separate pieces.",
+          "labels": {
+            "chain": "Chain",
+            "gap": "Gap"
+          }
         },
         "demo-kitab": {
           "title": "Alif breaks the chain",
@@ -109,8 +126,13 @@
       "recap": "Letters that share a body differ only by their dots: number and position. Trap: at the start and in the middle five letters look like the same tooth; never read without checking the dots. Memory hook: ب one below, ت two above, ث three above, ن one above, ي two below.",
       "blocks": {
         "intro": {
-          "title": "Same body, different dots",
-          "body": "Most Arabic letters are a body plus one or more dots. The only thing that tells letters with the same body apart is the dots: how many there are and where they sit (above or below).\n\nAt the start and in the middle, the five letters ب ت ث ن ي look almost identical: a small tooth. To read correctly, look at the dots. First see how it works in three words."
+          "title": "Same Body, Different Dots",
+          "body": "Most letters are a body plus dots. ب ت ث ن ي look almost identical at the start and in the middle of a word; only the number and position of the dots (above or below) separates them.",
+          "example": "Like a price tag where one misread digit changes the number: a missed dot changes the letter, and with it the word.",
+          "labels": {
+            "body": "Same body",
+            "dots": "Different dots"
+          }
         },
         "anatomy": {
           "title": "Dots inside words",
@@ -145,8 +167,14 @@
       "recap": "Three short vowel marks: fatḥa a, kasra i, ḍamma u. Trap: the kasra sits below the letter, fatḥa and ḍamma above it; do not mix them up. Memory hook: ا و ي lengthen the vowel (ā, ī, ū). Ear: a short vowel lasts one beat, a long one two, and the difference changes the meaning of a word.",
       "blocks": {
         "intro": {
-          "title": "Letters are consonants, marks add sound",
-          "body": "You have seen small strokes above and below the words. These are marks that show the short vowels (harakāt in Arabic). Arabic letters are basically consonants; these marks supply the a, i, u sounds.\n\nThere are three: fatḥa (a), kasra (i) and ḍamma (u). In this lesson you will sound out all three on ب ت ن."
+          "title": "Letters Are Consonants, Marks Add Vowels",
+          "body": "Arabic letters are basically consonants. A small mark above or below the letter (harakāt) adds the short vowel: fatḥa (a), kasra (i), ḍamma (u).",
+          "example": "Like a children's reading primer: ب with a fatḥa reads ba, with a kasra bi, with a ḍamma bu. The letter stays put and the mark picks the vowel.",
+          "labels": {
+            "consonant": "Consonant",
+            "above": "Above",
+            "below": "Below"
+          }
         },
         "spot-fatha": {
           "title": "Fatḥa — َ",
@@ -164,8 +192,13 @@
           "body": "A small curl above the letter that looks like a tiny و. It gives a short u, as in \"put\" or the oo of \"book\" (not \"boot\"): بُ = bu, تُ = tu, نُ = nu."
         },
         "long-vowels": {
-          "title": "The lengthening letters: ا و ي",
-          "body": "The mark shows a short vowel; a letter carries a long one. An ا after a fatḥa reads ā, a ي after a kasra reads ī, a و after a ḍamma reads ū: بَا = bā, بِي = bī, بُو = bū.\n\nSay ā like the a of \"father\" held a little longer, ī like the ee of \"see\" and ū like the oo of \"moon\". You will study long vowels in depth in the Vowel marks section; for now just know that these three letters stretch the sound."
+          "title": "Short Mark, Long Letter",
+          "body": "A mark gives a short vowel; a letter carries a long one: fatḥa + ا = ā, kasra + ي = ī, ḍamma + و = ū. A long vowel lasts about twice as long.",
+          "example": "Like stretching the a of \"father\": بَ is a quick ba, while بَا holds the vowel for two beats, bā.",
+          "labels": {
+            "short": "Short",
+            "long": "Long"
+          }
         },
         "length-en": {
           "title": "Short vs long vowels",

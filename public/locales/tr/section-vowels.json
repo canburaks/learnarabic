@@ -7,8 +7,12 @@
       "recap": "Üstün, esre, ötre harften SONRA okunur; kalın harflerin (ص ض ط ظ ق) yanında a koyulaşır.\nTuzak: harekesiz yazıda aynı iskelet birden çok kelime olabilir, bağlama bak.\nAklında tut: önce ünsüz iskeleti, sonra bildiğin kelimeyi ara.",
       "blocks": {
         "intro": {
-          "title": "Bu üç işareti zaten tanıyorsun",
-          "body": "Yazının temelleri bölümünde üç kısa ünlüyü gördün: üstün (a), esre (i) ve ötre (u). Bunlara Arapça harekât denir; yani ünlü işaretleri. Bu derste onları daha iyi kullanmayı öğreneceksin: kalın harflerin yanında ses nasıl değişir, kelime nasıl hecelenir, ünlüler yazılmadığında ne yaparsın?\n\nKısa hatırlatma: ünlü işareti harften SONRA okunur. بَ = b + a = \"ba\"."
+          "title": "Üç İşaret, Üç Ünlü",
+          "body": "Kısa ünlüler küçük işaretlerdir: üstün harfin üstünde (a), esre altında (i), ötre üstte küçük bir kıvrım (u). Ses harften sonra gelir: بَ = ba.",
+          "example": "Tıpkı sözlükteki küçük okunuş işaretleri gibi: gözden kaçması kolay, ama sözcüğün nasıl söyleneceğini onlar söyler.",
+          "labels": {
+            "marks": "İşaretler"
+          }
         },
         "sp-fatha": {
           "title": "Üstün (fetha): ince ve kalın harfler"
@@ -49,8 +53,13 @@
       "recap": "Üstün + elif = â, ötre + vav = û, esre + ye = î.\nTuzak: vav ve ye kendi ünlüsünü taşıyorsa ünsüzdür (veled, yevm).\nAklında tut: kitâb = ki-TÂB; uzun ünlü hecenin süresini ikiye katlar.",
       "blocks": {
         "intro": {
-          "title": "كِتَاب: ortadaki elif ne yapıyor?",
-          "body": "كِتَاب (kitâb) kelimesinde ت'den sonra bir elif var ve â sesi veriyor. Elif (ا), vav (و) ve ye (ي) kısa ünlü işaretiyle yan yana gelince ünlüyü iki kat uzatır.\n\nKural: üstün + elif = â, ötre + vav = û, esre + ye = î. Türkçede şapkalı yazdığımız â, û ve î seslerinin ta kendisi."
+          "title": "Uzun, İki Kat Uzun Demek",
+          "body": "Uzun ünlü, kısa ünlü işaretine ا, و ya da ي eklenmesidir: üstün + elif = â. İki vuruş boyunca, başka sese kaymadan, sabit tutulur.",
+          "example": "Tıpkı bir tuşa iki kat uzun basmak gibi: كِتَاب (kitâb) sözcüğünde â iki vuruş sürer, i yalnızca bir.",
+          "labels": {
+            "short": "Kısa",
+            "long": "Uzun"
+          }
         },
         "sp-long-a": {
           "title": "Uzun â"
@@ -100,8 +109,13 @@
       "recap": "Cezm (ْ) \"ünlü yok\", şedde (ّ) \"harf iki kez\" demektir.\nTuzak: şeddede harf iki kere sayılır, ama iki ayrı harf yazılmaz.\nAklında tut: Türkçede \"hakkı\", \"mektep\", \"muallim\" aynı ikilemeyi yapıyor.",
       "blocks": {
         "intro": {
-          "title": "Ünlü yok, ya da iki kat",
-          "body": "Önce iki kelimeye bak: قَلْب (kalb, kalp) ve مُعَلِّم (muallim, öğretmen). İlkinde ل'nin üstünde küçük bir daire, ikincisinde bir küçük \"w\" biçimi var.\n\nCezm (ْ, Arapça adıyla sükûn) küçük bir dairedir: \"bu harften sonra ünlü yok\" der. Böylece iki ünsüz yan yana gelebilir: قَلْب = kalb.\n\nŞedde (ّ) harfin üstüne konan küçük bir w'dir: harf iki kez okunur. Önce harf sessiz, sonra ünlülü okunur: مُعَلِّم = mu-al-lim."
+          "title": "Şedde Harfi Tutar",
+          "body": "Şedde harfi ikiler: önce kapanıp tutarsın, sonra ünlüyle bırakırsın: مُعَلِّم (mu-al-lim). Cezm (sükûn) bunun karşıtıdır: harften sonra ünlü yoktur.",
+          "example": "Tıpkı \"elli\" derken l'yi bir an tutmak gibi: önce tutulur, sonra ünlüyle bırakılır.",
+          "labels": {
+            "single": "Tek",
+            "doubled": "Çift"
+          }
         },
         "sp-sukun": {
           "title": "Cezm (sükûn)"
@@ -139,8 +153,12 @@
       "recap": "Tenvin, kelime sonunda çift işaret: üstün tenvini -an, esre tenvini -in, ötre tenvini -un.\nTuzak: tenvin n sesi verir ama n harfi yazılmaz.\nAklında tut: aslen, tamamen, mutlaka; Türkçedeki -en/-an zarfları tenvinden gelir.",
       "blocks": {
         "intro": {
-          "title": "Çift işaret, sondaki n",
-          "body": "En çok duyacağın söz şükran (شُكْرًا, teşekkürler): sonunda çift işaret ve bir elif var. Bu çift işarete tenvin denir.\n\nTenvin, kelimenin son harfinde işareti ikiye katlamaktır: ً (-an), ٍ (-in), ٌ (-un). Sesi kısa ünlü + n olarak okursun. Anlamı genelde belirsizliktir: \"bir ev\", \"bir kitap\".\n\nÜstün tenvini (fetha tenvini) çoğunlukla elif ile yazılır (ـًا) ve zarf yapar: شُكْرًا (şükran), أَهْلًا (ehlen, hoş geldin)."
+          "title": "Çift İşaret, Sondaki n",
+          "body": "Tenvin, kelime sonunda ikiye katlanmış bir ünlü işaretidir; ünlü + n okunur: -an, -in, -un. En bilinen örnek شُكْرًا (şükran, teşekkürler).",
+          "example": "Tıpkı bir teşekkür notunun ilk sözcüğü gibi, شُكْرًا: sondaki çift işaret şükran'daki n sesidir.",
+          "labels": {
+            "doubled": "Çift işaret"
+          }
         },
         "sp-tf": {
           "title": "Üstün tenvini"
@@ -175,8 +193,12 @@
       "recap": "Okuma tarifi: harfi tanı, işaretine bak, heceyi kapat, birleştir.\nTuzak: sağdan sola okurken ünlü işareti harften sonra gelir.\nAklında tut: takılırsan bir harf geri git; bağlantı şekli ipucu verir.",
       "blocks": {
         "intro": {
-          "title": "Tüm işaretler bir arada",
-          "body": "Artık tüm parçaların var: harfler, kısa ve uzun ünlüler, cezm, şedde ve tenvin. Bu derste hepsini birleştirip tam harekeli kelimeleri okuyacaksın.\n\nBir kelimeyi hece hece oku: مَدْرَسَة = med-re-se (medrese). Her hece bir ünsüzle başlar; ünlü ünsüzden sonra gelir."
+          "title": "Hece Hece Okuma",
+          "body": "Sağdan sola, hece hece oku: her hece bir ünsüzle başlar, ünlüsü ondan sonra gelir. مَدْرَسَة = med-re-se (medrese, okul).",
+          "example": "Tıpkı okul kapısındaki levhayı hecelemek gibi: üç küçük blok, med, re, se, birleşip tek sözcük olur.",
+          "labels": {
+            "start": "Başla"
+          }
         },
         "recipe": {
           "body": "Okuma tarifi: 1) Sağdan sola harfleri tanı. 2) Her harfin işaretine bak. 3) Heceleri ayır. 4) Hızla birleştir. Takılırsan bir harf geri git: bağlantı şekli ipucu verir."

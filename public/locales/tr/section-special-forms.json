@@ -7,11 +7,16 @@
       "recap": "Hemze boğazda kısa bir duraklamadır; koltuğu ünlüye göre değişir. Sözcük başında hep elif üzerindedir: a/u ile أ, i ile إ. Tuzak: günlük yazıda hemze çoğu kez yazılmaz (انسان); bağlamdan çöz. Hatırlatma: hemze küçük bir ء, elif ona koltuk olur.",
       "blocks": {
         "intro": {
-          "title": "Bir ses, birkaç koltuk",
-          "body": "Hemze (ء), boğazın kısa bir kapanıp açılmasıyla çıkan sestir. Türkçedeki sü'âl, şe'n gibi sözcüklerde yazdığımız kesme işareti tam olarak hemzedir. Yazıda küçük bir ء ile gösterilir; kendi başına durabilir ya da bir harfin üstüne \"oturabilir\".\n\nBu derste hemzenin kendi başına hâline ve elif üzerindeki iki hâline bakıyoruz (أ ve إ). Vav ve ye üzerindeki hâli sonraki derste. Ses aynıdır; yalnızca koltuk değişir."
+          "title": "Bir Ses, Birkaç Koltuk",
+          "body": "Hemze (ء), boğazın kısa bir kapanıp açılmasıyla çıkan sestir; sü'âl'deki kesme işareti gibi. Ses hep aynıdır, yalnızca koltuk değişir. Sözcük başında koltuk [[elif]] olur: أ ya da إ.",
+          "example": "Tıpkı aynı isim kartını ceketine, çantana ya da gömleğine takabilmen gibi: isim aynı kalır, yalnızca takıldığı yer değişir.",
+          "labels": {
+            "sound": "Ses",
+            "seats": "Koltuklar"
+          }
         },
         "tip-rule": {
-          "body": "Kabaca kural: sözcük başında hemze her zaman elifin üzerindedir: a ya da u ile أ, i ile إ. Ortada ve sonda koltuk değişebilir; onu sonraki derste göreceğiz."
+          "body": "Ünlü a ya da u ise أ, i ise إ yazılır. Ortada ve sonda koltuk değişebilir; onu sonraki derste göreceğiz."
         },
         "quiz-recognize": {
           "title": "Sıra sende"
@@ -46,11 +51,13 @@
       "recap": "Ortada ve sonda en güçlü ünlü koltuğu seçer: i (ye) > u (vav) > a (elif). Tuzak: ؤ elif gibi sola bağlanmaz; ئ ise ye gibi iki yana bağlanır. Hatırlatma: koltuk sesi değil, yalnızca yazımı değiştirir.",
       "blocks": {
         "intro": {
-          "title": "Vav ve ye de koltuk olur",
-          "body": "Hemze, çevresindeki ünlülere göre vav ya da ye üzerine de oturur: سؤال (sü'âl, soru), شاطئ (şâtı', sahil). Ses hâlâ aynı hemzedir; yalnızca koltuk değişmiştir.\n\nHemzeli vav (ؤ) sola bağlanmaz; hemzeli ye (ئ) ise bir ye gibi iki yana bağlanır."
-        },
-        "tip-rule": {
-          "body": "Kabaca kural: hemzenin yanındaki ünlülerden en \"güçlü\" olanı koltuğu belirler. Sıra: i (ye) > u (vav) > a (elif). Basitleştirilmiş bir özettir; ayrıntılar ilerleyen derslerde gelecek."
+          "title": "Güçlü Ünlü Koltuğu Seçer",
+          "body": "Hemze, yanındaki ünlülerin en güçlüsünün koltuğuna oturur: önce i (ye), sonra u (vav), sonra a (elif). Bu basitleştirilmiş bir kuraldır; ayrıntılar sonra gelecek.",
+          "example": "Tıpkı sınav kâğıdındaki \"soru\" sözcüğü gibi, سُؤَال: u, a'dan güçlüdür; bu yüzden hemze vavın üstüne oturur.",
+          "labels": {
+            "strongest": "En güçlü",
+            "weakest": "En zayıf"
+          }
         },
         "quiz-recognize": {
           "title": "Sıra sende"
@@ -86,8 +93,13 @@
       "recap": "ة sözcük sonunda dişil bir sondur: gövdesi he, noktaları te gibi. Tuzak: noktasız ه başka bir şeydir (zamir ya da harf). Hatırlatma: iki nokta varsa ة, yoksa ه.",
       "blocks": {
         "intro": {
-          "title": "Bağlı te",
-          "body": "Arapçada dişil sözcükler çoğunlukla ة ile biter. Adı \"te merbûta\" yani \"bağlı te\"dir: te'nin iki noktası, he'nin gövdesine bağlanmış gibi görünür. Sözcük sonunda bulunur ve yalnızca sağdaki harfe bağlanır.\n\nSes olarak, sözcük tek başına söylendiğinde -a ya da -e okunur (مدينة → medîne); bir sözcük izlediğinde -t sesi çıkar (madînetu...)."
+          "title": "Bağlı Te: İki Ses",
+          "body": "Te merbûta (ة), dişil sözcüklerin çoğunu bitirir. Tek başına söylenince -a ya da -e okunur (medîne); ardından sözcük gelince -t sesi çıkar (medînet ...).",
+          "example": "Tıpkı tek başına duran bir tabelada \"medîne\", yanında bir ad olan tabelada \"medînet\" okumak gibi: ة aynı, ses değişir.",
+          "labels": {
+            "pause": "Tek başına",
+            "joined": "Sözcük gelince"
+          }
         },
         "anatomy": {
           "title": "Sondaki ة",
@@ -128,8 +140,15 @@
       "recap": "ى sözcük sonunda noktasız ye gibi yazılır ama â okunur. Tuzak: sondaki ي iki noktalıdır ve î okunur. Hatırlatma: nokta varsa î, nokta yoksa â.",
       "blocks": {
         "intro": {
-          "title": "Ye gibi yazılan elif",
-          "body": "Elif maksûre (ى), sözcük sonunda yazılır ve uzun â sesini verir. Yazılışı noktasız bir ye'ye benzer: sola kıvrılan bir kuyruk. \"Maksûre\" kısaltılmış demektir; yani elifin yerini alan, ye şeklindeki bir harf.\n\nSağdaki harfe bağlanır ama sola uzanmaz; yalnızca yalın ve son biçimleri vardır. Sözcük sonunda gördüğünde â oku."
+          "title": "Nokta Î ile Â'yı Ayırır",
+          "body": "Sondaki ي iki noktalıdır ve î okunur. Sondaki ى noktasızdır ve uzun â okunur; elifin yerini tutan, ye biçimli bir harftir. Sözcük sonunda noktaya bak.",
+          "example": "Tıpkı birbirine benzeyen iki anahtarı tek bir çentikten ayırmak gibi: عربي (Arap) î ile biter, على (üzerinde) noktasızdır ve â ile biter.",
+          "labels": {
+            "dots": "İki nokta",
+            "no-dots": "Noktasız",
+            "sound-i": "î",
+            "sound-a": "â"
+          }
         },
         "anatomy": {
           "title": "Sondaki ى",
@@ -167,8 +186,13 @@
       "recap": "Lam + elif her zaman لا olur; آ ise hemze ile uzun â'nın birleşimidir. Tuzak: لا tek harf gibi görünür ama iki harftir (ل + ا). Hatırlatma: lam elifi görünce ona çapraz sarılır.",
       "blocks": {
         "intro": {
-          "title": "İki özel durum",
-          "body": "Selâm (سلام) ve kelâm (كلام) sözcüklerine bak: ل ile ا yan yana geldiğinde ayrı yazılmaz; çapraz bir birleşim olan لا oluşur. Bu zorunludur: lam + elif her zaman لا şeklinde görünür. Sesi \"lâ\"dır (hayır).\n\nMedd (آ) ise elifin üstündeki yatık dalga işaretidir: hemze ile uzun â birleşmiştir. Sözcük başında \"â\" okunur: âlet, âhir."
+          "title": "Lam ile Elif Birleşir",
+          "body": "ل ile ا yan yana geldiğinde ayrı yazılmaz; çapraz لا şekline dönüşür ve \"lâ\" (hayır) okunur. Selâm (سلام) sözcüğünde de böyledir. Bu zorunludur.",
+          "example": "Tıpkı bir tabelada ya da formda gördüğün لا gibi: tek bir çapraz şekil, \"lâ\" diye okunur ve hayır demektir.",
+          "labels": {
+            "apart": "Asla",
+            "fused": "Her zaman"
+          }
         },
         "joining": {
           "title": "لا nasıl kurulur",

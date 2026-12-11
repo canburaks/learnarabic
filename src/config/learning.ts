@@ -60,6 +60,7 @@ export const BLOCK_MINUTES: Record<BlockType, number> = {
   [BlockType.NumberGrid]: 1,
   [BlockType.PhraseList]: 2,
   [BlockType.WordList]: 1.5,
+  [BlockType.Explainer]: 1,
   [BlockType.Activity]: 2.5,
 };
 

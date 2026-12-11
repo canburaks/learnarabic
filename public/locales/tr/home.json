@@ -16,20 +16,92 @@
     "steps": {
       "see": {
         "title": "Öğren",
-        "body": "Her ders birkaç yeni harf ya da kural getirir: dört biçim renk koduyla, benzer harfler yan yana, Türkçede zaten bildiğin kelimelerle."
+        "body": "Her ders birkaç yeni harf ya da kural getirir: dört biçim renk koduyla, benzer harfler yan yana, Türkçede zaten bildiğin kelimelerle.",
+        "labels": {
+          "letter": "harf",
+          "word": "kelime"
+        }
       },
       "compare": {
         "title": "Ayırt et ve yaz",
-        "body": "Önce tanırsın, sonra hafızandan yazarsın. Türkçede tek sese dönüşen harfleri (س/ص, ت/ط, ه/ح/خ) dinleyerek ayırt edersin; yanlışta neyin farklı olduğu gösterilir."
+        "body": "Önce tanırsın, sonra hafızandan yazarsın. Türkçede tek sese dönüşen harf çiftlerini dinleyerek ayırt edersin: س ile ص, ت ile ط. Yanlışta neyin farklı olduğu gösterilir.",
+        "labels": {
+          "recognise": "tanı",
+          "write": "yaz"
+        }
       },
       "practice": {
         "title": "Tekrar et",
-        "body": "Bugün sayfası her gün önce zamanı gelen tekrarları, sonra yeni dersi verir. Doğru bildikçe aralar uzar (1, 3, 7, 16… gün); ilerlemen yalnızca tarayıcında saklanır."
+        "body": "Bugün sayfası her gün önce zamanı gelen tekrarları, sonra yeni dersi verir. Doğru bildikçe aralar uzar (1, 3, 7, 16… gün); ilerlemen yalnızca tarayıcında saklanır.",
+        "labels": {
+          "days": "gün"
+        }
       }
     }
   },
   "sections": {
     "title": "Kurs bölümleri",
     "subtitle": "Her bölüm bağımsızdır; istediğinden başlayabilirsin."
+  },
+  "explainers": {
+    "title": "Yazı altı fikirde",
+    "subtitle": "Arap yazısının nasıl çalıştığını bir bakışta gör.",
+    "cards": {
+      "direction": {
+        "title": "Sağdan Sola",
+        "body": "Arapça **sağdan sola** yazılır ve okunur: ilk harf sağ kenarda başlar, satır sol kenarda biter. Kitap da sağdan açılır.",
+        "example": "Tıpkı bir dükkân tabelasını sağ kenarından okumaya başlamak gibi.",
+        "labels": {
+          "start": "başla",
+          "end": "bitir"
+        }
+      },
+      "forms": {
+        "title": "Bir Harf, Dört Biçim",
+        "body": "Harfin biçimi, kelimedeki yerine göre değişir: tek başına, başta, ortada ya da sonda. Bu yüzden her harfi **dört biçimiyle** öğrenirsin.",
+        "example": "Tıpkı bitişik el yazısında aynı harfin kelimenin başında ve sonunda farklı görünmesi gibi.",
+        "labels": {
+          "isolated": "tek",
+          "initial": "başta",
+          "medial": "ortada",
+          "final": "sonda"
+        }
+      },
+      "break": {
+        "title": "Bitişmeyen Altı Harf",
+        "body": "ا د ذ ر ز و kendinden sonraki harfe **bağlanmaz**. Kelime orada kopar, sonraki harf yeni bir parça başlatır.",
+        "example": "Tıpkı kitapçı tabelasındaki كتاب gibi: elif'ten sonra ب ayrı durur.",
+        "labels": {
+          "joined": "bağlı",
+          "break": "kopar"
+        }
+      },
+      "dots": {
+        "title": "Noktalar Harfi Belirler",
+        "body": "ب ت ث ن ي aynı iskeleti paylaşır; harfi **noktaların** sayısı ve yeri belirler. Bir noktayı atlarsan başka bir harf okursun.",
+        "example": "Tıpkı Türkçede i ile ı, o ile ö arasındaki küçük işaretin harfi değiştirmesi gibi.",
+        "labels": {
+          "skeleton": "aynı iskelet"
+        }
+      },
+      "vowels": {
+        "title": "Harekeler İsteğe Bağlı",
+        "body": "Üstün, esre ve ötre kısa ünlüleri gösterir, ama günlük yazıda **çoğunlukla yazılmaz**. Kelimeyi tanıyarak okursun.",
+        "example": "Tıpkı bir menüde ya da sokak tabelasında كتاب kelimesinin harekesiz basılması gibi.",
+        "labels": {
+          "marked": "harekeli",
+          "plain": "harekesiz"
+        }
+      },
+      "article": {
+        "title": "Yazılan, Okunmayan Lâm",
+        "body": "Tanıtma eki **ال** her zaman yazılır, ama güneş harfinden önce lâm okunmaz: الشارع *eş-şâri'* diye okunur.",
+        "example": "Tıpkı sokak tabelasında الشارع yazısını görmek gibi: lâm tabelada durur, ağzından çıkmaz.",
+        "labels": {
+          "written": "yazılır",
+          "silent": "okunmaz"
+        }
+      }
+    }
   }
 }

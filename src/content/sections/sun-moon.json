@@ -6,8 +6,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "sun-moon/article-attach"
+          }
         },
         {
           "id": "anatomy",
@@ -91,8 +93,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "sun-moon/lam-sun"
+          }
         },
         {
           "id": "compare1",
@@ -226,8 +230,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "sun-moon/lam-moon"
+          }
         },
         {
           "id": "compare1",
@@ -348,8 +354,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "sun-moon/decide-fork"
+          }
         },
         {
           "id": "sort1",

@@ -6,9 +6,14 @@
       "goals": "You will recognise alif, bā', tā' and thā' inside words.\nYou will tell the same-body letters apart by their dots.\nYou will write alif, tā' and thā' from memory and say thā' like the th of \"think\".",
       "recap": "Alif stands upright and joins only to the right; bā', tā' and thā' share a body, and the dots decide (1 below, 2 above, 3 above). Trap: the last ب in كتاب is isolated after the alif. Memory hook: ث is the th of \"think\", tongue between the teeth.",
       "blocks": {
-        "intro": {
-          "title": "The start of the alphabet",
-          "body": "The Arabic alphabet starts with alif, a plain pole that joins only to the right. The next three, bā', tā' and thā', share a single body; only the dots differ: one below, two above, three above. You already know bā' from the first lessons; now we look closely at alif, tā' and thā'.\n\nWith these four letters you can already pick apart real words: kitāb, bayt, tamr."
+        "rule-card": {
+          "title": "Same Body, Different Dots",
+          "body": "Bā', tā' and thā' share one body; only the dots tell them apart: one below, two above, three above. Alif has no dots: a plain pole that joins only to the right.",
+          "example": "Like the label on a box of dates, تمر (tamr): two dots above the first body mean tā'; three would make it thā'.",
+          "labels": {
+            "body": "same body",
+            "dots": "dots"
+          }
         },
         "tha-en": {
           "body": "Thā' (ث) is a sound you already own: the th of \"think\", tongue between the teeth, breath only. English spells it and the th of \"this\" the same way; Arabic uses two letters (the other is dhāl ذ, coming up). One trap on tā' (ت): English t puffs a little breath (\"tea\"); Arabic t is crisper, closer to the t of \"stop\"."
@@ -45,9 +50,14 @@
       "goals": "You will recognise nūn (ن) and yā' (ي) in all four forms.\nYou will tell the nūn bowl from the yā' tail.\nYou will write both from memory.",
       "recap": "At the end nūn is a bowl and yā' a tail curling left; at the start and middle both look like a tooth and the dots decide. Trap: yā' has two dots below, nūn one dot above. Memory hook: nūn = bowl + one dot on top; yā' = tail + two dots below.",
       "blocks": {
-        "intro": {
-          "title": "Same body, different tails",
-          "body": "At the start and in the middle, nūn and yā' share the little tooth of bā', tā' and thā': the dots decide. Isolated and final they take clear shapes: nūn a bowl, yā' a long tail curling left.\n\nThey are among the most common letters in Arabic. Yā' works both as the consonant y and as the long vowel ī."
+        "rule-card": {
+          "title": "Same Start, Different Tails",
+          "body": "At the start and in the middle, nūn and yā' share the little tooth of bā', and the dots decide. Isolated and final, nūn becomes a bowl and yā' a long tail curling left.",
+          "example": "Like the label on a crate of lemons, ليمون (laymūn): yā' sits in the middle as a tooth with two dots below, and nūn closes the word as a bowl.",
+          "labels": {
+            "start": "initial",
+            "isolated": "isolated"
+          }
         },
         "ya-en": {
           "body": "Yā' (ي) does two jobs: the consonant y (yawm \"day\", Yemen) and the long vowel ī (kabīr \"big\"). As a vowel it is the pure ee of \"see\", held steady. Never read it like the English letter name or an \"eye\"/\"ay\" sound."
@@ -88,9 +98,15 @@
       "goals": "You will tell jīm (ج), ḥā' (ح) and khā' (خ) apart by their dots.\nYou will start hearing the difference between ح and خ.\nYou will know that ح is not the plain h of \"hat\".",
       "recap": "The body is the same hook: a dot inside is jīm, no dot is ḥā', a dot above is khā'. Trap: English has one h, so ḥā' and khā' both get flattened into it; in Arabic they are separate sounds. Memory hook: jīm's dot sits inside the hook. Ear: خ rasps at the back of the mouth (a little like the ch of \"loch\", approximate); ح is a tight squeeze from the middle of the throat.",
       "blocks": {
-        "intro": {
-          "title": "Three hooks, three sounds",
-          "body": "Jīm, ḥā' and khā' share a body, and again the dots tell them apart: one dot inside for jīm, no dot for ḥā', one dot above for khā'.\n\nJīm is the j of \"jam\"; it is the g of English \"algebra\", from al-jabr (الجبر). Khā' rasps at the back of the mouth, a little like the ch of Scottish \"loch\" or German \"Bach\" (approximate). Ḥā' has no English anchor: it is a tight, breathy squeeze from the middle of the throat, nothing like the plain h of \"hat\"."
+        "rule-card": {
+          "title": "Where the Sound Is Made",
+          "body": "Jīm, ḥā' and khā' share a body; dots tell them apart. The sounds sit in different places: ḥā' in the throat, khā' at the back of the mouth, plain h (ه) in the voice box.",
+          "example": "Like telling the shelf labels حليب (milk) and خبز (bread) apart: one dot separates the first letters, and the places they are made differ too.",
+          "labels": {
+            "throat": "throat",
+            "uvula": "uvula",
+            "voicebox": "voice box"
+          }
         },
         "h-en": {
           "body": "English has one h; Arabic has two. The plain h is ه (as in \"hat\"). The deeper one, ح, is made by squeezing the throat and breathing out through the squeeze, like fogging a mirror with a tight throat. Say them one after the other, ه then ح, and feel where each one sits."
@@ -133,9 +149,14 @@
       "goals": "You will recognise dāl (د) and dhāl (ذ).\nYou will know they have only an isolated and a final form.\nYou will say dhāl like the th of \"this\".",
       "recap": "Dāl and dhāl are angular letters that never join to the left; dhāl = dāl + one dot above. Trap: the letter after them starts a new chain in its isolated form. Memory hook: dhāl is the th of \"this\"; one dot above turns dāl into dhāl.",
       "blocks": {
-        "intro": {
-          "title": "Two angular letters",
-          "body": "Dāl (د) and dhāl (ذ) hold on to the letter on their right but never reach left; both look like a small angular hook. Dhāl is simply dāl with one dot on top. Dāl is the d of \"door\"; dhāl is the th of \"this\".\n\nExample: دار (dār, house, home). If a new letter follows dāl, the chain breaks. That is why both letters have only two forms: isolated and final."
+        "rule-card": {
+          "title": "Dāl Plus One Dot",
+          "body": "Dāl (د) and dhāl (ذ) join the letter on their right but never reach left. The body is the same: dhāl is dāl plus one dot, and both have only isolated and final forms.",
+          "example": "Like a jeweller's sign reading ذهب (dhahab, gold): the dot above the first letter says dhāl, not dāl.",
+          "labels": {
+            "body": "same body",
+            "dots": "dots"
+          }
         },
         "dhal-en": {
           "body": "Both Arabic th-sounds are already in your English: ث in \"think\" (breath only) and ذ in \"this\" (voice on: touch your throat and feel the buzz). Standard Arabic and Gulf speech keep both, so what you learn here is what you will hear."
@@ -179,9 +200,14 @@
       "goals": "You will recognise rā' (ر), zāy (ز) and wāw (و).\nYou will tell rā' and zāy apart by the dot.\nYou will know that wāw reads both as w and as a long ū.",
       "recap": "Rā', zāy and wāw also join only to the right; zāy = rā' + one dot above. Trap: wāw can be a consonant (w) or a long vowel (ū); recognise the word to decide. Memory hook: the chain breaks after these three too. Ear: Arabic ر is a quick tongue tap, not the English r.",
       "blocks": {
-        "intro": {
-          "title": "Three letters that cannot reach left",
-          "body": "The first letter of رجل (rajul, man) is rā': it comes in from the right, curves down and never reaches left. Zāy (ز) is rā' with a dot on top and sounds like the z of \"zoo\"; wāw (و) is a small loop with a tail.\n\nAll three show up only in isolated and final form, like dāl and dhāl. Wāw works both as the consonant w and as the long vowel ū: waqt (time), nūr (light)."
+        "rule-card": {
+          "title": "The Chain Stops Here",
+          "body": "Rā', zāy and wāw take a join from the right but never pass one to the left. That is why they have only isolated and final forms, and the next letter starts fresh.",
+          "example": "Like the men's door plate رجال (rijāl): after rā' the chain breaks, and jīm starts again in its initial shape.",
+          "labels": {
+            "joins": "joins",
+            "stops": "stops"
+          }
         },
         "ra-en": {
           "body": "Do not use the English r. English r curls the tongue back and rounds the lips; Arabic ر is a quick tap of the tongue tip against the ridge behind the upper teeth, close to the flap in American \"butter\" or \"ladder\" (approximate; dialects differ, and a longer roll is fine too)."
@@ -225,9 +251,14 @@
       "goals": "You will recognise sīn (س) and shīn (ش) in all four forms.\nYou will tell them apart by the three dots.\nYou will write both from memory.",
       "recap": "Sīn is a three-toothed body; shīn adds three dots above the same body. Trap: do not confuse the three teeth of the body with the three dots of shīn. Memory hook: sīn is the s of \"sun\", shīn the sh of \"ship\"; only shīn carries dots.",
       "blocks": {
-        "intro": {
-          "title": "Two three-toothed letters",
-          "body": "Sīn (س) and shīn (ش) share a body made of three little teeth; shīn has three dots on top. Sīn is the s of \"sun\", shīn the sh of \"ship\": salām (سلام, peace), shams (شمس, sun).\n\nCareful: the three teeth are part of the body; the three dots sit above and only on shīn.\n\nAt the start and in the middle they connect like a three-toothed wave; isolated and final they end in a wide bowl and a tail."
+        "rule-card": {
+          "title": "Teeth and Dots",
+          "body": "Sīn (س) and shīn (ش) share a body of three little teeth. The teeth belong to the body; only the three dots above tell shīn apart from sīn.",
+          "example": "Like the jars labelled سكر (sukkar, sugar) and شاي (shāy, tea): both start with three teeth, and only the dots decide.",
+          "labels": {
+            "body": "same body",
+            "dots": "dots"
+          }
         },
         "quiz-forms": {
           "title": "Your turn"
@@ -268,9 +299,14 @@
       "goals": "You will recognise ṣād (ص) and ḍād (ض), and tell them from sīn by the filled loop.\nYou will hear the difference between س/ص and د/ض.\nYou will know they are the \"heavy\" partners of s and d.",
       "recap": "Ṣād is a closed loop with a tail; ḍād adds a dot on top. Trap: sīn has three teeth, ṣād a filled loop; do not mix them up. Memory hook: Arabic is called \"the language of ḍād\" (لغة الضاد) because this sound is so distinctive. Ear: س is light, ص heavy; د is light, ض heavy. English has no such pair, so train your ear.",
       "blocks": {
-        "intro": {
-          "title": "Two heavy letters",
-          "body": "Ṣād (ص) and ḍād (ض) carry a closed, egg-shaped loop and a long tail; ḍād has a dot on top. They differ from sīn's three teeth by having a filled loop.\n\nṢād and ḍād are \"heavy\" (emphatic) letters: the back of the tongue lifts, the mouth is fuller and the sound thicker. Ṣād is a heavy s, ḍād a heavy d. English has no such pair, so there is no anchor: learn them by ear with the drills below."
+        "rule-card": {
+          "title": "The Tongue Pulls Back",
+          "body": "Ṣād (ص) and ḍād (ض) are heavy letters. The tip of the tongue works where sīn and dāl do, while the back of the tongue lifts and pulls back, making the mouth full and the sound thick.",
+          "example": "Like the soap label صابون (ṣābūn): look for the filled loop of ṣād at the start, not the three teeth of sīn.",
+          "labels": {
+            "tip": "tongue tip",
+            "back": "tongue back"
+          }
         },
         "sofa-en": {
           "title": "A ṣād in English",
@@ -318,9 +354,14 @@
       "goals": "You will recognise ṭā' (ط) and ẓā' (ظ), and tell them from ṣād by the stick.\nYou will hear the difference between ت/ط and ز/ظ.\nYou will know they are the \"heavy\" partners of t and z.",
       "recap": "Ṭā' and ẓā' are recognised by the loop with an upright stick; ẓā' = ṭā' + one dot. Trap: the loops of ط and ص look alike; check the stick. Memory hook: stick means ṭā' or ẓā', no stick means ṣād. Ear: ط is a heavy t, ظ a heavy th/z; their light partners are ت and ز. English has no such pair, so train your ear.",
       "blocks": {
-        "intro": {
-          "title": "A loop with a stick",
-          "body": "Ṭā' (ط) and ẓā' (ظ) have a closed loop like ṣād, but with an upright stick on top of the loop. Ẓā' also has a dot above.\n\nBoth are heavy letters, like ṣād and ḍād: the back of the tongue lifts and the sound turns thick. Ṭā' is a heavy t (with no puff of breath), ẓā' a heavy z or th, depending on the dialect. English has no such pair, so there is no anchor: learn them by ear with the drills below."
+        "rule-card": {
+          "title": "Loop, Stick, Dot",
+          "body": "Ṭā' (ط) and ẓā' (ظ) have a closed loop like ṣād, with an upright stick on top. Ẓā' is ṭā' plus one dot above; both are heavy letters.",
+          "example": "Like a road sign reading طريق (ṭarīq, road): the loop with a stick has no dot, so it is ṭā'; a dot above would make it ẓā'.",
+          "labels": {
+            "body": "same body",
+            "dots": "dots"
+          }
         },
         "quiz-forms": {
           "title": "Your turn"
@@ -364,9 +405,15 @@
       "goals": "You will recognise ʿayn (ع) and ghayn (غ) in all four forms.\nYou will hear the difference between ء/ع, ع/غ and غ/خ.\nYou will know that ʿayn is a consonant, not a vowel or a pause.",
       "recap": "ʿAyn is an eye (triangle) with a tail; ghayn adds a dot above the same eye. Trap: English hears ʿayn as a bare vowel or a pause, but it is a consonant made by squeezing the throat. Memory hook: ghayn is khā' with the voice switched on. Ear: ع squeezes the throat, غ rasps with voice, خ rasps without; hamza (ء) is a short stop.",
       "blocks": {
-        "intro": {
-          "title": "The throat letters",
-          "body": "ʿAyn (ع) and ghayn (غ) consist of a small triangle (an eye) and a body; ghayn has a dot above. At the start and in the middle the eye is closed; isolated and final it opens into a tail.\n\nBoth are throat sounds with no English anchor. ʿAyn is a voiced squeeze deep in the throat, as if you pressed on your throat while saying \"ah\". Ghayn is made in the same place as khā' (a rasp at the back of the mouth) but with the voice on, like a soft gargle."
+        "rule-card": {
+          "title": "Deep in the Throat",
+          "body": "ʿAyn (ع) is made in the throat itself and ghayn (غ) higher up, at the back of the mouth near the uvula. Hamza (ء) sits lower still: a brief closing of the voice box.",
+          "example": "Like the door plate غرفة (ghurfa, room): the dot above the first letter says ghayn; without it the sound would move down into the throat.",
+          "labels": {
+            "throat": "throat",
+            "uvula": "uvula",
+            "voicebox": "voice box"
+          }
         },
         "ayn-en": {
           "body": "You already know words that start with ʿayn: ʿAlī, ʿUmar, ʿĀʾisha, ʿAbdullah, ʿArab. English writes only a vowel, so the throat squeeze disappears; listen for it when an Arabic speaker says their name. Ghayn is just as easy to meet: Baghdad (بغداد) and the Gulf headscarf, the ghutra (غترة), both carry غ."
@@ -413,9 +460,14 @@
       "goals": "You will recognise fā' (ف) and qāf (ق) in all four forms.\nYou will tell them apart by their dots and tails.\nYou will know that qāf is a different sound from kāf (ك).",
       "recap": "Fā' and qāf share a loop: fā' has one dot above, qāf two. Trap: isolated and final, qāf's tail hangs like a deep bowl while fā''s stays short. Memory hook: qāf is a k made far back, near the throat; in Gulf speech you will often hear it as g (gahwa).",
       "blocks": {
-        "intro": {
-          "title": "Same loop, different dots",
-          "body": "Fā' (ف) and qāf (ق) carry a small loop at the start and in the middle; fā' has one dot above, qāf two. Isolated and final, qāf's tail hangs down like a deep bowl, while fā''s stays short.\n\nFā' is the f of \"fan\". Qāf is a deep k made at the back of the mouth, far behind the English k; it has no English anchor, so learn it by ear against kāf in the next lesson. Example: قلم (qalam, pen)."
+        "rule-card": {
+          "title": "Same Loop, Different Dots",
+          "body": "Fā' (ف) and qāf (ق) carry the same small loop at the start and in the middle: one dot above for fā', two for qāf. Isolated and final, qāf's tail hangs like a deep bowl.",
+          "example": "Like a café sign reading قهوة (qahwa, coffee): two dots above the first loop mean qāf; a single dot would make it fā'.",
+          "labels": {
+            "body": "same body",
+            "dots": "dots"
+          }
         },
         "qaf-en": {
           "body": "English \"coffee\" goes back to Arabic qahwa (قهوة): the first letter is qāf. On its way into English it became a plain k. In Arabic you raise the back of the tongue to the soft palate; in the Gulf you will often hear it as g, gahwa."
@@ -459,9 +511,14 @@
       "goals": "You will recognise kāf (ك) and lām (ل) in all four forms.\nYou will tell kāf (k) from qāf (deep k) by eye and by ear.\nYou will say lām as a clear l.",
       "recap": "Kāf is the k with a small zigzag; lām is a tall stroke. Trap: kāf and qāf are different sounds and different letters. Memory hook: lām rises like a flagpole; the one with the zigzag is kāf. Ear: ك is at the front of the mouth, ق far back; كلب (dog) and قلب (heart) differ by one letter.",
       "blocks": {
-        "intro": {
-          "title": "The light k and the tall l",
-          "body": "Kāf (ك) is the k of \"skip\", with a little less puff of breath than English \"kit\". It carries a small zigzag (a stroke like a hamza) in its body. Lām (ل) is an l and is a tall stroke that curls left at the end.\n\nExample: كلب (kalb, dog). Do not mix kāf and qāf: كلب (kalb, dog) has kāf, قلب (qalb, heart) has qāf."
+        "rule-card": {
+          "title": "Kāf and Qāf: Two Places",
+          "body": "Kāf (ك) is made on the soft palate; qāf (ق) is made further back, at the uvula. Two places mean two different sounds and two different letters, never interchangeable.",
+          "example": "Like a pet-shop sign: كلب (kalb, dog) is not قلب (qalb, heart). One letter apart, made in two places, and two different words.",
+          "labels": {
+            "softpalate": "soft palate",
+            "uvula": "uvula"
+          }
         },
         "lam-en": {
           "body": "English has two l's: the clear l of \"leaf\" and the dark l of \"full\" or \"milk\". Arabic lām is nearly always the clear one, even at the end of a word, so keep your tongue tip forward. When lām meets alif it takes a special shape (لا); you will see that in the Special forms section."

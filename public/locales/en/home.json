@@ -16,20 +16,92 @@
     "steps": {
       "see": {
         "title": "Learn",
-        "body": "Each lesson brings a few new letters or one rule: the four forms colour-coded, look-alikes side by side, and English words you already know that came from Arabic."
+        "body": "Each lesson brings a few new letters or one rule: the four forms colour-coded, look-alikes side by side, and English words you already know that came from Arabic.",
+        "labels": {
+          "letter": "letter",
+          "word": "word"
+        }
       },
       "compare": {
         "title": "Tell apart and write",
-        "body": "First recognise, then write from memory. Hear the letters English merges into one sound (س/ص, ت/ط, ه/ح/خ); when you miss, you see exactly what was different."
+        "body": "First recognise, then write from memory. Hear the pairs English merges into one sound: س and ص, ت and ط. When you miss, you see exactly what was different.",
+        "labels": {
+          "recognise": "recognise",
+          "write": "write"
+        }
       },
       "practice": {
         "title": "Review",
-        "body": "The Today page gives you due reviews first, then a new lesson. Each correct answer pushes the next review further out (1, 3, 7, 16… days); your progress stays in your browser."
+        "body": "The Today page gives you due reviews first, then a new lesson. Each correct answer pushes the next review further out (1, 3, 7, 16… days); your progress stays in your browser.",
+        "labels": {
+          "days": "days"
+        }
       }
     }
   },
   "sections": {
     "title": "Course sections",
     "subtitle": "Each section stands on its own — start wherever you like."
+  },
+  "explainers": {
+    "title": "The script in six ideas",
+    "subtitle": "See how Arabic writing works at a glance.",
+    "cards": {
+      "direction": {
+        "title": "Right to Left",
+        "body": "Arabic is written and read **from right to left**: the first letter sits at the right edge and the line ends at the left. Books open from what you would call the back.",
+        "example": "Like starting a shop sign at its right edge and moving your eyes leftwards.",
+        "labels": {
+          "start": "start",
+          "end": "end"
+        }
+      },
+      "forms": {
+        "title": "One Letter, Four Forms",
+        "body": "A letter changes shape with its place in the word: alone, at the start, in the middle or at the end. So you learn each one in **four forms**.",
+        "example": "Like cursive handwriting, where the same letter looks different at the start and at the end of a word.",
+        "labels": {
+          "isolated": "isolated",
+          "initial": "initial",
+          "medial": "medial",
+          "final": "final"
+        }
+      },
+      "break": {
+        "title": "Six Letters That Stop",
+        "body": "ا د ذ ر ز و never join to the letter after them. The word breaks there, and the next letter starts a new **piece**.",
+        "example": "Like a bookshop sign reading كتاب: after the alif, the ب stands apart.",
+        "labels": {
+          "joined": "joined",
+          "break": "break"
+        }
+      },
+      "dots": {
+        "title": "Dots Make the Letter",
+        "body": "ب ت ث ن ي share one skeleton; the number and place of the **dots** tell them apart. Skip a dot and you read a different letter.",
+        "example": "Like the dot on an English i: take it away and what is left is just a stroke.",
+        "labels": {
+          "skeleton": "one skeleton"
+        }
+      },
+      "vowels": {
+        "title": "Vowel Marks Are Optional",
+        "body": "Fatḥa, kasra and ḍamma show the short vowels, but everyday text **usually leaves them out**. You read by recognising the word.",
+        "example": "Like a menu or a street sign, where the word كتاب is printed bare.",
+        "labels": {
+          "marked": "with marks",
+          "plain": "everyday"
+        }
+      },
+      "article": {
+        "title": "The Silent Lam",
+        "body": "The article **ال** is always written, but before a sun letter the lam is not pronounced: الشارع is read *ash-shari'*, not al-shari'.",
+        "example": "Like a street sign reading الشارع: the lam is on the sign, but it never reaches your voice.",
+        "labels": {
+          "written": "written",
+          "silent": "silent"
+        }
+      }
+    }
   }
 }

@@ -6,8 +6,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "survival-phrases/written-spoken"
+          }
         },
         {
           "id": "target",
@@ -120,8 +122,10 @@
       "blocks": [
         {
           "id": "intro",
-          "type": "intro",
-          "params": {}
+          "type": "explainer",
+          "params": {
+            "diagram": "survival-phrases/call-reply"
+          }
         },
         {
           "id": "registers",
