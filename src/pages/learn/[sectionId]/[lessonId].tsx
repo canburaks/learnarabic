@@ -30,6 +30,7 @@ export default function LessonPage({ section, lesson, next, prev, pageLocales }:
         title={t(`lessons.${lesson.id}.title`)}
         description={t(`lessons.${lesson.id}.summary`)}
         locales={pageLocales}
+        isIndexable={false}
       />
       <LessonView
         key={`${section.id}/${lesson.id}`}

@@ -1,21 +1,21 @@
 import { LOCALES, type Locale } from "@/config/i18n";
 import { Routes } from "@/config/routes";
-import { getLessonSequence, getSections } from "@/lib/content/curriculum";
-import { getLetterIds } from "@/lib/content/letters";
+import { getSections } from "@/lib/content/curriculum";
+import { getCoreLetters } from "@/lib/content/letters";
 import { absoluteUrl } from "@/lib/seo/urls";
 
 /**
- * Indexable paths of one locale, from the same data as each page's getStaticPaths.
- * Practice, Today and Progress are left out and noindexed (PageHead `isIndexable={false}`): their
- * content is generated in the browser, so a crawler sees only a few words.
+ * Indexable paths of one locale: the few pages worth ranking. Everything else is noindexed
+ * (PageHead `isIndexable={false}`), because a crawler sees little text of its own there:
+ * lessons (only the first step is in the HTML; their section page covers the topic), letter
+ * variants, practice, Today and Progress. Keep this list and the pages' `isIndexable` in step.
  */
 const indexablePaths = (locale: Locale): string[] => [
   Routes.home(),
   Routes.learn(),
   ...getSections(locale).map((s) => Routes.section(s.id)),
-  ...getLessonSequence(locale).map((l) => Routes.lesson(l.sectionId, l.lessonId)),
   Routes.alphabet(),
-  ...getLetterIds().map(Routes.letter),
+  ...getCoreLetters().map((l) => Routes.letter(l.id)),
 ];
 
 /** sitemap.xml body. Language alternates are declared in each page's head (PageHead). */

@@ -5,6 +5,12 @@ See [PLAN.md](docs/PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conve
 
 ## 2026-12-12
 
+### Coordinator — Sitemap cut to 78 pages
+- **Why:** the user wants search engines to focus on a few strong pages, not every page of the course.
+- **Kept, in each locale:** the homepage, the course page, 8 section pages, the alphabet page and the 28 basic letters.
+- **Now noindexed and out of the sitemap:** all lessons (102 pages; only a lesson's first step is in the HTML, and the section pages cover the topics) and the 9 letter variants (18 pages). 158 pages are noindexed in total.
+- **Verified** on a production build: every page is either in the sitemap or noindexed, never both.
+
 ### Coordinator — Thin pages kept out of search
 - **Why:** search results should show the homepage, lessons and letters, not pages a crawler sees as almost empty.
 - **Measured:** words that appear on only one page, in the built HTML. Practice, Today and Progress pages have 9–29; lessons have 36–211 and letters 47–189. The site has no analytics, so traffic was not considered.

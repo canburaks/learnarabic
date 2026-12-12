@@ -12,8 +12,8 @@ interface PageHeadProps {
   /** Locales this page exists in (alternate links). Defaults to every locale. */
   locales?: readonly Locale[];
   /**
-   * False for pages with almost no text of their own (practice, Today, Progress, errors): they get
-   * noindex and no canonical or alternate links. Keep them out of lib/seo/sitemap.ts too.
+   * False for pages that should not rank (lessons, letter variants, practice, Today, Progress,
+   * errors): they get noindex and no canonical or alternate links. Must match lib/seo/sitemap.ts.
    */
   isIndexable?: boolean;
 }

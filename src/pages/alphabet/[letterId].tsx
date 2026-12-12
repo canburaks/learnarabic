@@ -17,7 +17,11 @@ export default function LetterPage({ letterId }: LetterPageProps) {
   const name = t(`letters:${letter.id}.name`, { defaultValue: letter.translit });
   return (
     <>
-      <PageHead title={`${letter.char} ${name}`} description={t("alphabet:letter.metaDescription", { name })} />
+      <PageHead
+        title={`${letter.char} ${name}`}
+        description={t("alphabet:letter.metaDescription", { name })}
+        isIndexable={letter.isCore}
+      />
       <PageContainer>
         <LetterPageView key={letter.id} letter={letter} />
       </PageContainer>
