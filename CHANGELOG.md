@@ -5,6 +5,12 @@ See [PLAN.md](docs/PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conve
 
 ## 2026-12-12
 
+### Coordinator — Pen-holding guide collapsed on letter pages
+- **Why:** "Kalem nasıl tutulur ve hareket ettirilir" is the same on every letter page, yet it was open under "Nasıl yazılır" and repeated in an accordion under "Yaz".
+- **Change:** `PenHoldGuide` is now an accordion that starts closed, and each letter page shows it once. Lesson tracing steps use the same component, so its title no longer appears twice when opened.
+- **Layout:** the stroke player on letter pages now uses the full width.
+- **Verified:** all 37 letter pages in both locales have exactly one guide, closed.
+
 ### Coordinator — Sitemap, robots.txt and canonical URLs
 - **Why:** the live site (learnarabic.webmeister.org) had no sitemap, robots.txt, canonical or hreflang tags.
 - **Domain:** `SITE_URL` now defaults to `PRODUCTION_URL` in `config/site.ts`, so canonical, hreflang and og:url are always emitted. `NEXT_PUBLIC_SITE_URL` still overrides it.

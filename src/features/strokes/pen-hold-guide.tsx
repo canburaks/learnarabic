@@ -1,4 +1,3 @@
-import { useId } from "react";
 import { useTranslation } from "next-i18next/pages";
 import { HandIcon } from "lucide-react";
 import { Namespace } from "@/config/i18n";
@@ -8,9 +7,13 @@ import { useHydrated } from "@/hooks/use-hydrated";
 import { JoiningType } from "@/types/content";
 import { getAllLetters } from "@/lib/content/letters";
 import { ArabicText } from "@/components/arabic/arabic-text";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 /** Core letters that never join forwards: the pen always lifts after them. */
 const NON_JOINERS = getAllLetters().filter((l) => l.isCore && l.joining === JoiningType.Right);
+
+/** Accordion item id. */
+const PEN_HOLD_ITEM = "pen-hold";
 
 /** Tip keys under alphabet:penHold.tips (shown for both hands). */
 const TIPS = ["grip", "height", "pressure", "lift", "dots"] as const;
@@ -108,53 +111,61 @@ function TripodView({ isLeft }: { isLeft: boolean }) {
   );
 }
 
-/** How to hold and move the pen (ballpoint/pencil), with hand-specific advice. */
+/**
+ * How to hold and move the pen (ballpoint/pencil), with hand-specific advice.
+ * The text is the same for every letter, so it stays in an accordion that starts closed.
+ */
 export function PenHoldGuide({ className }: { className?: string }) {
   const { t } = useTranslation(Namespace.Alphabet);
-  const titleId = useId();
   const isHydrated = useHydrated();
   const handedness = useSettingsStore((s) => s.handedness);
   const isLeft = isHydrated && handedness === Handedness.Left;
   return (
-    <section className={cn("flex flex-col gap-4 rounded-3xl border bg-card p-5", className)} aria-labelledby={titleId}>
-      <div className="flex items-center gap-2">
-        <HandIcon className="size-5 text-primary" aria-hidden />
-        <h3 id={titleId} className="text-lg font-semibold">
-          {t("penHold.title")}
-        </h3>
-      </div>
-      <div className="grid grid-cols-2 items-end gap-3">
-        <figure className="flex flex-col gap-1">
-          <SideView isLeft={isLeft} />
-          <figcaption className="text-center text-xs text-muted-foreground">{t("penHold.sideCaption")}</figcaption>
-        </figure>
-        <figure className="flex flex-col gap-1">
-          <TripodView isLeft={isLeft} />
-          <figcaption className="text-center text-xs text-muted-foreground">{t("penHold.tripodCaption")}</figcaption>
-        </figure>
-      </div>
-      <ul className="flex flex-col gap-2 text-sm leading-relaxed">
-        {TIPS.map((tip) => (
-          <li key={tip} className="flex gap-2">
-            <span className="mt-2 size-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
-            <span>
-              {t(`penHold.tips.${tip}`)}
-              {tip === "lift" && (
-                <span className="ms-1 inline-flex flex-wrap gap-1.5 align-middle" dir="rtl">
-                  {NON_JOINERS.map((l) => (
-                    <ArabicText key={l.id} text={l.char} size="sm" className="leading-none" />
-                  ))}
+    <Accordion type="single" collapsible className={cn("rounded-2xl border bg-card px-5", className)}>
+      <AccordionItem value={PEN_HOLD_ITEM}>
+        <AccordionTrigger className="items-center gap-3 py-4 text-base">
+          <span className="flex items-center gap-2">
+            <HandIcon className="size-5 shrink-0 text-primary" aria-hidden />
+            {t("penHold.title")}
+          </span>
+        </AccordionTrigger>
+        <AccordionContent className="flex h-auto flex-col gap-4 pb-5">
+          <div className="grid max-w-md grid-cols-2 items-end gap-3">
+            <figure className="flex flex-col gap-1">
+              <SideView isLeft={isLeft} />
+              <figcaption className="text-center text-xs text-muted-foreground">{t("penHold.sideCaption")}</figcaption>
+            </figure>
+            <figure className="flex flex-col gap-1">
+              <TripodView isLeft={isLeft} />
+              <figcaption className="text-center text-xs text-muted-foreground">
+                {t("penHold.tripodCaption")}
+              </figcaption>
+            </figure>
+          </div>
+          <ul className="flex max-w-prose flex-col gap-2 text-sm leading-relaxed">
+            {TIPS.map((tip) => (
+              <li key={tip} className="flex gap-2">
+                <span className="mt-2 size-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
+                <span>
+                  {t(`penHold.tips.${tip}`)}
+                  {tip === "lift" && (
+                    <span className="ms-1 inline-flex flex-wrap gap-1.5 align-middle" dir="rtl">
+                      {NON_JOINERS.map((l) => (
+                        <ArabicText key={l.id} text={l.char} size="sm" className="leading-none" />
+                      ))}
+                    </span>
+                  )}
                 </span>
-              )}
-            </span>
-          </li>
-        ))}
-        <li className="flex gap-2">
-          <span className="mt-2 size-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
-          <span>{t(isLeft ? "penHold.hand.left" : "penHold.hand.right")}</span>
-        </li>
-      </ul>
-      <p className="text-xs text-balance text-muted-foreground">{t("penHold.evidence")}</p>
-    </section>
+              </li>
+            ))}
+            <li className="flex gap-2">
+              <span className="mt-2 size-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
+              <span>{t(isLeft ? "penHold.hand.left" : "penHold.hand.right")}</span>
+            </li>
+          </ul>
+          <p className="text-xs text-balance text-muted-foreground">{t("penHold.evidence")}</p>
+        </AccordionContent>
+      </AccordionItem>
+    </Accordion>
   );
 }

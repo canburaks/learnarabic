@@ -6,19 +6,20 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { getAvailablePositions } from "@/lib/content/letters";
 import { GlyphStroke, TracePad } from "@/features/glyph";
 import { hasStrokes, PenHoldGuide, StrokePlayer, StrokePlayerVariant } from "@/features/strokes";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { LetterForm } from "@/components/arabic/letter-form";
 import { PositionBadge } from "@/features/lesson-blocks/parts/position-badge";
 
 interface GlyphTraceViewProps {
   letter: Letter;
   positions?: LetterPosition[];
+  /** Set when the page already shows the pen guide elsewhere. */
+  isPenGuideHidden?: boolean;
 }
 
 const DEMO_SIZE = "13rem";
 
 /** Per-position tabs: watch the shape being drawn, then trace it yourself. */
-export function GlyphTraceView({ letter, positions }: GlyphTraceViewProps) {
+export function GlyphTraceView({ letter, positions, isPenGuideHidden = false }: GlyphTraceViewProps) {
   const { t } = useTranslation(Namespace.Alphabet);
   const available = getAvailablePositions(letter);
   const tabs = (positions ?? available).filter((p) => available.includes(p));
@@ -57,14 +58,7 @@ export function GlyphTraceView({ letter, positions }: GlyphTraceViewProps) {
           )}
           <div className="flex flex-col gap-4">
             <TracePad letter={letter} position={p} className="max-w-2xl" />
-            <Accordion type="single" collapsible className="max-w-2xl">
-              <AccordionItem value="pen-hold">
-                <AccordionTrigger>{t("penHold.title")}</AccordionTrigger>
-                <AccordionContent>
-                  <PenHoldGuide />
-                </AccordionContent>
-              </AccordionItem>
-            </Accordion>
+            {!isPenGuideHidden && <PenHoldGuide className="max-w-2xl" />}
           </div>
         </TabsContent>
       ))}

@@ -38,6 +38,7 @@ export function LetterPageView({ letter }: { letter: Letter }) {
   const [position, setPosition] = useState<LetterPosition>(LetterPosition.Isolated);
   const all = getAllLetters();
   const index = all.findIndex((l) => l.id === letter.id);
+  const isWriteShown = hasStrokes(letter, position);
   const family = getFamilyMembers(letter.family);
 
   return (
@@ -81,9 +82,9 @@ export function LetterPageView({ letter }: { letter: Letter }) {
         <LetterFormCards letter={letter} selected={position} onSelect={setPosition} />
       </Section>
 
-      {hasStrokes(letter, position) && (
+      {isWriteShown && (
         <Section title={t("letter.writeTitle")} hint={t("letter.writeHint")}>
-          <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] lg:items-start">
+          <div className="flex flex-col gap-4">
             <div className="min-w-0 overflow-x-clip rounded-3xl border bg-card p-5">
               <StrokePlayer
                 key={`${letter.id}-${position}`}
@@ -122,7 +123,7 @@ export function LetterPageView({ letter }: { letter: Letter }) {
       </Section>
 
       <Section title={t("letter.traceTitle")} hint={t("letter.traceHint")}>
-        <GlyphTraceView letter={letter} />
+        <GlyphTraceView letter={letter} isPenGuideHidden={isWriteShown} />
       </Section>
 
       <LetterPager prev={all[index - 1]} next={all[index + 1]} />
