@@ -10,7 +10,7 @@ export function PositionBadge({ position, className }: { position: LetterPositio
   const { t } = useTranslation(Namespace.Common);
   const shouldColorForms = useSettingsStore((s) => s.shouldColorForms);
   return (
-    <span className={cn("inline-flex items-center gap-1.5 text-xs font-semibold", className)}>
+    <span dir="ltr" className={cn("inline-flex items-center gap-1.5 text-xs font-semibold", className)}>
       <span
         className={cn("size-2.5 rounded-full", shouldColorForms ? FORM_BG_CLASS[position] : "bg-muted-foreground")}
       />

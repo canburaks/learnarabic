@@ -16,10 +16,12 @@ interface LetterFormCardsProps {
   selected: LetterPosition;
   onSelect: (position: LetterPosition) => void;
   className?: string;
+  /** Hide the "no initial/medial form" note (the page explains joining itself). */
+  isNoteHidden?: boolean;
 }
 
 /** Available forms as colour-coded cards in RTL order, each with its example word. */
-export function LetterFormCards({ letter, selected, onSelect, className }: LetterFormCardsProps) {
+export function LetterFormCards({ letter, selected, onSelect, className, isNoteHidden = false }: LetterFormCardsProps) {
   const { t } = useTranslation([Namespace.Alphabet, Namespace.Common]);
   const positions = getAvailablePositions(letter);
 
@@ -64,7 +66,7 @@ export function LetterFormCards({ letter, selected, onSelect, className }: Lette
           );
         })}
       </ul>
-      {isNonConnector(letter) && (
+      {!isNoteHidden && isNonConnector(letter) && (
         <p className="rounded-xl bg-muted/60 px-3 py-2 text-sm text-muted-foreground">
           {t("common:forms.noInitialMedial")}
         </p>

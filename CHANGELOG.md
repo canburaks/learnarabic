@@ -5,6 +5,15 @@ See [PLAN.md](docs/PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conve
 
 ## 2026-12-12
 
+### Coordinator — Letter pages reordered around how people learn a letter
+- **Why:** the stroke animation appeared three times, watching the pen and tracing were about 1,600px apart, the joining rule came long after the forms it explains, and Nun's page said no letter resembles it.
+- **New order** (LEARNING-STRATEGY.md: see, recognise, produce): the letter → forms and example words → look-alike letters → write it → next letter.
+- **Forms:** the joining rule is now the intro of this section. The separate "Nasıl bağlanır?" section and the colour legend are gone; the header's form buttons carry the names instead.
+- **Look-alikes** (was "Aile üyeleri"): uses `getConfusableLetters`, so it includes the `lookalikes` data (ن with ب ت ث ي, و with ر). The current letter is outlined and the others link to their pages. Alif, kaf and mim have none, so the section is hidden. Letters without dots get their own hint and no "highlight dots" view.
+- **Write it:** one section with the pen animation and the tracing pad side by side on desktop. The chosen form is shared by the header, the form cards and this section.
+- **Shared fixes, also in lessons:** form tabs no longer spill out of their bar and run right to left like the cards; look-alikes are compact rows on phones; the "show model letter" switch is no longer stretched on phones.
+- **Verified:** all 37 letters in both locales at 320, 390, 768 and 1280px, with no overflow or console errors. Page height for ب went from 3918 to 2833px on desktop and from 5572 to 4449px on a phone.
+
 ### Coordinator — Written guides on the 8 section pages
 - **Why:** lessons are noindexed, so the section pages must rank for their topics, but they only listed lesson titles and summaries (0–3 words found on no other page).
 - **Text:** each section page now has its own search title and description, a guide of about 170–240 words and four common questions, in both locales. Turkish and English were written separately and often ask different questions. Page-only words: 330–489.

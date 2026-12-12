@@ -337,7 +337,7 @@ export function StrokePlayer({
               aria-label={t("alphabet:strokes.scrub")}
             />
           )}
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted-foreground max-sm:[&_button]:min-h-10">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted-foreground max-sm:[&_[data-slot=toggle-group-item]]:min-h-10">
             <ToggleGroup
               type="single"
               variant="outline"
@@ -353,7 +353,7 @@ export function StrokePlayer({
                 {t("alphabet:strokes.handLeft")}
               </ToggleGroupItem>
             </ToggleGroup>
-            <label className="flex items-center gap-2">
+            <label className="flex items-center gap-2 max-sm:min-h-10">
               <Switch checked={isGuideShown} onCheckedChange={setIsGuideShown} />
               {t("alphabet:strokes.guide")}
             </label>

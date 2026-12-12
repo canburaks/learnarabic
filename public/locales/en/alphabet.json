@@ -135,30 +135,25 @@
     "formsSwitcher": "Form shown in the large glyph",
     "formsSwitcherItem": "Show the {{position}} form",
     "formsTitle": "Forms and example words",
-    "formsHint": "The four positions, colour-coded. Pick a card and the large glyph above switches to that form.",
-    "joiningTitle": "How does it connect?",
+    "formsHint": "Pick a card: the animation above and the writing area below switch to that form.",
     "joining": {
       "dual": {
-        "label": "Connects on both sides",
         "body": "This letter joins the letter before it and the letter after it, so it has four forms: isolated, initial, medial and final."
       },
       "right": {
-        "label": "Connects to the previous letter only",
         "body": "This letter joins the letter on its right but never the one on its left. It only has isolated and final forms, and the next letter starts a fresh connection."
       },
       "none": {
-        "label": "Never connects",
         "body": "This letter joins nothing on either side and is always written in one form."
       }
     },
-    "familyTitle": "Family members",
-    "familyHint": "Letters that share a skeleton differ only by their dots. Switch the view to see the difference.",
-    "familyAlone": "No other letter shares this letter's skeleton.",
-    "traceTitle": "Write it",
-    "traceHint": "First watch the shape being drawn, then trace the faint guide yourself.",
+    "lookalikesTitle": "Look-alike letters",
+    "lookalikesHint": "Look for the difference in the dots first, then in the body. Check the small forms too: letters that differ on their own can look alike inside a word.",
+    "lookalikesHintNoDots": "None of these letters has dots. Look at the body, and at any mark above or below it.",
     "metaDescription": "The letter {{name}}: its four forms, example words and a tracing exercise.",
-    "writeTitle": "How to write it",
-    "writeHint": "Watch the pen draw each stroke, lift between strokes and land on the next numbered start point. Pick a stroke to replay it on its own."
+    "writeTitle": "Write it",
+    "writeHint": "Watch the pen first, then trace the faint letter yourself. Pick a stroke to watch it again.",
+    "writeHintShape": "Watch the shape being drawn first, then trace the faint letter yourself."
   },
   "strokes": {
     "label": "Animated pen writing {{letter}} in its {{position}} form",

@@ -135,30 +135,25 @@
     "formsSwitcher": "Büyük harfte gösterilecek biçim",
     "formsSwitcherItem": "{{position}} biçimini göster",
     "formsTitle": "Biçimler ve örnek kelimeler",
-    "formsHint": "Harfin dört konumu renk koduyla. Bir kartı seçince yukarıdaki büyük harf o biçime geçer.",
-    "joiningTitle": "Nasıl bağlanır?",
+    "formsHint": "Bir kart seç: yukarıdaki animasyon ve aşağıdaki yazma alanı o biçime geçer.",
     "joining": {
       "dual": {
-        "label": "Her iki yana bağlanır",
         "body": "Bu harf hem öncekine hem sonrakine bağlanır; bu yüzden dört biçimi vardır: yalın, başta, ortada ve sonda."
       },
       "right": {
-        "label": "Yalnızca öncekine bağlanır",
         "body": "Bu harf sağdaki harfe bağlanır ama soldakine bağlanmaz. Bu yüzden yalnızca yalın ve sonda biçimleri vardır; ardından gelen harf yeni bir bağlantı başlatır."
       },
       "none": {
-        "label": "Bağlanmaz",
         "body": "Bu harf hiçbir yana bağlanmaz ve her zaman tek biçimde yazılır."
       }
     },
-    "familyTitle": "Aile üyeleri",
-    "familyHint": "Aynı iskeleti paylaşan harfler yalnızca noktalarıyla ayrılır. Farkı görmek için görünümü değiştir.",
-    "familyAlone": "Bu harfin iskeletini paylaşan başka harf yok.",
-    "traceTitle": "Yaz",
-    "traceHint": "Önce şeklin çizilişini izle, sonra soluk kılavuzun üzerinden kendin geç.",
+    "lookalikesTitle": "Benzeyen harfler",
+    "lookalikesHint": "Farkı önce noktalarda, sonra gövdede ara. Küçük yazılmış biçimlere de bak: yalınken benzemeyen harfler kelime içinde benzeyebilir.",
+    "lookalikesHintNoDots": "Bu harflerde nokta yok. Farkı gövdede ve varsa üstündeki ya da altındaki işarette ara.",
     "metaDescription": "{{name}} harfi: dört biçimi, örnek kelimeler ve yazma alıştırması.",
-    "writeTitle": "Nasıl yazılır",
-    "writeHint": "Kalemin her çizgiyi nasıl çizdiğini, çizgiler arasında nasıl kalktığını ve bir sonraki numaralı noktaya nasıl indiğini izle. Bir çizgiyi tek başına yeniden izlemek için onu seç."
+    "writeTitle": "Yaz",
+    "writeHint": "Önce kalemi izle, sonra soluk harfin üzerinden kendin geç. Bir çizgiyi yeniden izlemek için onu seç.",
+    "writeHintShape": "Önce şeklin çizilişini izle, sonra soluk harfin üzerinden kendin geç."
   },
   "strokes": {
     "label": "{{letter}} harfini {{position}} biçimde yazan animasyonlu kalem",
