@@ -9,10 +9,11 @@ export const SiteLinks = {
 } as const;
 
 /**
- * Absolute site origin (e.g. "https://example.org"), set per deployment through
- * NEXT_PUBLIC_SITE_URL. Without it, canonical / hreflang / og:url tags are omitted.
+ * Absolute site origin for canonical, hreflang, og:url and the sitemap. NEXT_PUBLIC_SITE_URL
+ * overrides it. `public/robots.txt` repeats the production origin (checked by the validator).
  */
-export const SITE_URL: string | undefined = process.env.NEXT_PUBLIC_SITE_URL?.trim().replace(/\/+$/, "") || undefined;
+export const PRODUCTION_URL = "https://learnarabic.webmeister.org";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL?.trim().replace(/\/+$/, "") || PRODUCTION_URL;
 
 /** Open Graph locale codes per app locale. */
 export const OG_LOCALES = {

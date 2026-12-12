@@ -12,7 +12,7 @@ export default function ServerErrorPage() {
   const { t } = useTranslation(Namespace.Common);
   return (
     <>
-      <PageHead title={t("serverError.title")} />
+      <PageHead title={t("serverError.title")} isIndexable={false} />
       <PageContainer className="flex flex-col items-center gap-6 py-24 text-center">
         <h1 className="text-3xl font-bold">{t("serverError.title")}</h1>
         <p className="text-muted-foreground">{t("serverError.description")}</p>

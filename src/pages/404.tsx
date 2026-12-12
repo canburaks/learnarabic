@@ -13,7 +13,7 @@ export default function NotFoundPage() {
   const { t } = useTranslation(Namespace.Common);
   return (
     <>
-      <PageHead title={t("notFound.title")} />
+      <PageHead title={t("notFound.title")} isIndexable={false} />
       <PageContainer className="flex flex-col items-center gap-6 py-24 text-center">
         <ArabicText text={t("notFound.glyph")} size="hero" className="text-primary/30" />
         <h1 className="text-3xl font-bold">{t("notFound.title")}</h1>

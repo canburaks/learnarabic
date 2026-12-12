@@ -21,12 +21,16 @@ interface LessonPageProps extends PageLocalesProps {
   prev: LessonRef | null;
 }
 
-export default function LessonPage({ section, lesson, next, prev }: LessonPageProps) {
+export default function LessonPage({ section, lesson, next, prev, pageLocales }: LessonPageProps) {
   const ns = sectionNamespace(section.id);
   const { t } = useTranslation(ns);
   return (
     <>
-      <PageHead title={t(`lessons.${lesson.id}.title`)} description={t(`lessons.${lesson.id}.summary`)} />
+      <PageHead
+        title={t(`lessons.${lesson.id}.title`)}
+        description={t(`lessons.${lesson.id}.summary`)}
+        locales={pageLocales}
+      />
       <LessonView
         key={`${section.id}/${lesson.id}`}
         section={section}

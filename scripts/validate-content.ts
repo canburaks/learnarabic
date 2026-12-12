@@ -54,6 +54,7 @@ import { getAllLetterStrokes } from "@/lib/content/strokes";
 import { getAvailablePositions } from "@/lib/content/letters";
 import { stripDiacritics } from "@/lib/arabic/unicode";
 import { getDiagram } from "@/features/explainers/diagram-registry";
+import { PRODUCTION_URL } from "@/config/site";
 import homeExplainers from "@/content/home/explainers.json";
 import homeFaq from "@/content/home/faq.json";
 
@@ -748,6 +749,10 @@ for (const id of homeFaq.items) {
   requireKey(Namespace.Home, `faq.items.${id}.question`, `home/faq#${id}`);
   requireKey(Namespace.Home, `faq.items.${id}.answer`, `home/faq#${id}`);
 }
+
+/* ── 8. robots.txt points at the production sitemap ── */
+if (!fs.readFileSync("public/robots.txt", "utf8").includes(`Sitemap: ${PRODUCTION_URL}/sitemap.xml`))
+  err(`public/robots.txt: Sitemap line must use PRODUCTION_URL (${PRODUCTION_URL})`);
 
 /* ── Report ── */
 if (warnings.length) {

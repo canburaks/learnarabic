@@ -2,7 +2,8 @@ import Head from "next/head";
 import { useRouter } from "next/router";
 import { useTranslation } from "next-i18next/pages";
 import { DEFAULT_LOCALE, LOCALES, Locale, Namespace, asLocale } from "@/config/i18n";
-import { HREFLANG_DEFAULT, OG_LOCALES, SITE_URL } from "@/config/site";
+import { HREFLANG_DEFAULT, OG_LOCALES } from "@/config/site";
+import { absoluteUrl } from "@/lib/seo/urls";
 
 interface PageHeadProps {
   /** Already-translated title (without brand suffix). */
@@ -10,24 +11,19 @@ interface PageHeadProps {
   description?: string;
   /** Locales this page exists in (alternate links). Defaults to every locale. */
   locales?: readonly Locale[];
+  /** False for error pages: they get no canonical or alternate links. */
+  isIndexable?: boolean;
 }
 
-/** Path of a page in a locale: the default locale has no prefix. */
-function localizedUrl(origin: string, path: string, locale: Locale): string {
-  const prefix = locale === DEFAULT_LOCALE ? "" : `/${locale}`;
-  const suffix = path === "/" ? (prefix ? "" : "/") : path;
-  return `${origin}${prefix}${suffix}`;
-}
-
-export function PageHead({ title, description, locales = LOCALES }: PageHeadProps) {
+export function PageHead({ title, description, locales = LOCALES, isIndexable = true }: PageHeadProps) {
   const { t } = useTranslation(Namespace.Common);
   const { asPath, locale: routerLocale } = useRouter();
   const locale = asLocale(routerLocale);
   const fullTitle = title ? t("meta.titleTemplate", { title }) : t("meta.defaultTitle");
   const text = description ?? t("meta.defaultDescription");
   const path = asPath.split(/[?#]/)[0] || "/";
-  const origin = SITE_URL;
-  const url = origin ? localizedUrl(origin, path, locale) : undefined;
+  const url = absoluteUrl(path, locale);
+  const fallbackLocale = locales.includes(DEFAULT_LOCALE) ? DEFAULT_LOCALE : locale;
   return (
     <Head>
       <title>{fullTitle}</title>
@@ -43,23 +39,18 @@ export function PageHead({ title, description, locales = LOCALES }: PageHeadProp
           <meta key={`og:locale:alternate:${other}`} property="og:locale:alternate" content={OG_LOCALES[other]} />
         ))}
       <meta key="twitter:card" name="twitter:card" content="summary" />
-      {origin && url && (
+      {isIndexable && (
         <>
           <link key="canonical" rel="canonical" href={url} />
           <meta key="og:url" property="og:url" content={url} />
           {locales.map((other) => (
-            <link
-              key={`alternate:${other}`}
-              rel="alternate"
-              hrefLang={other}
-              href={localizedUrl(origin, path, other)}
-            />
+            <link key={`alternate:${other}`} rel="alternate" hrefLang={other} href={absoluteUrl(path, other)} />
           ))}
           <link
             key={`alternate:${HREFLANG_DEFAULT}`}
             rel="alternate"
             hrefLang={HREFLANG_DEFAULT}
-            href={localizedUrl(origin, path, DEFAULT_LOCALE)}
+            href={absoluteUrl(path, fallbackLocale)}
           />
         </>
       )}

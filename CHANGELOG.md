@@ -3,6 +3,16 @@
 All notable changes, newest first. Each entry: date, author role, what changed and why.
 See [PLAN.md](docs/PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conventions.
 
+## 2026-12-12
+
+### Coordinator — Sitemap, robots.txt and canonical URLs
+- **Why:** the live site (learnarabic.webmeister.org) had no sitemap, robots.txt, canonical or hreflang tags.
+- **Domain:** `SITE_URL` now defaults to `PRODUCTION_URL` in `config/site.ts`, so canonical, hreflang and og:url are always emitted. `NEXT_PUBLIC_SITE_URL` still overrides it.
+- **Sitemap:** `/sitemap.xml` (`pages/sitemap.xml.ts`, `lib/seo/sitemap.ts`) lists 232 URLs, built from the same data as each page's static paths. Today and Progress are left out because they only show the visitor's own browser data.
+- **robots.txt:** allows everything and links the sitemap. The validator checks that its domain matches `PRODUCTION_URL`.
+- **`PageHead` fixes:** lessons that exist in one locale no longer link an alternate that is a 404, and the error pages have no canonical or hreflang.
+- **Verified** on a production build: every sitemap URL returns 200, its canonical is itself, and its alternates are all in the sitemap.
+
 ## 2026-12-11
 
 ### Coordinator — Turkish text written for Turkish speakers

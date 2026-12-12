@@ -245,10 +245,11 @@ learners; persona for `en`: English speakers (location-neutral since Phase 7).
 
 - [x] Intent research for "Arapça okuma" (script reading first; Kur'an/tecvid a side branch; live SERP not verified)
 - [x] Homepage-only title/description (`home:meta.*`), keyword in H1 and FAQ H2; site-wide defaults unchanged
-- [x] `PageHead`: og:description/type/site_name/locale, twitter card; canonical + hreflang + og:url when `NEXT_PUBLIC_SITE_URL` is set
+- [x] `PageHead`: og:description/type/site_name/locale, twitter card; canonical + hreflang + og:url
 - [x] Home FAQ section (6 intent questions, answers kept in SSR HTML while collapsed); validator checks its keys
-- [ ] Set `NEXT_PUBLIC_SITE_URL` in production (canonical/hreflang are off until then)
-- [ ] `robots.txt` + `sitemap.xml` (needs the production domain)
+- [x] Production domain as the default `SITE_URL` (`config/site.ts`)
+- [x] `robots.txt` + `sitemap.xml`
+- [ ] After deploy: submit the sitemap in Google Search Console
 - [ ] Check the live google.com.tr SERP and Search Console queries; adjust title/FAQ
 
 ## Later / ideas (not scheduled)
