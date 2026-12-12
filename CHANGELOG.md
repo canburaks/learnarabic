@@ -5,6 +5,14 @@ See [PLAN.md](docs/PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conve
 
 ## 2026-12-12
 
+### Coordinator — Thin pages kept out of search
+- **Why:** search results should show the homepage, lessons and letters, not pages a crawler sees as almost empty.
+- **Measured:** words that appear on only one page, in the built HTML. Practice, Today and Progress pages have 9–29; lessons have 36–211 and letters 47–189. The site has no analytics, so traffic was not considered.
+- **Change:** the practice hub, the 16 activities, Today and Progress (38 pages over both locales) now have `noindex, follow` and no canonical. Error pages get the same tag. `PageHead isIndexable={false}` sets it.
+- **Sitemap:** 198 URLs, down from 232. robots.txt still allows these pages, because a crawler must load a page to see its noindex.
+- **Kept indexed:** section pages have little text of their own, but they link to the lessons.
+- **Verified** on a production build: every page is either in the sitemap or noindexed, never both.
+
 ### Coordinator — Pen-holding guide collapsed on letter pages
 - **Why:** "Kalem nasıl tutulur ve hareket ettirilir" is the same on every letter page, yet it was open under "Nasıl yazılır" and repeated in an accordion under "Yaz".
 - **Change:** `PenHoldGuide` is now an accordion that starts closed, and each letter page shows it once. Lesson tracing steps use the same component, so its title no longer appears twice when opened.

@@ -16,7 +16,11 @@ export default function PracticeActivityPage({ activityType }: PracticeActivityP
   const { t } = useTranslation(Namespace.Activities);
   return (
     <>
-      <PageHead title={t(`types.${activityType}.title`)} description={t(`types.${activityType}.description`)} />
+      <PageHead
+        title={t(`types.${activityType}.title`)}
+        description={t(`types.${activityType}.description`)}
+        isIndexable={false}
+      />
       <PageContainer className="max-w-3xl">
         <PracticeActivityView type={activityType} />
       </PageContainer>

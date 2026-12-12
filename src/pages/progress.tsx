@@ -22,7 +22,7 @@ export default function ProgressPage() {
   const queue = useReviewQueue();
   return (
     <>
-      <PageHead title={t("page.title")} description={t("page.description")} />
+      <PageHead title={t("page.title")} description={t("page.description")} isIndexable={false} />
       <PageContainer>
         <PageHeading title={t("page.title")} description={t("page.description")} />
         {queue.isReady ? (

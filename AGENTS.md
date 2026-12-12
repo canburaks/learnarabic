@@ -84,7 +84,7 @@ src/
     content/     letters words glossary curriculum bridges strokes (typed loaders)
     glyph/       glyph-path.ts (opentype.js outlines), outline-geometry.ts, stroke-path.ts
     audio/       clips.ts (recorded clip lookup)
-    seo/         urls.ts (absoluteUrl), sitemap.ts (a new indexable page must be added here)
+    seo/         urls.ts (absoluteUrl), sitemap.ts (add a new page here, or pass PageHead `isIndexable={false}`)
     i18n/        translations.ts (loadTranslations for getStaticProps), relative-time.ts
     progress/    scheduler, review-queue, streak, days, item-keys
     icons.ts accents.ts utils.ts

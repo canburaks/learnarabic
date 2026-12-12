@@ -2,7 +2,7 @@ import Head from "next/head";
 import { useRouter } from "next/router";
 import { useTranslation } from "next-i18next/pages";
 import { DEFAULT_LOCALE, LOCALES, Locale, Namespace, asLocale } from "@/config/i18n";
-import { HREFLANG_DEFAULT, OG_LOCALES } from "@/config/site";
+import { HREFLANG_DEFAULT, OG_LOCALES, ROBOTS_NOINDEX } from "@/config/site";
 import { absoluteUrl } from "@/lib/seo/urls";
 
 interface PageHeadProps {
@@ -11,7 +11,10 @@ interface PageHeadProps {
   description?: string;
   /** Locales this page exists in (alternate links). Defaults to every locale. */
   locales?: readonly Locale[];
-  /** False for error pages: they get no canonical or alternate links. */
+  /**
+   * False for pages with almost no text of their own (practice, Today, Progress, errors): they get
+   * noindex and no canonical or alternate links. Keep them out of lib/seo/sitemap.ts too.
+   */
   isIndexable?: boolean;
 }
 
@@ -39,6 +42,7 @@ export function PageHead({ title, description, locales = LOCALES, isIndexable = 
           <meta key={`og:locale:alternate:${other}`} property="og:locale:alternate" content={OG_LOCALES[other]} />
         ))}
       <meta key="twitter:card" name="twitter:card" content="summary" />
+      {!isIndexable && <meta key="robots" name="robots" content={ROBOTS_NOINDEX} />}
       {isIndexable && (
         <>
           <link key="canonical" rel="canonical" href={url} />

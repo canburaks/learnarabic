@@ -23,3 +23,6 @@ export const OG_LOCALES = {
 
 /** hreflang value for the language-neutral fallback. */
 export const HREFLANG_DEFAULT = "x-default";
+
+/** robots meta value for pages search engines should not list (their links are still followed). */
+export const ROBOTS_NOINDEX = "noindex, follow";

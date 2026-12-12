@@ -16,7 +16,7 @@ export default function TodayPage({ sections }: TodayPageProps) {
   const { t } = useTranslation(Namespace.Review);
   return (
     <>
-      <PageHead title={t("page.title")} description={t("page.description")} />
+      <PageHead title={t("page.title")} description={t("page.description")} isIndexable={false} />
       <PageContainer>
         <PageHeading title={t("page.title")} description={t("page.description")} />
         <TodayView sections={sections} />
