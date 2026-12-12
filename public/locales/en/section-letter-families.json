@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Arabic Alphabet Letters: 28 Letters by Shape",
+    "metaDescription": "Learn the 28 letters of the Arabic alphabet in shape families: similar letters, letters with dots, how to tell them apart, with free practice.",
+    "guideTitle": "What are the letters of the Arabic alphabet?",
+    "guide": "The Arabic alphabet has **28 letters**, and it begins with alif (ا) and bā' (ب). Most letters are a body plus dots, so many look alike. Learning the lookalikes side by side makes the small differences easier to see.\n\nDots decide the letter. Of the 28, 15 carry dots and 13 do not. At the start and in the middle of a word, ب ت ث ن ي share one body and differ only in the number and position of their dots. ج ح خ are another set: ج has one dot below, ح has none, خ has one dot above. The same logic separates د from ذ, ر from ز, س from ش, ص from ض, ط from ظ and ف from ق.\n\nTwo letters have real English anchors: ث is the th of \"think\" and ذ the th of \"this\". Do not read ح as the plain h of \"hat\"; ه and ح are different letters. For ص ض ط ظ ع غ ح خ ق there is no English comparison: you learn where the sound is made and hear it in pairs.\n\nTwo letters can both feel like k: ك starts كتاب (kitāb, book) and ق starts قلم (qalam, pen). They differ in sound and shape.\n\nThis section splits the 28 letters into 12 lessons, from alif, bā', tā', thā' to mīm and hā'. Each lesson has you recognise the four forms, find the letters in real words and practise writing them.",
+    "faq": {
+      "q1": {
+        "question": "Does the Arabic alphabet have vowel letters?",
+        "answer": "Short vowels are small marks (fatḥa, kasra, ḍamma) written above or below the letters, not letters themselves. Three letters, ا و ي, lengthen a vowel, and و and ي also serve as consonants. The vowel marks come in a separate section."
+      },
+      "q2": {
+        "question": "Which Arabic letters have no dots?",
+        "answer": "Thirteen letters have none: ا ح د ر س ص ط ع ك ل م ه و. Many of them have a dotted twin, such as ر and ز, س and ش, or ح and خ, so first identify the body, then check whether a dot is above or below."
+      },
+      "q3": {
+        "question": "Why are ه and ح different letters if both are h?",
+        "answer": "English spelling hides the difference. They are two different sounds, and the course teaches ح with articulation and listening drills rather than an English comparison. They also look different: ه changes shape in every position, while ح keeps one body and has no dot."
+      },
+      "q4": {
+        "question": "Is the order of the alphabet the same as in this course?",
+        "answer": "The traditional order starts ا ب ت ث ج ح خ. This course follows shape families instead, so ن and ي come early next to ب ت ث, and و arrives with ر and ز. You can learn the letters without memorising the traditional order first."
+      }
+    }
+  },
   "lessons": {
     "alif-ba-ta-tha": {
       "title": "Alif, bā', tā', thā'",

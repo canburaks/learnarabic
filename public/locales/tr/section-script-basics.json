@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Arapça harfler: yön ve dört yazılış biçimi",
+    "metaDescription": "Arapça sağdan sola yazılır; harfler başta, ortada, sonda ve yalın biçimde değişir. Bitişme kuralı, noktalar ve örnekler, ücretsiz alıştırmalarla.",
+    "guideTitle": "Arapça harfler nasıl yazılır ve okunur?",
+    "guide": "Arapça **sağdan sola** yazılır ve okunur; gözün satıra sağ kenardan başlar. Harfler zincir gibi birbirine bağlanır, büyük harf yoktur, kelimeler boşlukla ayrılır. بيت (*beyt*, ev) kelimesinde ب ي ت sağdan sola birleşip tek parça olur.\n\nBitişik yazının bir sonucu var: bir harf, kelimedeki yerine göre **dört biçim** alır. Bunlar yalın (tek başına), başta, ortada ve sonda biçimidir. Gövde aynı kalır, değişen bağlantı çizgisi ve kuyruktur. ب harfini باب (*bâb*, kapı), جبل (*cebel*, dağ), كلب (*kelb*, köpek) ve كتاب (*kitâb*, kitap) kelimelerinde bul: her seferinde biraz farklı görünür.\n\nAlfabedeki 28 harften altısı, ا د ذ ر ز و, yalnızca sağındaki harfe bağlanır, sola uzanmaz. Bu yüzden bir kelime birkaç parçaya bölünebilir: مدرسة (*medrese*, okul) üç parça yazılır. كتاب'ın sonundaki ب de bu yüzden yalın biçimdedir.\n\nBir de noktalar var. ب ت ث ن ي kelime başında ve ortasında aynı dişe benzer; onları yalnızca noktalar ayırır: ب altta bir, ت üstte iki, ث üstte üç, ن üstte bir, ي altta iki nokta taşır. Noktayı yanlış görmek kelimeyi değiştirir: بيت (*beyt*, ev) ile بنت (*bint*, kız) arasında yalnızca ortadaki harfin noktaları değişir.\n\nBu bölümde sırayla yazı yönünü ve bitişmeyi, bir harfin dört biçimini, zinciri koparan altı harfi ve noktalarla ayrılan harfleri görürsün. Sonra üstün, esre ve ötre ile ilk heceleri okur, kısa kelimelere geçersin.",
+    "faq": {
+      "q1": {
+        "question": "Arapça sayılar da sağdan sola mı okunur?",
+        "answer": "Hayır. ١٢٣ gibi sayılar kelimelerin aksine soldan sağa okunur. Bu yüzden bir cümlenin içinde okuma yönü değişir: kelimeleri sağdan, sayıları soldan okursun. İlk bakışta şaşırtıcıdır; bu ayrıntıyı sayılar bölümünde ayrıca çalışırsın. Şimdilik kelimelerde sağdan başlamaya alışmak yeterli."
+      },
+      "q2": {
+        "question": "Arapçada büyük harf var mı?",
+        "answer": "Yok. Cümle başı ya da özel ad için ayrı bir büyük harf biçimi kullanılmaz. Harflerin görünümünü değiştiren şey büyük ya da küçük olmak değil, kelimedeki yeridir: aynı harf başta, ortada, sonda ve tek başına farklı yazılır."
+      },
+      "q3": {
+        "question": "Metinlerde ünlü işaretleri neden görünmüyor?",
+        "answer": "Günlük metinlerde üstün, esre ve ötre gibi işaretler genellikle yazılmaz; okuyucu kelimeyi bağlamdan tanır. Bu yüzden ilk derslerde kelimeleri işaretli görür, nasıl okunduğunu öğrenirsin. Sonra işaretsiz yazıya geçilir ve tabelalar gibi gerçek metinleri okumaya başlarsın."
+      },
+      "q4": {
+        "question": "Osmanlıca ile Arapça aynı yazıyı mı kullanır?",
+        "answer": "Büyük ölçüde evet. Türkçe 1928'deki harf devrimine kadar Arap harfleriyle, sağdan sola yazılıyordu. Osmanlıcada bunlara Arapçada olmayan birkaç harf eklenmişti: پ (p), چ (ç) ve ژ (j). Yani bu harfleri öğrenince Osmanlıca yazıyı da tanımaya başlarsın; ama metni anlamak için o dönemin Türkçesini ayrıca öğrenmek gerekir."
+      }
+    }
+  },
   "lessons": {
     "direction-and-joining": {
       "title": "Sağdan sola, bitişik yazı",

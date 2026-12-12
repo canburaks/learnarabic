@@ -2,7 +2,8 @@
   "page": {
     "eyebrow": "Müfredat",
     "title": "Tüm dersler",
-    "description": "Yazının mantığından, hemen kullanabileceğin ifadelere: sekiz bölüm."
+    "description": "Yazının mantığından, hemen kullanabileceğin ifadelere: sekiz bölüm.",
+    "faqTitle": "Sık sorulan sorular"
   },
   "sections": {
     "script-basics": {
@@ -27,7 +28,7 @@
     },
     "numbers": {
       "title": "Sayılar",
-      "description": "Rakamlar, 1–100, fiyatlar, telefon numaraları ve plakalar."
+      "description": "Rakamlar, 1–1000, fiyatlar, telefon numaraları ve plakalar."
     },
     "reading-practice": {
       "title": "Okuma pratiği",

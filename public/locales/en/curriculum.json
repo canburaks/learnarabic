@@ -2,7 +2,8 @@
   "page": {
     "eyebrow": "Curriculum",
     "title": "All lessons",
-    "description": "Eight sections, from how the script works to phrases you can use from day one."
+    "description": "Eight sections, from how the script works to phrases you can use from day one.",
+    "faqTitle": "Common questions"
   },
   "sections": {
     "script-basics": {
@@ -27,7 +28,7 @@
     },
     "numbers": {
       "title": "Numbers",
-      "description": "Digits, 1–100, prices, phone numbers and plates."
+      "description": "Digits, 1–1000, prices, phone numbers and plates."
     },
     "reading-practice": {
       "title": "Reading practice",

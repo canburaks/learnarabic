@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Hamza, Ta Marbuta and Alif Maqsura in Arabic",
+    "metaDescription": "What is hamza in Arabic and where does it sit? Also ta marbuta (ة), alif maqsura (ى), lam alif (لا) and madda (آ), with examples and free practice.",
+    "guideTitle": "Hamza, ta marbuta and alif maqsura: the special forms",
+    "guide": "**Hamza** (ء) is the glottal stop, the catch in the middle of \"uh-oh\". The sound never changes; only the \"seat\" it is written on does. At the start of a word the seat is alif: **أ** with a or u, **إ** with i. In the middle and at the end the strongest neighbouring vowel picks the seat: first i (yā'), then u (wāw), then a (alif). So سُؤَال (suʾāl, question) has its hamza on a wāw and شَاطِئ (shāṭiʾ, shore) on a yā', while in سَمَاء (samāʾ, sky) it stands alone at the end. This rule is simplified.\n\n**Ta marbuta** (ة, the \"tied tā'\") ends most feminine words, such as مَدِينَة (madīna, city). It is a hā' body with two tā' dots. Alone it reads -a; when another word follows, a -t appears. You already know it from Medina, Fatima and Jeddah. A dotless ه is something else.\n\n**Alif maqsura** (ى) is written like a dotless yā' at the end of a word but read as a long ā: عَلَى (ʿalā, on). A final ي with two dots is ī instead: عَرَبِيّ (ʿarabī).\n\nWhen lām meets alif they always fuse into the crossed **لا** (lam alif): لَا (lā, no). **Madda** (آ) is hamza plus a long ā in one sign, as in قُرْآن (qurʾān).\n\nThe section covers hamza on alif, then on wāw and yā', then ta marbuta, alif maqsura, and finally lām-alif and madda, each with tracing and real words.",
+    "faq": {
+      "q1": {
+        "question": "Why is hamza often missing in everyday Arabic?",
+        "answer": "In messages, signs and quick handwriting hamza is often dropped: you will see انسان instead of إنسان (insān). Readers know the word from context, so it causes little trouble. Decode the letters first, then check context. Careful printed text does write the hamza, so you still need to know it."
+      },
+      "q2": {
+        "question": "How do I tell ta marbuta from the letter ha?",
+        "answer": "Check the dots. A final ة has two dots above a hā'-shaped body; a plain ه has none and can be a letter or a pronoun. A final ت has two dots as well, but its body is a wide, shallow dish instead of a closed loop. In print the dots are reliable, though handwriting sometimes loses them."
+      },
+      "q3": {
+        "question": "Why is the final -a in Layla or Mustafa a ى?",
+        "answer": "Those names end in an alif maqsura, not an alif: ليلى (Layla), مصطفى (Mustafa), موسى (Musa), عيسى (Isa). The ى is a yā'-shaped letter read as ā. In Egyptian and Sudanese spelling a final ي is often written without dots, a convention rather than a mistake."
+      },
+      "q4": {
+        "question": "Is lam alif one letter or two?",
+        "answer": "Two letters, ل + ا, written as one crossed shape because the fusion is compulsory. Lām merges the same way with hamzated alifs: لأ، لإ، لآ, with the hamza or madda added above or below. So when you meet a crossed shape, read it as lām followed by alif."
+      }
+    }
+  },
   "lessons": {
     "hamza-and-seats": {
       "title": "Hamza and the alif seats",

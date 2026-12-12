@@ -251,7 +251,8 @@ learners; persona for `en`: English speakers (location-neutral since Phase 7).
 - [x] `robots.txt` + `sitemap.xml`
 - [x] Noindex thin pages (practice, Today, Progress) and leave them out of the sitemap
 - [x] Cut the sitemap to 78 pages: lessons and letter variants noindexed too
-- [ ] Give the 8 section pages their own text (today they only list lesson titles and summaries)
+- [x] Give the 8 section pages their own text: guide + four questions (`section-<id>` → `page.*`)
+- [ ] Native-speaker review of the section guides
 - [ ] After 2–3 months of Search Console data: review noindex choices using real impressions and clicks
 - [ ] After deploy: submit the sitemap in Google Search Console
 - [ ] Check the live google.com.tr SERP and Search Console queries; adjust title/FAQ

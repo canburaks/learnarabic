@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Arapça alfabe: 28 harf ve aileleri",
+    "metaDescription": "Arap alfabesinin 28 harfini gövdesine göre gruplandırarak öğren: noktalı ve noktasız harfler, benzer harfler, elif-be sırası ve ücretsiz alıştırmalar.",
+    "guideTitle": "Arapça alfabede kaç harf var, nasıl öğrenilir?",
+    "guide": "Arap alfabesinde **28 harf** vardır. Türkçede elif-be denen bu dizi ا (elif) ile ب (be) ile başlar. Harflerin çoğu bir gövde ve noktalardan ibarettir; bu yüzden birbirine benzeyenleri yan yana öğrenirsen aralarındaki farkı daha kolay seçersin.\n\nNoktalar harfi belirler. 28 harften 15'i noktalı, 13'ü noktasızdır. ب ت ث ن ي kelime başında ve ortasında aynı gövdeyi paylaşır; onları yalnızca noktaların sayısı ve yeri ayırır. ج ح خ de bir gövdedir: ج'nin altında bir nokta var, ح'nin yok, خ'nin üstünde bir nokta var. Şu çiftlerde de farkı nokta yaratır: د ذ, ر ز, س ش, ص ض, ط ظ, ف ق.\n\nTürkçede tek harfle yazdığımız bazı sesler Arapçada ayrı harflerdir. ح, خ ve ه Türkçeye hep h olarak geçmiştir: hayat'taki h ح, haber'deki h خ, hediye'deki h ه. Benzer şekilde kitap'ın k'si ك, kalem'in k'si ق harfidir. Kalem Arapçada قلم diye yazılır: ق ل م.\n\nSes bakımından zor harfler için (ص ض ط ظ ع غ ح خ ق) \"şuna benzer\" demek yanıltır; bu harfleri sesin nerede çıktığını anlayarak ve kulakla çift çift ayırarak öğrenirsin. Noktalar ve gövde ise gözle ayırt edilir.\n\nBu bölüm 28 harfi 12 derse böler: elif-be-te-se, nun ve ye, cim-ha-hı, dal ve zel, re-ze-vav, sin ve şın, sad ve dad, tı ve zı, ayın ve gayın, fe ve kaf, kef ve lâm, mim ve he. Her derste harfleri dört biçimde tanır, kelime içinde bulur ve çoğunu çizersin.",
+    "faq": {
+      "q1": {
+        "question": "Arapça alfabe elif-be sırasıyla mı öğretiliyor?",
+        "answer": "Geleneksel sıra ا ب ت ث ج ح خ diye gider, ama bu kurs harfleri gövdelerine göre gruplar. Örneğin ن ve ي, sıralamada geride kalsa da erkenden gelir; çünkü kelime başında ve ortasında ب ت ث ile aynı gövdeyi paylaşırlar. Geleneksel sırayı öğrenmeden de harfleri tanırsın."
+      },
+      "q2": {
+        "question": "Hangi Arapça harflerde nokta yok?",
+        "answer": "Noktasız harfler on üçtür: ا ح د ر س ص ط ع ك ل م ه و. Çoğunun noktalı bir benzeri vardır: ر ile ز, س ile ش, ح ile خ. Bu yüzden harfi tanırken önce gövdeye, sonra noktaya bakmak gerekir."
+      },
+      "q3": {
+        "question": "ح, خ ve ه neden ayrı harf?",
+        "answer": "Üçü ayrı sesler verir. Türkçede hepsi h diye yazıldığı için karışırlar: hayat'ın h'si ح, haber'in h'si خ, hediye'nin h'si ه harfidir. ح ile خ aynı gövdededir ve bir nokta ayırır; ه ise dört biçimiyle bambaşka görünür."
+      },
+      "q4": {
+        "question": "ك ile ق aynı harf mi?",
+        "answer": "Hayır. ك yaklaşık olarak Türkçedeki ince k'dir; ق ise daha geride, dilin köküyle küçük dilin arasında çıkar. Görünüşleri de farklıdır: ق'nin üstünde iki nokta vardır, ك'de nokta yoktur. Kitap'ın k'si ك, kalem'in k'si ق ile yazılır; ikisi sözlükte ayrı harf olarak sıralanır."
+      }
+    }
+  },
   "lessons": {
     "alif-ba-ta-tha": {
       "title": "Elif, be, te, se",

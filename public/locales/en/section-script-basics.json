@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "How the Arabic Script Works: Letter Forms",
+    "metaDescription": "Arabic is written right to left, and each letter has up to four forms. Joining, the six letters that do not connect, and dots, with free practice.",
+    "guideTitle": "How does the Arabic script work?",
+    "guide": "Arabic is written and read **from right to left**, so each line starts at the right-hand edge. The letters link into a chain and there are no capitals. In بيت (bayt, house) the letters ب ي ت join into one piece.\n\nBecause the script is joined up, a letter takes up to **four forms**: isolated, initial, medial or final. The core stays the same; the joining stroke and tail change. Find the ب in باب (bāb, door), جبل (jabal, mountain), كلب (kalb, dog) and كتاب (kitāb, book): it looks different each time.\n\nSix of the 28 letters, ا د ذ ر ز و, join only to the letter on their right and never reach left. A word can therefore break into pieces: مدرسة (madrasa, school) is written in three. It is also why the last ب of كتاب is isolated, even though it ends the word.\n\nThen come the dots. ب ت ث ن ي look like the same tooth at the start and middle of a word, and only dots separate them: ب has one below, ت two above, ث three above, ن one above, ي two below. Change the dots and you change the word: بيت (bayt, house) and بنت (bint, girl) differ only in the dots of the middle letter.\n\nThis section covers direction and joining, the four forms, the six chain-breakers and dots, then the first vowel marks (fatḥa, kasra, ḍamma) and short words to read aloud.",
+    "faq": {
+      "q1": {
+        "question": "Is Arabic written right to left in numbers too?",
+        "answer": "No. Numbers such as ١٢٣ are read left to right, even inside a right-to-left sentence, so the direction changes mid-line. It looks odd at first, and the numbers section returns to it. For now, practise starting words on the right."
+      },
+      "q2": {
+        "question": "Does Arabic have capital letters?",
+        "answer": "No. There is no separate capital shape for names or the start of a sentence. What changes a letter's appearance is its position in the word, not case. The same letter looks different at the start, in the middle, at the end and on its own."
+      },
+      "q3": {
+        "question": "Do I have to learn four shapes for every letter?",
+        "answer": "Not quite. Twenty-two letters have four forms, and the six that never join to the left have only two: isolated and final. In every form the core stays recognisable, so you learn one body per letter and watch how its joining strokes change."
+      },
+      "q4": {
+        "question": "Why do Arabic texts often show no vowels?",
+        "answer": "Short vowels are small marks above or below the letters, the fatḥa, kasra and ḍamma, and everyday text usually leaves them out. Readers recognise the word from context. You meet them first in vowelled words, then move gradually to unvowelled reading."
+      }
+    }
+  },
   "lessons": {
     "direction-and-joining": {
       "title": "Right to left, joined up",

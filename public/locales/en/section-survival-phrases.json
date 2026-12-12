@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Basic Arabic Phrases: Greetings and Gulf Arabic",
+    "metaDescription": "Basic Arabic phrases and greetings with readings and meanings, marked MSA, Gulf or both, so you know which to say. Free, no account needed.",
+    "guideTitle": "Basic Arabic phrases and greetings",
+    "guide": "Start with a greeting and a thank-you. In Arabic, writing and signs use Modern Standard Arabic (MSA), while everyday speech is local dialect, and the spoken examples in this course are **Gulf Arabic**. Every phrase is marked MSA, Gulf or both, and \"both\" phrases work in either.\n\nThe core Arabic greeting is السلام عليكم (*as-salāmu ʿalaykum*), answered with وعليكم السلام (*wa-ʿalaykumu s-salām*). Both are used everywhere, to anyone, at any hour. A casual \"hello\" is مرحبا (*marḥaban*), and the Gulf reply is مرحبتين (*marḥabtayn*), \"twice hello\". In the morning you say صباح الخير (*ṣabāḥu l-khayr*) and hear صباح النور (*ṣabāḥu n-nūr*), \"morning of light\".\n\n\"How are you?\" is كيف حالك (*kayfa ḥāluk*) in MSA and شلونك (*shlōnak*) or شخبارك (*shakhbārak*, \"what's your news?\") in the Gulf. The usual answer is الحمد لله (*al-ḥamdu lillāh*), and in the Gulf زين، الحمد لله (*zayn, al-ḥamdu lillāh*): \"good, thank God\". Try not to mix the two sets in one sentence.\n\nFor courtesy, شكرا (*shukran*) is \"thank you\" and من فضلك (*min faḍlak*) is \"please\" in MSA. لو سمحت (*law samaḥt*) means \"please\" or \"excuse me\" and counts as both. In the Gulf, شكرا وايد (*shukran wāyid*) is \"thank you very much\".\n\nThe section opens with Gulf sounds, then greetings and introductions, courtesy, work, shopping and taxis, emergencies and the restaurant.",
+    "faq": {
+      "q1": {
+        "question": "What is the difference between MSA and Gulf Arabic?",
+        "answer": "MSA is the Arabic of writing, signs, news and official text. Gulf Arabic is a spoken dialect. The same question is أين المطار (*ayna l-maṭār*) in MSA and وين المطار (*wēn al-maṭār*) in the Gulf, and ق is usually said as g: قهوة is *gahwa*. Gulf Arabic also varies from country to country."
+      },
+      "q2": {
+        "question": "How do I introduce myself in Arabic?",
+        "answer": "Ask someone's name with ما اسمك (*mā smuk*, MSA) and say تشرفنا (*tasharrafnā*), \"pleased to meet you\". Ask من أين أنت (*min ayna anta*, \"where are you from?\"), and answer أنا من بريطانيا (*ana min Brīṭāniyā*, \"I'm from the UK\"). أتكلم العربية قليلا means \"I speak a little Arabic\"."
+      },
+      "q3": {
+        "question": "What do inshallah, mashallah, yalla and khalas mean?",
+        "answer": "إن شاء الله is \"God willing\", ما شاء الله is \"how wonderful, God has willed it\", يلا is \"let's go\" and خلاص is \"done, enough, finished\". Inshallah is not always a firm promise: in everyday talk it can also mean \"maybe\" or a polite \"no\", so confirm times that matter."
+      },
+      "q4": {
+        "question": "Do I need to read Arabic script to learn these phrases?",
+        "answer": "No. Every phrase comes with a transliteration, so you can start without knowing the script. You also do not need to speak the dialect to get by. Trying a few words, even a greeting or a thank-you, is a courtesy and is warmly received."
+      }
+    }
+  },
   "lessons": {
     "gulf-sounds": {
       "title": "Gulf sounds",

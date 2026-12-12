@@ -56,6 +56,7 @@ import { stripDiacritics } from "@/lib/arabic/unicode";
 import { getDiagram } from "@/features/explainers/diagram-registry";
 import { PRODUCTION_URL } from "@/config/site";
 import homeExplainers from "@/content/home/explainers.json";
+import { SECTION_FAQ_IDS } from "@/lib/content/faq";
 import homeFaq from "@/content/home/faq.json";
 
 const STRICT = process.argv.includes("--strict");
@@ -713,6 +714,11 @@ for (const section of getAllSectionsUnfiltered()) {
   if (!loadNs(LOCALES[0], ns)) err(`sections/${section.id}: missing locale namespace ${ns}`);
   requireKey(Namespace.Curriculum, `sections.${section.id}.title`, `sections/${section.id}`);
   requireKey(Namespace.Curriculum, `sections.${section.id}.description`, `sections/${section.id}`);
+  for (const key of ["metaTitle", "metaDescription", "guideTitle", "guide"])
+    requireKey(ns, `page.${key}`, `sections/${section.id} page`);
+  for (const id of SECTION_FAQ_IDS)
+    for (const field of ["question", "answer"])
+      requireKey(ns, `page.faq.${id}.${field}`, `sections/${section.id} page`);
   if (section.lessons.length === 0) warn(`sections/${section.id}: has no lessons yet`);
   uniq(
     `sections/${section.id} lessons`,

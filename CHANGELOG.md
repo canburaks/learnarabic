@@ -5,6 +5,19 @@ See [PLAN.md](docs/PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conve
 
 ## 2026-12-12
 
+### Coordinator — Written guides on the 8 section pages
+- **Why:** lessons are noindexed, so the section pages must rank for their topics, but they only listed lesson titles and summaries (0–3 words found on no other page).
+- **Text:** each section page now has its own search title and description, a guide of about 170–240 words and four common questions, in both locales. Turkish and English were written separately and often ask different questions. Page-only words: 330–489.
+- **Where:** `section-<id>` → `page.*`. Rendered by `features/curriculum/section-guide.tsx` under the lesson list. The validator requires every key in both locales.
+- **Shared FAQ:** `features/faq/` (`FaqAccordion`, `RichParagraphs`) now serves the homepage and the section pages. Closed answers stay in the HTML.
+- **Digits:** the numbers guides pair each Eastern digit with its value, "١ (1)". A plain ٠ … ٩ list is laid out right to left, so next to "0-9" a beginner would match ٩ with 0.
+- **Course fixes found on the way:**
+  - لو سمحت is "lev semaht" in Turkish, not "semahtî" (feminine, with a wrong long î).
+  - اثنان is "isnân", in line with "selâse", not "ithnân".
+  - The Numbers description says 1–1000, as the lessons do.
+- **Process:** the coordinator wrote the sun and moon section as the model, and three Sonnet 5.5 writers wrote the other seven. The coordinator checked dot counts, phrases, registers and readings against the course data and fixed errors, including a claim that بيت and بنت differ by one dot.
+- **Not done:** no native Turkish or Arabic editor has reviewed the text.
+
 ### Coordinator — Sitemap cut to 78 pages
 - **Why:** the user wants search engines to focus on a few strong pages, not every page of the course.
 - **Kept, in each locale:** the homepage, the course page, 8 section pages, the alphabet page and the 28 basic letters.

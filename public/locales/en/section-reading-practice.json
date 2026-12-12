@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Arabic Reading Practice: Signs and Words",
+    "metaDescription": "Practise reading Arabic without vowel marks on real signs and menus, spot English words in Arabic letters and Arabic words in English. Free.",
+    "guideTitle": "Arabic reading practice: reading signs without vowels",
+    "guide": "Real Arabic is read without vowel marks. Signs and menus leave the short-vowel marks out, so you read the skeleton of letters, let the context supply the vowels, and check the English line when a sign is bilingual. Lessons show the marks while a word is new, then remove them.\n\nTake مطار on an airport sign. No marks are printed, yet the setting tells you it is *maṭār*, airport. A road exit is مخرج (*makhraj*). دفع on a door means push, but at a till it means payment. Read the letters first, then the context, then the English line, which gives the gist, not a word-for-word translation.\n\nMany signs spell English words in Arabic letters, so you can read them today: مُول (*mūl*, mall), كَافِيه (*kāfīh*, café), بِيتْزَا (*bītzā*, pizza). Arabic has no p or v, so p is written ب and v is written ف.\n\nTraffic runs both ways. **English words from Arabic** include coffee, from قَهْوَة (*qahwa*), sofa, from صُفَّة, sugar, from سُكَّر, and algebra, from اَلْجَبْر. English wrote both ق and ك as k; Arabic keeps them apart. Magazine comes from the plural مَخَازِن, \"storehouses\".\n\nThe section starts with English words in Arabic letters, then traces English words back to Arabic. It ends with street signs, city places, menus and signs with no vowels.",
+    "faq": {
+      "q1": {
+        "question": "How do Arabic readers know the vowels when none are written?",
+        "answer": "From context and from the words they already know. Only the letters are printed, and one skeleton can sometimes be read in more than one way, so the setting or the English line on a bilingual sign settles it. This section trains exactly that habit, step by step."
+      },
+      "q2": {
+        "question": "Which English words come from Arabic?",
+        "answer": "Many everyday ones: sultan, kebab, hummus, gazelle, henna, tahini and dirham, as well as coffee, sofa and sugar. Each word in the lesson has a documented Arabic source, shown with its vowel marks, so you can compare it with the English spelling."
+      },
+      "q3": {
+        "question": "Does an English word from Arabic keep its Arabic meaning?",
+        "answer": "Often not. سَفَر means any journey, but English safari narrowed it to a wildlife trip. Admiral grew from the phrase \"commander of the\", while today أمير means prince or ruler. Before you trust a word that looks familiar, ask whether the meaning matches."
+      },
+      "q4": {
+        "question": "Do I need the whole alphabet before reading signs?",
+        "answer": "It helps. This section is recommended after the letter-forms and vowels sections, because you need to recognise letters and how they join. It is only a suggestion, though: nothing is locked, so you can open any section and go back whenever a letter feels shaky."
+      }
+    }
+  },
   "lessons": {
     "words-you-already-know": {
       "title": "Words you already know",

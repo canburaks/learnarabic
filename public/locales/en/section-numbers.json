@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Arabic Numbers 1 to 10 and Eastern Numerals",
+    "metaDescription": "Arabic numbers from 0 to 1000: the Eastern Arabic numerals, the words for 1 to 10, how bigger numbers are built, and free practice.",
+    "guideTitle": "How do Arabic numbers work?",
+    "guide": "Arabic has its own set of digits, called Eastern Arabic numerals: ١ for 1, ٢ for 2, ٣ for 3 and so on. They stand for the same ten values as the 0-9 you use in English, and you will see both across the Arab world: price tags tend to show 0-9, plates and official papers the Eastern set. Arabic text runs right to left, but numbers are read left to right, so ١٢٣ is one hundred twenty-three.\n\n**Arabic numbers 1 to 10** are: ١ (1) وَاحِد *wāḥid*, ٢ (2) اِثْنَان *ithnān*, ٣ (3) ثَلَاثَة *thalātha*, ٤ (4) أَرْبَعَة *arbaʿa*, ٥ (5) خَمْسَة *khamsa*, ٦ (6) سِتَّة *sitta*, ٧ (7) سَبْعَة *sabʿa*, ٨ (8) ثَمَانِيَة *thamāniya*, ٩ (9) تِسْعَة *tisʿa*, ١٠ (10) عَشَرَة *ʿashara*. Zero is ٠ (0), called صِفْر (*ṣifr*), the word behind both \"zero\" and \"cipher\" in English.\n\nA few digits are easy to mix up. ٥ is a round circle, while ٠ is just a dot. ٧ looks like a V and ٨ like an upside-down V.\n\nFrom 11 to 99 the ones come first. In 11 to 19 they come before عَشَر: ثَلَاثَةَ عَشَر is \"three-ten\", or 13. From 21 to 99 you say the ones, then *wa* (و, \"and\"), then the tens: خَمْسَةٌ وَعِشْرُون is \"five and twenty\", or 25.\n\nThis section starts with the digits, then covers 1 to 1000, price tags, phone numbers and number plates.",
+    "faq": {
+      "q1": {
+        "question": "Why are the digits 0-9 called Arabic numerals in English?",
+        "answer": "The system began in India and reached Europe through Arabic-speaking scholars, so Europeans named it after them. In the Arab world today the Eastern Arabic numerals are also in use, such as ٣ for 3, next to the 0-9 you know. Both sets appear on signs, so it helps to read both."
+      },
+      "q2": {
+        "question": "Do Arabic numbers read from right to left?",
+        "answer": "No. The words around them do, but the number itself runs left to right, just as in English. On a sign like غرفة ١٢٣ (room 123), you read غرفة from the right and then ١٢٣ from the left: one hundred twenty-three."
+      },
+      "q3": {
+        "question": "How do you say a phone number in Arabic?",
+        "answer": "One digit at a time, usually in groups of two or three, exactly as you would dictate a number to a friend. ٩٩٩ is \"nine, nine, nine\", never \"nine hundred ninety-nine\", and ٠٥٠ is \"zero, five, zero\". The same number may be printed in Eastern or Western digits."
+      },
+      "q4": {
+        "question": "Do Arabic numbers have a gender?",
+        "answer": "Yes. \"One\" is masculine وَاحِد and feminine وَاحِدَة. For 3 to 10 the number takes the opposite gender of the thing counted, which surprises learners. You can skip that rule at first: the plain counting forms are enough to count and to read prices."
+      }
+    }
+  },
   "lessons": {
     "digits": {
       "title": "Eastern Arabic digits",

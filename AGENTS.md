@@ -105,6 +105,7 @@ src/
     glyph/           GlyphStroke (animated outline, fallback), TracePad (draw over guide)
     strokes/         StrokePlayer (pen animation of each stroke), PenHoldGuide, timeline, narration
     alphabet/        letter explorer (grid + detail)
+    faq/             FaqAccordion, RichParagraphs (homepage and section pages)
     review/          Today page: review queue (due first) + next lesson
     practice/        practice hub
   pages/         _app, _document, index, today, 404, 500, learn/…, alphabet/…, practice/…, progress,
@@ -123,6 +124,8 @@ src/
       "goals": "line 1\nline 2", "recap": "",
       "blocks": { "<blockId>": { "title": "?", "body": "?" } } } } }
   ```
+  The same file holds the section page's search text: `page.{metaTitle,metaDescription,guideTitle,guide}`
+  and `page.faq.q1…q4.{question,answer}` (each locale may ask different questions).
   `goals` (2–3 can-do lines) and `recap` are required for every lesson (docs/CURRICULUM.md §5).
   Lesson duration is **computed** from its blocks (`estimateLessonMinutes`, weights in
   `config/learning.ts → BLOCK_MINUTES`) — there is no `minutes` field in section JSON.

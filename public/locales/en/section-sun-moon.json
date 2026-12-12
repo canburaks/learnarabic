@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Sun and Moon Letters in Arabic: Rule and Lists",
+    "metaDescription": "Why is it ash-shams but al-qamar? The 14 sun letters and 14 moon letters of Arabic, the rule behind them, examples and free practice.",
+    "guideTitle": "What are sun and moon letters?",
+    "guide": "Arabic has one word for \"the\": **ال**, written al- and joined to the noun. The spelling never changes, but the sound does. Whether you hear the l depends on the first letter of the noun, and that splits the 28 letters into two groups of 14.\n\n**Sun letters:** ت ث د ذ ر ز س ش ص ض ط ظ ل ن. Before these, the l is silent and the letter itself is doubled. You write الشمس (al-shams) but say *ash-shams*, the sun. In the same way النور is *an-nūr*, the light.\n\n**Moon letters:** ا ب ج ح خ ع غ ف ق ك م ه و ي. Before these, the l is pronounced: القمر is *al-qamar*, the moon, and الكتاب is *al-kitāb*, the book.\n\nThe groups are named after those two example words, not after anything the letters look like. There is a reason behind the split, too. Sun letters are made with the front of the tongue, just like l, so the two sounds merge. Most moon letters are made at the lips, further back in the mouth or in the throat, so the l stays clear.\n\nThis section introduces ال first, then each group on its own, and ends with mixed words where you decide whether the l is heard.",
+    "faq": {
+      "q1": {
+        "question": "How do I know whether a letter is a sun or moon letter?",
+        "answer": "Look at the first letter after ال. In vowelled text the marks tell you: a shadda on that letter means a sun letter (الشَّمْس), and a sukūn on the lām means a moon letter (الْقَمَر). Everyday text leaves these marks out, so there you need to know the letter."
+      },
+      "q2": {
+        "question": "Do I have to memorise all 14 sun letters?",
+        "answer": "Not as a list. Learn a few words by ear, such as *ash-shams*, *an-nūr* and *as-sūq* (the market), and test a new letter with your tongue. If the tip goes where it goes for l, it is probably a sun letter. The well-known exception is ج, which is made near the front but counts as a moon letter."
+      },
+      "q3": {
+        "question": "Why do English spellings switch between al- and ash-?",
+        "answer": "Some spellings copy the Arabic writing and others copy the sound. The same street can appear as Al Rashid or Ar Rashid, because الرشيد is written with a lām but pronounced *ar-Rashīd*. Both refer to the same Arabic word."
+      },
+      "q4": {
+        "question": "Does it matter if I pronounce the l anyway?",
+        "answer": "People will normally understand you, but it sounds wrong to Arabic speakers, and it makes listening harder: you would expect *al-shams* and hear *ash-shams*. It is worth learning early, because ال is everywhere, from greetings like *as-salāmu ʿalaykum* to street signs."
+      }
+    }
+  },
   "lessons": {
     "the-article": {
       "title": "The article: ال",

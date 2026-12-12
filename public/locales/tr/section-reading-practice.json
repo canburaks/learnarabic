@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Türkçedeki Arapça kelimeler ve tabela okuma",
+    "metaDescription": "Türkçedeki Arapça kelimeleri Arap harfleriyle oku, tuzak kelimeleri tanı; harekesiz Arapça tabela ve menü okumayı ücretsiz alıştırmalarla dene.",
+    "guideTitle": "Türkçedeki Arapça kelimeler ve Arapça tabela nasıl okunur?",
+    "guide": "Türkçedeki Arapça kelimeleri Arap harfleriyle okumak, okumaya başlamanın en rahat yoludur: anlamı zaten biliyorsun, tek işin harfleri çözmek. كِتَاب *kitap*, قَلْب *kalp* ve صَبْر *sabır* olarak Türkçede yaşar. Ünlüler ve bazı sesler değişmiş olsa da harf iskeleti aynı kalır.\n\nAma yazılışı tanımak anlamı garanti etmez. Arapçada مُسَافِر yolcudur, Türkçedeki misafir ise konuk; Arapçada konuk ضَيْف (*dayf*) olur. مَكْتَب okul değil ofis, شَرَاب şarap değil her türlü içecektir.\n\nTabelalarda işin yönü ters döner: Arapça, yabancı kelimeleri duyulduğu gibi yazar. كَافِيه (*kâfîh*) kafe, مُول (*mûl*) alışveriş merkezi, مِتْرُو (*mitrû*) metro, بِيتْزَا (*bîtzâ*) pizzadır. Arapçada p ve v yok; p yerine ب, v yerine ف yazılır.\n\n**Harekesiz okuma** tabela için şarttır, çünkü gerçek tabela ve menülerde harekeler yazılmaz. مطار (*matâr*, havalimanı) ya da مخرج (*mahrac*, otoyol çıkışı) gibi bir yazıda önce harf iskeletini tanı, sonra bağlama bak, en son varsa İngilizce satırla kontrol et. Alttaki İngilizce satır her zaman birebir çeviri değildir; ana fikri verir.\n\nBu bölüm önce bildiğin kelimelerle başlar, sonra Türkçeye geçen Arapça kelimeleri ve anlamı kaymış tuzak kelimeleri gösterir. Ardından sokak tabelalarını, şehirdeki yerleri ve menüleri okur, en sonda harekesiz tabelalarla kendini sınarsın.",
+    "faq": {
+      "q1": {
+        "question": "Arapça tabelayı okumak için harekeleri bilmem gerekir mi?",
+        "answer": "Hayır; zaten tabelada harekeler yazılmaz. Derslerde kelimeleri harekeli görürsün, sonra harekeler kaldırılır. Harf iskeletini okur, ünlüleri bağlamdan tahmin edersin. Tabela iki dilliyse İngilizce satır son kontroldür. Önce tahmin et, sonra kontrol et."
+      },
+      "q2": {
+        "question": "Hangi Türkçe kelimeler Arapçadan geliyor?",
+        "answer": "Binlerce var. Bölümde kitap, kalp, sabır, kalem, hesap, saat, hayat ve tarih gibi kelimelerin Arapça yazılışını öğrenirsin. Harfleriyle tanımak sana okumada hazır bir başlangıç verir; ama anlamın değişip değişmediğini her seferinde sormak gerekir."
+      },
+      "q3": {
+        "question": "Türkçedeki anlamıyla Arapçadaki anlamı aynı mı?",
+        "answer": "Her zaman değil. مسافر Arapçada yolcu, مكتب ofis, شراب içecektir; Türkçede ceset olan جسد ise Arapçada yaşayan bedeni de anlatır. Emin olmadığın kelimede önce yazılışı tanı, sonra \"Arapçada gerçekten bunu mu diyor?\" diye sor ve sözlükten doğrula."
+      },
+      "q4": {
+        "question": "Tabelada دفع yazıyorsa ne anlama gelir?",
+        "answer": "Bağlama bağlı. Kapıda دفع \"it\" demektir, karşısında سحب \"çek\" yazar. Alışverişte aynı yazı \"ödeme\" anlamına gelir. Harekesiz yazıda bir iskelet birden fazla anlam taşıyabilir; bu yüzden tabelanın nerede durduğuna bakmak okumanın bir parçasıdır."
+      }
+    }
+  },
   "lessons": {
     "words-you-already-know": {
       "title": "Zaten bildiğin kelimeler",

@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Arapça selamlaşma ve temel cümleler",
+    "metaDescription": "Arapça selamlaşma, günlük konuşma ve temel cümleler: okunuşları ve anlamlarıyla, Fusha ile Körfez Arapçasını ayırarak. Ücretsiz alıştırmalar.",
+    "guideTitle": "Arapça selamlaşma ve temel cümleler nasıl söylenir?",
+    "guide": "Arapçada yazı ile konuşma ayrıdır. Tabela, haber ve resmî metin Standart Arapça (Fusha) ile yazılır, günlük konuşma ise yerel lehçeyle yapılır. Bu kursta konuşma örnekleri **Körfez Arapçasıdır**. Her ifadenin yanında Standart Arapça mı, Körfez Arapçası mı olduğu, yoksa ikisinde de mi kullanıldığı yazar.\n\nSelamlaşmanın temeli السلام عليكم (*es-selâmü aleyküm*) ve karşılığı وعليكم السلام (*ve aleykümü's-selâm*); ikisi de her yerde söylenir. Gayriresmî \"merhaba\" مرحبا (*merhaben*), Körfezdeki cevabı مرحبتين (*merhabteyn*, \"iki kat merhaba\"). Sabahları صباح الخير (*sabâhu'l-hayr*) denir, cevap صباح النور (*sabâhu'n-nûr*).\n\n\"Nasılsın?\" Standart Arapçada كيف حالك (*keyfe hâlük*), Körfezde شلونك (*şlonek*) ya da شخبارك (*şahbârek*, \"ne haber?\"). Cevap çoğu zaman الحمد لله (*el-hamdü lillâh*); Körfezde زين، الحمد لله (*zeyn, el-hamdü lillâh*) \"iyiyim, çok şükür\" demektir. Keyfe hâlük yazı diline ve resmî konuşmaya, şlonek günlük konuşmaya aittir.\n\nNezakette شكرا (*şükran*) teşekkür, من فضلك (*min fadlik*) Standart Arapçada \"lütfen\" demektir. لو سمحت (*lev semaht*) ise ikisinde de kullanılır ve hem \"lütfen\" hem \"affedersiniz\" yerine geçer. Körfezde çok teşekkür için شكرا وايد (*şükran vâyid*) dersin.\n\nBölüm Körfez seslerinden başlar. Sonra selamlaşma ve tanışma, nezaket sözleri, iş yeri, alışveriş ve taksi, acil durumlar ve restoran gelir; her derste ifadeleri dinler, eşleştirir ve okursun.",
+    "faq": {
+      "q1": {
+        "question": "Fusha ile Körfez Arapçası arasındaki fark nedir?",
+        "answer": "Fusha yazının ve resmî dilin Arapçasıdır, Körfez Arapçası günlük konuşmanın. Aynı soru Standart Arapçada أين المطار (havalimanı nerede), Körfezde وين المطار olur. Körfezde ق çoğunlukla g gibi söylenir: قهوة \"gahve\". Körfez Arapçası tek ve sabit değildir; ülkeden ülkeye değişir."
+      },
+      "q2": {
+        "question": "Arapçada kendimi nasıl tanıtırım?",
+        "answer": "Adını sormak için ما اسمك (*mâsmük*, Standart Arapça) denir. Tanışınca تشرفنا (*teşerrafnâ*) \"memnun oldum\" dersin. Nereli olduğunu من أين أنت (*min eyne ente*) diye sorar, أنا من تركيا (*ene min Türkiyâ*) diye cevaplarsın. \"Biraz Arapça konuşuyorum\" demek için أتكلم العربية قليلا (*etekellemü'l-arabiyye kalîlen*) dersin."
+      },
+      "q3": {
+        "question": "İnşallah, maşallah, yalla ve halas ne demek?",
+        "answer": "إن شاء الله inşallah, ما شاء الله maşallah, يلا yalla \"haydi\", خلاص halas \"tamam, bitti\" demektir. Türkçede halas kurtuluşu anlatır, Arapçada bitişi. İnşallah her zaman kesin söz değildir; günlük konuşmada \"belki\" ya da kibar bir \"hayır\" anlamına da gelebilir."
+      },
+      "q4": {
+        "question": "Arapça yazıyı bilmeden bu cümleleri öğrenebilir miyim?",
+        "answer": "Evet. Her ifadenin Türkçe okunuşu yanında verilir, bu yüzden bölüme yazıyı bilmeden başlayabilirsin. Lehçeyi akıcı konuşman da gerekmez: bir selam ve bir teşekkür bile sıcak karşılanır. Yazıyı sonradan öğrenirsen aynı ifadeleri Arap harfleriyle de okursun."
+      }
+    }
+  },
   "lessons": {
     "gulf-sounds": {
       "title": "Körfez sesleri",

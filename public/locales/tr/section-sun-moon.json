@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Şemsî ve kamerî harfler: kural ve örnekler",
+    "metaDescription": "Şemsî (güneş) ve kamerî (ay) harfler hangileri, el- takısındaki lâm ne zaman okunmaz? 14 + 14 harfin listesi, örnekler ve ücretsiz alıştırmalar.",
+    "guideTitle": "Şemsî ve kamerî harfler nedir?",
+    "guide": "Arapçada bir ismi belirli yapan **ال** (el- takısı) hep aynı yazılır ama iki türlü okunur. Nasıl okunacağını takıdan hemen sonraki harf belirler. Alfabedeki 28 harf bu bakımdan ikiye ayrılır: 14 **şemsî (güneş) harf** ve 14 **kamerî (ay) harf**.\n\n**Şemsî harfler:** ت ث د ذ ر ز س ش ص ض ط ظ ل ن. Bunlardan önce lâm okunmaz, harfin kendisi ikilenir. الشمس yazılır, *eş-şems* (güneş) okunur; النور da *en-nûr* (ışık) diye okunur.\n\n**Kamerî harfler:** ا ب ج ح خ ع غ ف ق ك م ه و ي. Bunlardan önce lâm açıkça söylenir: القمر *el-kamer* (ay), الكتاب *el-kitâb* (kitap).\n\nİki grup adını bu örneklerden alır: şems güneş, kamer ay demektir. Ayrımın bir mantığı da var. Şemsî harfler, lâm gibi dilin ön kısmıyla söylenir; dil aynı bölgede kaldığı için iki ses kaynaşır. Kamerî harflerin çoğu ise dudakta, damağın gerisinde ya da boğazda çıkar, bu yüzden lâm olduğu gibi kalır.\n\nBu bölümde önce el- takısını tanır, sonra iki grubu ayrı ayrı görürsün. Son derste karışık kelimelerde hangisinin okunup hangisinin okunmadığına kendin karar verirsin.",
+    "faq": {
+      "q1": {
+        "question": "Şemsî ve kamerî harfler nasıl ayırt edilir?",
+        "answer": "ال'den sonraki ilk harfe bakılır. Harekeli metinde işaret de yardım eder: harfin üstünde şedde varsa şemsîdir (الشَّمْس), lâmın üstünde cezm varsa harf kamerîdir (الْقَمَر). Harekesiz metinde bu işaretler yoktur; o zaman harfi tanıman gerekir."
+      },
+      "q2": {
+        "question": "14 şemsî harfi ezberlemek şart mı?",
+        "answer": "Listeyi sırayla ezberlemek şart değil. Önce birkaç kelimeyi kulağına yerleştir: *eş-şems*, *en-nûr*, *es-sûk* (çarşı). Yeni bir harfte takılırsan dilini yokla: dilin lâm'daki gibi öne gidiyorsa harf büyük olasılıkla şemsîdir. Bilinen istisna cimdir (ج): dilin önünde söylenir ama kamerî sayılır."
+      },
+      "q3": {
+        "question": "Okunmayan lâm neden yazılıyor?",
+        "answer": "Çünkü yazı, kelimenin yapısını korur: ال görünce ismin belirli olduğunu anlarsın. Değişen yalnızca okunuştur. Bu yüzden الشمس kelimesini *eş-şems* diye duyup yazarken lâmı atlamak sık yapılan bir hatadır."
+      },
+      "q4": {
+        "question": "Bu kuralın Türkçede izi var mı?",
+        "answer": "Evet, özellikle adlarda. Abdurrahman, Nureddin ve Şemseddin adlarında lâm duyulmaz, çünkü ardından şemsî harf gelir (ر ve د). Abdülkerim ve Abdülkadir adlarında ise lâm yerindedir, çünkü ك ve ق kamerîdir."
+      }
+    }
+  },
   "lessons": {
     "the-article": {
       "title": "El- takısı: ال",

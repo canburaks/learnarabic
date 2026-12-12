@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Hemze nedir? Te merbûta ve elif maksûre",
+    "metaDescription": "Hemze nedir, nerede ve hangi koltukta yazılır? Te merbûta (ة), elif maksûre (ى), lâm-elif (لا) ve med (آ) örneklerle; ücretsiz, kayıt gerekmez.",
+    "guideTitle": "Hemze nedir, te merbûta ve elif maksûre ne işe yarar?",
+    "guide": "**Hemze** (ء), boğazda kısa bir kapanıp açılmayla çıkan sestir; sü'âl ve mes'ele kelimelerindeki kesme işareti gibi. Ses hep aynıdır, yazıda yalnızca oturduğu \"koltuk\" değişir. Kelime başında koltuk elif olur: a ya da u ile **أ**, i ile **إ**. Ortada ve sonda yanındaki en güçlü ünlü koltuğu seçer: önce i (ye), sonra u (vav), sonra a (elif). Bu yüzden سُؤَال (sü'âl, soru) vavın, شَاطِئ (şâtı, sahil) yenin üstünde yazılır; سَمَاء (semâ, gök) kelimesinde hemze sonda tek başına durur. Bu kural basitleştirilmiş bir özettir.\n\n**Te merbûta** (ة, \"bağlı te\") dişil kelimelerin sonunda durur: مَدِينَة (medîne, şehir). Gövdesi he'ye, iki noktası te'ye benzer. Tek başına söylenince -e ya da -a okunur; ardından bir ad gelince -t sesi çıkar. Noktasız ه ise ayrı bir harftir.\n\n**Elif maksûre** (ى) kelime sonunda noktasız ye gibi yazılır ama uzun â okunur: عَلَى (alâ, üzerinde), مَعْنَى (ma'nâ, anlam). Sondaki iki noktalı ي ise î verir: عَرَبِيّ (arabî).\n\nLâm ile elif yan yana gelince hiçbir zaman ayrı yazılmaz; her zaman çapraz **لا** olur: لَا (lâ, hayır). **Med** (آ) ise hemze ile uzun â'nın tek işarette birleşmesidir: قُرْآن (kur'ân).\n\nBu bölüm hemzeyi önce elif üzerinde, sonra vav ve ye üzerinde gösterir; ardından te merbûta, elif maksûre ile lâm-elif ve med gelir. Her derste biçimi çizer, sonra gerçek kelimelerde bulursun.",
+    "faq": {
+      "q1": {
+        "question": "Hemze günlük yazıda neden çoğu zaman görünmüyor?",
+        "answer": "Mesajlarda, tabelalarda ve hızlı yazıda hemze sık sık atlanır: إنسان (insân) yerine انسان görürsün. Okuyucu kelimeyi bağlamdan tanıdığı için sorun olmaz. Okurken önce harfleri çöz, sonra bağlama bak; hemzeli yazımı da bilmen gerekir, çünkü özenli metinlerde yazılır."
+      },
+      "q2": {
+        "question": "Te merbûta ile he (ه) nasıl ayırt edilir?",
+        "answer": "Noktalara bak. Gövdesinin üstünde iki nokta varsa ة'dir; nokta yoksa ه'dir ve bu bir harf ya da zamir olabilir. Sondaki ت da iki noktalıdır ama gövdesi yuvarlak değil, geniş ve yayvandır. Basılı metinde noktalar yeterlidir; el yazısında bazen unutulur."
+      },
+      "q3": {
+        "question": "Elif maksûre Türkçede nerede karşıma çıkar?",
+        "answer": "Sonda â veren birçok kelimede: mânâ (معنى), Mevlâ (مولى), Mûsâ (موسى). Mustafa (مصطفى) adında â kısalmıştır. Türkçede sonda â görürsen Arapçada noktasız ى olabilir; okurken son harfin noktalarına bak: iki nokta varsa î, yoksa â okunur."
+      },
+      "q4": {
+        "question": "Lâm-elif bir harf mi, iki harf mi?",
+        "answer": "İki harftir: ل + ا. Çapraz tek şekil gibi görünür, çünkü lâm elifi görünce ona sarılır ve bu zorunludur. Lâm hemzeli elifle de aynı şekilde birleşir: لأ، لإ، لآ; hemze ya da med üste veya alta eklenir."
+      }
+    }
+  },
   "lessons": {
     "hamza-and-seats": {
       "title": "Hemze ve elif koltukları",

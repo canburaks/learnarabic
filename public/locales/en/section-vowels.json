@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Arabic Vowels: Fatha, Kasra, Damma, Harakat",
+    "metaDescription": "How do Arabic vowels work? Learn harakat: fatha, kasra, damma, sukun, shadda and tanween, plus long vowels. Examples and free practice.",
+    "guideTitle": "Arabic vowels and harakat explained",
+    "guide": "Arabic has three short vowels and three long ones, written in two different ways. The short vowels are small marks above or below a letter, called **harakat**. The long vowels are the letters ا و ي. In everyday text such as signs and messages the marks are left out (كتاب), and readers supply the vowels from the word they recognise.\n\nThe three marks are **fatḥa**, a small slanted stroke above the letter, giving a: بَ = ba; **kasra**, the stroke below, giving i: بِ = bi; and **ḍamma**, a tiny curl above, giving u: بُ = bu. The vowel is heard after the letter: كَتَبَ (kataba, he wrote).\n\nAdd ا, و or ي to a matching short vowel and it turns long: fatḥa + alif = ā, ḍamma + wāw = ū, kasra + yā' = ī. In كِتَاب (kitāb, book) the ā lasts twice as long as the i, and length changes meaning: كَاتَبَ (kātaba) is \"he corresponded with\".\n\n**Sukūn** (ْ) means no vowel follows the consonant: قَلْب (qalb, heart). **Shadda** (ّ) doubles a consonant but is written once: مُعَلِّم (muʿallim, teacher). **Tanwīn**, also spelled tanween, is a doubled mark at the end of a word, read as vowel plus n: -an, -in, -un, as in شُكْرًا (shukran) and بَيْتٌ (baytun, house).\n\nThe section teaches short vowels, then long ones, then sukūn, shadda and tanwīn, and ends with reading words syllable by syllable.",
+    "faq": {
+      "q1": {
+        "question": "How do I read Arabic that has no vowel marks?",
+        "answer": "Read the consonant skeleton first, match it to a word you know, then check context. One skeleton can be several words: كتب is \"he wrote\" (kataba) or \"books\" (kutub). That is why learning common words early helps: your mind fills in the missing vowels."
+      },
+      "q2": {
+        "question": "Does sukūn mean the letter is silent?",
+        "answer": "No. The consonant is still pronounced; sukūn only says that no vowel follows it. In قَلْب the l is heard and closes the syllable: qalb. English habit to drop: do not slip an \"uh\" in after the consonant, as in \"qa-luh-b\"."
+      },
+      "q3": {
+        "question": "Why does tanween give an n that is not written?",
+        "answer": "The doubled mark itself stands for the n sound, so no letter n is needed. The -an form is usually written with an alif and works like English -ly in طبعًا (ṭabʿan, naturally). In everyday writing the mark disappears and only the alif stays: شكرا."
+      },
+      "q4": {
+        "question": "When are و and ي vowels, and when consonants?",
+        "answer": "If the letter carries its own vowel or a sukūn, it is a consonant: in وَلَد (walad) it is w, in يَوْم (yawm) it is y. If it agrees with the vowel of the letter before it, it is a long vowel. As a vowel, ي is always ee, never \"eye\" or \"ay\"."
+      }
+    }
+  },
   "lessons": {
     "short-vowels": {
       "title": "Short vowels in depth",

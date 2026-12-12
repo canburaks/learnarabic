@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Arapça sayılar ve rakamlar: 1'den 10'a",
+    "metaDescription": "Arapça sayılar ve rakamlar: Doğu Arap rakamları, 1'den 10'a kadar Arapça adları, 11'den 1000'e sayıların kuruluşu ve ücretsiz alıştırmalar.",
+    "guideTitle": "Arapça sayılar ve rakamlar nasıl yazılır, nasıl okunur?",
+    "guide": "Arapça sayılar iki yazılışla karşına çıkar: Doğu Arap rakamları (1 yerine ١, 2 yerine ٢, 3 yerine ٣) ve bizim kullandığımız 0-9. Arap dünyasında ikisini de görürsün; plaka, resmî belge ve bazı tabelalarda Doğu rakamları, fiyat etiketlerinde çoğunlukla 0-9 yazılır; çoğu zaman da ikisi yan yana durur. Yazı sağdan sola aksa da sayılar soldan sağa okunur: ١٢٣ yüz yirmi üçtür.\n\n**Arapça 1'den 10'a sayılar** şöyledir: ١ (1) وَاحِد *wâhid*, ٢ (2) اِثْنَان *isnân*, ٣ (3) ثَلَاثَة *selâse*, ٤ (4) أَرْبَعَة *erbaa*, ٥ (5) خَمْسَة *hamse*, ٦ (6) سِتَّة *sitte*, ٧ (7) سَبْعَة *seb'a*, ٨ (8) ثَمَانِيَة *semâniye*, ٩ (9) تِسْعَة *tis'a*, ١٠ (10) عَشَرَة *aşara*. Sıfır (0) ٠ ile yazılır ve صِفْر denir; Türkçedeki \"sıfır\" da bu kelimeden gelir.\n\nBirkaç rakam birbirine karışır. ٥ yuvarlak bir daire, ٠ ise yalnızca bir noktadır. ٧ bir V'ye, ٨ ters bir V'ye benzer.\n\n11'den 99'a kadar sıra Türkçenin tersidir. 11–19'da birler önce söylenir, ardından عَشَر gelir: ثَلَاثَةَ عَشَر \"üç-on\", yani 13. 21–99'da önce birler, sonra \"ve\" (و), en sonda onlar gelir: خَمْسَةٌ وَعِشْرُون \"beş ve yirmi\", yani 25.\n\nBu bölümde önce Doğu rakamlarını tanır, sonra 1'den 10'a ve 11'den 1000'e kadar sayıları öğrenirsin. Ardından fiyat etiketlerini, telefon numaralarını ve plakaları okursun.",
+    "faq": {
+      "q1": {
+        "question": "Arapça sayılar sağdan sola mı okunur?",
+        "answer": "Hayır. Arapça metin sağdan sola akar, ama sayı soldan sağa okunur. غرفة ١٢٣ yazan bir oda tabelasında غرفة (oda) kelimesini sağdan sola okursun, ١٢٣ sayısını ise soldan sağa: yüz yirmi üç. Sayıyı ters çevirmen gerekmez."
+      },
+      "q2": {
+        "question": "Arapça rakamları bilmeden 1 2 3 ile idare edebilir miyim?",
+        "answer": "Kısmen. Pek çok Arap ülkesinde etiketler, plakalar ve belgeler iki yazılışı da gösterir; bir numara bir tabelada ٠٥٠, ötekinde 050 olabilir. Öğrenmen gereken yalnızca on şekildir ve her birinin 0-9 arasında tek bir karşılığı vardır."
+      },
+      "q3": {
+        "question": "Arapçada telefon numarası nasıl okunur?",
+        "answer": "Sayı gibi değil, rakam rakam okunur ve çoğu zaman ikişer ya da üçer gruplanır. ٩٩٩ \"dokuz yüz doksan dokuz\" değil, \"dokuz, dokuz, dokuz\" diye söylenir; ٠٥٠ da \"elli\" değil, \"sıfır, beş, sıfır\" olur. Türkçede numara verirken yaptığın gibi."
+      },
+      "q4": {
+        "question": "Arapça sayılarda eril ve dişil fark eder mi?",
+        "answer": "Eder. Örneğin \"bir\" eril وَاحِد, dişil وَاحِدَة olur. 3–10 arası sayılar ise saydıkları şeyin cinsiyetine ters gider: eril isimle dişil biçim kullanılır. Başlangıçta bu ayrıntıyı atlayabilirsin; düz sayarken 1'den 10'a listedeki biçimler yeter."
+      }
+    }
+  },
   "lessons": {
     "digits": {
       "title": "Doğu Arap rakamları",
@@ -37,11 +61,11 @@
       "title": "Birden ona",
       "summary": "Sayma sayılarını söyle ve oku: وَاحِد, اِثْنَان, ثَلَاثَة…",
       "goals": "1–10 arası sayıları söyleyeceksin.\nArapça yazılışı kelime olarak tanıyacaksın.\nSaat ve fiyatlarda sayıları kullanacaksın.",
-      "recap": "1 wâhid, 2 ithnân, 3 selâse … 10 aşara.\n3–10 arasında cinsiyet ters çalışır; şimdilik eril biçimlerle sayman yeter.\nSıfırı zaten biliyorsun: Arapça sıfr'dan gelir.",
+      "recap": "1 wâhid, 2 isnân, 3 selâse … 10 aşara.\n3–10 arasında cinsiyet ters çalışır; şimdilik eril biçimlerle sayman yeter.\nSıfırı zaten biliyorsun: Arapça sıfr'dan gelir.",
       "blocks": {
         "intro": {
           "title": "On kelime, bir hayat boyu",
-          "body": "Arapça sayma sayıları: 1 wâhid, 2 ithnân, 3 selâse, 4 erbaa, 5 hamse, 6 sitte, 7 seb'a, 8 semâniye, 9 tis'a, 10 aşara. Bunlar eril biçimlerdir ve sayarken kullanılır.\n\n3–10 arası sayılar saydıkları şeyin cinsiyetine ters gider (Arapçada \"ters uyum\" kuralı): eril isimle dişil biçim, dişil isimle eril biçim. Bu ayrıntıyı şimdilik atlayabilirsin; sayarken eril biçim yeterli."
+          "body": "Arapça sayma sayıları: 1 wâhid, 2 isnân, 3 selâse, 4 erbaa, 5 hamse, 6 sitte, 7 seb'a, 8 semâniye, 9 tis'a, 10 aşara. Bunlar eril biçimlerdir ve sayarken kullanılır.\n\n3–10 arası sayılar saydıkları şeyin cinsiyetine ters gider (Arapçada \"ters uyum\" kuralı): eril isimle dişil biçim, dişil isimle eril biçim. Bu ayrıntıyı şimdilik atlayabilirsin; sayarken eril biçim yeterli."
         },
         "grid": {
           "title": "Bir – on"

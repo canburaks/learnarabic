@@ -15,6 +15,7 @@ import { PageHead } from "@/components/layout/page-head";
 import { PageContainer } from "@/components/layout/page-container";
 import { LessonList } from "@/features/curriculum/lesson-list";
 import { useSectionProgress } from "@/features/curriculum/use-section-progress";
+import { SectionGuide } from "@/features/curriculum/section-guide";
 import { SectionPathHint } from "@/features/curriculum/section-path-hint";
 
 interface SectionPageProps {
@@ -24,13 +25,14 @@ interface SectionPageProps {
 }
 
 export default function SectionPage({ section, isFirst }: SectionPageProps) {
-  const { t } = useTranslation([Namespace.Curriculum, Namespace.Common]);
+  const ns = sectionNamespace(section.id);
+  const { t } = useTranslation([Namespace.Curriculum, Namespace.Common, ns]);
   const accent = ACCENT_CLASSES[section.accent];
   const { done, total, ratio } = useSectionProgress(section);
   const title = t(`sections.${section.id}.title`);
   return (
     <>
-      <PageHead title={title} description={t(`sections.${section.id}.description`)} />
+      <PageHead title={t(`${ns}:page.metaTitle`)} description={t(`${ns}:page.metaDescription`)} />
       <PageContainer className="max-w-3xl">
         <Link
           href={Routes.learn()}
@@ -54,6 +56,7 @@ export default function SectionPage({ section, isFirst }: SectionPageProps) {
           </div>
         </header>
         <LessonList section={section} />
+        <SectionGuide sectionId={section.id} />
       </PageContainer>
     </>
   );

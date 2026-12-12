@@ -1,4 +1,28 @@
 {
+  "page": {
+    "metaTitle": "Arapça harekeler: üstün, esre, ötre, cezm",
+    "metaDescription": "Hareke nedir? Arapça harekeleri öğren: üstün, esre, ötre, cezm, şedde, tenvin ve uzun ünlüler (med harfleri). Örnekler, alıştırmalar; ücretsiz.",
+    "guideTitle": "Arapça harekeler nedir?",
+    "guide": "**Harekeler**, harfin üstüne ya da altına konan küçük işaretlerdir ve kısa ünlüleri gösterir. Günlük Arapça yazıda yalnızca ünsüzler ve uzun ünlüler yazılır; gazete, tabela ve mesajlarda harekeler görünmez (كتاب). Hareke yazılınca okunuş da yazıya geçer.\n\nÜç kısa ünlü vardır. **Üstün** (fetha) harfin üstünde eğik bir çizgidir; kalın harflerde a, ince harflerde e'ye yakın okunur: قَلْب (kalb), كَتَبَ (ketebe, yazdı). **Esre** harfin altındadır ve i verir: بِ = bi. **Ötre** üstte küçük bir kıvrımdır ve u verir: بُ = bu. Ünlü her zaman üzerinde durduğu harften sonra okunur.\n\n**Uzun ünlüler** (med harfleri) kısa ünlüye ا و ي eklenerek kurulur: üstün + elif = â, ötre + vav = û, esre + ye = î. كِتَاب (kitâb, kitap) kelimesinde â iki vuruş sürer, i bir. Uzunluk anlam değiştirir: كَتَبَ ketebe \"yazdı\", كَاتَبَ kâtebe \"yazıştı\".\n\n**Cezm** (sükûn, ْ) \"bu harften sonra ünlü yok\" demektir: قَلْب (kalb, kalp). **Şedde** (ّ) harfi iki kez okutur ama bir kez yazılır: مُعَلِّم (muallim, öğretmen). **Tenvin** kelime sonundaki çift işarettir ve ünlü + n okunur: -an, -in, -un. Örneğin شُكْرًا (şükran) ve بَيْتٌ (beytun, ev).\n\nBu bölüm önce kısa, sonra uzun ünlüleri, ardından cezm ile şeddeyi ve tenvini gösterir. Son derste hepsini birleştirip hece hece okursun.",
+    "faq": {
+      "q1": {
+        "question": "Harekesiz yazılmış bir metni nasıl okurum?",
+        "answer": "Önce ünsüz iskeleti oku, sonra bildiğin bir kelimeye benzet, en sonda bağlama bak. Aynı iskelet birden çok kelime olabilir: كتب hem \"yazdı\" (ketebe) hem \"kitaplar\" (kütüb) demektir. Bu yüzden başta sık geçen kelimeleri öğrenmek işini kolaylaştırır."
+      },
+      "q2": {
+        "question": "Cezm ile şedde birbirine karışır mı?",
+        "answer": "İkisi de harfin üstünde durur ama şekilleri ve işleri farklıdır. Cezm küçük bir dairedir ve harften sonra ünlü olmadığını gösterir. Şedde küçük bir w'ye benzer ve harfi ikiler. Çift ünsüzü Türkçeden tanırsın: hak-kı, mual-lim, cen-net. Arapçada harf bir kez yazılır, ikilenmeyi şedde gösterir."
+      },
+      "q3": {
+        "question": "Tenvindeki n harfi yazılır mı?",
+        "answer": "Hayır. Tenvin n sesi verir ama n harfi yazılmaz; çift işaret yeterlidir. Üstün tenvini çoğunlukla bir elifle yazılır. Günlük yazıda işaret düşer, elif kalır: شكرا. Türkçedeki aslen ve tamamen gibi -en/-an ile biten zarflar da bu tenvinden gelir."
+      },
+      "q4": {
+        "question": "Vav ve ye ne zaman ünsüz, ne zaman uzun ünlüdür?",
+        "answer": "Kendi ünlüsü ya da cezmi varsa ünsüzdür: وَلَد (veled) kelimesinde w, يَوْم (yevm) kelimesinde y okunur. Önündeki harfin ünlüsüyle aynı yöndeyse uzun ünlüdür: ötreden sonra vav û, esreden sonra ye î verir. Uzun ünlü kısa olandan iki kat uzun tutulur."
+      }
+    }
+  },
   "lessons": {
     "short-vowels": {
       "title": "Kısa ünlüler",
