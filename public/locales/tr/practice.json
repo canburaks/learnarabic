@@ -22,7 +22,7 @@
   "config": {
     "start": "Başla",
     "change": "Ayarları değiştir",
-    "empty": "Bu seçimle henüz soru çıkarılamıyor. Daha fazla harf seç ya da bu alıştırmanın içeriği eklenince tekrar dene.",
+    "empty": "Bu seçimle soru oluşturulamadı. Daha fazla harf seç ya da bu alıştırmanın içeriği eklenince tekrar dene.",
     "letters": {
       "title": "Harfler",
       "description": "Benzer harf aileleri bir arada. Çalışmak istediklerini seç.",
@@ -44,7 +44,7 @@
         "diacritic": "Hareke heceleri",
         "loan": "Türkçedeki Arapça sözcükler",
         "false-friend": "Yalancı dostlar",
-        "contrast": "Ses karşıtlıkları"
+        "contrast": "Ses ayrımları"
       }
     },
     "rounds": {
@@ -52,7 +52,7 @@
     },
     "difficulty": {
       "title": "Zorluk",
-      "description": "Varsayılan, ayarlardaki zorluktur.",
+      "description": "Ayarlardaki zorluk seviyesi varsayılandır.",
       "options": {
         "easy": "Kolay",
         "normal": "Orta",

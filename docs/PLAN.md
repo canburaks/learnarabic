@@ -241,6 +241,16 @@ learners; persona for `en`: English speakers (location-neutral since Phase 7).
 - [x] en `quiz-loans` blocks per letter family from Agent B's loans; en minimal-pair selection
 - [x] Build, both locales in the browser (home, letter page, gated lesson, en reverse-loan, Today with tr progress)
 
+## Phase 9 — SEO: Turkish homepage targets "Arapça okuma" (see research/notes/seo-arapca-okuma.md)
+
+- [x] Intent research for "Arapça okuma" (script reading first; Kur'an/tecvid a side branch; live SERP not verified)
+- [x] Homepage-only title/description (`home:meta.*`), keyword in H1 and FAQ H2; site-wide defaults unchanged
+- [x] `PageHead`: og:description/type/site_name/locale, twitter card; canonical + hreflang + og:url when `NEXT_PUBLIC_SITE_URL` is set
+- [x] Home FAQ section (6 intent questions, answers kept in SSR HTML while collapsed); validator checks its keys
+- [ ] Set `NEXT_PUBLIC_SITE_URL` in production (canonical/hreflang are off until then)
+- [ ] `robots.txt` + `sitemap.xml` (needs the production domain)
+- [ ] Check the live google.com.tr SERP and Search Console queries; adjust title/FAQ
+
 ## Later / ideas (not scheduled)
 
 - [ ] Phrase-match: avoid offering an MSA phrase and its Gulf twin (same meaning + tag) as choices in one question

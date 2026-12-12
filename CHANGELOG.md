@@ -5,6 +5,56 @@ See [PLAN.md](docs/PLAN.md) for task status and [AGENTS.md](AGENTS.md) for conve
 
 ## 2026-12-11
 
+### Coordinator — Turkish text written for Turkish speakers
+- **Why:** much of the `tr` text mirrored the English sentence by sentence. Card examples opened with "Tıpkı … gibi" (the English "Like …" formula), titles used English Title Case, and recaps had "Tuzak: / Hatırlatma:" labels copied from "Trap: / Hook:".
+- **Scope:** about 380 strings in 25 `public/locales/tr/*.json` files. The `en` locale, keys, placeholders, markup and Arabic strings are unchanged. Already-natural text was left alone.
+- **Card examples:** invented scenes ("hurma kutusundaki…", "kafe tabelasındaki…") became concrete Turkish-first cases: real Arabic words, Turkish words of Arabic origin (beyit, Cebelitarık, muhatara, yemin), Osmanlıca, and Turkish names (Abdurrahman, Nasreddin) for the silent lâm.
+- **Titles:** all are sentence case now ("Bir ses, birkaç koltuk").
+- **Recaps:** all are natural sentences that still carry the rule, the trap and a memory hook. A final review found that "Kolay hatırla:" had become the new stock label (38 of 51), so most hooks were rewritten as plain sentences; 4 keep it.
+- **Terminology, now consistent:**
+  - positions: yalın · başta · ortada · sonda (the home label "tek" became "yalın");
+  - marks: üstün · esre · ötre · cezm · şedde · tenvin · med, with kesre (not kesra) in parentheses;
+  - letter names: Re, Lâm, Lâm-elif;
+  - sun/moon: güneş/ay harfleri;
+  - ال: "el- takısı" (no more "Belirli artikel");
+  - "Sahte dostlar" became "Yalancı dostlar".
+- **Factual fixes found while rewriting:**
+  - "kapı/kâfi" was given as a pair with no length difference, but kâfi has a long â. It now uses «adet/âdet».
+  - "mektep" and "tekke" were dropped as şedde examples.
+  - Mustafa's â was wrongly said to survive in Turkish.
+  - The ٧/٨ note in numbers was the wrong way round.
+  - ؤ is non-joining "vav gibi", not "elif gibi".
+  - The ayın articulation is now yutak, not gırtlak.
+  - ظ no longer claims a "kalın z" in Gulf speech; the Gulf sounds lesson says the interdentals are kept. The `en` letter page still has the old claim.
+  - Recap transliterations now match the phrases.
+  - "ğ gibi" for غ and "kalın k'ya karşılık gelir" for ق are now marked yaklaşık (CURRICULUM §6).
+- **Docs:** CURRICULUM.md has a new §6c, "Turkish is written as Turkish": sentence case, no "Tıpkı" template, recap form and the fixed term list.
+- **Process:** the coordinator piloted the home page and "Yazının temelleri", then wrote a style brief with real before/after pairs. Six Sonnet 5.5 writers each rewrote their own set of files, and the coordinator gated the result:
+  - key set, placeholders and Arabic preserved;
+  - no "Tıpkı", Title Case or recap labels left;
+  - card length within limits;
+  - `validate:strict` and `check` pass;
+  - a 390 px sweep of every lesson passes;
+  - a random sample was read against the old text.
+- **Not done:** no native Turkish editor has reviewed the text. A few anchors from memory (muhatara, beis, sülüs, hamse) are worth a second look.
+
+### Coordinator — Turkish homepage targets "Arapça okuma"
+- **Why:** the Turkish homepage should rank for "Arapça okuma". Before this it used the site-wide title ("Arapça harfleri öğren") and had no text answering what searchers ask.
+- **Research:** `docs/research/notes/seo-arapca-okuma.md`. The intent is mostly reading the script (letters and harakat); Kur'an/tecvid is a side branch. A live Google results page could not be checked.
+- **Homepage copy:**
+  - The homepage now has its own `home:meta.title` and `meta.description`: "Arapça Okuma Öğren: Harfler ve Harekeler, Ücretsiz · Harf Harf".
+  - The site-wide `common:meta.*` defaults are unchanged, so other pages don't compete for the keyword.
+  - The H1 is now "Arapça okuma öğren: …", and the hero subtitle mentions "Arapça okumayı".
+- **FAQ:**
+  - New H2 "Arapça okuma: sık sorulan sorular" with six intent questions: where to start, how long it takes, reading without harakat, Kur'an, Arabic-origin Turkish words, cost.
+  - It lives in `features/home/home-faq.tsx`, with ids in `content/home/faq.json`.
+  - Answers are force-mounted, so the collapsed ones are still in the static HTML.
+  - The Kur'an answer says plainly that the course doesn't teach tecvid or recitation.
+  - The en locale has its own English-speaker FAQ. Its title is now "Learn to Read Arabic: Letters, Forms and Vowels" and its H1 is unchanged.
+- **`PageHead`** now adds og:description, og:type, og:site_name, og:locale and its alternate, and twitter:card. Canonical, hreflang (tr/en/x-default) and og:url are emitted only when `NEXT_PUBLIC_SITE_URL` is set; the repo had no production domain.
+- **Validator:** checks the home meta keys and every FAQ question and answer in both locales.
+- **Process:** the research, code and copy were done by Sonnet 5.5 subagents in parallel. The coordinator reviewed them and fixed collapsed FAQ answers that were showing, caused by the shadcn content wrapper's data-state and its measured height.
+
 ### Coordinator — Arabic letters overflowing their boxes
 - **Why:** in many diagrams, Arabic tails, dots and marks crossed the box outline. The diagram text was centred as if it were Latin, but Arabic ink reaches far below the baseline. In "Başta aynı, yalında farklı", the dots of ي, the very thing the card teaches, sat on the border.
 - **Diagrams:** resized boxes and re-centred words in 18 of the 45 diagrams (16 files) so every glyph has ~15 units of clearance from borders, labels, badges and the panel edge:

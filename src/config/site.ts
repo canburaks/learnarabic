@@ -7,3 +7,18 @@ export const SiteLinks = {
   X: "https://x.com/cbsofyalioglu",
   GitHub: "https://github.com/canburaks/learnarabic",
 } as const;
+
+/**
+ * Absolute site origin (e.g. "https://example.org"), set per deployment through
+ * NEXT_PUBLIC_SITE_URL. Without it, canonical / hreflang / og:url tags are omitted.
+ */
+export const SITE_URL: string | undefined = process.env.NEXT_PUBLIC_SITE_URL?.trim().replace(/\/+$/, "") || undefined;
+
+/** Open Graph locale codes per app locale. */
+export const OG_LOCALES = {
+  tr: "tr_TR",
+  en: "en_US",
+} as const;
+
+/** hreflang value for the language-neutral fallback. */
+export const HREFLANG_DEFAULT = "x-default";

@@ -7,7 +7,7 @@
   "meta": {
     "defaultTitle": "Harf Harf · Arapça harfleri öğren",
     "titleTemplate": "{{title}} · Harf Harf",
-    "defaultDescription": "Arapça harfleri, dört biçimini ve okuma pratiğini etkileşimli derslerle öğren."
+    "defaultDescription": "Arapça harfleri, harflerin dört biçimini ve kelime okumayı etkileşimli derslerle öğren."
   },
   "nav": {
     "label": "Ana menü",
@@ -66,15 +66,15 @@
     },
     "shouldShowHarakat": {
       "label": "Harekeleri göster",
-      "hint": "Kısa ünlü işaretleri (fetha, kesra, damme)."
+      "hint": "Kısa ünlü işaretleri (üstün, esre, ötre)."
     },
     "shouldColorForms": {
       "label": "Biçimleri renklendir",
-      "hint": "Yalın, baş, orta ve son biçimler farklı renkte."
+      "hint": "Yalın, başta, ortada ve sonda biçimleri ayrı renklerle gösterilir."
     },
     "isSoundEnabled": {
       "label": "Ses",
-      "hint": "Tarayıcıda Arapça ses varsa telaffuzu dinle."
+      "hint": "Tarayıcıda Arapça ses varsa telaffuzu dinleyebilirsin."
     },
     "arabicFont": {
       "label": "Arapça yazı tipi",
@@ -87,10 +87,10 @@
       "label": "Arapça yazı boyutu"
     },
     "sampleArabic": "مَرْحَبًا بِكَ فِي أَبُوظَبِي",
-    "reset": "Varsayılanlara dön"
+    "reset": "Varsayılana dön"
   },
   "footer": {
-    "note": "Türkçe konuşan öğrenenler için hazırlanmış Arapça yazı kursu.",
+    "note": "Türkçe konuşanlar için hazırlanmış Arapça yazı kursu.",
     "fonts": "Yazı tipleri: Amiri & Noto Naskh Arabic (SIL OFL)",
     "credit": "Crafted with ❤️ by Can Burak Sofyalıoğlu",
     "social": {

@@ -12,7 +12,7 @@
     "dueCount_other": "{{count}} öğenin tekrar zamanı geldi",
     "dueHint": "En çok geciken öğeler önce gelir; bir oturumda en fazla {{cap}} öğe.",
     "start": "Tekrara başla",
-    "caughtUp": "Bugünlük tekrar yok — harika.",
+    "caughtUp": "Bugünlük tekrar yok, harika.",
     "nextDue": "Sıradaki tekrar {{when}}.",
     "empty": "Henüz tekrar edecek bir şey yok. İlk dersle başla: cevapladığın her harf, kelime ve ifade buraya gelir.",
     "done_one": "{{count}} öğe tekrar edildi ve yeniden planlandı.",

@@ -1,8 +1,8 @@
 {
   "hero": {
     "eyebrow": "Harf harf Arapça",
-    "title": "Arapça harfleri dört biçimiyle, adım adım öğren.",
-    "subtitle": "Her harf kelimedeki yerine göre şekil değiştirir. Burada her biçimi renkli görür, kelimenin içinde bulur, sesini ayırt eder ve kendin yazarsın. Öğrendiğin her şey, unutmaya başlayacağın sırada tekrar karşına çıkar.",
+    "title": "Arapça okuma öğren: harften kelimeye, dört biçimle adım adım.",
+    "subtitle": "Her harf kelimedeki yerine göre şekil değiştirir. Arapça okumayı bu yüzden biçim biçim öğrenirsin: her biçimi renkli görür, kelimenin içinde bulur, sesini ayırt eder ve kendin yazarsın. Öğrendiğin her şey, unutmaya başlayacağın sırada tekrar karşına çıkar.",
     "ctaSecondary": "Alfabeyi keşfet",
     "ctaStart": "İlk derse başla",
     "ctaContinue": "Kaldığın yerden devam et",
@@ -44,59 +44,59 @@
     "subtitle": "Her bölüm bağımsızdır; istediğinden başlayabilirsin."
   },
   "explainers": {
-    "title": "Yazı altı fikirde",
-    "subtitle": "Arap yazısının nasıl çalıştığını bir bakışta gör.",
+    "title": "Altı maddede Arap yazısı",
+    "subtitle": "Arap yazısının mantığı, her kartta tek bir kural.",
     "cards": {
       "direction": {
-        "title": "Sağdan Sola",
-        "body": "Arapça **sağdan sola** yazılır ve okunur: ilk harf sağ kenarda başlar, satır sol kenarda biter. Kitap da sağdan açılır.",
-        "example": "Tıpkı bir dükkân tabelasını sağ kenarından okumaya başlamak gibi.",
+        "title": "Sağdan sola",
+        "body": "Arapça **sağdan sola** yazılır ve okunur: satır sağda başlar, solda biter. Kitap da bizim arka kapak dediğimiz yerden açılır.",
+        "example": "Osmanlıca da böyleydi: 1928'e kadar Türkçe de sağdan sola yazılıyordu.",
         "labels": {
           "start": "başla",
           "end": "bitir"
         }
       },
       "forms": {
-        "title": "Bir Harf, Dört Biçim",
-        "body": "Harfin biçimi, kelimedeki yerine göre değişir: tek başına, başta, ortada ya da sonda. Bu yüzden her harfi **dört biçimiyle** öğrenirsin.",
-        "example": "Tıpkı bitişik el yazısında aynı harfin kelimenin başında ve sonunda farklı görünmesi gibi.",
+        "title": "Bir harf, dört biçim",
+        "body": "Harfin şekli kelimedeki yerine göre değişir: yalın, başta, ortada ya da sonda. Bu yüzden her harfi **dört biçimiyle** öğrenirsin.",
+        "example": "Bitişik el yazısını düşün: e harfini kelimenin başında ve sonunda aynı çizmezsin.",
         "labels": {
-          "isolated": "tek",
+          "isolated": "yalın",
           "initial": "başta",
           "medial": "ortada",
           "final": "sonda"
         }
       },
       "break": {
-        "title": "Bitişmeyen Altı Harf",
-        "body": "ا د ذ ر ز و kendinden sonraki harfe **bağlanmaz**. Kelime orada kopar, sonraki harf yeni bir parça başlatır.",
-        "example": "Tıpkı kitapçı tabelasındaki كتاب gibi: elif'ten sonra ب ayrı durur.",
+        "title": "Bitişmeyen altı harf",
+        "body": "ا د ذ ر ز و kendinden sonraki harfe **bağlanmaz**. Kelime orada kopar; sonraki harf yeni bir parça başlatır.",
+        "example": "Kitapçı tabelasındaki كتاب'a bak: elif'ten sonra ب ayrı durur.",
         "labels": {
           "joined": "bağlı",
           "break": "kopar"
         }
       },
       "dots": {
-        "title": "Noktalar Harfi Belirler",
+        "title": "Noktalar harfi belirler",
         "body": "ب ت ث ن ي aynı iskeleti paylaşır; harfi **noktaların** sayısı ve yeri belirler. Bir noktayı atlarsan başka bir harf okursun.",
-        "example": "Tıpkı Türkçede i ile ı, o ile ö arasındaki küçük işaretin harfi değiştirmesi gibi.",
+        "example": "Türkçede de öyle: ı'ya nokta koyunca i, o'ya iki nokta koyunca ö olur.",
         "labels": {
           "skeleton": "aynı iskelet"
         }
       },
       "vowels": {
-        "title": "Harekeler İsteğe Bağlı",
+        "title": "Harekeler isteğe bağlı",
         "body": "Üstün, esre ve ötre kısa ünlüleri gösterir, ama günlük yazıda **çoğunlukla yazılmaz**. Kelimeyi tanıyarak okursun.",
-        "example": "Tıpkı bir menüde ya da sokak tabelasında كتاب kelimesinin harekesiz basılması gibi.",
+        "example": "Menüde de sokak tabelasında da كتاب harekesiz yazılır; okuyan kelimeyi tanır.",
         "labels": {
           "marked": "harekeli",
           "plain": "harekesiz"
         }
       },
       "article": {
-        "title": "Yazılan, Okunmayan Lâm",
-        "body": "Tanıtma eki **ال** her zaman yazılır, ama güneş harfinden önce lâm okunmaz: الشارع *eş-şâri'* diye okunur.",
-        "example": "Tıpkı sokak tabelasında الشارع yazısını görmek gibi: lâm tabelada durur, ağzından çıkmaz.",
+        "title": "Yazılır ama okunmaz: lâm",
+        "body": "Arapçadaki el- takısı (**ال**) her zaman yazılır, ama güneş harfinden önce lâm okunmaz: الشارع *eş-şâri'* diye okunur.",
+        "example": "İzini Türkçede de görürsün: Abdurrahman, Nasreddin. Lâm okunmaz, sonraki harf ikilenir.",
         "labels": {
           "written": "yazılır",
           "silent": "okunmaz"
@@ -104,5 +104,39 @@
       }
     },
     "goTo": "Kart {{number}} / {{total}}"
+  },
+  "meta": {
+    "title": "Arapça Okuma Öğren: Harfler ve Harekeler, Ücretsiz",
+    "description": "Arapça okumayı sıfırdan öğren: harflerin dört biçimi, üstün-esre-ötre, kelimede tanıma ve yazma. Ücretsiz, üyeliksiz, Türkçe anlatımlı."
+  },
+  "faq": {
+    "title": "Arapça okuma: sık sorulan sorular",
+    "subtitle": "Başlamadan önce akla gelenler.",
+    "items": {
+      "start": {
+        "question": "Arapça okumaya nereden başlanır?",
+        "answer": "**Yazının temelleri** bölümünden: önce yazının yönünü, harflerin dört biçimini ve ilk ünlü işaretlerini (üstün, esre, ötre) öğrenirsin. Ardından benzer harfler, özel biçimler ve harekeler gelir; sonunda tabela ve menü okursun. Bölümler bağımsızdır ama ilk bölümden başlamak en sağlamıdır."
+      },
+      "duration": {
+        "question": "Arapça okuma kaç günde öğrenilir?",
+        "answer": "Sabit bir gün sayısı vermiyoruz, çünkü bu kişiden kişiye değişir. Gerçekçi yol, her gün kısa çalışmaktır: önce 28 harfi ve biçimlerini oturtursun, sonra okuma pratiğine geçersin. Tekrarlar (1, 3, 7, 16… gün) bilginin kalıcı olmasını sağlar; akıcı okuma ise zamanla gelişir."
+      },
+      "harakat": {
+        "question": "Harekesiz Arapça okunur mu?",
+        "answer": "Evet, günlük yazıda kısa ünlüler çoğunlukla yazılmaz; kelimeyi tanıyarak ve bağlamdan okursun. Bu yüzden önce harekelerle (**كِتَاب**) öğrenir, sonra aynı kelimeleri harekesiz (**كتاب**) görerek tahmin etmeyi çalışırsın."
+      },
+      "quran": {
+        "question": "Bu kurs Kur'an okumaya yardımcı olur mu?",
+        "answer": "Kur'an da aynı alfabeyle ve aynı harekelerle yazılır; harfleri ve harekeleri öğrenmek bu yüzden bir temeldir. Ama bu kurs tecvid ya da Kur'an kıraati öğretmez. Kur'an'ı doğru okumak için bir hocadan ders almanı öneririz."
+      },
+      "turkish": {
+        "question": "Türkçedeki Arapça kökenli kelimeler okumaya yardım eder mi?",
+        "answer": "Evet. Kitap, kalem, kalp gibi kelimeleri zaten biliyorsun; dersler bunları Arapça yazılışlarıyla (**كتاب**, **قلم**, **قلب**) gösterir, böylece harfi tanımak kolaylaşır. Yalnız anlam ve okunuş bazen farklıdır; bu fark da notlarda belirtilir."
+      },
+      "free": {
+        "question": "Dersler ücretsiz mi, üyelik gerekir mi?",
+        "answer": "Ücretsiz ve üyeliksiz. Hesap açmadan başlarsın; ilerlemen ve tekrar takvimin yalnızca tarayıcında saklanır. Tarayıcı verilerini silersen ilerleme de silinir."
+      }
+    }
   }
 }

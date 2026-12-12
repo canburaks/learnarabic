@@ -30,15 +30,15 @@
   },
   "milestones": {
     "title": "Neler yapabiliyorsun",
-    "description": "Yalnızca öğrenilmiş öğeler sayılır — tek seferlik doğru cevaplar değil.",
+    "description": "Yalnızca öğrenilmiş öğeler sayılır; tek seferlik doğru cevaplar sayılmaz.",
     "count": "{{learned}}/{{total}}",
     "note": "Bu hedefler bizim önerimizdir; resmî bir seviye belgesi değildir.",
     "items": {
-      "letters": "Her harfi her konumdaki biçimiyle tanırım",
-      "vowels": "Harekeli bir kelimeyi seslendiririm",
-      "numbers": "Sayıları, fiyatları ve telefonları iki rakam sisteminde okurum",
+      "letters": "Her harfi, hangi biçimde yazılırsa yazılsın tanırım",
+      "vowels": "Harekeli bir kelimeyi sesli okurum",
+      "numbers": "Sayıları, fiyatları ve telefon numaralarını iki rakam sisteminde de okurum",
       "signs": "Yaygın tabelaları harekesiz okurum",
-      "phrases": "Körfez Arapçasıyla selamlaşır, teşekkür eder, “nerede / kaç para” diye sorarım"
+      "phrases": "Körfez Arapçasıyla selamlaşır, teşekkür eder, yer ve fiyat sorarım"
     }
   },
   "stages": {
@@ -51,15 +51,15 @@
       "number": "Sayılar",
       "diacritic": "Harekeler",
       "contrast": "Ses ayrımları",
-      "loan": "Türkçe köprüler",
-      "false-friend": "Sahte dostlar"
+      "loan": "Türkçedeki Arapça sözcükler",
+      "false-friend": "Yalancı dostlar"
     },
-    "empty": "Henüz bir öğe yok — ilk dersten sonra burada görünecek.",
+    "empty": "Henüz bir öğe yok; ilk dersten sonra burada görünecek.",
     "learned": "Öğrenildi",
     "learning": "Öğreniliyor",
     "due": "Tekrar zamanı"
   },
   "dueBanner_one": "{{count}} öğenin tekrar zamanı geldi.",
   "dueBanner_other": "{{count}} öğenin tekrar zamanı geldi.",
-  "dueAction": "Bugün'e git"
+  "dueAction": "Bugün sayfasına git"
 }

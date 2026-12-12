@@ -22,7 +22,7 @@
     "score": "{{correct}} / {{total}}",
     "perfect": "Kusursuz! Bu harfleri artık tanıyorsun.",
     "good": "Çok iyi. Zorlandığın harfler bir sonraki turda daha sık gelecek.",
-    "retry": "Bir tur daha deneyelim; tekrar en iyi öğretmendir."
+    "retry": "Bir tur daha deneyelim; tekrar, öğrenmenin anasıdır."
   },
   "empty": {
     "title": "Burada henüz soru yok",
@@ -70,7 +70,7 @@
     }
   },
   "phraseMatch": {
-    "askMeaning": "Bu ifade ne anlama geliyor?",
+    "askMeaning": "Bu ifade ne demek?",
     "askReply": "Hangisi doğru cevap?"
   },
   "listenPick": {
@@ -112,7 +112,7 @@
     "diacritic-match": {
       "title": "Hareke eşleştir",
       "instruction": "Harf ve harekeyi birlikte oku.",
-      "description": "Fetha, kesra, damme ve diğer işaretlerle hecelerin sesini eşleştir."
+      "description": "Üstün, esre, ötre ve öteki işaretlerle hecelerin sesini eşleştir."
     },
     "sun-moon-sort": {
       "title": "Güneş ve ay",
@@ -157,7 +157,7 @@
     "false-friend": {
       "title": "Yalancı dost",
       "instruction": "Bu Arapça sözcük gerçekte ne demek?",
-      "description": "Türkçeye benzeyen ama başka anlama gelen Arapça sözcüklere tuzağa düşme."
+      "description": "Türkçedekine benzeyen ama başka anlama gelen Arapça sözcüklerin tuzağına düşme."
     },
     "sign-read": {
       "title": "Tabelayı oku",
@@ -181,7 +181,7 @@
     "notYet": "Henüz değil",
     "model": "{{letter}}, {{position}} biçimi",
     "coverage": "Çizimin modeli %{{percent}} kapladı.",
-    "lowCoverageNote": "Kapsama düşük göründü; bir kez daha modele bakıp biçimi karşılaştır.",
+    "lowCoverageNote": "Kaplama düşük çıktı; bir kez daha modele bakıp biçimi karşılaştır.",
     "notYetNote": "Sorun değil: modele bakıp şekli aklına yaz, bu harf tekrar karşına çıkacak."
   },
   "reverseLoan": {

@@ -2,7 +2,7 @@
   "page": {
     "eyebrow": "Müfredat",
     "title": "Tüm dersler",
-    "description": "Yazının mantığından ilk günden kullanabileceğin ifadelere kadar sekiz bölüm."
+    "description": "Yazının mantığından, hemen kullanabileceğin ifadelere: sekiz bölüm."
   },
   "sections": {
     "script-basics": {
@@ -11,19 +11,19 @@
     },
     "letter-families": {
       "title": "Harf aileleri",
-      "description": "Aynı iskeleti paylaşan harfler: noktalar nasıl fark yaratır?"
+      "description": "Aynı iskeleti paylaşan harfleri noktalar nasıl ayırır?"
     },
     "special-forms": {
       "title": "Özel biçimler",
       "description": "Hemze, te merbûta, elif maksûre ve lâm-elif bağı."
     },
     "vowels": {
-      "title": "Ünlü işaretleri derinlemesine",
-      "description": "Üstün, esre, ötre, cezm, şedde ve tenvin: kalın harflerde ses değişimi, hece hece okuma ve harekesiz yazıyı tahmin etme."
+      "title": "Ünlü işaretleri",
+      "description": "Üstün, esre, ötre, cezm, şedde ve tenvin; kalın harflerin ünlüyü koyulaştırması, hece hece okuma ve harekesiz yazılmış kelimeyi tahmin etme."
     },
     "sun-moon": {
-      "title": "Şemsî ve kamerî harfler",
-      "description": "\"el-\" takısı ve harf kaynaşması."
+      "title": "Güneş ve ay harfleri",
+      "description": "Şemsî ve kamerî harfler: el- takısındaki lâm ne zaman okunur, ne zaman yutulur?"
     },
     "numbers": {
       "title": "Sayılar",
@@ -35,12 +35,12 @@
     },
     "survival-phrases": {
       "title": "Günlük ifadeler",
-      "description": "Selamlaşma, nezaket, iş, taksi, alışveriş, restoran ve acil durumlar; okunuşlar Türkçe harflerle (MSA ve Körfez)."
+      "description": "Selamlaşma, nezaket, iş, taksi, alışveriş, restoran ve acil durumlar; okunuşlar Türkçe harflerle, standart Arapça ve Körfez Arapçası işaretli."
     }
   },
   "path": {
-    "start": "Buradan başla: diğer her şey bu bölüme dayanır.",
+    "start": "Buradan başla; sonraki bölümlerin hepsi buna dayanır.",
     "after": "Önerilen: önce {{sections}}",
-    "anyTime": "İstediğin zaman başlayabilirsin: okunuş yazısıyla, alfabeyi bilmeden de olur."
+    "anyTime": "İstediğin zaman başla: okunuşlar Latin harfleriyle de verildiği için alfabeyi bilmen gerekmez."
   }
 }

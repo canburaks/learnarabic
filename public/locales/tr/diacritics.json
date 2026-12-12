@@ -22,27 +22,27 @@
   "shadda": {
     "name": "Şedde — ّ",
     "description": "Harfin üstünde küçük bir \"w\" biçimi. Harfi iki kez okutur (ikizleştirir); genelde üstüne bir ünlü işareti de gelir: بَّ = bba.",
-    "bridgeHint": "Türkçe \"hakkı\", \"tekke\", \"muallim\" gibi çift ünsüzler. Aynı terim Türkçede de \"şedde\"."
+    "bridgeHint": "Türkçedeki «hakkı», «muallim», «cennet» gibi çift ünsüzler. Terim Türkçede de «şedde»."
   },
   "tanwin-fath": {
     "name": "Üstün tenvini (tenvin fetha) — ً",
-    "description": "Kelime sonunda çift fetha: \"-an\". Genelde bir alif ile yazılır (بًا). Belirsiz hâl ve zarf yapar: شُكْرًا = şükran (teşekkürler).",
+    "description": "Kelime sonunda çift üstün: \"-an\". Genelde bir alif ile yazılır (بًا). Belirsiz hâl ve zarf yapar: شُكْرًا = şükran (teşekkürler).",
     "bridgeHint": "Türkçedeki \"-en/-an\" zarfları (aslen, tamamen, mutlaka) bu tenvinden gelir."
   },
   "tanwin-kasr": {
     "name": "Esre tenvini (tenvin kesre) — ٍ",
-    "description": "Kelime sonunda çift kesre: \"-in\". Belirsiz, tamlanan isimde görülür: بَيْتٍ = beytin.",
+    "description": "Kelime sonunda çift esre: \"-in\". Belirsiz ismin ilgi hâlinde, çoğunlukla edattan sonra görülür: بَيْتٍ = beytin.",
     "bridgeHint": "Yazıda her zaman yazılmaz; çoğu metinde kelime sonu tenvini hiç görmezsin."
   },
   "tanwin-damm": {
     "name": "Ötre tenvini (tenvin damme) — ٌ",
-    "description": "Kelime sonunda çift damme: \"-un\". Belirsiz özne durumunda: بَيْتٌ = beytun.",
+    "description": "Kelime sonunda çift ötre: \"-un\". Belirsiz özne durumunda: بَيْتٌ = beytun.",
     "bridgeHint": "Sözlüklerde ve Kuran'da görürsün; günlük yazıda yazılmaz."
   },
   "madda": {
-    "name": "Medde — ٓ",
+    "name": "Med — ٓ",
     "description": "Alif'in üstündeki dalga: iki alifin birleşmesi, yani hemze + uzun \"â\". Sözcük başında آ = â: آسِف (âsif, üzgün).",
-    "bridgeHint": "Türkçe yazımdaki \"â\" şapkasının Arapça kökeni gibi düşün."
+    "bridgeHint": "Türkçede «âmin» yazarken kullandığın şapkalı â buna dayanır."
   },
   "dagger-alif": {
     "name": "Hançer elif — ٰ",
@@ -51,17 +51,17 @@
   },
   "long-a": {
     "name": "Uzun â — ا",
-    "description": "Alif harften sonra fetha ile birlikte gelince uzun \"â\" verir: بَا = bâ.",
+    "description": "Üstünlü harften sonra gelen elif uzun \"â\" verir: بَا = bâ.",
     "bridgeHint": "Türkçede \"kâr\", \"hâl\" gibi şapkalı â."
   },
   "long-i": {
     "name": "Uzun î — ي",
-    "description": "Ye harfi kesre ile birlikte uzun \"î\" verir: بِي = bî. Ünlü olunca altına noktaları durur.",
-    "bridgeHint": "Türkçedeki \"hâlî\", \"kâtib\" gibi; \"-î\" ekini düşün."
+    "description": "Esreli harften sonra gelen ye uzun \"î\" verir: بِي = bî. Altındaki iki nokta yerinde kalır.",
+    "bridgeHint": "Türkçede «millî», «resmî» sözlerinin sonundaki î."
   },
   "long-u": {
     "name": "Uzun û — و",
-    "description": "Vav harfi damme ile birlikte uzun \"û\" verir: بُو = bû.",
+    "description": "Ötreli harften sonra gelen vav uzun \"û\" verir: بُو = bû.",
     "bridgeHint": "Türkçedeki \"nûr\", \"sükût\" gibi."
   }
 }

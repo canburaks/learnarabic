@@ -4,12 +4,12 @@
       "title": "Doğu Arap rakamları",
       "summary": "٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩: on rakamı tanı.",
       "goals": "٠–٩ rakamlarını tanıyacaksın ve her birini 0–9 karşılığıyla eşleştireceksin.\nSayıların soldan sağa okunduğunu söyleyeceksin.\n٥ ile ٠, ٧ ile ٨ ayrımını yapacaksın.",
-      "recap": "Doğu Arap rakamları 0–9'un yerine yazılır; sayılar soldan sağa okunur.\nTuzak: ٥ yuvarlak (beş), ٠ nokta (sıfır).\nAklında tut: ٧ bir V, ٨ ters V.",
+      "recap": "Bu rakamlar 0–9'un Arapça yazılışıdır; yazı sağdan sola aksa da sayılar soldan sağa okunur.\nKarışanlar: ٥ yuvarlak bir daire, ٠ ise yalnızca bir nokta.\n٧ bir V'ye, ٨ ters V'ye benzer.",
       "blocks": {
         "intro": {
-          "title": "Rakamlar Soldan Sağa",
+          "title": "Rakamlar soldan sağa",
           "body": "Metin sağdan sola akar, ama rakamlar soldan sağa okunur: ١٢٣ yüz yirmi üçtür. Bu derste Doğu rakamlarını (٣) Batı rakamlarıyla (3) eşleştireceksin.",
-          "example": "Tıpkı otel kapısındaki غرفة ١٢٣ (oda 123) tabelası gibi: sözcük sağdan sola, sayı ise soldan sağa okunur.",
+          "example": "Osmanlıcada da böyleydi: غرفة ١٢٣ (oda 123) yazısında sözcük sağdan sola, sayı soldan sağa okunur.",
           "labels": {
             "text": "Metin",
             "number": "Sayı"
@@ -23,7 +23,7 @@
           "body": "Karıştırma: ٥ (beş) yuvarlak bir daire, ٠ (sıfır) ise sadece bir nokta. ٧ (yedi) bir V, ٨ (sekiz) ters V gibidir."
         },
         "everyday": {
-          "body": "Arap dünyasında her iki sistemi de görürsün: fiyat etiketlerinde çoğunlukla 1 2 3, plaka, resmî belge ve bazı tabelalarda ise ١ ٢ ٣ — çoğu zaman yan yana. İkisini de okumayı öğrenmek günlük hayatta işine yarar."
+          "body": "Arap dünyasında iki sistemi de görürsün: fiyat etiketlerinde çoğunlukla 1 2 3, plaka, resmî belge ve bazı tabelalarda ise ١ ٢ ٣; çoğu zaman yan yana. Osmanlı Türkçesi de bu rakamları kullanırdı; «rakam» sözü bile Arapçadır. İkisini de okumak günlük hayatta işine yarar."
         },
         "match": {
           "title": "Rakamları eşleştir"
@@ -37,7 +37,7 @@
       "title": "Birden ona",
       "summary": "Sayma sayılarını söyle ve oku: وَاحِد, اِثْنَان, ثَلَاثَة…",
       "goals": "1–10 arası sayıları söyleyeceksin.\nArapça yazılışı kelime olarak tanıyacaksın.\nSaat ve fiyatlarda sayıları kullanacaksın.",
-      "recap": "1 wâhid, 2 ithnân, 3 selâse … 10 aşara.\nTuzak: 3–10 arası sayılar ters cinsiyet alır, şimdilik eril biçim yeterli.\nAklında tut: sıfır, sıfr; Türkçeye girmiş.",
+      "recap": "1 wâhid, 2 ithnân, 3 selâse … 10 aşara.\n3–10 arasında cinsiyet ters çalışır; şimdilik eril biçimlerle sayman yeter.\nSıfırı zaten biliyorsun: Arapça sıfr'dan gelir.",
       "blocks": {
         "intro": {
           "title": "On kelime, bir hayat boyu",
@@ -47,7 +47,7 @@
           "title": "Bir – on"
         },
         "tr-note": {
-          "body": "Türkçede de Arapça sayı izleri var: \"sıfır\" (ṣifr), \"elf\" (bin), \"mie\" (yüz), \"aşere-i mübeşşere\" (cennetle müjdelenen on sahabi), \"sülüs\" (üçte bir) ve \"hamse\" (beşli şiir derlemesi)."
+          "body": "Türkçede bu sayıların izi var: sıfır (sıfr), elf (bin), sülüs (üçte bir), hamse (beşli şiir derlemesi), aşere-i mübeşşere (cennetle müjdelenen on kişi). «Rakam» da Arapça."
         },
         "two": {
           "title": "Sayılar nerede lazım?",
@@ -68,12 +68,12 @@
       "title": "On birden bine",
       "summary": "11–19, onlar, yüzler ve bin: sayıları parçalarından kur.",
       "goals": "11–20 arası sayıları tanıyacaksın.\nOnlukları (-ûn/-în) okuyacaksın.\nYüz ve bini tanıyacaksın.",
-      "recap": "11–19 = birler + aşar; onluklar -ûn ya da -în ile biter.\nTuzak: 21–99'da önce birler söylenir.\nAklında tut: \"beş ve yirmi\" = 25.",
+      "recap": "11–19'da birler söylenir, ardından aşar gelir; onluklar -ûn ya da -în ile biter.\nSıra Türkçenin tersidir: 21–99'da önce birler gelir.\n25'i «beş ve yirmi» diye düşün.",
       "blocks": {
         "intro": {
-          "title": "Birler Önce Gelir",
+          "title": "Birler önce gelir",
           "body": "11–19 arasında birler عَشَر'dan önce söylenir (üç-on = 13). 21–99 arasında önce birler, sonra «ve» (و), en sonda onlar gelir: beş ve yirmi = 25.",
-          "example": "Tıpkı pazarda 25 dirhemlik bir fiyatı söylerken olduğu gibi: önce beşi, sonra «ve», sonra yirmiyi dersin.",
+          "example": "Türkçede onlar önce gelir: yirmi beş. Arapçada tersi: 25 dirhemi «beş ve yirmi dirhem» diye söylersin.",
           "labels": {
             "ones": "Birler",
             "tens": "Onlar"
@@ -107,11 +107,11 @@
       "title": "Fiyatlar ve telefon numaraları",
       "summary": "Fiyatları oku, fiyat sor, indirimi tanı.",
       "goals": "Etiketlerdeki fiyatları okuyacaksın.\n\"Bikam?\" (kaç para?) diye soracaksın.\nİndirim ve fiyat etiketlerini tanıyacaksın.",
-      "recap": "Fiyatta sayı soldan sağa okunur, ardından para birimi gelir.\nTuzak: etiketlerde hem 25 hem ٢٥ görürsün.\nAklında tut: bikam hâza = bu kaç para.",
+      "recap": "Fiyatta önce sayı, ardından para birimi okunur.\nAynı etikette 25 de ٢٥ de çıkabilir; ikisi aynı sayıdır.\nFiyatı «bikem hâza?» diye sorarsın: bu kaç para?",
       "blocks": {
         "intro": {
           "title": "Fiyat etiketini oku",
-          "body": "Arapça etiketlerde geçen para birimleri arasında درهم (dirhem), ريال (riyal), دينار (dinar) ve جنيه (cüneyh, lira) vardır. Etikette \"٢٥ درهم\" ya da para biriminin Latin kısaltmasının yanında \"25\" görürsün. Bu derste fiyatları okuyup sormayı öğrenirsin."
+          "body": "Arapça etiketlerde para birimi olarak درهم (dirhem; Türkçedeki ağırlık birimiyle aynı kelime), ريال (riyal), دينار (dinar) ve جنيه (cüneyh, lira) geçer. Etikette \"٢٥ درهم\" ya da para biriminin Latin kısaltmasının yanında \"25\" görürsün. Bu derste fiyatı okumayı ve sormayı öğrenirsin."
         },
         "dirham": {
           "title": "Para ve indirim"
@@ -134,12 +134,12 @@
       "title": "Telefon numaraları ve plakalar",
       "summary": "Rakam rakam okunan numaralar: telefon, plaka ve acil numaralar.",
       "goals": "Telefon numarasını rakam rakam okuyacaksın.\nPlakadaki Doğu rakamlarını tanıyacaksın.\nDoğu rakamlarıyla yazılmış üç haneli numaraları bir bakışta tanıyacaksın.",
-      "recap": "Telefon ve plaka sayı gibi değil, rakam rakam okunur.\nTuzak: aynı numara Doğu (٠٥٠) ve Batı (050) rakamlarıyla yazılabilir.\nAklında tut: ٩٩٩'u dokuz-dokuz-dokuz diye oku, dokuz yüz doksan dokuz diye değil.",
+      "recap": "Telefon ve plaka sayı gibi değil, rakam rakam okunur.\nAynı numara ٠٥٠ ya da 050 diye yazılabilir; ikisini de okumalısın.\n٩٩٩ «dokuz yüz doksan dokuz» değil, «dokuz, dokuz, dokuz» diye okunur.",
       "blocks": {
         "intro": {
-          "title": "Sayı Değil, Rakam Dizisi",
+          "title": "Sayı değil, rakam dizisi",
           "body": "Telefon numaraları ve plakalar tek tek rakam okunur ve çoğu zaman ikişer ya da üçer gruplanır: «yüz yirmi üç» değil, «bir, iki, üç».",
-          "example": "Tıpkı bir telefon numarasını birine söylerken olduğu gibi: ٠٥٠ için «elli» değil, «sıfır, beş, sıfır» dersin.",
+          "example": "Türkçede de numarayı rakam rakam verirsin: ٠٥٠ «elli» değil, «sıfır, beş, sıfır» diye okunur.",
           "labels": {
             "digits": "Rakam rakam",
             "group": "Grup"
@@ -152,7 +152,7 @@
           "body": "Telefon numaraları rakam rakam okunur ve çoğu zaman ikişer ya da üçer gruplanır. Bir numara bir tabelada Doğu rakamlarıyla (٠٥٠), ötekinde Batı rakamlarıyla (050) yazılabilir: ikisini de okumayı çalış."
         },
         "plates": {
-          "body": "Pek çok Arap ülkesinde plakalarda Arapça yazı, bir kod ve bir numara bulunur; numara çoğunlukla hem Batı hem Doğu rakamlarıyla yazılır. Plakada gördüğün Doğu rakamlarını okumayı alıştırma yap."
+          "body": "Pek çok Arap ülkesinde plakada Arapça yazı, bir kod ve bir numara bulunur; numara çoğunlukla hem Batı hem Doğu rakamlarıyla yazılır. Plakadaki Doğu rakamlarını okumaya çalış."
         },
         "match": {
           "title": "Rakamları hızlı eşleştir"

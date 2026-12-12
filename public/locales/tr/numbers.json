@@ -13,7 +13,7 @@
   },
   "n3": {
     "name": "üç",
-    "note": "ث harfi Türkçe \"s\" gibi, \"th\" dil ucuyla okunur."
+    "note": "ث, İngilizce think'teki th sesidir: dil ucu dişlere değer."
   },
   "n4": {
     "name": "dört",
@@ -29,7 +29,7 @@
   },
   "n7": {
     "name": "yedi",
-    "note": "Rakam ٧ ters bir V gibi; \"V\" ile karıştırma."
+    "note": "Rakam ٧ bir V'ye benzer; ters V olan ٨ ile karıştırma."
   },
   "n8": {
     "name": "sekiz",
@@ -102,11 +102,11 @@
   },
   "n100": {
     "name": "yüz",
-    "note": "Yazıda ي yok: مائة ya da مئة; Türkçedeki \"mie\" (yüz) ile aynı kök."
+    "note": "Yazılışı مائة ya da مئة; ي yazılmaz."
   },
   "n200": {
     "name": "iki yüz",
-    "note": "İkil: sonu \"-tân\"."
+    "note": "İkil (ikili) biçim; sonu «-tân» alır."
   },
   "n500": {
     "name": "beş yüz",
@@ -114,6 +114,6 @@
   },
   "n1000": {
     "name": "bin",
-    "note": "Türkçedeki \"elf\" (bin) Osmanlıca kullanımla aynı."
+    "note": "Osmanlıcadaki «elf» (bin) bu kelimedir."
   }
 }

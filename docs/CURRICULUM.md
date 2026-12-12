@@ -54,6 +54,14 @@ Data lives in `src/content/curriculum.json` + `src/content/sections/*.json`, tex
    (sofa → ص, coffee → ق, algebra → ج) only with a cited etymology. Where a Turkish note has no
    genuine English counterpart, the English locale simply omits it (optional fields) or the
    block is gated with `audiences` — never invent a parallel.
+   **6c. Turkish is written as Turkish.** The `tr` text is never a translation of the English
+   text (nor the other way round): read the other locale only to know what idea a key carries.
+   Turkish titles use sentence case (only the first word and proper nouns capitalised). Card
+   examples are concrete Turkish-first cases — a real Arabic word, a Turkish word of Arabic origin,
+   Osmanlıca, a Turkish spelling fact — not the English "Like …" formula (no "Tıpkı … gibi"
+   templates). Recaps keep rule · trap · hook as natural sentences, not behind fixed labels: no
+   "Tuzak: / Hatırlatma:", and no new stock label ("Kolay hatırla:") in lesson after lesson. Fixed terms: yalın · başta · ortada · sonda; üstün · esre · ötre · cezm · şedde ·
+   tenvin; güneş / ay harfleri; ال = "el- takısı".
 7. **Say what you will learn, then what you learned.** 2–3 *goals* on the first step, a short
    *recap* on the last.
 8. **Never block.** Sections stay freely selectable; order is a recommendation

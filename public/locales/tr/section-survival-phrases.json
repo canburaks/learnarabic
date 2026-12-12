@@ -4,12 +4,12 @@
       "title": "Körfez sesleri",
       "summary": "Yazı Fusha, Körfezde konuşma lehçe: birkaç temel ses ve kalıp.",
       "goals": "Tabela ve yazının Fusha (MSA), günlük konuşmanın Körfez Arapçası olduğunu söyleyeceksin.\nق sesinin Körfezde çoğunlukla g olduğunu tanıyacaksın (قهوة = gahve).\nأبا, وين, شو, الحين, وايد gibi doğrulanmış Körfez kalıplarını Fusha karşılıklarının yanında tanıyacaksın.",
-      "recap": "Yazı ve tabela Fusha, konuşulan hedef Körfez.\nTuzak: ك → çh ve ج → y koşullu seçenektir, kural değil; ق için g ise olağandır.\nAklında tut: أبا (istiyorum), وين (nerede), شو (ne), الحين (şimdi), وايد (çok).",
+      "recap": "Yazı ve tabela Fusha, konuşma Körfez Arapçasıdır.\nك → çh ve ج → y koşullu seçenektir, kural değil; ق için g ise olağandır.\nEn sık şunları duyarsın: أبا (istiyorum), وين (nerede), شو (ne), الحين (şimdi), وايد (çok).",
       "blocks": {
         "intro": {
-          "title": "Yazılan Konuşulan Değil",
+          "title": "Yazı bir, konuşma bir",
           "body": "Tabela, menü ve resmî yazı Standart Arapçadır (Fusha, MSA); günlük konuşma yerel lehçedir. Burada konuşma örneği Körfez Arapçasıdır. Önce tanı.",
-          "example": "Tıpkı menüde قَهْوَة yazarken garsonun \"gahve\" demesi gibi: tek kelime, yazıda Fusha, konuşmada Körfez.",
+          "example": "Menüde قَهْوَة yazılıdır, garson ise \"gahve\" der: tek kelime, yazıda Fusha, konuşmada Körfez.",
           "labels": {
             "written": "Yazı · Fusha",
             "spoken": "Konuşma · Körfez",
@@ -17,7 +17,7 @@
           }
         },
         "target": {
-          "body": "Yazı: Fusha. Konuşma hedefi: Körfez. Bu bölümde her Körfez kalıbı kaydı (\"Gulf\" rozeti) ve yanında Fusha karşılığıyla görünür. Aynı anlama gelen iki söyleyişi karıştırmak sorun değildir; ama bir arada öğrenmek tabeladaki ve konuşmadaki Arapçayı bağlar."
+          "body": "Yazı: Fusha. Konuşma hedefi: Körfez. Bu bölümde her Körfez kalıbı kaydı (\"Gulf\" rozeti) ve yanında Fusha karşılığıyla görünür. Aynı şeyi söyleyen iki biçimi karıştırman sorun değil; yine de bir arada öğrenmek tabeladaki ve konuşmadaki Arapçayı bağlar."
         },
         "english": {
           "body": "İdare etmek için lehçeyi konuşman gerekmez. Denemek nezaket ve dâhil olma duygusu verir; selam ve teşekkür bile sıcak karşılanır."
@@ -34,10 +34,10 @@
           "body": "Her çiftte önce Fusha, sonra Körfez karşılığı var."
         },
         "verify": {
-          "body": "Dikkat: Körfez Arapçası tek ve sabit bir biçim değildir. Kelime ve sesler ülkeden ülkeye, hatta şehirden şehre değişir; örneğin olumsuzluk مب ya da ماش olabilir. Yerel bir konuşur farklı söylerse onunkini doğru kabul et."
+          "body": "Dikkat: Körfez Arapçası tek ve sabit bir biçim değildir. Kelime ve sesler ülkeden ülkeye, hatta şehirden şehre değişir; örneğin olumsuzluk مب ya da ماش olabilir. Yerel biri farklı söylüyorsa onunkini esas al."
         },
         "pidgin": {
-          "body": "İş yerlerinde ve sokakta ayrıca basitleşmiş bir \"Körfez Pidgin Arapçası\" duyabilirsin (cinsiyet ve zaman yok, ما في gibi kalıplar). Bunu sadece tanı; örnek alınacak bir model değildir."
+          "body": "İş yerlerinde ve sokakta ayrıca basitleşmiş bir \"Körfez Pidgin Arapçası\" duyabilirsin (cinsiyet ve zaman yok, ما في gibi kalıplar). Tanıman yeter; taklit edilecek bir model değil."
         },
         "match": {
           "title": "Körfez kalıplarını eşleştir"
@@ -51,12 +51,12 @@
       "title": "Selamlaşma ve tanışma",
       "summary": "Selam, hal hatır, tanışma ve vedalaşma: ilk 20 saniyede güven ver.",
       "goals": "Selam verip karşılık vereceksin.\n\"Nasılsın?\" diye soracak ve cevap vereceksin.\nTanışma ve vedalaşma kalıplarını kullanacaksın.",
-      "recap": "Önce selam, sonra hal hatır, en son iş.\nTuzak: Fusha ve Körfez kalıplarını karıştırma (kayf hâluk / şlônak).\nAklında tut: \"es-selâmü aleyküm\" ve \"ve aleyküm es-selâm\".",
+      "recap": "Önce selam, sonra hal hatır, en son iş.\nFusha ile Körfez kalıplarını karıştırma: keyfe hâlük yazı diline, şlonek konuşmaya aittir.\n\"Es-selâmü aleyküm\" diyene \"ve aleyküm es-selâm\" dersin.",
       "blocks": {
         "intro": {
-          "title": "Selam ve Karşılık",
+          "title": "Selam ve karşılık",
           "body": "Selam ikili gelir: biri selam verir, diğeri sabit bir kalıpla karşılık verir; hem Fusha'da hem Körfezde. Örnek: السلام عليكم, karşılığı وعليكم السلام.",
-          "example": "Tıpkı bir dükkâna girerken olduğu gibi: önce selam, sonra hal hatır, en son iş.",
+          "example": "Bunu Türkçeden de bilirsin: \"selamün aleyküm\" denir, \"aleykümselâm\" diye karşılık verilir.",
           "labels": {
             "call": "selam",
             "reply": "karşılık"
@@ -93,11 +93,11 @@
       "title": "Nezaket ifadeleri",
       "summary": "Teşekkür, rica, özür ve günlük sözcükler: inşallah, yalla, hallas.",
       "goals": "Teşekkür edip karşılık vereceksin.\n\"Lütfen\" ve \"özür dilerim\" diyeceksin.\nİnşallah, yalla, hallas gibi günlük sözleri tanıyacaksın.",
-      "recap": "Küçük nezaket sözleri büyük kapı açar.\nTuzak: inşallah kesin söz değildir, \"belki\" de olabilir.\nAklında tut: şükran, afven, min fadlik.",
+      "recap": "Küçük nezaket sözleri büyük kapı açar.\nİnşallah kesin söz olmayabilir; bazen \"belki\" demektir.\nÜç sözle başla: şükran (teşekkür), afven (rica ederim), min fadlik (lütfen).",
       "blocks": {
         "intro": {
           "title": "Küçük kelimeler, büyük etki",
-          "body": "Nezaket ifadeleri Arapça konuşmada çok yer tutar. Türkçede de bildiğin birçok söz (inşallah, maşallah, tamam) burada aynı anlamda yaşar.\n\nBazı sözler yalnızca Körfezde kullanılır; kaydı hatırlatan rozetlere bak."
+          "body": "Nezaket ifadeleri Arapça konuşmada çok yer tutar. Türkçeden bildiğin birçok söz (inşallah, maşallah, tamam) Arapçada da aynı işi görür.\n\nBazı sözler yalnızca Körfezde kullanılır; kaydı hatırlatan rozetlere bak."
         },
         "thanks": {
           "title": "Teşekkür ve karşılık"
@@ -112,7 +112,7 @@
           "title": "Her gün duyacağın sözler"
         },
         "everyday-tip": {
-          "body": "إِنْ شَاءَ اللَّه (inşallah) sadece \"Allah izin verirse\" değildir: günlük konuşmada \"belki\", \"umarım\" ya da kibarca \"hayır\" da olabilir. Bir sözün peşine inşallah eklenmişse kesin söz olarak almayabilirsin; tarih ve saat gerekiyorsa tekrar teyit et."
+          "body": "إِنْ شَاءَ اللَّه (inşallah) sadece \"Allah izin verirse\" değildir: günlük konuşmada \"belki\", \"umarım\" ya da kibarca \"hayır\" da olabilir. Bir sözün peşine inşallah eklenmişse kesin söz sayma; tarih ve saat gerekiyorsa tekrar teyit et."
         },
         "match": {
           "title": "İfadeleri eşleştir"
@@ -126,11 +126,11 @@
       "title": "İş yerinde",
       "summary": "Toplantı, iş arkadaşı, saat ve anlamadığında söyleyeceklerin.",
       "goals": "Ofiste kendini tanıtacaksın.\nToplantı ve saat sorabileceksin.\nAnlamadığını söyleyeceksin.",
-      "recap": "Ofiste İngilizce yeter, ama birkaç Arapça bağ kurar.\nTuzak: unvan ve hitap resmî ortamda önemlidir.\nAklında tut: mâ fehimt, mümkin tîd.",
+      "recap": "Ofiste İngilizce yeter, ama birkaç Arapça cümle ekibe yakınlaştırır.\nResmî ortamda unvan ve hitap önemlidir.\nTakıldığında iki kalıp yeter: mâ fehimt (anlamadım), mümkin tu'îd (tekrar eder misin?).",
       "blocks": {
         "intro": {
           "title": "Ofiste Arapça",
-          "body": "Ortak dilin İngilizce olduğu iş yerlerinde bile birkaç Arapça cümle ekibinle bağ kurmanı sağlar. Bu derste tanışma, toplantı, saat sorma ve anlamadığını söyleme kalıplarını öğreneceksin."
+          "body": "Ortak dilin İngilizce olduğu iş yerlerinde bile birkaç Arapça cümle ekibinle aranı iyi tutar. Bu derste tanışma, toplantı, saat sorma ve anlamadığını söyleme kalıplarını öğreneceksin."
         },
         "intro-phrases": {
           "title": "Tanışma ve ofis"
@@ -140,7 +140,7 @@
         },
         "words": {
           "title": "Ofis kelimeleri",
-          "body": "Bazıları Türkçeden tanıdık: ofis, vezir, muallim, sultan."
+          "body": "Bazıları Türkçeden tanıdık: mektep (ofis demek), vezir, muallim, sultan."
         },
         "everyday": {
           "body": "Resmî ortamlarda \"Saadet\" (سَعَادَة, \"Ekselansları\") ve \"Şeyh\" (شَيْخ) gibi unvanlar kullanılır. Birine ismiyle seslenmeden önce unvanını öğren."
@@ -160,7 +160,7 @@
       "title": "Taksi ve alışveriş",
       "summary": "Yön tarif etme, fiyat sorma ve pazarlık: dışarıdaki günün için.",
       "goals": "Taksiciye yön söyleyeceksin (sağ, sol, dümdüz).\nFiyat soracak ve pazarlık edeceksin.\nKartla mı nakit mi diyeceksin.",
-      "recap": "Yön ve fiyat için birkaç kalıp yeter.\nTuzak: pazarlık çarşıda olur, AVM'de olmaz.\nAklında tut: yemîn, yesâr, dughri, bikam.",
+      "recap": "Yön ve fiyat için birkaç kalıp yeter.\nPazarlık çarşıda olur, AVM'de olmaz.\nKolay hatırla: yemîn (sağ), yesâr (sol), dugrî (dümdüz), bikem (kaça).",
       "blocks": {
         "intro": {
           "title": "Dışarı çıkıyorsun",
@@ -171,7 +171,7 @@
           "body": "Fusha \"nerede\" أَيْنَ, Körfez وين: ikisi de yan yana."
         },
         "dughri": {
-          "body": "Körfezde \"دُغْرِي\" (dughrī) Türkçedeki \"doğru\" sözcüğüyle aynıdır; Körfez Arapçasının Türkçeden aldığı bir ödünç sayılır. \"Dümdüz\" demektir. Şoföre \"dughrī\" dersen düz gitmesini istersin."
+          "body": "Körfezde \"دُغْرِي\" (dugrî) Türkçedeki \"doğru\" sözcüğünden gelir; Arapçaya Türkçeden geçmiştir ve \"dümdüz\" demektir. Şoföre \"dugrî\" dersen düz gitmesini istersin."
         },
         "shopping": {
           "title": "Alışveriş",
@@ -195,7 +195,7 @@
       "title": "Acil durumlar",
       "summary": "Yardım iste, doktor çağır, kaybolduğunu söyle. Numaraları ezberle.",
       "goals": "Yardım isteyeceksin.\nDoktor ya da ambulans çağıracaksın.\nKayboldum diyeceksin.",
-      "recap": "Acilde kısa ve net konuş: yardım, doktor, hastane.\nTuzak: acil numaralar ülkeden ülkeye değişir; ihtiyacın olmadan yerel numaraları kaydet.\nAklında tut: musâada = yardım.",
+      "recap": "Acilde kısa ve net konuş: yardım, doktor, hastane.\nAcil numaralar ülkeden ülkeye değişir; ihtiyaç doğmadan yerel numaraları kaydet.\nTek kelime öğreneceksen musâ'ade (yardım) olsun.",
       "blocks": {
         "intro": {
           "title": "Umarım hiç lazım olmaz",
@@ -228,7 +228,7 @@
       "title": "Restoranda",
       "summary": "Sipariş ver, hesap iste, diyetini söyle.",
       "goals": "Kahve ya da yemek sipariş edeceksin.\nHesap isteyeceksin.\nŞekersiz, etsiz ya da alerjin olduğunu söyleyeceksin.",
-      "recap": "Sipariş: \"urîdü …\", hesap: \"el-hisâb\".\nTuzak: \"halal mi?\" diye sormak normaldir.\nAklında tut: lezîz = lezzetli, yekfî = yeter.",
+      "recap": "Sipariş \"urîdü …\" ile, hesap \"el-hisâb\" ile istenir.\n\"Bu helal mi?\" diye sormak çok normaldir; çekinme.\nLezîz (lezzetli) ve yekfî (yeter) sana yabancı değil: lezzet ve kâfi ile aynı kökten gelir.",
       "blocks": {
         "intro": {
           "title": "Masaya otur",

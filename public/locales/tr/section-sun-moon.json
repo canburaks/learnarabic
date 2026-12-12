@@ -1,15 +1,15 @@
 {
   "lessons": {
     "the-article": {
-      "title": "Belirli artikel: ال",
-      "summary": "Arapçadaki tek \"the\": ال. Nasıl yazılır, nasıl okunur?",
-      "goals": "ال'yi bir kelimenin başında tanıyacaksın.\n\"El-\" önekinin kelimeyi belirli yaptığını söyleyeceksin.\nLâm'ın bazen okunmadığını fark edeceksin.",
-      "recap": "ال = \"el-\": kelimeyi belirli yapar ve bitişik yazılır.\nTuzak: yazılışı hep aynıdır, okunuşu değişebilir.\nAklında tut: es-selâmü aleyküm'de lâm okunmaz.",
+      "title": "El- takısı: ال",
+      "summary": "Kelimeyi belirli yapan ال: nasıl yazılır, nasıl okunur?",
+      "goals": "ال'yi bir kelimenin başında tanıyacaksın.\nEl- takısının kelimeyi belirli yaptığını açıklayabileceksin.\nLâm'ın bazen okunmadığını fark edeceksin.",
+      "recap": "ال (el-) kelimeyi belirli yapar ve sonraki harfe bitişik yazılır.\nYazılışı hep aynıdır ama okunuşu değişebilir.\nHer gün duyduğun es-selâmü aleyküm'de de lâm okunmaz.",
       "blocks": {
         "intro": {
-          "title": "Belirli Artikel: ال",
+          "title": "El- takısı: ال",
           "body": "Arapçada \"bir\" yoktur: belirsiz isim sade yazılır. Belirli yapmak için başına ال (el-) eklenir ve her zaman bitişik yazılır.",
-          "example": "Tıpkı bir kitabevi tabelasında olduğu gibi: الكتاب tek parça yazılır, ال ile kitap arasında boşluk bırakılmaz.",
+          "example": "Örneğin الكتاب (el-kitâb) tek parça yazılır: ال ile kitap arasında boşluk bırakılmaz.",
           "labels": {
             "bare": "bir kitap",
             "definite": "o kitap"
@@ -20,7 +20,7 @@
           "body": "İki kelimede de ال aynı yazılır; ama okunuşları farklıdır. Sebebini sıradaki derslerde göreceksin."
         },
         "tr-note": {
-          "body": "Bu kuralı zaten biliyorsun: \"es-selâmü aleyküm\" derken lâm okunmaz, s ikilenir. Arapçada \"el-selâm\" yazılır ama es-selâm okunur. \"Ebûssuûd\", \"Abdürrahman\", \"Nureddin\" gibi adlarda da aynı sessiz kaynaşma vardır."
+          "body": "Bu kuralı Türkçeden tanıyorsun: \"es-selâmü aleyküm\" derken lâm okunmaz, s ikilenir; yazıda \"el-selâm\" durur ama okunuşta es-selâm olur. Adlarda da izi var: Abdurrahman (abd + er-Rahmân), Nureddin (nûr + ed-dîn), Ebussuûd."
         },
         "join": {
           "title": "ال birleşiyor"
@@ -30,7 +30,7 @@
           "body": "Hepsinde ال var. Hangisinde lâm sesi duyulmuyor?"
         },
         "rule": {
-          "body": "Lâm yazılırken daima durur; sadece \"güneş harfi\" ile başlayan kelimelerde okunmaz. İlerleyen derslerde 14 güneş ve 14 ay harfini ayırt edeceksin."
+          "body": "Lâm yazıda hep durur; yalnızca \"güneş harfi\" (şemsî) ile başlayan kelimelerde okunmaz. Sonraki derslerde 14 güneş harfini ve 14 ay harfini (kamerî) ayırt edeceksin."
         },
         "listen": {
           "title": "Dinle ve seç"
@@ -39,14 +39,14 @@
     },
     "sun-letters": {
       "title": "Güneş harfleri",
-      "summary": "14 harf lâm'ı yutar ve ikilenir: eş-şems, es-sûk, en-nûr.",
-      "goals": "14 güneş harfini tanıyacaksın.\nGüneş harfinden önce lâm'ın yutulduğunu okuyacaksın (eş-şems).\nس ve ش'yi kelime içinde bulacaksın.",
-      "recap": "Güneş harfinde lâm okunmaz, harf şeddeli gibi ikilenir.\nTuzak: yazıda şedde görünmeyebilir, harfe bakmayı unutma.\nAklında tut: eş-şems, es-sûk, en-nûr.",
+      "summary": "14 harfin önünde lâm okunmaz, harf ikilenir: eş-şems, es-sûk, en-nûr.",
+      "goals": "14 güneş harfini tanıyacaksın.\nGüneş harfinden önce lâm'ın yutulduğunu duyacaksın (eş-şems).\nس ve ش'yi kelime içinde bulacaksın.",
+      "recap": "Güneş harfinin önünde lâm okunmaz, harf şeddeliymiş gibi ikilenir.\nYazıda şedde görünmeyebilir; karar için harfin kendisine bak.\nEş-şems, es-sûk, en-nûr diye yüksek sesle söyle; ikilenmeyi duyarsın.",
       "blocks": {
         "intro": {
-          "title": "Lâm Gider, Harf İkilenir",
+          "title": "Lâm gider, harf ikilenir",
           "body": "Güneş harfinden önce ال'nin lâm'ı okunmaz ve o harf şeddeli gibi ikilenir. الشَّمْس yazılır ama \"eş-şems\" okunur.",
-          "example": "Tıpkı menüde yazan الشاي gibi: sayfada lâm var, ama garson \"eş-şây\" der.",
+          "example": "Örneğin الشاي (eş-şây, çay): yazıda lâm var, okunuşta yok; ş ikilenir.",
           "labels": {
             "silent": "okunmaz"
           }
@@ -64,7 +64,7 @@
           "title": "Güneş kelimeleri"
         },
         "tr-note": {
-          "body": "Türkçe okunuşta da böyle: Eş-Şeyh, Es-Sûd, Ez-Zehrâvî, En-Nâsır, Er-Râzî. Soyadı ya da lakap gibi kullandığımız bu isimlerde lâm hep yutulur."
+          "body": "Türkçede de duyarsın: Şemseddin, Nasreddin. Er-Râzî, Ez-Zehrâvî gibi lakaplarda ال yazıda durur, okunuşta sonraki harfle kaynaşır."
         },
         "find-sin": {
           "title": "س'yi bul"
@@ -81,12 +81,12 @@
       "title": "Ay harfleri",
       "summary": "Diğer 14 harf lâm'ı korur: el-kamer, el-kitâb, el-matâr.",
       "goals": "14 ay harfini tanıyacaksın.\nAy harfinden önce lâm'ın okunduğunu söyleyeceksin (el-kamer).\nم ve ب'yi kelime içinde bulacaksın.",
-      "recap": "Ay harfinde lâm normal okunur ve cezm alır.\nTuzak: elif ve hemzeli elif de ay harfidir.\nAklında tut: el-kamer, el-kitâb, el-matâr.",
+      "recap": "Ay harfinin önünde lâm olduğu gibi okunur ve cezm alır.\nElif ve hemzeli elif de ay harfidir; güneşle karıştırma.\nAklında kalsın: el-kamer, el-kitâb, el-matâr.",
       "blocks": {
         "intro": {
-          "title": "Lâm Okunur",
-          "body": "Ay harfinden önce lâm normal okunur ve harekeli yazıda sükûn alır: اَلْقَمَر. Güneş harfinde lâm'da sükûn yoktur, sonraki harf şeddelidir.",
-          "example": "Tıpkı otel tabelasındaki القمر gibi: lâm açıkça söylenir (el-kamer) ve ق tek kalır.",
+          "title": "Lâm okunur",
+          "body": "Ay harfinden önce lâm normal okunur ve harekeli yazıda cezm alır: اَلْقَمَر. Güneş harfinde lâm cezm almaz, sonraki harf şeddelidir.",
+          "example": "Örneğin القمر: lâm açıkça söylenir (el-kamer, «ay») ve ق ikilenmeden tek kalır.",
           "labels": {
             "heard": "okunur"
           }
@@ -104,7 +104,7 @@
           "title": "Ay kelimeleri"
         },
         "alif": {
-          "body": "Alif (ا) ve hemzeli alif da ay harfidir: ال+ ماء = الماء (el-mâ', su), ال+ عين = العين (el-Ayn). Her iki kelimede de lâm normal okunur."
+          "body": "Elif (ا) ve hemzeli elif da ay harfidir: ال+ ماء = الماء (el-mâ', su), ال+ عين = العين (el-Ayn). Her iki kelimede de lâm normal okunur."
         },
         "find-mim": {
           "title": "م'yi bul"
@@ -120,13 +120,13 @@
     "sun-moon-practice": {
       "title": "Güneş mi, ay mı? Alıştırma",
       "summary": "Kelimeleri sıralayarak güneş ve ay harflerini pekiştir.",
-      "goals": "ال'den sonraki harfe bakıp güneş mi ay mı diyeceksin.\nGünlük kelimelerdeki ال'yi doğru okuyacaksın.\nBilmediğin bir kelimede karar vermeyi alışkanlık edineceksin.",
-      "recap": "Karar sorusu: ال'den sonra hangi harf var?\nTuzak: hızlı okurken lâm'ı hep okuma eğilimi.\nAklında tut: eş-şây'da lâm yok, el-ayn'da var.",
+      "goals": "ال'den sonraki harfe bakıp güneş mi ay mı diyeceksin.\nGünlük kelimelerdeki ال'yi doğru okuyacaksın.\nBilmediğin bir kelimede de sonraki harfe bakıp karar vermeyi alışkanlık hâline getireceksin.",
+      "recap": "Tek soru: ال'den sonra hangi harf var?\nAcele edince lâm'ı hep okuma eğilimi çıkar; dur ve sonraki harfe bak.\nHatırla: eş-şây'da lâm yok, el-ayn'da var.",
       "blocks": {
         "intro": {
-          "title": "Önce Sonraki Harfe Bak",
-          "body": "ال'den sonra gelen harfe bak: güneş harfiyse lâm yutulur, ay harfiyse okunur. Ezber gerekmez; birkaç tekrardan sonra elin doğru tarafı kendiliğinden seçer.",
-          "example": "Tıpkı menüdeki الشاي (eş-şây) ile tabeladaki العين (el-ayn) gibi: ilkinde lâm yutulur, ikincisinde okunur.",
+          "title": "Önce sonraki harfe bak",
+          "body": "ال'den sonra gelen harfe bak: güneş harfiyse lâm yutulur, ay harfiyse okunur. Ezber gerekmez; birkaç tekrardan sonra kulağın doğrusunu kendiliğinden seçer.",
+          "example": "Karşılaştır: الشاي (eş-şây) ve العين (el-ayn). İlkinde lâm yutulur, ikincisinde okunur.",
           "labels": {
             "question": "sonraki harf",
             "sun": "güneş",

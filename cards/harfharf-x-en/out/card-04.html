@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" class="t-field-notes" style="--W:1080px;--H:1440px">
+<head>
+<meta charset="utf-8">
+<title>Review in Time</title>
+<link rel="stylesheet" href="file:///Users/cbs/Github/superskills/card-content/assets/themes/field-notes.css">
+<style>
+  html, body { margin: 0; padding: 0; width: var(--W); height: var(--H); overflow: hidden; }
+  *, *::before, *::after { box-sizing: border-box; }
+  .page { position: relative; width: var(--W); height: var(--H); overflow: hidden; }
+  .card { display: flex; flex-direction: column; overflow: hidden; }
+  .card > * { flex: none; }
+  .visual { display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .visual svg { display: block; width: 100%; height: 100%; }
+  .visual img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .tag, .subtitle, .kicker, .example, .caption, .bullets, .body, .footer .avatar { display: none; }
+  .has-tag .tag, .has-subtitle .subtitle, .has-kicker .kicker, .has-example .example,
+  .has-caption .caption, .has-bullets .bullets, .has-body .body { display: block; }
+  .has-avatar .footer .avatar { display: inline-block; }
+  .body p { margin: 0; }
+  .bullets { margin: 0; }
+  .no-visual .visual { display: none; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="card theme-field-notes has-kicker has-body has-example has-handle">
+    <div class="visual-wrap"><div class="visual"><svg viewBox="0 0 1000 560" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"><defs><marker id="a4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1 L9 5 L1 9 Z" class="fill-ink"/></marker></defs><path d="M110 90 V440 H900" class="ln" marker-end="url(#a4)"/><text x="110" y="50" text-anchor="middle" dy="0.35em" class="lbl">MEMORY</text><text x="840" y="495" text-anchor="middle" dy="0.35em" class="lbl">TIME</text><path d="M120 140 C200 140 260 250 310 300" class="ln st-muted dash"/><path d="M310 300 C420 400 640 430 880 430" class="ln-thin st-muted dash"/><path d="M120 140 C200 140 260 250 330 300 L330 180 C400 180 470 260 560 290 L560 140 C650 140 740 200 880 225" class="ln-bold st-a"/><circle cx="330" cy="300" r="16" class="ln fill-b"/><circle cx="560" cy="290" r="16" class="ln fill-b"/><text x="330" y="140" text-anchor="middle" dy="0.35em" class="lbl lbl-b">REVIEW</text><text x="640" y="95" text-anchor="middle" dy="0.35em" class="lbl lbl-b">REVIEW</text></svg></div><div class="tag"></div></div>
+    <h1 class="title">4. Review in Time</h1>
+    <div class="subtitle"></div>
+    <div class="kicker">This course is built so that</div>
+    <div class="body"><p>Across 8 sections and 51 lessons, every letter and word you learn comes back on a Today page <b>just before you would forget it</b>.</p></div>
+    <ul class="bullets"></ul>
+    <div class="example">Like a friend quizzing you on a word on the very day it starts to slip away.</div>
+    <div class="caption"></div>
+    <div class="footer"><span class="handle">@cbsofyalioglu</span></div>
+  </div>
+</div>
+<script>
+(function () {
+  function fit() {
+    var root = document.documentElement;
+    var card = document.querySelector('.card');
+    var steps = [1, 0.95, 0.9, 0.85];
+    function overflows() {
+      var cs = getComputedStyle(card);
+      var limit = card.getBoundingClientRect().bottom - parseFloat(cs.paddingBottom) - parseFloat(cs.borderBottomWidth) + 1;
+      var bad = false;
+      Array.prototype.forEach.call(card.children, function (el) {
+        if (el.classList.contains('footer') || el.classList.contains('visual-wrap')) return;
+        if (getComputedStyle(el).display === 'none') return;
+        if (el.getBoundingClientRect().bottom > limit) bad = true;
+      });
+      var vw = card.querySelector('.visual-wrap');
+      if (vw && !card.classList.contains('no-visual') && vw.getBoundingClientRect().height < 40 && getComputedStyle(vw).display !== 'none') bad = true;
+      return bad;
+    }
+    for (var i = 0; i < steps.length; i++) {
+      root.style.setProperty('--ts', steps[i]);
+      if (!overflows()) { root.setAttribute('data-ts', steps[i]); return; }
+    }
+    root.setAttribute('data-ts', '0.85');
+    root.setAttribute('data-overflow', '1');
+  }
+  if (document.readyState === 'complete') fit(); else window.addEventListener('load', fit);
+})();
+</script>
+</body>
+</html>

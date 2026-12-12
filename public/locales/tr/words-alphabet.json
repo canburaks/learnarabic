@@ -12,7 +12,7 @@
   "kalb": {
     "meaning": "köpek",
     "translit": "kelb",
-    "note": "Dikkat: Türkçe \"kalp\" başka bir sözcüktür: قلب (qalb), ق ile yazılır."
+    "note": "Dikkat: Türkçedeki \"kalp\" bu değil, قلب sözcüğüdür; ق ile yazılır."
   },
   "jabal": {
     "meaning": "dağ",
@@ -67,7 +67,7 @@
   "saa": {
     "meaning": "saat",
     "translit": "sâ'a",
-    "note": "\"Saat\" buradan gelir; ع, \"sa-at\" sözcüğündeki iki a arasındaki boğaz sesidir."
+    "note": "\"Saat\" buradan gelir; ع boğazı daraltan bir sestir. Türkçede \"saat\" derken iki a arasındaki küçük duraklamayı ona yaklaştırabilirsin."
   },
   "maktub": {
     "meaning": "yazılı; mektup",
@@ -121,7 +121,7 @@
   "thawb": {
     "meaning": "elbise, uzun giysi",
     "translit": "sevb",
-    "note": "Körfezde erkeklerin giydiği beyaz uzun giysi; bazı ülkelerde \"kandura\" da denir."
+    "note": "Körfez'de erkeklerin giydiği beyaz uzun giysi; bazı ülkelerde \"kandura\" da denir."
   },
   "khabar": {
     "meaning": "haber",
@@ -278,7 +278,7 @@
   "sadiq": {
     "meaning": "dost, arkadaş",
     "translit": "sadîk",
-    "note": "Dikkat: Türkçe \"sadık\" صادق (sādiq) sözcüğüdür; \"dost\" anlamındaki صديق ile karıştırma."
+    "note": "Dikkat: Türkçedeki \"sadık\" صادق (sâdık) sözcüğüdür; \"dost\" demek olan صديق ile karıştırma."
   },
   "qasr": {
     "meaning": "saray, kasır",
@@ -425,7 +425,7 @@
   "mubarak": {
     "meaning": "mübarek, kutlu",
     "translit": "mübârek",
-    "note": "\"Eid Mubarak\" (عيد مبارك) = \"Bayramınız kutlu olsun\"."
+    "note": "\"Îd mübârek\" (عيد مبارك) = \"Bayramınız mübarek olsun\"."
   },
   "malik": {
     "meaning": "melik, kral",
@@ -581,7 +581,7 @@
   "ayd": {
     "meaning": "bayram",
     "translit": "ıyd",
-    "note": "\"Eid Mubarak\" = \"Bayramınız kutlu olsun\"."
+    "note": "\"Îd mübârek\" (عيد مبارك) = \"Bayramınız mübarek olsun\"."
   },
   "ramadan": {
     "meaning": "Ramazan",
@@ -706,12 +706,12 @@
   "quran": {
     "meaning": "Kur'an",
     "translit": "kur'ân",
-    "note": "\"Okunan (kitap)\" anlamındadır."
+    "note": "Sözcüğün aslı \"okunan (kitap)\" demektir."
   },
   "la": {
-    "meaning": "hayır, -me",
+    "meaning": "hayır, değil",
     "translit": "lâ",
-    "note": "Lâm + elif'in zorunlu bağıyla yazılan en yaygın sözcük."
+    "note": "Lâm ile elifin zorunlu bitişmesiyle yazılan en yaygın sözcük."
   },
   "kalam": {
     "meaning": "söz, konuşma, kelâm",
@@ -811,7 +811,7 @@
   "shukran": {
     "meaning": "teşekkürler",
     "translit": "şükran",
-    "note": "\"Şükran\" (şükür) sözcüğünden gelir."
+    "note": "Şükür ile aynı kökten; Türkçede \"şükran\" da kullanılır."
   },
   "marhaba": {
     "meaning": "merhaba",

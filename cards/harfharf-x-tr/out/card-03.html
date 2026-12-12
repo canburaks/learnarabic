@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" class="t-field-notes" style="--W:1080px;--H:1440px">
+<head>
+<meta charset="utf-8">
+<title>Noktalar Harfi Belirler</title>
+<link rel="stylesheet" href="file:///Users/cbs/Github/superskills/card-content/assets/themes/field-notes.css">
+<style>
+  html, body { margin: 0; padding: 0; width: var(--W); height: var(--H); overflow: hidden; }
+  *, *::before, *::after { box-sizing: border-box; }
+  .page { position: relative; width: var(--W); height: var(--H); overflow: hidden; }
+  .card { display: flex; flex-direction: column; overflow: hidden; }
+  .card > * { flex: none; }
+  .visual { display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .visual svg { display: block; width: 100%; height: 100%; }
+  .visual img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .tag, .subtitle, .kicker, .example, .caption, .bullets, .body, .footer .avatar { display: none; }
+  .has-tag .tag, .has-subtitle .subtitle, .has-kicker .kicker, .has-example .example,
+  .has-caption .caption, .has-bullets .bullets, .has-body .body { display: block; }
+  .has-avatar .footer .avatar { display: inline-block; }
+  .body p { margin: 0; }
+  .bullets { margin: 0; }
+  .no-visual .visual { display: none; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="card theme-field-notes has-kicker has-body has-example has-handle">
+    <div class="visual-wrap"><div class="visual"><svg viewBox="0 0 1000 560" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"><defs></defs><text x="850" y="320" text-anchor="middle" direction="rtl" class="lbl" style="letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:210px">بـ</text><text x="675" y="320" text-anchor="middle" direction="rtl" class="lbl" style="letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:210px">تـ</text><text x="500" y="320" text-anchor="middle" direction="rtl" class="lbl" style="letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:210px">ثـ</text><text x="325" y="320" text-anchor="middle" direction="rtl" class="lbl" style="letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:210px">نـ</text><text x="150" y="320" text-anchor="middle" direction="rtl" class="lbl" style="letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:210px">يـ</text><path d="M70 410 V440 H930 V410" class="ln st-b"/><path d="M500 440 V462" class="ln st-b"/><text x="500" y="505" text-anchor="middle" dy="0.35em" class="lbl lbl-lg lbl-b" style="text-transform:none">AYNI İSKELET</text></svg></div><div class="tag"></div></div>
+    <h1 class="title">3. Noktalar Harfi Belirler</h1>
+    <div class="subtitle"></div>
+    <div class="kicker">Arap yazısında bir kural var:</div>
+    <div class="body"><p>Beş harf aynı iskeleti paylaşır; harfi <b>noktaların</b> sayısı ve yeri belirler. Bir noktayı atlarsan başka bir harf okursun.</p></div>
+    <ul class="bullets"></ul>
+    <div class="example">Tıpkı Türkçede i ile ı, o ile ö arasındaki küçük işaretin harfi değiştirmesi gibi.</div>
+    <div class="caption"></div>
+    <div class="footer"><span class="handle">@cbsofyalioglu</span></div>
+  </div>
+</div>
+<script>
+(function () {
+  function fit() {
+    var root = document.documentElement;
+    var card = document.querySelector('.card');
+    var steps = [1, 0.95, 0.9, 0.85];
+    function overflows() {
+      var cs = getComputedStyle(card);
+      var limit = card.getBoundingClientRect().bottom - parseFloat(cs.paddingBottom) - parseFloat(cs.borderBottomWidth) + 1;
+      var bad = false;
+      Array.prototype.forEach.call(card.children, function (el) {
+        if (el.classList.contains('footer') || el.classList.contains('visual-wrap')) return;
+        if (getComputedStyle(el).display === 'none') return;
+        if (el.getBoundingClientRect().bottom > limit) bad = true;
+      });
+      var vw = card.querySelector('.visual-wrap');
+      if (vw && !card.classList.contains('no-visual') && vw.getBoundingClientRect().height < 40 && getComputedStyle(vw).display !== 'none') bad = true;
+      return bad;
+    }
+    for (var i = 0; i < steps.length; i++) {
+      root.style.setProperty('--ts', steps[i]);
+      if (!overflows()) { root.setAttribute('data-ts', steps[i]); return; }
+    }
+    root.setAttribute('data-ts', '0.85');
+    root.setAttribute('data-overflow', '1');
+  }
+  if (document.readyState === 'complete') fit(); else window.addEventListener('load', fit);
+})();
+</script>
+</body>
+</html>

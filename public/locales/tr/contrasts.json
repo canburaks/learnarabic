@@ -17,7 +17,7 @@
   "zay-zza": {
     "title": "ز mi ظ mi?",
     "a": "ز ince z: arı vızıltısı gibi, dil ucu dişlerin arkasında.",
-    "b": "ظ kalın z (th): dil dişlerde, arkası kalkık, ünlü koyu."
+    "b": "ظ kalın th: dil dişlerde, arkası kalkık, ünlü koyu."
   },
   "dhal-zza": {
     "title": "ذ mi ظ mi?",
@@ -62,7 +62,7 @@
   "length-a": {
     "title": "Kısa mı uzun mu?",
     "a": "Kısa a (üstün): bir an sürer.",
-    "b": "Uzun â (üstün + elif): iki kat uzar. Türkçede bu fark yok, kulağını alıştır."
+    "b": "Uzun â (üstün + elif): iki kat uzar. Türkçede bu fark nadiren önemlidir; kulağını alıştır."
   },
   "length-i": {
     "title": "Kısa i mi uzun i mi?",

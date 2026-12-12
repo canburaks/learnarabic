@@ -15,19 +15,19 @@
     "usage": "Türkçedeki \"merhaba\" ile aynı kelime; gayriresmî ve her yerde işe yarar."
   },
   "marhabtayn": {
-    "meaning": "Merhaba (iki kat)! (cevap)",
+    "meaning": "Merhaba, iki kat merhaba! (cevap)",
     "translit": "merhabteyn",
-    "usage": "Körfez ve Şam'da \"merhaba\" cevabı olarak, \"sana iki kat merhaba\"."
+    "usage": "\"Merhaba\"ya karşılık verilir: \"sana iki kat merhaba\". Körfezde ve Şam'da duyulur."
   },
   "ahlan-wa-sahlan": {
     "meaning": "Hoş geldin",
     "translit": "ehlen ve sehlen",
-    "usage": "Misafiri karşılarken ya da mağazaya girişte."
+    "usage": "Misafiri karşılarken ya da dükkâna girenlere söylenir."
   },
   "ahlan-bik": {
-    "meaning": "Hoş bulduk / sana da merhaba",
+    "meaning": "Hoş bulduk (cevap)",
     "translit": "ehlen bik",
-    "usage": "Hoş geldin'e cevap."
+    "usage": "\"Hoş geldin\"e verilen karşılık."
   },
   "sabah-khayr": {
     "meaning": "Günaydın",
@@ -35,9 +35,9 @@
     "usage": "Öğleye kadar."
   },
   "sabah-nur": {
-    "meaning": "Günaydın (cevap, \"ışıklı sabahlar\")",
+    "meaning": "Günaydın (cevap; \"nur gibi sabahlar\")",
     "translit": "sabâhu'n-nûr",
-    "usage": "Cevap geleneksel olarak daha güzel bir ifadeyle verilir."
+    "usage": "Karşılık, gelen selamdan bir tık daha güzel söylenir."
   },
   "masa-khayr": {
     "meaning": "İyi akşamlar",
@@ -61,25 +61,25 @@
   "shlonak": {
     "meaning": "Nasılsın? (Körfez)",
     "translit": "şlonek",
-    "usage": "Erkeğe: shlōnak, kadına: shlōnich. Körfezde en çok duyacağın selam."
+    "usage": "Erkeğe: shlōnak, kadına: shlōnich. Körfezde en çok duyacağın hal hatır sorusu."
   },
   "shakhbarak": {
     "meaning": "Ne haber? (Körfez)",
     "translit": "şahbârek",
-    "usage": "Samimi, arkadaşça. Körfezin her yerinde kullanılmaz; emin olmak için şlonek ya da şa'lomek de kullanılabilir."
+    "usage": "Samimi, arkadaşça. Her yerde duyulmaz; emin değilsen şlonek ya da şa'lomek de iş görür."
   },
   "zayn-alhamdulillah": {
-    "meaning": "İyiyim, şükür",
+    "meaning": "İyiyim, çok şükür",
     "translit": "zeyn, el-hamdü lillâh",
-    "usage": "Körfezde \"zayn\" = iyi."
+    "usage": "Körfezde \"zeyn\" iyi demek."
   },
   "ma-salama": {
     "meaning": "Hoşça kal / güle güle",
     "translit": "ma'a's-selâme",
-    "usage": "Ayrılırken, \"selametle\"."
+    "usage": "Ayrılırken söylenir; \"selametle\" demek."
   },
   "fi-aman-allah": {
-    "meaning": "Allah'a emanet (cevap)",
+    "meaning": "Allah'a emanet ol (cevap)",
     "translit": "fî emâni'llâh"
   },
   "ma-ismak": {
@@ -99,7 +99,7 @@
   "ana-min-turkiya": {
     "meaning": "Türkiye'denim",
     "translit": "ene min Türkiyâ",
-    "usage": "İlk sorulan sorulardan biridir; Arapça cevap vermen genelde sıcak karşılanır."
+    "usage": "Tanışınca ilk sorulanlardan biridir; Arapça cevap vermen genelde sıcak karşılanır."
   },
   "atakallam-qalilan": {
     "meaning": "Biraz Arapça konuşuyorum",
@@ -119,12 +119,12 @@
   "wayed": {
     "meaning": "çok",
     "translit": "vâyid",
-    "usage": "Körfez lehçesi: \"wayed hilu\" = çok güzel."
+    "usage": "Körfez lehçesinde: \"vâyid hilu\" çok güzel demek."
   },
   "shukran": {
     "meaning": "Teşekkürler",
     "translit": "şükran",
-    "usage": "Her yerde. Daha kibar: shukran jazīlan."
+    "usage": "Her yerde kullanılır. Daha kibarı: shukran jazīlan."
   },
   "afwan": {
     "meaning": "Rica ederim / Pardon",
@@ -134,7 +134,7 @@
   "shukran-wayed": {
     "meaning": "Çok teşekkürler (Körfez)",
     "translit": "şükran vâyid",
-    "usage": "Hem MSA'daki \"shukran\" hem Körfezdeki \"wāyid\" bir arada."
+    "usage": "MSA'daki \"şükran\" ile Körfezdeki \"vâyid\" bir arada."
   },
   "mashkur": {
     "meaning": "Sağ ol / teşekkürler",
@@ -163,27 +163,28 @@
   },
   "la-bas": {
     "meaning": "Önemli değil / sorun yok",
-    "translit": "lâ be's"
+    "translit": "lâ be's",
+    "usage": "Türkçedeki \"bir beis yok\" deyimi bu kökten."
   },
   "ma-fi-mushkila": {
     "meaning": "Sorun yok",
     "translit": "mâ fî müşkile",
-    "usage": "Konuşma dilinde \"mafi mushkila\"."
+    "usage": "Konuşma dilinde \"mafi mushkila\". Türkçedeki \"müşkül\" de aynı kökten."
   },
   "inshallah": {
     "meaning": "İnşallah",
     "translit": "in şâe'llâh",
-    "usage": "Gelecek hakkında konuşurken; Arapça konuşulan her yerde günde onlarca kez duyarsın. Bazen \"belki\" anlamına gelir."
+    "usage": "Gelecekten söz ederken söylenir; Arapça konuşulan her yerde günde onlarca kez duyarsın. Bazen \"belki\" demektir."
   },
   "mashallah": {
     "meaning": "Maşallah",
     "translit": "mâ şâe'llâh",
-    "usage": "Güzel bir şeyi överken."
+    "usage": "Güzel bir şeyi överken; Türkçedeki gibi nazardan korumak için de söylenir."
   },
   "yalla": {
     "meaning": "Haydi!",
     "translit": "yallâ",
-    "usage": "Haydi, tamam, hadi gidelim."
+    "usage": "Türkçede de \"yallah\" deriz: hadi, gidelim."
   },
   "khalas": {
     "meaning": "Tamam, bitti",
@@ -233,7 +234,7 @@
   "ana-fi-tariq": {
     "meaning": "Yoldayım",
     "translit": "ene fî't-tarîk",
-    "usage": "Geç kalırken iyi bir cümle."
+    "usage": "Geç kalırken işe yarar."
   },
   "ma-fahimt": {
     "meaning": "Anlamadım",
@@ -247,7 +248,7 @@
   "yamin": {
     "meaning": "sağ",
     "translit": "yemîn",
-    "usage": "Taksiciye: \"ʿala l-yamīn\" (sağa)."
+    "usage": "Taksiciye: \"ʿala l-yamīn\" (sağa). Türkçedeki \"yemin\" de aynı sözcük: asıl anlamı \"sağ el\"."
   },
   "yasar": {
     "meaning": "sol",
@@ -300,7 +301,7 @@
   "kam-as-sir": {
     "meaning": "Fiyat nedir?",
     "translit": "keme's-si'r",
-    "usage": "Daha resmî; \"bikam\" konuşmada daha doğal."
+    "usage": "Daha resmî; \"bikem\" konuşmada daha doğal."
   },
   "ghali-jiddan": {
     "meaning": "Çok pahalı",
@@ -381,7 +382,7 @@
   "yakfi": {
     "meaning": "Yeter, teşekkürler",
     "translit": "yekfî, şükran",
-    "usage": "İkram edilen yemek için nazikçe \"yeter\"."
+    "usage": "İkram edilen yemeğe nazikçe \"yeter\" demek için. Türkçedeki \"kâfi\" aynı kökten."
   },
   "musaada": {
     "meaning": "Yardım!",
@@ -419,7 +420,7 @@
   "khatar": {
     "meaning": "Tehlike",
     "translit": "hatar",
-    "usage": "Türkçe \"hatar\" (tehlike)."
+    "usage": "Türkçedeki \"muhatara\" (tehlike) aynı kökten."
   },
   "ana-maridh": {
     "meaning": "Hastayım",
@@ -443,51 +444,51 @@
   "shalomak": {
     "meaning": "Ne var ne yok? (Körfez)",
     "translit": "şa'lomek",
-    "usage": "\"Ne haber?\" gibi samimi hal hatır sorusu. Genelde \"el-hamdü lillâh\" ya da \"zeyn\" ile karşılık verilir. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
+    "usage": "\"Ne haber?\" gibi samimi hal hatır sorusu. Genelde \"el-hamdü lillâh\" ya da \"zeyn\" ile karşılık verilir. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel biri farklı söylüyorsa onunkini esas al."
   },
   "ana-zayn": {
     "meaning": "İyiyim (Körfez)",
     "translit": "ene zeyn",
-    "usage": "\"Nasılsın?\" sorusuna kısa cevap. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
+    "usage": "\"Nasılsın?\" sorusuna kısa cevap. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel biri farklı söylüyorsa onunkini esas al."
   },
   "aba-hadha": {
     "meaning": "Bunu istiyorum (Körfez)",
     "translit": "ebâ hâzâ",
-    "usage": "Körfez \"istiyorum\": أبا. Fusha karşılığı أُرِيد (urîdü). Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
+    "usage": "Körfez \"istiyorum\": أبا. Fusha karşılığı أُرِيد (urîdü). Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel biri farklı söylüyorsa onunkini esas al."
   },
   "aba-qahwa": {
     "meaning": "Kahve istiyorum (Körfez)",
     "translit": "ebâ gahve",
-    "usage": "قهوة Körfezde \"gahve\" gibi söylenir: ق çoğunlukla g olur. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
+    "usage": "قهوة Körfezde \"gahve\" gibi söylenir: ق çoğunlukla g olur. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel biri farklı söylüyorsa onunkini esas al."
   },
   "wayn-al-hammam": {
     "meaning": "Tuvalet nerede? (Körfez)",
     "translit": "vên el-hammâm",
-    "usage": "Körfez \"nerede\": وين. Fusha karşılığı أَيْنَ (eyne). Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
+    "usage": "Körfez \"nerede\": وين. Fusha karşılığı أَيْنَ (eyne). Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel biri farklı söylüyorsa onunkini esas al."
   },
   "wayn-al-matar": {
     "meaning": "Havalimanı nerede? (Körfez)",
     "translit": "vên el-matâr",
-    "usage": "Körfez \"nerede\": وين. Fusha karşılığı أَيْنَ. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
+    "usage": "Körfez \"nerede\": وين. Fusha karşılığı أَيْنَ. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel biri farklı söylüyorsa onunkini esas al."
   },
   "wayn-al-mustashfa": {
     "meaning": "Hastane nerede? (Körfez)",
     "translit": "vên el-müstaşfâ",
-    "usage": "Körfez \"nerede\": وين. Fusha karşılığı أَيْنَ. Acil durumda İngilizce \"hospital\" da anlaşılır. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
+    "usage": "Körfez \"nerede\": وين. Fusha karşılığı أَيْنَ. Acil durumda İngilizce \"hospital\" da anlaşılır. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel biri farklı söylüyorsa onunkini esas al."
   },
   "shu-hadha": {
     "meaning": "Bu ne? (Körfez)",
     "translit": "şû hâzâ",
-    "usage": "Körfez \"ne\": شو. Fusha karşılığı مَاذَا (mâzâ). Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
+    "usage": "Körfez \"ne\": شو. Fusha karşılığı مَاذَا (mâzâ). Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel biri farklı söylüyorsa onunkini esas al."
   },
   "alhin": {
     "meaning": "Şimdi (Körfez)",
     "translit": "el-hîn",
-    "usage": "Körfez \"şimdi\": الحين. Fusha karşılığı الآن (el-ân). Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
+    "usage": "Körfez \"şimdi\": الحين. Fusha karşılığı الآن (el-ân). Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel biri farklı söylüyorsa onunkini esas al."
   },
   "wayed-ghali": {
     "meaning": "Çok pahalı (Körfez)",
     "translit": "vâyid gâlî",
-    "usage": "وايد \"çok\" demektir; Fusha'daki جدا yerine kullanılır. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel bir konuşur farklı söylerse onunkini esas al."
+    "usage": "وايد \"çok\" demektir; Fusha'daki جدا yerine kullanılır. Körfez söyleyişleri ülkeden ülkeye biraz değişir; yerel biri farklı söylüyorsa onunkini esas al."
   }
 }

@@ -1,0 +1,41 @@
+{
+  "theme": "field-notes",
+  "handle": "@cbsofyalioglu",
+  "numbered": true,
+  "kicker": "In the Arabic script,",
+  "cards": [
+    {
+      "title": "One Letter, Four Forms",
+      "body": "A letter changes shape with its place in the word: alone, at the start, in the middle or at the end. So you learn each one in **four forms**.",
+      "example": "Like cursive handwriting, where one letter looks different at the start and at the end of a word.",
+      "visual": {
+        "svg": "<svg viewBox=\"0 0 1000 560\"><defs><marker id=\"a1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M1 1 L9 5 L1 9 Z\" class=\"fill-ink\"/></marker></defs><text x=\"810\" y=\"250\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:230px\">ب</text><text x=\"810\" y=\"345\" text-anchor=\"middle\" dy=\"0.35em\" class=\"lbl\">ALONE</text><text x=\"590\" y=\"250\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl lbl-b\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:230px\">بـ</text><text x=\"590\" y=\"345\" text-anchor=\"middle\" dy=\"0.35em\" class=\"lbl lbl-b\">START</text><text x=\"370\" y=\"250\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:230px\">ـبـ</text><text x=\"370\" y=\"345\" text-anchor=\"middle\" dy=\"0.35em\" class=\"lbl\">MIDDLE</text><text x=\"150\" y=\"250\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:230px\">ـب</text><text x=\"150\" y=\"345\" text-anchor=\"middle\" dy=\"0.35em\" class=\"lbl\">END</text><path d=\"M880 430 H120\" class=\"ln-thin st-muted\" marker-end=\"url(#a1)\"/><text x=\"500\" y=\"490\" text-anchor=\"middle\" dy=\"0.35em\" class=\"lbl lbl-muted\">READ</text></svg>"
+      }
+    },
+    {
+      "title": "Dots Make the Letter",
+      "body": "Five letters share one skeleton, and the number and position of the **dots** tell them apart. Skip a dot and you read a different letter.",
+      "example": "Like the dot on an English i: take it away and what is left is just a stroke.",
+      "visual": {
+        "svg": "<svg viewBox=\"0 0 1000 560\"><text x=\"820\" y=\"260\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:200px\">ب</text><text x=\"655\" y=\"260\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:200px\">ت</text><text x=\"490\" y=\"260\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:200px\">ث</text><text x=\"325\" y=\"260\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:200px\">ن</text><text x=\"160\" y=\"260\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:200px\">ي</text><path d=\"M80 340 V370 H920 V340\" class=\"ln st-b\"/><path d=\"M500 370 V400\" class=\"ln st-b\"/><text x=\"500\" y=\"455\" text-anchor=\"middle\" dy=\"0.35em\" class=\"lbl lbl-b\">ONE SKELETON</text></svg>"
+      }
+    },
+    {
+      "title": "Six Letters That Stop",
+      "body": "Six letters never join to the letter after them. The word breaks there, and the next letter starts a new **piece**.",
+      "example": "Like a bookshop sign reading كتاب: after the alif, the ب stands apart from the rest.",
+      "visual": {
+        "svg": "<svg viewBox=\"0 0 1000 560\"><text x=\"750\" y=\"95\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl lbl-muted\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:100px\">ا</text><text x=\"650\" y=\"95\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl lbl-muted\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:100px\">د</text><text x=\"550\" y=\"95\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl lbl-muted\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:100px\">ذ</text><text x=\"450\" y=\"95\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl lbl-muted\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:100px\">ر</text><text x=\"350\" y=\"95\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl lbl-muted\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:100px\">ز</text><text x=\"250\" y=\"95\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl lbl-muted\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:100px\">و</text><path d=\"M470 215 V455\" class=\"ln dash st-b\"/><text x=\"720\" y=\"400\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:230px\">كتا</text><text x=\"240\" y=\"400\" text-anchor=\"middle\" direction=\"rtl\" class=\"lbl lbl-b\" style=\"letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:230px\">ب</text><path d=\"M570 220 H880\" class=\"ln st-a\"/><text x=\"725\" y=\"190\" text-anchor=\"middle\" dy=\"0.35em\" class=\"lbl lbl-a\">JOINED</text><text x=\"470\" y=\"505\" text-anchor=\"middle\" dy=\"0.35em\" class=\"lbl lbl-b\">BREAK</text></svg>"
+      }
+    },
+    {
+      "title": "Review in Time",
+      "kicker": "This course is built so that",
+      "body": "Across 8 sections and 51 lessons, every letter and word you learn comes back on a Today page **just before you would forget it**.",
+      "example": "Like a friend quizzing you on a word on the very day it starts to slip away.",
+      "visual": {
+        "svg": "<svg viewBox=\"0 0 1000 560\"><defs><marker id=\"a4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M1 1 L9 5 L1 9 Z\" class=\"fill-ink\"/></marker></defs><path d=\"M110 90 V440 H900\" class=\"ln\" marker-end=\"url(#a4)\"/><text x=\"110\" y=\"50\" text-anchor=\"middle\" dy=\"0.35em\" class=\"lbl\">MEMORY</text><text x=\"840\" y=\"495\" text-anchor=\"middle\" dy=\"0.35em\" class=\"lbl\">TIME</text><path d=\"M120 140 C200 140 260 250 310 300\" class=\"ln st-muted dash\"/><path d=\"M310 300 C420 400 640 430 880 430\" class=\"ln-thin st-muted dash\"/><path d=\"M120 140 C200 140 260 250 330 300 L330 180 C400 180 470 260 560 290 L560 140 C650 140 740 200 880 225\" class=\"ln-bold st-a\"/><circle cx=\"330\" cy=\"300\" r=\"16\" class=\"ln fill-b\"/><circle cx=\"560\" cy=\"290\" r=\"16\" class=\"ln fill-b\"/><text x=\"330\" y=\"140\" text-anchor=\"middle\" dy=\"0.35em\" class=\"lbl lbl-b\">REVIEW</text><text x=\"640\" y=\"95\" text-anchor=\"middle\" dy=\"0.35em\" class=\"lbl lbl-b\">REVIEW</text></svg>"
+      }
+    }
+  ]
+}

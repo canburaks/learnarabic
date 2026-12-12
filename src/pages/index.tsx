@@ -7,6 +7,7 @@ import { loadTranslations } from "@/lib/i18n/translations";
 import { PageHead } from "@/components/layout/page-head";
 import { HomeHero } from "@/features/home/home-hero";
 import { HowItWorks } from "@/features/home/how-it-works";
+import { HomeFaq } from "@/features/home/home-faq";
 import { ExplainerDeck } from "@/features/home/explainer-deck";
 import { SectionGrid } from "@/features/curriculum/section-grid";
 
@@ -18,7 +19,7 @@ export default function HomePage({ sections }: HomePageProps) {
   const { t } = useTranslation(Namespace.Home);
   return (
     <>
-      <PageHead />
+      <PageHead title={t("meta.title")} description={t("meta.description")} />
       <HomeHero sections={sections} />
       <ExplainerDeck />
       <HowItWorks />
@@ -29,6 +30,7 @@ export default function HomePage({ sections }: HomePageProps) {
         </div>
         <SectionGrid sections={sections} />
       </section>
+      <HomeFaq />
     </>
   );
 }

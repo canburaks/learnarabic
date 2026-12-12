@@ -55,6 +55,7 @@ import { getAvailablePositions } from "@/lib/content/letters";
 import { stripDiacritics } from "@/lib/arabic/unicode";
 import { getDiagram } from "@/features/explainers/diagram-registry";
 import homeExplainers from "@/content/home/explainers.json";
+import homeFaq from "@/content/home/faq.json";
 
 const STRICT = process.argv.includes("--strict");
 const LOCALES_DIR = path.resolve("public/locales");
@@ -737,6 +738,16 @@ uniq(
 );
 for (const card of homeExplainers.cards)
   checkExplainer(`home/explainers#${card.id}`, Namespace.Home, `explainers.cards.${card.id}`, card.diagram, LOCALES);
+
+/* ── 7. Home page meta + FAQ (SEO: the homepage has its own title/description) ── */
+requireKey(Namespace.Home, "meta.title", "home");
+requireKey(Namespace.Home, "meta.description", "home");
+requireKey(Namespace.Home, "faq.title", "home");
+uniq("home/faq items", homeFaq.items);
+for (const id of homeFaq.items) {
+  requireKey(Namespace.Home, `faq.items.${id}.question`, `home/faq#${id}`);
+  requireKey(Namespace.Home, `faq.items.${id}.answer`, `home/faq#${id}`);
+}
 
 /* ── Report ── */
 if (warnings.length) {

@@ -119,7 +119,7 @@
   "explorer": {
     "eyebrow": "Alfabe",
     "title": "Arapça harfler",
-    "description": "28 harfin hepsi, dört biçimiyle. Bir harfin üzerine gel, biçimlerini gör; aç, nasıl yazıldığını izle.",
+    "description": "28 harfin hepsi, dört biçimiyle. Üzerine gelince biçimlerini görürsün; açınca yazılışını izleyebilirsin.",
     "count_one": "{{count}} harf",
     "count_other": "{{count}} harf",
     "coreTitle": "28 temel harf",
@@ -143,7 +143,7 @@
         "body": "Bu harf hem öncekine hem sonrakine bağlanır; bu yüzden dört biçimi vardır: yalın, başta, ortada ve sonda."
       },
       "right": {
-        "label": "Sadece öncekine bağlanır",
+        "label": "Yalnızca öncekine bağlanır",
         "body": "Bu harf sağdaki harfe bağlanır ama soldakine bağlanmaz. Bu yüzden yalnızca yalın ve sonda biçimleri vardır; ardından gelen harf yeni bir bağlantı başlatır."
       },
       "none": {
@@ -245,10 +245,10 @@
     },
     "distance": "2–3 cm",
     "tips": {
-      "grip": "Kalemi başparmak ile işaret parmağı arasında hafifçe tut, orta parmağa yasla. Rahat olan her tutuş uygundur; el yazısı araştırmaları tek bir tutuşun hız ya da düzgünlük üstünlüğü olmadığını gösteriyor.",
+      "grip": "Kalemi başparmak ile işaret parmağı arasında hafifçe tut, orta parmağa yasla. Rahat olan her tutuş uygundur; el yazısı araştırmaları hiçbir tutuşun hızlı ya da düzgün yazmada üstün olmadığını gösteriyor.",
       "height": "Kalemi her zamankinden biraz yukarıdan, ucundan yaklaşık 2–3 cm geride tut; böylece yazdığın satırı görürsün.",
       "pressure": "Hafif ve eşit bastır. Tükenmez kalem ya da kurşun kalem kalın-ince çizgi yapmaz; sert bastırmak yalnızca elini yorar.",
-      "lift": "Numaralı her çizgi tek bir kalem hareketidir. Çizgiler arasında ve öne hiç bağlanmayan şu harflerden sonra kalemi kaldır:",
+      "lift": "Numaralı her çizgi tek bir kalem hareketidir. Çizgiler arasında ve sonraki harfe bağlanmayan şu harflerden sonra kalemi kaldır:",
       "dots": "Nokta küçük bir daire değil, hızlı bir dokunuştur. Hızlı yazıda iki nokta çoğu zaman kısa bir çizgiye, üç nokta küçük bir ^ işaretine dönüşür."
     },
     "hand": {

@@ -104,5 +104,39 @@
       }
     },
     "goTo": "Card {{number}} of {{total}}"
+  },
+  "meta": {
+    "title": "Learn to Read Arabic: Letters, Forms and Vowels",
+    "description": "Learn to read the Arabic script from zero: each letter's four forms, the short vowel marks, and spotting letters in real words. Free, no sign-up."
+  },
+  "faq": {
+    "title": "Questions about learning to read Arabic",
+    "subtitle": "What people usually ask before starting.",
+    "items": {
+      "start": {
+        "question": "Where do I start?",
+        "answer": "With **Script basics**: the right-to-left direction, the four forms of each letter and the first vowel marks (fatha, kasra, damma). Look-alike letters, special forms and the full vowel system follow, and you finish by reading signs and menus. Sections stand alone, but the first one is the safest start."
+      },
+      "duration": {
+        "question": "How long does it take to learn to read Arabic?",
+        "answer": "There is no fixed number of days; it differs from person to person. A realistic route is short daily sessions: first the 28 letters and their forms, then reading practice. Spaced review (1, 3, 7, 16… days) helps it stick; fluent reading keeps growing with practice."
+      },
+      "harakat": {
+        "question": "Can you read Arabic without vowel marks?",
+        "answer": "Yes, in everyday text the short vowels are usually left out, so you read by recognising the word and using context. The course teaches words with marks first (**كِتَاب**), then the same words bare (**كتاب**), so you practise predicting the sounds."
+      },
+      "quran": {
+        "question": "Will this course help me read the Quran?",
+        "answer": "The Quran uses the same alphabet and the same vowel marks, so learning the letters and marks is a real foundation. But this course does not teach tajwid or Quran recitation. For reading the Quran correctly, we recommend studying with a teacher."
+      },
+      "turkish": {
+        "question": "Do English loanwords help?",
+        "answer": "Yes. Arabic signs are full of English words spelled in Arabic letters, such as **مول** (mall), **باص** (bus) and **كافيه** (café). Sounding them out is an easy first reading practice. Spelling follows Arabic sounds, so some words look a little different from what you expect."
+      },
+      "free": {
+        "question": "Is it free, and do I need an account?",
+        "answer": "It is free and needs no account. Your progress and review schedule are stored only in your browser, so clearing browser data also clears your progress."
+      }
+    }
   }
 }

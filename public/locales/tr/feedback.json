@@ -22,9 +22,9 @@
   "position": {
     "rule": {
       "isolated": "Yalın biçim: harf tek başına durur, iki yandaki harfe de bağlanmaz.",
-      "initial": "Baş biçim: kelimenin başındadır; yalnızca soldaki (sonraki) harfe bağlanır.",
-      "medial": "Orta biçim: iki harfin arasındadır; hem öncekine hem sonrakine bağlanır.",
-      "final": "Son biçim: öncekine bağlanır ve kelimeyi kapatır."
+      "initial": "Başta biçimi: kelimenin başındadır; yalnızca sonraki (soldaki) harfe bağlanır.",
+      "medial": "Ortada biçimi: iki harfin arasındadır; hem öncekine hem sonrakine bağlanır.",
+      "final": "Sonda biçimi: öncekine bağlanır ve kelimeyi kapatır."
     },
     "mismatch": "Burada {{letter}} harfi {{correct}} biçimini alır; {{chosen}} biçimi başka bir konumda kullanılır.",
     "nonConnector": "{{letter}} soldaki harfe bağlanmaz; ondan sonra gelen harf yeni bir bağ başlatır.",
@@ -38,7 +38,7 @@
   "wordBuilder": {
     "wrongLetter": "Sağdan {{n}}. harf {{correct}} olmalıydı; sen {{chosen}} seçtin.",
     "tooShort": "Kelime {{total}} harfli; sen {{count}} harf seçtin.",
-    "tooLong": "Kelime {{total}} harfli; sen {{count}} harf seçtin, fazlası var.",
+    "tooLong": "Kelime {{total}} harfli; sen {{count}} harf seçtin, fazla harf var.",
     "joinsNote": "Karolar hep yalın biçimdedir; kelimede harfler bağlanıp biçim değiştirir."
   },
   "sunMoon": {
@@ -61,7 +61,7 @@
       "tanwin-fath": "Üstün tenvini: kelime sonunda \"-an\".",
       "tanwin-kasr": "Esre tenvini: kelime sonunda \"-in\".",
       "tanwin-damm": "Ötre tenvini: kelime sonunda \"-un\".",
-      "madda": "Medde: hemze ve uzun â birlikte.",
+      "madda": "Med: hemze ve uzun â birlikte.",
       "dagger-alif": "Hançer elif: yazılmayan uzun â.",
       "long-a": "Elif uzatması: uzun â, iki vuruş.",
       "long-i": "Ye uzatması: uzun î, iki vuruş.",
@@ -79,7 +79,7 @@
       "gulf": "Körfez Arapçası: Arap Körfezi çevresinde günlük konuşmada duyarsın.",
       "both": "Hem standart hem Körfez Arapçasında aynı söylenir."
     },
-    "differentRegister": "Dikkat: seçtiğin ifade başka bir kayıttan."
+    "differentRegister": "Dikkat: seçtiğin ifade başka bir Arapça türüne ait."
   },
   "trace": {
     "reminder": "{{letter}} ({{position}}): {{dots}}. Önce gövdenin şeklini izle; noktalar ayrı işaretlerdir."

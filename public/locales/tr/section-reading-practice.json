@@ -4,11 +4,11 @@
       "title": "Zaten bildiğin kelimeler",
       "summary": "Mol (AVM), kafe, pizza, internet: Arap harfleriyle yazılmış uluslararası kelimeler. Çoğunu zaten tanıyorsun.",
       "goals": "Arap harfleriyle yazılmış en az 20 uluslararası kelimeyi okuyacaksın: مول, بيتزا gibi.\np, v, g, e ve o seslerinin hangi harflerle yazıldığını bileceksin.\nSık görülen dükkân, menü ve benzin istasyonu tabelalarını sözlüksüz okuyacaksın.",
-      "recap": "Arapça yabancı kelimeleri sese göre yazar: p yerine ب, v yerine ف; e ve o için ي ve و kullanılır.\nTuzak: yazılış Arapçadaki söyleyişi izler; \"otobüs\" yerine باص (bâs) yazılır.\nAklında tut: tabelayı yüksek sesle oku; tanıdık geliyorsa doğrudur.",
+      "recap": "Arapça yabancı kelimeyi duyduğu gibi yazar: p yerine ب, v yerine ف; e ve o için ي ve و kullanılır.\nİmlâ Arapçanın söyleyişini izler: otobüs değil, باص (bâs).\nTabelayı yüksek sesle oku; kelimeyi çoğu zaman kulağın tanır.",
       "blocks": {
         "intro": {
           "title": "Çoğunu zaten biliyorsun",
-          "body": "Türkçede de kullandığımız taksi, market, kafe, süpermarket, sinema, metro gibi kelimeler Arap şehirlerindeki tabelalarda Arap harfleriyle yazılır: كافيه (kafe), سوبرماركت (süpermarket). Anlamını biliyorsun; tek işin harfleri çözmek.\n\nBu yüzden en rahat okuma alıştırmasıdır: cevabı kendi bildiğin kelime doğrular."
+          "body": "Türkçede de kullandığımız taksi, market, kafe, süpermarket, sinema, metro gibi kelimeler Arap şehirlerindeki tabelalarda Arap harfleriyle yazılır: كافيه (kafe), سوبرماركت (süpermarket). Anlamını biliyorsun; tek işin harfleri çözmek.\n\nBu yüzden okumaya başlamanın en rahat yoludur: cevabı kendi bildiğin kelime doğrular."
         },
         "wl1": {
           "title": "Tabelalar ve mekânlar"
@@ -17,7 +17,7 @@
           "title": "Arapça p, v ve g'yi nasıl yazar?"
         },
         "sounds": {
-          "body": "Arapçada p, v ve sert g yok; e ve o için de ayrı harf yok. Bu yüzden p yerine ب (b), v yerine ف (f), g yerine ج ya da غ yazılır; e ve o için uzun ünlüler ي ve و kullanılır: بيتزا \"pizza\", مترو \"metro\" demektir. Yazılış tabeladan tabelaya değişebilir; bu normaldir."
+          "body": "Arapçada p, v ve sert g yok; e ve o için de ayrı harf yok. Bu yüzden p yerine ب (b), v yerine ف (f), g yerine ج ya da غ yazılır; e ve o için uzun ünlüler ي ve و kullanılır: بيتزا «pizza», مترو «metro» diye okunur. Yazılış tabeladan tabelaya değişebilir; bu normaldir."
         },
         "build": {
           "title": "Kelimeyi kur"
@@ -40,11 +40,11 @@
       "title": "Türkçeden tanıdık kelimeler",
       "summary": "Türkçeye geçen Arapça kelimeleri yazıdan tanı: kalp, sabır, hesap…",
       "goals": "Türkçeye geçen en az 10 Arapça kelimeyi yazıdan tanıyacaksın.\nHarf biçimlerini tahmin ederek kelimeyi okuyacaksın.\nق'yi kelime içinde bulacaksın.",
-      "recap": "Yazılışı tanımak, kelimeyi yarı yarıya bilmektir.\nTuzak: anlam kayabilir (müsâfir \"yolcu\", misafir \"konuk\").\nAklında tut: kalp, sabır, kalem; hepsi ilk günden senin.",
+      "recap": "Yazılışı tanımak, kelimenin yarısını bilmektir.\nAma anlam kayabilir: müsâfir «yolcu», misafir «konuk».\nKalp, sabır, kalem: bunlar ilk günden senin.",
       "blocks": {
         "intro": {
           "title": "Yarısını zaten biliyorsun",
-          "body": "Türkçede yüzlerce Arapça kökenli kelime vardır. Yazılışlarını öğrendiğinde, okumayı hem kolay hem eğlenceli bulacaksın: كِتَاب = kitap, قَلْب = kalp, صَبْر = sabır.\n\nDikkat: Türkçede ünlüler değişmiş olabilir (qalb → kalp) ve bazı sesler yumuşamış (ع yutulmuş, ص s olmuş). Yine de iskelet aynıdır."
+          "body": "Türkçede binlerce Arapça kökenli kelime var. Yazılışlarını öğrenince okumayı hem kolay hem eğlenceli bulacaksın: كِتَاب = kitap, قَلْب = kalp, صَبْر = sabır.\n\nDikkat: Türkçede ünlüler değişmiş olabilir (qalb → kalp) ve bazı sesler yumuşamış (ع yutulmuş, ص s olmuş). Yine de iskelet aynıdır."
         },
         "wl1": {
           "title": "İlk grup"
@@ -53,7 +53,7 @@
           "title": "Üç kelime, harf harf"
         },
         "tr-note": {
-          "body": "Anlamlar da kayabilir: Arapçada مُسَافِر \"yolcu\"dur, Türkçede \"misafir\" oldu. حَال \"durum\" demektir, Türkçede \"hâl\" olarak yaşar. Körfezde bir Arapla konuşurken Türkçe kelimeye güvenme; ama yazılıştan tanımak sana büyük avantaj sağlar."
+          "body": "Anlamlar da kayabilir: Arapçada مُسَافِر «yolcu»dur, Türkçede «misafir» oldu. حَال «durum» demektir, Türkçede «hâl» olarak yaşar. Körfezde bir Arapla konuşurken Türkçe kelimeye güvenme; yine de yazıdan tanımak büyük kolaylıktır."
         },
         "wl2": {
           "title": "İkinci grup"
@@ -76,12 +76,12 @@
       "title": "Tuzak kelimeler",
       "summary": "Türkçede de Arapçada da var, ama anlamı kaymış: misafir, mektep, şarap…",
       "goals": "Türkçedeki Arapça kökenli bir sözcüğün Arapçada başka bir şey demek olabileceğini bileceksin.\nEn sık tuzak sözcüklerin gerçek Arapça anlamını söyleyeceksin (misafir, mektep, şarap, ceset).\nÇoğul olarak gelip Türkçede tekil olan sözcükleri (eşya, talebe) tanıyacaksın.",
-      "recap": "Yazılışı tanımak yetmez: anlam kaymış olabilir.\nTuzak: مسافر \"yolcu\", مكتب \"ofis\", شراب \"içecek\", جسد \"beden\".\nAklında tut: emin değilsen Arapça anlamını bir sözlükten kontrol et.",
+      "recap": "Yazılışı tanımak yetmez; anlam kaymış olabilir.\nKonuk değil yolcu (مسافر), okul değil ofis (مكتب), şarap değil içecek (شراب), ceset değil beden (جسد).\nEmin olmadığın kelimede sözlüğe bak.",
       "blocks": {
         "intro": {
-          "title": "Tanıdık Yüz, Farklı Kişi",
+          "title": "Tanıdık yüz, farklı kişi",
           "body": "Aynı yazılış, başka anlam: Türkçeye geçen bazı Arapça sözcükler kaymıştır. Arapçada مُسَافِر \"yolcu\" demektir; Türkçedeki \"misafir\" ise konuktur.",
-          "example": "Tıpkı bir Arapça konuşana \"misafir\" deyip aslında \"yolcu\" demiş olmak gibi: kelime tanıdık, anlam başka.",
+          "example": "Türkçede «misafir» ağırladığın kişidir; Arapçada aynı kelime havalimanında bekleyen yolcudur.",
           "labels": {
             "from-a": "Arapça",
             "meaning-a": "yolcu",
@@ -110,12 +110,12 @@
       "title": "Sokak tabelaları",
       "summary": "Havalimanı, hastane, çıkış, otopark: günlük hayatta karşılaşacağın tabelalar.",
       "goals": "Havalimanı, hastane, çıkış ve otopark tabelalarını okuyacaksın.\nUyarı tabelalarını (yasak, kapalı, açık) tanıyacaksın.\nم'yi kelime içinde bulacaksın.",
-      "recap": "Tabelalar kısa, harekesiz ve çoğu zaman iki dillidir.\nTuzak: دفع kapıda \"it\", kasada \"ödeme\" demektir.\nAklında tut: önce iskeleti, sonra bağlamı oku.",
+      "recap": "Tabelalar kısa, harekesiz ve çoğu zaman iki dillidir.\nدفع kapıda «it», kasada «ödeme» demektir; bağlama bak.\nÖnce iskeleti oku, sonra tabelanın nerede durduğuna bak.",
       "blocks": {
         "intro": {
-          "title": "Oku, Sonra Doğrula",
+          "title": "Oku, sonra doğrula",
           "body": "Tabelalar çoğu zaman iki dillidir: üstte harekesiz Arapça, altta İngilizce satır. Harfleri tanı, ünlüleri bağlamdan tahmin et, sonra İngilizce satırla doğrula.",
-          "example": "Tıpkı otoyol çıkışındaki مخرج tabelası gibi: önce Arapçayı çözersin, alttaki \"Exit\" satırı doğru okuyup okumadığını söyler.",
+          "example": "Otoyol çıkışındaki مخرج tabelasında önce Arapçayı çözersin; alttaki «Exit» satırı doğru okuyup okumadığını söyler.",
           "labels": {
             "english": "EXIT",
             "answer-key": "cevap anahtarı"
@@ -157,7 +157,7 @@
       "title": "Şehirdeki yerler",
       "summary": "Şehir, otel, ofis, eczane, çarşı ve kornişi oku.",
       "goals": "\"Şehir\" kelimesini ve başka yer adlarını yazıdan tanıyacaksın.\nOtel, ofis, banka, çarşı gibi yer adlarını okuyacaksın.\nج'yi kelime içinde bulacaksın.",
-      "recap": "Yer adları tabelalarda hep karşına çıkar.\nTuzak: bazı harfler kendinden sonrakine bağlanmaz, kelimede boşluk görünür.\nAklında tut: medîne = şehir (Medine).",
+      "recap": "Yer adları tabelalarda hep karşına çıkar.\nBazı harfler kendinden sonrakine bağlanmaz; kelimenin ortasında boşluk görünebilir.\nMedîne «şehir» demek; Medine de adını buradan alır.",
       "blocks": {
         "intro": {
           "title": "Şehrin haritası",
@@ -200,7 +200,7 @@
       "title": "Yemek ve menüler",
       "summary": "Kahve, çay, pilav, tavuk: menüde gördüğün kelimeleri oku.",
       "goals": "Menüdeki içecek ve yemek adlarını okuyacaksın.\nSipariş ve hesap isteme kalıplarını tanıyacaksın.\nخ'yi kelime içinde bulacaksın.",
-      "recap": "Menü kelimeleri kısadır ve çoğu hece hece okunabilir.\nTuzak: domuz ürünleri genellikle bulunmaz, \"halal\" etiketi normaldir.\nAklında tut: kahve, çay, pilav; ilk menün hazır.",
+      "recap": "Menü kelimeleri kısadır; çoğu hece hece okunabilir.\nMenüde ve ambalajda «helal» etiketi görmen normaldir.\nKahve, çay ve pilavı okuyabiliyorsan ilk menün hazır.",
       "blocks": {
         "intro": {
           "title": "Menüyü okumak",
@@ -242,12 +242,12 @@
       "title": "Harekesiz tabelalar",
       "summary": "Gerçek tabelalar gibi harekesiz oku, İngilizce satırla kontrol et.",
       "goals": "Harekesiz bir tabelayı iskeletinden (harfler ve bağlamdan) okuyacaksın.\nCevabı tabeladaki İngilizce satırla kontrol edeceksin.\nGirişi, çıkışı, kapalı/açık ve it/çek gibi çift anlamlı sözcükleri ayıracaksın.",
-      "recap": "Tabelada harekeler yazılmaz; harfler ve bağlam yeter.\nTuzak: aynı iskelet farklı okunabilir; İngilizce satır doğrulama kaynağındır.\nAklında tut: önce harfleri, sonra bağlamı, en son İngilizce satırı kullan.",
+      "recap": "Tabelada harekeler yazılmaz; harfler ve bağlam yeter.\nAynı iskelet farklı okunabilir; İngilizce satır son kontroldür.\nSırayı bozma: önce harfler, sonra bağlam, en son İngilizce satır.",
       "blocks": {
         "intro": {
-          "title": "Harekeler Silinir, Harfler Kalır",
+          "title": "Harekeler silinir, harfler kalır",
           "body": "Derslerde harekeleri görürsün; gerçek tabela ve menülerde yazılmazlar. Harf iskeletini okur, ünlüleri bağlama ve İngilizce satıra bırakırsın.",
-          "example": "Tıpkı havalimanı tabelasındaki harekesiz مطار gibi: iskeleti okursun, ünlüleri bağlam tamamlar.",
+          "example": "Osmanlıca metinde de kısa ünlüler yazılmazdı; مطار tabelasında da iskeleti okursun, ünlüleri bağlam tamamlar.",
           "labels": {
             "learned": "harekeli",
             "on-signs": "tabelada"

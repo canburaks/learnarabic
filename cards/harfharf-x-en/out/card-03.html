@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" class="t-field-notes" style="--W:1080px;--H:1440px">
+<head>
+<meta charset="utf-8">
+<title>Six Letters That Stop</title>
+<link rel="stylesheet" href="file:///Users/cbs/Github/superskills/card-content/assets/themes/field-notes.css">
+<style>
+  html, body { margin: 0; padding: 0; width: var(--W); height: var(--H); overflow: hidden; }
+  *, *::before, *::after { box-sizing: border-box; }
+  .page { position: relative; width: var(--W); height: var(--H); overflow: hidden; }
+  .card { display: flex; flex-direction: column; overflow: hidden; }
+  .card > * { flex: none; }
+  .visual { display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .visual svg { display: block; width: 100%; height: 100%; }
+  .visual img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .tag, .subtitle, .kicker, .example, .caption, .bullets, .body, .footer .avatar { display: none; }
+  .has-tag .tag, .has-subtitle .subtitle, .has-kicker .kicker, .has-example .example,
+  .has-caption .caption, .has-bullets .bullets, .has-body .body { display: block; }
+  .has-avatar .footer .avatar { display: inline-block; }
+  .body p { margin: 0; }
+  .bullets { margin: 0; }
+  .no-visual .visual { display: none; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="card theme-field-notes has-kicker has-body has-example has-handle">
+    <div class="visual-wrap"><div class="visual"><svg viewBox="0 0 1000 560" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"><text x="750" y="95" text-anchor="middle" direction="rtl" class="lbl lbl-muted" style="letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:100px">ا</text><text x="650" y="95" text-anchor="middle" direction="rtl" class="lbl lbl-muted" style="letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:100px">د</text><text x="550" y="95" text-anchor="middle" direction="rtl" class="lbl lbl-muted" style="letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:100px">ذ</text><text x="450" y="95" text-anchor="middle" direction="rtl" class="lbl lbl-muted" style="letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:100px">ر</text><text x="350" y="95" text-anchor="middle" direction="rtl" class="lbl lbl-muted" style="letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:100px">ز</text><text x="250" y="95" text-anchor="middle" direction="rtl" class="lbl lbl-muted" style="letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:100px">و</text><path d="M470 215 V455" class="ln dash st-b"/><text x="720" y="400" text-anchor="middle" direction="rtl" class="lbl" style="letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:230px">كتا</text><text x="240" y="400" text-anchor="middle" direction="rtl" class="lbl lbl-b" style="letter-spacing:0;text-transform:none;font-family:'Geeza Pro','Noto Naskh Arabic','Amiri',serif;font-size:230px">ب</text><path d="M570 220 H880" class="ln st-a"/><text x="725" y="190" text-anchor="middle" dy="0.35em" class="lbl lbl-a">JOINED</text><text x="470" y="505" text-anchor="middle" dy="0.35em" class="lbl lbl-b">BREAK</text></svg></div><div class="tag"></div></div>
+    <h1 class="title">3. Six Letters That Stop</h1>
+    <div class="subtitle"></div>
+    <div class="kicker">In the Arabic script,</div>
+    <div class="body"><p>Six letters never join to the letter after them. The word breaks there, and the next letter starts a new <b>piece</b>.</p></div>
+    <ul class="bullets"></ul>
+    <div class="example">Like a bookshop sign reading كتاب: after the alif, the ب stands apart from the rest.</div>
+    <div class="caption"></div>
+    <div class="footer"><span class="handle">@cbsofyalioglu</span></div>
+  </div>
+</div>
+<script>
+(function () {
+  function fit() {
+    var root = document.documentElement;
+    var card = document.querySelector('.card');
+    var steps = [1, 0.95, 0.9, 0.85];
+    function overflows() {
+      var cs = getComputedStyle(card);
+      var limit = card.getBoundingClientRect().bottom - parseFloat(cs.paddingBottom) - parseFloat(cs.borderBottomWidth) + 1;
+      var bad = false;
+      Array.prototype.forEach.call(card.children, function (el) {
+        if (el.classList.contains('footer') || el.classList.contains('visual-wrap')) return;
+        if (getComputedStyle(el).display === 'none') return;
+        if (el.getBoundingClientRect().bottom > limit) bad = true;
+      });
+      var vw = card.querySelector('.visual-wrap');
+      if (vw && !card.classList.contains('no-visual') && vw.getBoundingClientRect().height < 40 && getComputedStyle(vw).display !== 'none') bad = true;
+      return bad;
+    }
+    for (var i = 0; i < steps.length; i++) {
+      root.style.setProperty('--ts', steps[i]);
+      if (!overflows()) { root.setAttribute('data-ts', steps[i]); return; }
+    }
+    root.setAttribute('data-ts', '0.85');
+    root.setAttribute('data-overflow', '1');
+  }
+  if (document.readyState === 'complete') fit(); else window.addEventListener('load', fit);
+})();
+</script>
+</body>
+</html>
